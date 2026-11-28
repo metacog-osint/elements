@@ -286,69 +286,6 @@
    ]
   },
   {
-   "id": "KBOX.FL.W.0012.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Boston/Norton MA",
-   "areas": [
-    "Bristol, MA",
-    "Plymouth, MA"
-   ],
-   "counties": [
-    "25005",
-    "25023"
-   ],
-   "sent": "2026-11-28T10:50:00Z",
-   "onset": "2026-11-28T10:50:00Z",
-   "ends": "2026-11-30T08:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.06beb1337194a5957f0017dbb3dc4ece4a103a21.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -71.19,
-       41.82
-      ],
-      [
-       -70.97,
-       42.02
-      ],
-      [
-       -70.87,
-       41.94
-      ],
-      [
-       -71.1,
-       41.77
-      ],
-      [
-       -71.19,
-       41.82
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -71.0889,
-     41.7486
-    ],
-    [
-     -70.7419,
-     41.9872
-    ]
-   ],
-   "lon": -71.064,
-   "lat": 41.874,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KMLB.FL.W.0003.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -641,6 +578,69 @@
    ],
    "lon": -81.402,
    "lat": 28.982,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KBOX.FL.W.0012.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Boston/Norton MA",
+   "areas": [
+    "Bristol, MA",
+    "Plymouth, MA"
+   ],
+   "counties": [
+    "25005",
+    "25023"
+   ],
+   "sent": "2026-11-28T21:00:00Z",
+   "onset": "2026-11-28T21:00:00Z",
+   "ends": "2026-11-30T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7690862901d5727b4c3fbb93b783ce52db4c84a7.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -71.19,
+       41.82
+      ],
+      [
+       -70.97,
+       42.02
+      ],
+      [
+       -70.87,
+       41.94
+      ],
+      [
+       -71.1,
+       41.77
+      ],
+      [
+       -71.19,
+       41.82
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -71.0889,
+     41.7486
+    ],
+    [
+     -70.7419,
+     41.9872
+    ]
+   ],
+   "lon": -71.064,
+   "lat": 41.874,
    "countries": [
     "US"
    ]
@@ -958,38 +958,6 @@
    "points": [],
    "lon": null,
    "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "PAFG.HW.W.0024.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Fairbanks AK",
-   "areas": [
-    "Kivalina and Red Dog Dock",
-    "Baldwin Peninsula"
-   ],
-   "counties": [
-    "02188"
-   ],
-   "sent": "2026-11-28T12:13:00Z",
-   "onset": "2026-11-28T12:13:00Z",
-   "ends": "2026-11-28T21:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5c76ca84f585f9ce7673b51b853b115e446c9691.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -160.0211,
-     67.0051
-    ]
-   ],
-   "lon": -160.021,
-   "lat": 67.005,
    "countries": [
     "US"
    ]
@@ -2124,6 +2092,121 @@
    ]
   },
   {
+   "id": "KGJT.SQ.W.0005.2026",
+   "event": "Snow Squall Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Grand Junction CO",
+   "areas": [
+    "Gunnison, CO",
+    "Pitkin, CO"
+   ],
+   "counties": [
+    "08051",
+    "08097"
+   ],
+   "sent": "2026-11-28T21:04:00Z",
+   "onset": "2026-11-28T21:04:00Z",
+   "ends": "2026-11-28T21:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e6e377c114b7a80ba1dafc01c6949c03c788f19c.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -107.34,
+       39.19
+      ],
+      [
+       -106.86,
+       39.23
+      ],
+      [
+       -106.51,
+       39.31
+      ],
+      [
+       -106.49,
+       39.25
+      ],
+      [
+       -106.5,
+       39.24
+      ],
+      [
+       -106.49,
+       39.23
+      ],
+      [
+       -106.49,
+       39.2
+      ],
+      [
+       -106.51,
+       39.17
+      ],
+      [
+       -106.52,
+       39.16
+      ],
+      [
+       -106.56,
+       39.16
+      ],
+      [
+       -106.56,
+       39.11
+      ],
+      [
+       -106.59,
+       39.09
+      ],
+      [
+       -106.58,
+       39.08
+      ],
+      [
+       -106.58,
+       39.05
+      ],
+      [
+       -106.6,
+       39.04
+      ],
+      [
+       -106.59,
+       39.03
+      ],
+      [
+       -107.22,
+       38.94
+      ],
+      [
+       -107.34,
+       39.19
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -107.0569,
+     38.6705
+    ],
+    [
+     -106.9162,
+     39.2175
+    ]
+   ],
+   "lon": -106.685,
+   "lat": 39.148,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "PAFC.SR.W.9700.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -2384,7 +2467,6 @@
     "Yukon Delta Coast",
     "Lower Yukon River",
     "Lower Yukon and Innoko Valleys",
-    "St Lawrence Island",
     "Bering Strait Coast",
     "Southern Seward Peninsula Coast",
     "Interior Seward Peninsula"
@@ -2394,10 +2476,10 @@
     "02180",
     "02290"
    ],
-   "sent": "2026-11-28T12:33:00Z",
+   "sent": "2026-11-28T20:37:00Z",
    "onset": "2026-11-30T06:00:00Z",
    "ends": "2026-12-01T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a11d819631920fc28f5e12345ae89ef1f56ff76f.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.72f5ad40e1a1a4beff8f2efcc86e78527a6d4aee.003.1",
    "geometry": null,
    "vtec": true,
    "points": [
