@@ -286,71 +286,6 @@
    ]
   },
   {
-   "id": "KSEW.FL.W.0039.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Seattle WA",
-   "areas": [
-    "Mason, WA"
-   ],
-   "counties": [
-    "53045"
-   ],
-   "sent": "2026-11-28T07:13:00Z",
-   "onset": "2026-11-28T07:13:00Z",
-   "ends": "2026-11-28T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.25f785102e7aa4390ec3c30df25ed8d39cf78d95.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -123.1,
-       47.33
-      ],
-      [
-       -123.16,
-       47.28
-      ],
-      [
-       -123.33,
-       47.33
-      ],
-      [
-       -123.25,
-       47.34
-      ],
-      [
-       -123.19,
-       47.32
-      ],
-      [
-       -123.15,
-       47.35
-      ],
-      [
-       -123.1,
-       47.33
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -123.1731,
-     47.3508
-    ]
-   ],
-   "lon": -123.183,
-   "lat": 47.326,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KBOX.FL.W.0012.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -1035,42 +970,6 @@
    ]
   },
   {
-   "id": "KBOU.HW.W.0009.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Denver CO",
-   "areas": [
-    "Southeast Elbert County Below 6000 Feet/South Lincoln County"
-   ],
-   "counties": [
-    "08039",
-    "08073"
-   ],
-   "sent": "2026-11-28T05:39:00Z",
-   "onset": "2026-11-28T21:00:00Z",
-   "ends": "2026-11-29T03:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cb50871f9565825de170ac804b5b4bf776d727af.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -104.1141,
-     39.3152
-    ],
-    [
-     -103.5076,
-     38.9937
-    ]
-   ],
-   "lon": -103.811,
-   "lat": 39.154,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KAMA.HW.W.0006.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -1386,11 +1285,11 @@
    "certainty": "Likely",
    "sender": "NWS Cheyenne WY",
    "areas": [
-    "Ferris/Seminoe/Shirley Mountains",
-    "Central Carbon County",
     "North Snowy Range Foothills",
     "South Laramie Range",
-    "South Laramie Range Foothills"
+    "South Laramie Range Foothills",
+    "Ferris/Seminoe/Shirley Mountains",
+    "Central Carbon County"
    ],
    "counties": [
     "56001",
@@ -1400,7 +1299,7 @@
    "sent": "2026-11-28T07:26:00Z",
    "onset": "2026-11-28T07:26:00Z",
    "ends": "2026-11-29T03:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.711df73b76a81d5548c7636716c871c455531991.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.711df73b76a81d5548c7636716c871c455531991.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -1492,86 +1391,6 @@
    ],
    "lon": -160.021,
    "lat": 67.005,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KPUB.HW.W.0009.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Pueblo CO",
-   "areas": [
-    "Colorado Springs Vicinity/Southern El Paso County/Rampart Range Below 7400 Ft",
-    "Pueblo Vicinity/Pueblo County Below 6300 Feet",
-    "Crowley County",
-    "La Junta Vicinity/Otero County",
-    "Eastern Las Animas County",
-    "Western Kiowa County",
-    "Eastern Kiowa County",
-    "Las Animas Vicinity/Bent County",
-    "Lamar Vicinity/Prowers County",
-    "Springfield Vicinity/Baca County"
-   ],
-   "counties": [
-    "08009",
-    "08011",
-    "08025",
-    "08041",
-    "08061",
-    "08071",
-    "08089",
-    "08099",
-    "08101"
-   ],
-   "sent": "2026-11-28T12:13:00Z",
-   "onset": "2026-11-28T19:00:00Z",
-   "ends": "2026-11-29T03:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c0b508c2c79843e3ea9e08137a3da0d64b58cf92.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -102.5437,
-     37.3098
-    ],
-    [
-     -103.0776,
-     37.9319
-    ],
-    [
-     -103.7727,
-     38.3062
-    ],
-    [
-     -104.5277,
-     38.8311
-    ],
-    [
-     -102.7568,
-     38.3877
-    ],
-    [
-     -104.0441,
-     37.3188
-    ],
-    [
-     -103.7213,
-     37.8842
-    ],
-    [
-     -102.3918,
-     37.9584
-    ],
-    [
-     -104.4847,
-     38.1628
-    ]
-   ],
-   "lon": -103.48,
-   "lat": 38.01,
    "countries": [
     "US"
    ]
@@ -1772,10 +1591,10 @@
     "20199",
     "20203"
    ],
-   "sent": "2026-11-28T16:01:00Z",
+   "sent": "2026-11-28T16:08:00Z",
    "onset": "2026-11-28T21:00:00Z",
    "ends": "2026-11-29T04:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ddbb74af0c2f47d9378a6461b371ef157d61b199.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8c7b3af7999fff611da4ceb5f1d9f8d41ecbadfc.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -1802,6 +1621,256 @@
    ],
    "lon": -102.026,
    "lat": 38.806,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPUB.HW.W.0009.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Pueblo CO",
+   "areas": [
+    "Northern El Paso County/Monument Ridge/Rampart Range Below 7500 Ft",
+    "Colorado Springs Vicinity/Southern El Paso County/Rampart Range Below 7400 Ft",
+    "Pueblo Vicinity/Pueblo County Below 6300 Feet",
+    "Crowley County",
+    "La Junta Vicinity/Otero County",
+    "Eastern Las Animas County",
+    "Western Kiowa County",
+    "Eastern Kiowa County",
+    "Las Animas Vicinity/Bent County",
+    "Lamar Vicinity/Prowers County",
+    "Springfield Vicinity/Baca County"
+   ],
+   "counties": [
+    "08009",
+    "08011",
+    "08025",
+    "08041",
+    "08061",
+    "08071",
+    "08089",
+    "08099",
+    "08101"
+   ],
+   "sent": "2026-11-28T16:20:00Z",
+   "onset": "2026-11-28T19:00:00Z",
+   "ends": "2026-11-29T03:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9600f05228c722abdac2b4bd672c090753b2bf43.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -102.5437,
+     37.3098
+    ],
+    [
+     -103.0776,
+     37.9319
+    ],
+    [
+     -103.7727,
+     38.3062
+    ],
+    [
+     -104.5277,
+     38.8311
+    ],
+    [
+     -102.7568,
+     38.3877
+    ],
+    [
+     -104.0441,
+     37.3188
+    ],
+    [
+     -103.7213,
+     37.8842
+    ],
+    [
+     -102.3918,
+     37.9584
+    ],
+    [
+     -104.4847,
+     38.1628
+    ]
+   ],
+   "lon": -103.48,
+   "lat": 38.01,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KBOU.HW.W.0009.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Denver CO",
+   "areas": [
+    "Larimer County Below 6000 Feet/Northwest Weld County",
+    "North Douglas County Below 6000 Feet/Denver/West Adams and Arapahoe Counties/East Broomfield County",
+    "Elbert/Central and East Douglas Counties Above 6000 Feet",
+    "Northeast Weld County",
+    "Central and South Weld County",
+    "Morgan County",
+    "Central and East Adams and Arapahoe Counties",
+    "North and Northeast Elbert County Below 6000 Feet/North Lincoln County",
+    "Logan County",
+    "Washington County",
+    "Southeast Elbert County Below 6000 Feet/South Lincoln County"
+   ],
+   "counties": [
+    "08001",
+    "08005",
+    "08014",
+    "08031",
+    "08035",
+    "08039",
+    "08069",
+    "08073",
+    "08075",
+    "08087",
+    "08121",
+    "08123"
+   ],
+   "sent": "2026-11-28T16:31:00Z",
+   "onset": "2026-11-28T19:00:00Z",
+   "ends": "2026-11-29T03:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f222b655b70c235715e3cb83256be10319058fc6.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -104.3319,
+     39.8743
+    ],
+    [
+     -104.3317,
+     39.6446
+    ],
+    [
+     -105.0509,
+     39.9539
+    ],
+    [
+     -104.8811,
+     39.7619
+    ],
+    [
+     -104.926,
+     39.3254
+    ],
+    [
+     -104.1141,
+     39.3152
+    ],
+    [
+     -105.4868,
+     40.6581
+    ],
+    [
+     -103.5076,
+     38.9937
+    ],
+    [
+     -103.0905,
+     40.7281
+    ],
+    [
+     -103.8072,
+     40.2621
+    ],
+    [
+     -103.2097,
+     39.9658
+    ],
+    [
+     -104.3837,
+     40.556
+    ]
+   ],
+   "lon": -104.26,
+   "lat": 39.92,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLUB.HW.W.0004.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Lubbock TX",
+   "areas": [
+    "Dickens",
+    "King",
+    "Briscoe",
+    "Hall",
+    "Childress",
+    "Floyd",
+    "Motley",
+    "Cottle"
+   ],
+   "counties": [
+    "48045",
+    "48075",
+    "48101",
+    "48125",
+    "48153",
+    "48191",
+    "48269",
+    "48345"
+   ],
+   "sent": "2026-11-28T16:33:00Z",
+   "onset": "2026-11-29T02:00:00Z",
+   "ends": "2026-11-29T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6373ec3b3f516f4ab7ce7a145069aa2bf7ed2f35.001.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -101.2059,
+     34.5252
+    ],
+    [
+     -100.2082,
+     34.5247
+    ],
+    [
+     -100.2764,
+     34.0919
+    ],
+    [
+     -100.7876,
+     33.6154
+    ],
+    [
+     -101.3033,
+     34.0737
+    ],
+    [
+     -100.5763,
+     34.4532
+    ],
+    [
+     -100.2453,
+     33.6143
+    ],
+    [
+     -100.7932,
+     34.0579
+    ]
+   ],
+   "lon": -100.675,
+   "lat": 34.12,
    "countries": [
     "US"
    ]
@@ -1875,67 +1944,6 @@
    ],
    "lon": -83.009,
    "lat": 35.982,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KLUB.HW.A.0003.2026",
-   "event": "High Wind Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Lubbock TX",
-   "areas": [
-    "Briscoe",
-    "Hall",
-    "Childress",
-    "Floyd",
-    "Motley",
-    "Cottle"
-   ],
-   "counties": [
-    "48045",
-    "48075",
-    "48101",
-    "48153",
-    "48191",
-    "48345"
-   ],
-   "sent": "2026-11-28T05:54:00Z",
-   "onset": "2026-11-29T02:00:00Z",
-   "ends": "2026-11-29T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5a65545a98a85d7eac8ee0f82b12536b24f730a5.003.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -101.2059,
-     34.5252
-    ],
-    [
-     -100.2082,
-     34.5247
-    ],
-    [
-     -100.2764,
-     34.0919
-    ],
-    [
-     -101.3033,
-     34.0737
-    ],
-    [
-     -100.5763,
-     34.4532
-    ],
-    [
-     -100.7932,
-     34.0579
-    ]
-   ],
-   "lon": -100.727,
-   "lat": 34.288,
    "countries": [
     "US"
    ]
@@ -2198,53 +2206,6 @@
    ]
   },
   {
-   "id": "KBOU.WS.W.0007.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Denver CO",
-   "areas": [
-    "South and East Jackson/Larimer/North and Northeast Grand/Northwest Boulder Counties Above 9000 Feet",
-    "West Jackson and West Grand Counties Above 9000 Feet"
-   ],
-   "counties": [
-    "08013",
-    "08049",
-    "08057",
-    "08069"
-   ],
-   "sent": "2026-11-28T05:35:00Z",
-   "onset": "2026-11-28T07:00:00Z",
-   "ends": "2026-11-29T07:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.73d81f24e8ce6e2fc076c9e1e53f05747e90444c.001.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -105.3977,
-     40.095
-    ],
-    [
-     -106.1108,
-     40.1131
-    ],
-    [
-     -106.3292,
-     40.6634
-    ],
-    [
-     -105.4868,
-     40.6581
-    ]
-   ],
-   "lon": -105.831,
-   "lat": 40.382,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KRIW.WS.W.0006.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -2431,6 +2392,53 @@
    ],
    "lon": -107.602,
    "lat": 40.547,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KBOU.WS.W.0007.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Denver CO",
+   "areas": [
+    "West Jackson and West Grand Counties Above 9000 Feet",
+    "South and East Jackson/Larimer/North and Northeast Grand/Northwest Boulder Counties Above 9000 Feet"
+   ],
+   "counties": [
+    "08013",
+    "08049",
+    "08057",
+    "08069"
+   ],
+   "sent": "2026-11-28T16:29:00Z",
+   "onset": "2026-11-28T16:29:00Z",
+   "ends": "2026-11-29T07:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.defd63a799a973f83f9d55ebe5f0143391881def.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -105.3977,
+     40.095
+    ],
+    [
+     -106.1108,
+     40.1131
+    ],
+    [
+     -106.3292,
+     40.6634
+    ],
+    [
+     -105.4868,
+     40.6581
+    ]
+   ],
+   "lon": -105.831,
+   "lat": 40.382,
    "countries": [
     "US"
    ]
