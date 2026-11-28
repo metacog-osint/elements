@@ -1,84 +1,52 @@
 {
  "records": [
   {
-   "id": "KGJT.SQ.W.0004.2026",
+   "id": "KBOU.SQ.W.0003.2026",
    "event": "Snow Squall Warning",
    "severity": "Extreme",
    "urgency": "Expected",
    "certainty": "Likely",
-   "sender": "NWS Grand Junction CO",
+   "sender": "NWS Denver CO",
    "areas": [
-    "Eagle, CO"
+    "Clear Creek, CO",
+    "Grand, CO",
+    "Summit, CO"
    ],
    "counties": [
-    "08037"
+    "08019",
+    "08049",
+    "08117"
    ],
-   "sent": "2026-11-28T18:49:00Z",
-   "onset": "2026-11-28T18:49:00Z",
-   "ends": "2026-11-28T19:15:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d204fc95271cd9cc92f8ccd7b7abf6f6cf1621f0.001.1",
+   "sent": "2026-11-28T19:09:00Z",
+   "onset": "2026-11-28T19:09:00Z",
+   "ends": "2026-11-28T20:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8d8ac9e226f600a9ecce3037fa6b3d8dd1410a24.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -106.63,
-       39.65
-      ],
-      [
-       -106.4,
-       39.69
-      ],
-      [
        -106.32,
        39.73
       ],
       [
-       -106.29,
-       39.7
+       -105.84,
+       39.85
+      ],
+      [
+       -105.64,
+       39.67
+      ],
+      [
+       -106.25,
+       39.46
+      ],
+      [
+       -106.25,
+       39.51
       ],
       [
        -106.26,
-       39.7
-      ],
-      [
-       -106.26,
-       39.68
-      ],
-      [
-       -106.24,
-       39.68
-      ],
-      [
-       -106.23,
-       39.66
-      ],
-      [
-       -106.18,
-       39.65
-      ],
-      [
-       -106.18,
-       39.62
-      ],
-      [
-       -106.19,
-       39.6
-      ],
-      [
-       -106.21,
-       39.6
-      ],
-      [
-       -106.21,
-       39.58
-      ],
-      [
-       -106.2,
-       39.56
-      ],
-      [
-       -106.21,
        39.53
       ],
       [
@@ -86,24 +54,52 @@
        39.55
       ],
       [
-       -106.25,
-       39.54
+       -106.21,
+       39.53
+      ],
+      [
+       -106.2,
+       39.56
+      ],
+      [
+       -106.21,
+       39.58
+      ],
+      [
+       -106.21,
+       39.6
+      ],
+      [
+       -106.18,
+       39.61
+      ],
+      [
+       -106.18,
+       39.65
+      ],
+      [
+       -106.23,
+       39.66
+      ],
+      [
+       -106.24,
+       39.68
       ],
       [
        -106.26,
-       39.49
+       39.68
       ],
       [
-       -106.25,
-       39.49
+       -106.26,
+       39.7
       ],
       [
-       -106.48,
-       39.46
+       -106.29,
+       39.7
       ],
       [
-       -106.63,
-       39.65
+       -106.32,
+       39.73
       ]
      ]
     ]
@@ -111,12 +107,77 @@
    "vtec": true,
    "points": [
     [
-     -106.6952,
-     39.627
+     -105.6708,
+     39.6894
+    ],
+    [
+     -106.1108,
+     40.1131
+    ],
+    [
+     -106.1376,
+     39.621
     ]
    ],
-   "lon": -106.291,
-   "lat": 39.61,
+   "lon": -106.189,
+   "lat": 39.631,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KBOU.SQ.W.0004.2026",
+   "event": "Snow Squall Warning",
+   "severity": "Extreme",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Denver CO",
+   "areas": [
+    "Larimer, CO"
+   ],
+   "counties": [
+    "08069"
+   ],
+   "sent": "2026-11-28T19:28:00Z",
+   "onset": "2026-11-28T19:28:00Z",
+   "ends": "2026-11-28T20:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.08f76f3d2e8c8b67f9f23c5b31c1ebaba125e7eb.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -105.79,
+       40.78
+      ],
+      [
+       -105.62,
+       40.87
+      ],
+      [
+       -105.28,
+       40.67
+      ],
+      [
+       -105.69,
+       40.63
+      ],
+      [
+       -105.79,
+       40.78
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -105.4868,
+     40.6581
+    ]
+   ],
+   "lon": -105.634,
+   "lat": 40.746,
    "countries": [
     "US"
    ]
@@ -1079,47 +1140,6 @@
    "points": [],
    "lon": null,
    "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KSLC.HW.W.0006.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Salt Lake City UT",
-   "areas": [
-    "Castle Country"
-   ],
-   "counties": [
-    "49007",
-    "49015",
-    "49041"
-   ],
-   "sent": "2026-11-28T08:23:00Z",
-   "onset": "2026-11-28T16:00:00Z",
-   "ends": "2026-11-28T22:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7560cd34bd8ca6812a3eb6d3b4653ea6974cb70a.001.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -110.5885,
-     39.6733
-    ],
-    [
-     -110.7211,
-     39.009
-    ],
-    [
-     -111.8119,
-     38.7468
-    ]
-   ],
-   "lon": -111.04,
-   "lat": 39.143,
    "countries": [
     "US"
    ]
@@ -2172,6 +2192,47 @@
    ]
   },
   {
+   "id": "KSLC.HW.W.0006.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Salt Lake City UT",
+   "areas": [
+    "Castle Country"
+   ],
+   "counties": [
+    "49007",
+    "49015",
+    "49041"
+   ],
+   "sent": "2026-11-28T19:08:00Z",
+   "onset": "2026-11-28T19:08:00Z",
+   "ends": "2026-11-28T22:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8db784e8d4467aba9b70282ff1495a79d89fe004.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -110.5885,
+     39.6733
+    ],
+    [
+     -110.7211,
+     39.009
+    ],
+    [
+     -111.8119,
+     38.7468
+    ]
+   ],
+   "lon": -111.04,
+   "lat": 39.143,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KMRX.HW.A.0003.2026",
    "event": "High Wind Watch",
    "severity": "Severe",
@@ -2375,43 +2436,6 @@
    ]
   },
   {
-   "id": "KCYS.WS.W.0008.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Cheyenne WY",
-   "areas": [
-    "Snowy Range",
-    "Sierra Madre Range"
-   ],
-   "counties": [
-    "56001",
-    "56007"
-   ],
-   "sent": "2026-11-28T07:33:00Z",
-   "onset": "2026-11-28T07:33:00Z",
-   "ends": "2026-11-29T04:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d13bf4f83a74ea66f071c6695070b5e0fcdbc020.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -105.7219,
-     41.6655
-    ],
-    [
-     -106.9332,
-     41.7036
-    ]
-   ],
-   "lon": -106.328,
-   "lat": 41.685,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KGJT.WS.W.0006.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -2490,6 +2514,43 @@
    ],
    "lon": -105.831,
    "lat": 40.382,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KCYS.WS.W.0008.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Cheyenne WY",
+   "areas": [
+    "Snowy Range",
+    "Sierra Madre Range"
+   ],
+   "counties": [
+    "56001",
+    "56007"
+   ],
+   "sent": "2026-11-28T19:15:00Z",
+   "onset": "2026-11-28T19:15:00Z",
+   "ends": "2026-11-29T04:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.457246910b98876102c4760eafc2f9c865e2f419.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -105.7219,
+     41.6655
+    ],
+    [
+     -106.9332,
+     41.7036
+    ]
+   ],
+   "lon": -106.328,
+   "lat": 41.685,
    "countries": [
     "US"
    ]
