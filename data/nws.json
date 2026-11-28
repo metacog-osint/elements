@@ -15,10 +15,10 @@
     "12035",
     "12107"
    ],
-   "sent": "2026-11-28T06:35:00Z",
-   "onset": "2026-11-28T06:35:00Z",
-   "ends": "2026-11-29T10:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3f2485e325bbfaf95e323bcbe96dc3965253b385.001.1",
+   "sent": "2026-11-28T18:25:00Z",
+   "onset": "2026-11-28T18:25:00Z",
+   "ends": "2026-11-30T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d759202f5f583228c24cecb8ec2982200afb7b45.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -1054,67 +1054,6 @@
    ]
   },
   {
-   "id": "KOUN.HW.W.0003.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Norman OK",
-   "areas": [
-    "Harper",
-    "Woods",
-    "Ellis",
-    "Woodward",
-    "Roger Mills",
-    "Beckham"
-   ],
-   "counties": [
-    "40009",
-    "40045",
-    "40059",
-    "40129",
-    "40151",
-    "40153"
-   ],
-   "sent": "2026-11-28T06:35:00Z",
-   "onset": "2026-11-29T01:00:00Z",
-   "ends": "2026-11-29T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2d2bd12eaf10683c97c0c14791eb8b8a09421871.002.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -99.6901,
-     35.2706
-    ],
-    [
-     -99.7501,
-     36.2243
-    ],
-    [
-     -99.6628,
-     36.8004
-    ],
-    [
-     -99.7416,
-     35.7086
-    ],
-    [
-     -98.8636,
-     36.727
-    ],
-    [
-     -99.2737,
-     36.4256
-    ]
-   ],
-   "lon": -99.497,
-   "lat": 36.193,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KCYS.HW.W.0044.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -1945,22 +1884,25 @@
    ]
   },
   {
-   "id": "KOUN.HW.A.0002.2026",
-   "event": "High Wind Watch",
+   "id": "KOUN.HW.W.0003.2026",
+   "event": "High Wind Warning",
    "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
+   "urgency": "Expected",
+   "certainty": "Likely",
    "sender": "NWS Norman OK",
    "areas": [
-    "Alfalfa",
+    "Harper",
+    "Woods",
+    "Ellis",
+    "Woodward",
+    "Roger Mills",
+    "Beckham",
+    "Canadian",
+    "Grady",
     "Major",
-    "Blaine",
-    "Hardeman",
-    "Foard",
-    "Wilbarger",
-    "Knox",
     "Dewey",
     "Custer",
+    "Blaine",
     "Washita",
     "Caddo",
     "Harmon",
@@ -1968,37 +1910,48 @@
     "Kiowa",
     "Jackson",
     "Tillman",
-    "Comanche"
+    "Comanche",
+    "Hardeman",
+    "Foard",
+    "Wilbarger",
+    "Knox"
    ],
    "counties": [
-    "40003",
+    "40009",
     "40011",
     "40015",
+    "40017",
     "40031",
     "40039",
     "40043",
+    "40045",
+    "40051",
     "40055",
     "40057",
+    "40059",
     "40065",
     "40075",
     "40093",
+    "40129",
     "40141",
     "40149",
+    "40151",
+    "40153",
     "48155",
     "48197",
     "48275",
     "48487"
    ],
-   "sent": "2026-11-28T06:35:00Z",
-   "onset": "2026-11-29T01:00:00Z",
+   "sent": "2026-11-28T18:06:00Z",
+   "onset": "2026-11-29T03:00:00Z",
    "ends": "2026-11-29T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2d2bd12eaf10683c97c0c14791eb8b8a09421871.001.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1e5de091680062332ed4b0fac0acf1c8c1f7b9fa.003.1",
    "geometry": null,
    "vtec": true,
    "points": [
     [
-     -98.3234,
-     36.7297
+     -99.6901,
+     35.2706
     ],
     [
      -98.429,
@@ -2007,6 +1960,10 @@
     [
      -98.381,
      35.1679
+    ],
+    [
+     -97.9799,
+     35.5434
     ],
     [
      -98.4766,
@@ -2021,12 +1978,24 @@
      35.978
     ],
     [
+     -99.7501,
+     36.2243
+    ],
+    [
+     -97.8869,
+     35.0211
+    ],
+    [
      -99.553,
      34.9339
     ],
     [
      -99.8442,
      34.746
+    ],
+    [
+     -99.6628,
+     36.8004
     ],
     [
      -99.4122,
@@ -2041,12 +2010,24 @@
      36.3131
     ],
     [
+     -99.7416,
+     35.7086
+    ],
+    [
      -98.9317,
      34.3711
     ],
     [
      -98.9923,
      35.2899
+    ],
+    [
+     -98.8636,
+     36.727
+    ],
+    [
+     -99.2737,
+     36.4256
     ],
     [
      -99.8168,
@@ -2065,8 +2046,8 @@
      34.0849
     ]
    ],
-   "lon": -99.083,
-   "lat": 35.011,
+   "lon": -99.122,
+   "lat": 35.257,
    "countries": [
     "US"
    ]
