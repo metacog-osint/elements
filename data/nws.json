@@ -1,131 +1,6 @@
 {
  "records": [
   {
-   "id": "KBOU.SQ.W.0003.2026",
-   "event": "Snow Squall Warning",
-   "severity": "Extreme",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Denver CO",
-   "areas": [
-    "Clear Creek, CO",
-    "Grand, CO",
-    "Summit, CO"
-   ],
-   "counties": [
-    "08019",
-    "08049",
-    "08117"
-   ],
-   "sent": "2026-11-28T19:09:00Z",
-   "onset": "2026-11-28T19:09:00Z",
-   "ends": "2026-11-28T20:15:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8d8ac9e226f600a9ecce3037fa6b3d8dd1410a24.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -106.32,
-       39.73
-      ],
-      [
-       -105.84,
-       39.85
-      ],
-      [
-       -105.64,
-       39.67
-      ],
-      [
-       -106.25,
-       39.46
-      ],
-      [
-       -106.25,
-       39.51
-      ],
-      [
-       -106.26,
-       39.53
-      ],
-      [
-       -106.24,
-       39.55
-      ],
-      [
-       -106.21,
-       39.53
-      ],
-      [
-       -106.2,
-       39.56
-      ],
-      [
-       -106.21,
-       39.58
-      ],
-      [
-       -106.21,
-       39.6
-      ],
-      [
-       -106.18,
-       39.61
-      ],
-      [
-       -106.18,
-       39.65
-      ],
-      [
-       -106.23,
-       39.66
-      ],
-      [
-       -106.24,
-       39.68
-      ],
-      [
-       -106.26,
-       39.68
-      ],
-      [
-       -106.26,
-       39.7
-      ],
-      [
-       -106.29,
-       39.7
-      ],
-      [
-       -106.32,
-       39.73
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -105.6708,
-     39.6894
-    ],
-    [
-     -106.1108,
-     40.1131
-    ],
-    [
-     -106.1376,
-     39.621
-    ]
-   ],
-   "lon": -106.189,
-   "lat": 39.631,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KBOU.SQ.W.0004.2026",
    "event": "Snow Squall Warning",
    "severity": "Extreme",
@@ -1503,79 +1378,6 @@
    ]
   },
   {
-   "id": "KLUB.HW.W.0004.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Lubbock TX",
-   "areas": [
-    "Dickens",
-    "King",
-    "Briscoe",
-    "Hall",
-    "Childress",
-    "Floyd",
-    "Motley",
-    "Cottle"
-   ],
-   "counties": [
-    "48045",
-    "48075",
-    "48101",
-    "48125",
-    "48153",
-    "48191",
-    "48269",
-    "48345"
-   ],
-   "sent": "2026-11-28T16:33:00Z",
-   "onset": "2026-11-29T02:00:00Z",
-   "ends": "2026-11-29T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6373ec3b3f516f4ab7ce7a145069aa2bf7ed2f35.001.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -101.2059,
-     34.5252
-    ],
-    [
-     -100.2082,
-     34.5247
-    ],
-    [
-     -100.2764,
-     34.0919
-    ],
-    [
-     -100.7876,
-     33.6154
-    ],
-    [
-     -101.3033,
-     34.0737
-    ],
-    [
-     -100.5763,
-     34.4532
-    ],
-    [
-     -100.2453,
-     33.6143
-    ],
-    [
-     -100.7932,
-     34.0579
-    ]
-   ],
-   "lon": -100.675,
-   "lat": 34.12,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KPUB.HW.W.0009.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -2228,6 +2030,79 @@
    ],
    "lon": -111.04,
    "lat": 39.143,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLUB.HW.W.0004.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Lubbock TX",
+   "areas": [
+    "Briscoe",
+    "Hall",
+    "Childress",
+    "Floyd",
+    "Motley",
+    "Cottle",
+    "Dickens",
+    "King"
+   ],
+   "counties": [
+    "48045",
+    "48075",
+    "48101",
+    "48125",
+    "48153",
+    "48191",
+    "48269",
+    "48345"
+   ],
+   "sent": "2026-11-28T19:37:00Z",
+   "onset": "2026-11-29T02:00:00Z",
+   "ends": "2026-11-29T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b1d18fa64c5c9a02c04edadde82b59d343b6e9fb.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -101.2059,
+     34.5252
+    ],
+    [
+     -100.2082,
+     34.5247
+    ],
+    [
+     -100.2764,
+     34.0919
+    ],
+    [
+     -100.7876,
+     33.6154
+    ],
+    [
+     -101.3033,
+     34.0737
+    ],
+    [
+     -100.5763,
+     34.4532
+    ],
+    [
+     -100.2453,
+     33.6143
+    ],
+    [
+     -100.7932,
+     34.0579
+    ]
+   ],
+   "lon": -100.675,
+   "lat": 34.12,
    "countries": [
     "US"
    ]
