@@ -1924,107 +1924,6 @@
    ]
   },
   {
-   "id": "KLMK.SV.W.0249.2026",
-   "event": "Severe Thunderstorm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Louisville KY",
-   "areas": [
-    "Breckinridge, KY",
-    "Butler, KY",
-    "Edmonson, KY",
-    "Grayson, KY",
-    "Hancock, KY",
-    "Hardin, KY",
-    "Ohio, KY"
-   ],
-   "counties": [
-    "21027",
-    "21031",
-    "21061",
-    "21085",
-    "21091",
-    "21093",
-    "21183"
-   ],
-   "sent": "2026-11-29T21:45:00Z",
-   "onset": "2026-11-29T21:45:00Z",
-   "ends": "2026-11-29T22:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cf0ea8feaf5d910cce328faedc979b8906ef9de5.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -86.89,
-       37.31
-      ],
-      [
-       -86.81,
-       37.47
-      ],
-      [
-       -86.72,
-       37.75
-      ],
-      [
-       -86.07,
-       37.8
-      ],
-      [
-       -86.15,
-       37.5
-      ],
-      [
-       -86.26,
-       37.25
-      ],
-      [
-       -86.89,
-       37.31
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -86.4329,
-     37.778
-    ],
-    [
-     -86.6825,
-     37.207
-    ],
-    [
-     -86.218,
-     37.2275
-    ],
-    [
-     -86.344,
-     37.4586
-    ],
-    [
-     -86.7928,
-     37.8433
-    ],
-    [
-     -85.9632,
-     37.6958
-    ],
-    [
-     -86.8449,
-     37.4779
-    ]
-   ],
-   "lon": -86.541,
-   "lat": 37.484,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KPAH.SV.W.0377.2026",
    "event": "Severe Thunderstorm Warning",
    "severity": "Severe",
@@ -2033,37 +1932,35 @@
    "sender": "NWS Paducah KY",
    "areas": [
     "Calloway, KY",
-    "Graves, KY",
     "Marshall, KY"
    ],
    "counties": [
     "21035",
-    "21083",
     "21157"
    ],
-   "sent": "2026-11-29T22:03:00Z",
-   "onset": "2026-11-29T22:03:00Z",
+   "sent": "2026-11-29T22:22:00Z",
+   "onset": "2026-11-29T22:22:00Z",
    "ends": "2026-11-29T22:45:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.91e49ca8fd2a098fbfb27619b74d8d02574faa11.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.396efd8468e27316088039b48cdab96e9800a331.002.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -88.62,
-       36.61
+       -88.43,
+       36.66
       ],
       [
-       -88.71,
-       36.82
+       -88.49,
+       36.79
       ],
       [
-       -88.22,
-       36.96
+       -88.48,
+       36.86
       ],
       [
-       -88.2,
-       36.95
+       -88.19,
+       36.94
       ],
       [
        -88.19,
@@ -2082,8 +1979,12 @@
        36.86
       ],
       [
+       -88.14,
+       36.83
+      ],
+      [
        -88.13,
-       36.8
+       36.79
       ],
       [
        -88.12,
@@ -2102,8 +2003,12 @@
        36.74
       ],
       [
-       -88.62,
-       36.61
+       -88.25,
+       36.71
+      ],
+      [
+       -88.43,
+       36.66
       ]
      ]
     ]
@@ -2115,16 +2020,124 @@
      36.621
     ],
     [
-     -88.6499,
-     36.7233
-    ],
-    [
      -88.3328,
      36.882
     ]
    ],
-   "lon": -88.261,
-   "lat": 36.815,
+   "lon": -88.231,
+   "lat": 36.806,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KMOB.MA.W.0249.2026",
+   "event": "Special Marine Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS Mobile AL",
+   "areas": [
+    "Waters from Pensacola FL to Pascagoula MS from 20 to 60 NM"
+   ],
+   "counties": [
+    "77670"
+   ],
+   "sent": "2026-11-29T22:16:00Z",
+   "onset": "2026-11-29T22:16:00Z",
+   "ends": "2026-11-29T23:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b11c23fb322947b7f7174a549c2030480a63807e.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -87.71,
+       29.31
+      ],
+      [
+       -87.75,
+       29.39
+      ],
+      [
+       -87.32,
+       29.63
+      ],
+      [
+       -87.23,
+       29.58
+      ],
+      [
+       -87.19,
+       29.48
+      ],
+      [
+       -87.2,
+       29.41
+      ],
+      [
+       -87.71,
+       29.31
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [],
+   "lon": -87.444,
+   "lat": 29.444,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KMOB.MA.W.0250.2026",
+   "event": "Special Marine Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS Mobile AL",
+   "areas": [
+    "Coastal waters from Pensacola FL to Pascagoula MS out 20 NM"
+   ],
+   "counties": [
+    "77650"
+   ],
+   "sent": "2026-11-29T22:19:00Z",
+   "onset": "2026-11-29T22:19:00Z",
+   "ends": "2026-11-29T23:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.28a8e11fe558957fbdc268c25d5448ab7d4bcef8.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -88.05,
+       29.97
+      ],
+      [
+       -88.09,
+       30.06
+      ],
+      [
+       -87.46,
+       30.29
+      ],
+      [
+       -87.36,
+       30.09
+      ],
+      [
+       -88.05,
+       29.97
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [],
+   "lon": -87.802,
+   "lat": 30.076,
    "countries": [
     "US"
    ]
@@ -2144,25 +2157,21 @@
     "77655",
     "77675"
    ],
-   "sent": "2026-11-29T22:04:00Z",
-   "onset": "2026-11-29T22:04:00Z",
+   "sent": "2026-11-29T22:21:00Z",
+   "onset": "2026-11-29T22:21:00Z",
    "ends": "2026-11-29T22:45:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4dabfb45b0b101ca5a51ce3dbbc18cab7402b724.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.208df5531d4025f0ed42ecc851afd884b8214a4d.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -86.4,
-       29.96
+       -86.72,
+       29.87
       ],
       [
-       -86.87,
-       29.79
-      ],
-      [
-       -86.95,
-       29.97
+       -86.8,
+       30.06
       ],
       [
        -86.6,
@@ -2178,15 +2187,19 @@
       ],
       [
        -86.4,
-       29.96
+       29.98
+      ],
+      [
+       -86.72,
+       29.87
       ]
      ]
     ]
    },
    "vtec": true,
    "points": [],
-   "lon": -86.583,
-   "lat": 30.01,
+   "lon": -86.586,
+   "lat": 30.024,
    "countries": [
     "US"
    ]
@@ -2530,34 +2543,6 @@
    ]
   },
   {
-   "id": "KMFR.SR.W.0006.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Medford OR",
-   "areas": [
-    "Coastal waters from Florence to Cape Blanco OR out 10 nm",
-    "Waters from Florence to Cape Blanco OR from 10 to 60 nm"
-   ],
-   "counties": [
-    "57350",
-    "57370"
-   ],
-   "sent": "2026-11-29T09:57:00Z",
-   "onset": "2026-11-30T06:00:00Z",
-   "ends": "2026-11-30T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.35813c61131eacd81aa7df0e433380befff90caa.001.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFC.SR.W.2920.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -2756,6 +2741,34 @@
    "onset": "2026-11-29T12:00:00Z",
    "ends": "2026-11-30T14:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.29f5a81842141d4b61e082a1aa0fa5bfd6a726dc.003.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KMFR.SR.W.0006.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Medford OR",
+   "areas": [
+    "Coastal waters from Florence to Cape Blanco OR out 10 nm",
+    "Waters from Florence to Cape Blanco OR from 10 to 60 nm"
+   ],
+   "counties": [
+    "57350",
+    "57370"
+   ],
+   "sent": "2026-11-29T22:14:00Z",
+   "onset": "2026-11-30T06:00:00Z",
+   "ends": "2026-11-30T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b650b0d635cf2184f451e6ad3a7614fff5a65b6c.001.2",
    "geometry": null,
    "vtec": true,
    "points": [],
