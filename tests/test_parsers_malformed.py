@@ -174,6 +174,16 @@ class Tsunami(unittest.TestCase):
         self.assertIn("PTWC message: parse:", err)
         self.assertFalse(err.startswith("every centre failed"), err)   # PTWC's feed answered
 
+    def test_a_message_without_a_readable_origin_time_is_reported(self):
+        bad, good = "https://www.tsunami.gov/events/x/PAAQCAP.xml", "https://www.tsunami.gov/events/y/PHEBCAP.xml"
+        live = {tsunami.CENTRES["NTWC"]: atom(bad), tsunami.CENTRES["PTWC"]: atom(good),
+                bad: cap("Tsunami Information Statement", "Unknown", "2026-11-04T20:00:00-00:00", "unknown"),
+                good: cap("Tsunami Information Statement", "Unknown", "2026-11-04T21:00:00-00:00",
+                          "2026-11-04T20:50:00-00:00")}
+        got, err = tsunami.collect([], NOW, tsunami_fetch(live))
+        self.assertEqual([r["id"] for r in got], ["PTWC-20261104T205000Z"])
+        self.assertEqual(err, "NTWC message: no readable origin time, not kept (2026-11-04T20:00:00Z)")
+
     def test_a_cap_link_failing_is_reported(self):
         link = "https://www.tsunami.gov/events/x/PAAQCAP.xml"
         live = {tsunami.CENTRES["NTWC"]: atom(link), tsunami.CENTRES["PTWC"]: atom(link)}
