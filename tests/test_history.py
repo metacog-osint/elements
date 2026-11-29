@@ -276,7 +276,18 @@ class Workflow(unittest.TestCase):
         self.assertLess(wf.index("tools/elements.py build"), wf.index("Fail the run if history or the push failed"))
         self.assertLess(wf.index("git push"), wf.index("actions/upload-artifact@v4"))
         ci = (ROOT / ".github/workflows/ci.yml").read_text(encoding="utf-8")
-        self.assertIn("tests/test_history.py", ci)
+        self.assertIn("bash tools/run_tests.sh ci", ci)
+        ci_group = (ROOT / "tools/run_tests.sh").read_text(encoding="utf-8").split('if [ "$group" != ci ]', 1)[0]
+        self.assertIn("python tests/test_history.py", ci_group)
+
+    def test_tests_run_before_anything_is_collected_committed_or_deployed(self):
+        wf = (ROOT / ".github/workflows/update.yml").read_text(encoding="utf-8")
+        job = wf.split("\n  update:\n", 1)[1]
+        # the whole suite (no group named), so a broken parser or site build stops the job before it writes anything
+        self.assertIn("        run: bash tools/run_tests.sh\n", job)
+        self.assertLess(job.index("bash tools/run_tests.sh"), job.index("tools/elements.py collect"))
+        self.assertNotIn("continue-on-error", job[:job.index("tools/elements.py collect")])
+        self.assertIn("bash tools/run_tests.sh extra", (ROOT / ".github/workflows/tests-extra.yml").read_text())
 
     def test_deploy_is_retried_after_a_transient_pages_failure(self):
         wf = (ROOT / ".github/workflows/update.yml").read_text(encoding="utf-8")

@@ -15,9 +15,4 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: Tests
-        run: |
-          python tests/test_source_health.py
-          python tests/test_collect_save.py
-          python tests/test_committed_data.py
-          python tests/test_site_build.py
-          python tests/test_parsers_malformed.py
+        run: bash tools/run_tests.sh extra   # the file list is in tools/run_tests.sh, shared with update.yml
