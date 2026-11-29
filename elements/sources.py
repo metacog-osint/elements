@@ -43,6 +43,11 @@ def _naive_utc(s) -> str | None:
     return (t if m.group(2) else t + ":00") + "Z"
 
 
+# What a parser can raise on an answer it cannot read: a body that is not JSON, or JSON of another shape (a list or
+# null where an object is expected, a record that is null). One source's odd answer is that source's failure.
+PARSE_ERRORS = (ValueError, KeyError, TypeError, AttributeError, IndexError)
+
+
 def json_doc(body: bytes, key: str) -> dict:
     """A JSON answer that holds its list of records under `key`. Without that list (an empty object, an error page
     in JSON) the feed is broken, not quiet: ValueError, which each collector reports as a parse failure."""
@@ -80,8 +85,8 @@ def collect_usgs(old, fetch=fetch_or_none):
         return old or [], err
     try:
         return parse_usgs(json_doc(body, "features")), None
-    except ValueError as e:
-        return old or [], f"parse: {e}"
+    except PARSE_ERRORS as e:
+        return old or [], f"parse: {type(e).__name__}: {e}"
 
 
 # ---- GDACS ------------------------------------------------------------------------------------------------------
@@ -165,8 +170,8 @@ def collect_gdacs(old, now: datetime | None = None, fetch=fetch_or_none):
         try:
             for e in parse_gdacs(json_doc(body, "features")):
                 events[e["id"]] = e
-        except ValueError as e:
-            errors.append(f"parse: {e}")
+        except PARSE_ERRORS as e:
+            errors.append(f"parse: {type(e).__name__}: {e}")
     if errors and not events:
         return old or [], "; ".join(errors)
     return sorted(events.values(), key=lambda e: e["from"] or "", reverse=True), ("; ".join(errors) or None)
@@ -196,8 +201,8 @@ def collect_nhc(old, fetch=fetch_or_none):
         return old or [], err
     try:
         return parse_nhc(json_doc(body, "activeStorms")), None
-    except ValueError as e:
-        return old or [], f"parse: {e}"
+    except PARSE_ERRORS as e:
+        return old or [], f"parse: {type(e).__name__}: {e}"
 
 
 # ---- Copernicus EMS -----------------------------------------------------------------------------------------------
@@ -240,8 +245,8 @@ def collect_cems(old, fetch=fetch_or_none):
         return old or [], err
     try:
         return parse_cems(json_doc(body, "results")), None
-    except ValueError as e:
-        return old or [], f"parse: {e}"
+    except PARSE_ERRORS as e:
+        return old or [], f"parse: {type(e).__name__}: {e}"
 
 
 def collect_all(prev: dict, when: str | None = None) -> dict:

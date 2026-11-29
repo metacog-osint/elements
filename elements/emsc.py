@@ -9,7 +9,7 @@ import math
 from datetime import datetime, timedelta, timezone
 
 from .common import country_at, fetch_or_none, to_utc
-from .sources import json_doc
+from .sources import PARSE_ERRORS, json_doc
 
 URL = "https://www.seismicportal.eu/fdsnws/event/1/query?format=json&minmag=4.5&starttime={start}&limit=1000"
 EVENT_PAGE = "https://www.seismicportal.eu/eventdetails.html?unid={unid}"
@@ -47,8 +47,8 @@ def collect(old, now: datetime | None = None, fetch=fetch_or_none):
         return [], None   # FDSN services answer an empty body (HTTP 204) when nothing matches
     try:
         return parse(json_doc(body, "features")), None
-    except ValueError as e:
-        return old or [], f"parse: {e}"
+    except PARSE_ERRORS as e:
+        return old or [], f"parse: {type(e).__name__}: {e}"
 
 
 def _km(a, b) -> float:

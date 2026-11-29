@@ -13,7 +13,7 @@ from datetime import datetime, timedelta, timezone
 from functools import lru_cache
 
 from .common import ROOT, fetch_or_none
-from .sources import json_doc
+from .sources import PARSE_ERRORS, json_doc
 
 NWS_URL = "https://api.weather.gov/alerts/active?status=actual&message_type=alert,update"
 # Alerts issued since a time, active or not (NWS keeps about 7 days). The catch-up: a warning issued and ended between
@@ -137,7 +137,7 @@ def _collect(url, parse, old, fetch, timeout=60):
         return old or [], err
     try:
         return parse(json_doc(body, "features")), None
-    except (ValueError, KeyError, TypeError, IndexError) as e:
+    except PARSE_ERRORS as e:
         return old or [], f"parse: {type(e).__name__}: {e}"
 
 
@@ -186,7 +186,7 @@ def collect_nws_since(start: str, fetch=fetch_or_none):
         url = nxt if got and nxt and nxt != url else None
     try:
         return parse_nws({"features": feats}), partial
-    except (ValueError, KeyError, TypeError, IndexError) as e:
+    except PARSE_ERRORS as e:
         return [], f"parse: {type(e).__name__}: {e}"
 
 
