@@ -1,32 +1,75 @@
 {
  "records": [
   {
-   "id": "KSEW.CF.W.0010.2026",
+   "id": "KSEW.CF.W.0011.2026",
    "event": "Coastal Flood Warning",
    "severity": "Severe",
    "urgency": "Expected",
    "certainty": "Likely",
    "sender": "NWS Seattle WA",
    "areas": [
+    "Lowlands of Western Whatcom County",
+    "Lowlands of Western Skagit and Northwestern Snohomish Counties",
+    "Downtown Everett / Marysville Area",
+    "Shoreline / Lynnwood / South Everett Area",
+    "City of Seattle",
+    "Lowlands of Pierce and Southern King Counties",
+    "Eastern Kitsap County",
+    "Island County",
     "San Juan County"
    ],
    "counties": [
-    "53055"
+    "53029",
+    "53033",
+    "53035",
+    "53053",
+    "53055",
+    "53057",
+    "53061",
+    "53073"
    ],
-   "sent": "2026-11-29T06:45:00Z",
-   "onset": "2026-11-29T15:00:00Z",
-   "ends": "2026-11-29T20:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.98d2e54fd8291017af7d21b21371c72a0a313902.001.2",
+   "sent": "2026-11-29T19:54:00Z",
+   "onset": "2026-11-30T15:00:00Z",
+   "ends": "2026-11-30T21:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.13ade8481372d2b5320797003e51dfe40748b4e4.002.3",
    "geometry": null,
    "vtec": true,
    "points": [
     [
+     -122.6706,
+     48.1586
+    ],
+    [
+     -121.834,
+     47.4906
+    ],
+    [
+     -122.6496,
+     47.6397
+    ],
+    [
+     -122.1532,
+     47.0514
+    ],
+    [
      -123.1038,
      48.5072
+    ],
+    [
+     -121.8158,
+     48.4933
+    ],
+    [
+     -121.765,
+     48.0549
+    ],
+    [
+     -121.8364,
+     48.8427
     ]
    ],
-   "lon": -123.104,
-   "lat": 48.507,
+   "lon": -122.229,
+   "lat": 48.03,
    "countries": [
     "US"
    ]
@@ -1018,6 +1061,64 @@
    ]
   },
   {
+   "id": "KSGX.FA.A.0002.2026",
+   "event": "Flood Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS San Diego CA",
+   "areas": [
+    "San Bernardino and Riverside County Valleys-The Inland Empire",
+    "San Bernardino County Mountains",
+    "Riverside County Mountains",
+    "Santa Ana Mountains and Foothills",
+    "Apple and Lucerne Valleys",
+    "San Gorgonio Pass Near Banning",
+    "Orange County Coastal",
+    "Orange County Inland",
+    "San Diego County Coastal Areas",
+    "San Diego County Inland Valleys",
+    "San Diego County Mountains",
+    "Coachella Valley",
+    "San Diego County Deserts"
+   ],
+   "counties": [
+    "06059",
+    "06065",
+    "06071",
+    "06073"
+   ],
+   "sent": "2026-11-29T20:01:00Z",
+   "onset": "2026-12-01T09:00:00Z",
+   "ends": "2026-12-02T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.16287d61269f975f17b676c7abeb6a2eb725b4cc.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -117.7772,
+     33.6757
+    ],
+    [
+     -116.0022,
+     33.7298
+    ],
+    [
+     -116.1816,
+     34.8567
+    ],
+    [
+     -116.7761,
+     33.0236
+    ]
+   ],
+   "lon": -116.684,
+   "lat": 33.821,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "PAFG.UP.W.5247.2026",
    "event": "Heavy Freezing Spray Warning",
    "severity": "Severe",
@@ -1474,9 +1575,9 @@
    "certainty": "Likely",
    "sender": "NWS Medford OR",
    "areas": [
-    "Central Siskiyou County",
     "South Central Oregon Coast",
-    "Curry County Coast"
+    "Curry County Coast",
+    "Central Siskiyou County"
    ],
    "counties": [
     "06093",
@@ -1485,9 +1586,9 @@
     "41019"
    ],
    "sent": "2026-11-29T19:29:00Z",
-   "onset": "2026-11-29T19:29:00Z",
+   "onset": "2026-11-30T06:00:00Z",
    "ends": "2026-11-30T21:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0b2a829bf44e4142eab65693c2b9c3bb0719a823.001.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0b2a829bf44e4142eab65693c2b9c3bb0719a823.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2358,12 +2459,12 @@
    "certainty": "Likely",
    "sender": "NWS Fairbanks AK",
    "areas": [
-    "Yukon Delta Coast",
-    "Lower Yukon River",
-    "Lower Yukon and Innoko Valleys",
     "Bering Strait Coast",
     "Southern Seward Peninsula Coast",
-    "Interior Seward Peninsula"
+    "Interior Seward Peninsula",
+    "Yukon Delta Coast",
+    "Lower Yukon River",
+    "Lower Yukon and Innoko Valleys"
    ],
    "counties": [
     "02158",
@@ -2371,9 +2472,9 @@
     "02290"
    ],
    "sent": "2026-11-29T09:46:00Z",
-   "onset": "2026-11-30T15:00:00Z",
+   "onset": "2026-11-30T09:00:00Z",
    "ends": "2026-12-01T15:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e5a334e541d0733a3dfc9863431ff825aad6ae2b.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e5a334e541d0733a3dfc9863431ff825aad6ae2b.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
