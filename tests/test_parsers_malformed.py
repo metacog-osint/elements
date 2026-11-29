@@ -262,7 +262,9 @@ class EmptyObject(unittest.TestCase):
             self.assertTrue(err and err.startswith("parse:"), (name, err))
 
     def test_an_empty_list_is_still_a_quiet_feed(self):
-        self.assertEqual(sources.collect_usgs(["old"], answer(b'{"features": []}')), ([], None))
+        # USGS's week of M4.5+ quakes is never empty: an empty list is quiet only when nothing was kept from before
+        # (with quakes kept, see test_usgs_no_features in test_elements.py)
+        self.assertEqual(sources.collect_usgs([], answer(b'{"features": []}')), ([], None))
         self.assertEqual(sources.collect_nhc(["old"], answer(b'{"activeStorms": []}')), ([], None))
         self.assertEqual(sources.collect_cems(["old"], answer(b'{"count": 0, "results": []}')), ([], None))
         self.assertEqual(emsc.collect(["old"], NOW, answer(b'{"features": []}')), ([], None))
