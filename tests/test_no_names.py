@@ -7,8 +7,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 # LICENSE and NOTICE carry the copyright holder; doctrine/kit/ and tools/tic_archive.py are shared copies kept
-# identical to their source repositories; catalog/us_counties.json is Census data with county names.
-SKIP = ("doctrine/kit/", "tools/tic_archive.py", "catalog/us_counties.json", "LICENSE", "NOTICE")
+# identical to their source repositories; catalog/us_counties.json is Census data with county names; data/ and
+# history/ hold upstream feed records written by the update job, whose alert areas name counties.
+SKIP = ("doctrine/kit/", "tools/tic_archive.py", "catalog/us_counties.json", "data/", "history/", "LICENSE", "NOTICE")
 # Lower-case words, by SHA-256, so this file does not hold them.
 WORDS = frozenset({
     "e1608f75c5d7813f3d4031cb30bfb786507d98137538ff8e128a6ff74e84e643",
