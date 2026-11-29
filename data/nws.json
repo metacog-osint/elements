@@ -8,6 +8,7 @@
    "certainty": "Likely",
    "sender": "NWS Seattle WA",
    "areas": [
+    "San Juan County",
     "Lowlands of Western Whatcom County",
     "Lowlands of Western Skagit and Northwestern Snohomish Counties",
     "Downtown Everett / Marysville Area",
@@ -15,8 +16,7 @@
     "City of Seattle",
     "Lowlands of Pierce and Southern King Counties",
     "Eastern Kitsap County",
-    "Island County",
-    "San Juan County"
+    "Island County"
    ],
    "counties": [
     "53029",
@@ -28,10 +28,10 @@
     "53061",
     "53073"
    ],
-   "sent": "2026-11-29T19:54:00Z",
+   "sent": "2026-11-29T22:49:00Z",
    "onset": "2026-11-30T15:00:00Z",
    "ends": "2026-11-30T21:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.13ade8481372d2b5320797003e51dfe40748b4e4.002.3",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.de8c8a9d14796545d64f60a18d85f6b82ef57ee9.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -1425,37 +1425,6 @@
    ]
   },
   {
-   "id": "PAFG.HW.W.0025.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Fairbanks AK",
-   "areas": [
-    "St Lawrence Island"
-   ],
-   "counties": [
-    "02180"
-   ],
-   "sent": "2026-11-29T09:44:00Z",
-   "onset": "2026-11-30T09:00:00Z",
-   "ends": "2026-12-01T03:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.06a18c87e8576ce39e6f3017078f7f2c7ab5bceb.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -164.1889,
-     64.7837
-    ]
-   ],
-   "lon": -164.189,
-   "lat": 64.784,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFC.HW.W.0018.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -1657,6 +1626,37 @@
    ],
    "lon": -123.498,
    "lat": 42.632,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFG.HW.W.0025.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Fairbanks AK",
+   "areas": [
+    "St Lawrence Island"
+   ],
+   "counties": [
+    "02180"
+   ],
+   "sent": "2026-11-29T22:36:00Z",
+   "onset": "2026-11-30T09:00:00Z",
+   "ends": "2026-12-01T03:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c82608b175f1a8cd9ec8d4c3417f7e1bf220ff30.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -164.1889,
+     64.7837
+    ]
+   ],
+   "lon": -164.189,
+   "lat": 64.784,
    "countries": [
     "US"
    ]
@@ -1924,91 +1924,95 @@
    ]
   },
   {
-   "id": "KPAH.SV.W.0377.2026",
+   "id": "KLMK.SV.W.0251.2026",
    "event": "Severe Thunderstorm Warning",
    "severity": "Severe",
    "urgency": "Immediate",
    "certainty": "Observed",
-   "sender": "NWS Paducah KY",
+   "sender": "NWS Louisville KY",
    "areas": [
-    "Calloway, KY",
-    "Marshall, KY"
+    "Grayson, KY",
+    "Hardin, KY"
    ],
    "counties": [
-    "21035",
-    "21157"
+    "21085",
+    "21093"
    ],
-   "sent": "2026-11-29T22:22:00Z",
-   "onset": "2026-11-29T22:22:00Z",
-   "ends": "2026-11-29T22:45:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.396efd8468e27316088039b48cdab96e9800a331.002.1",
+   "sent": "2026-11-29T22:53:00Z",
+   "onset": "2026-11-29T22:53:00Z",
+   "ends": "2026-11-29T23:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2edb6aec246da93bfa66bb6c48f0958346c9e07b.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -88.43,
-       36.66
+       -86.23,
+       37.55
       ],
       [
-       -88.49,
-       36.79
+       -86.18,
+       37.68
       ],
       [
-       -88.48,
-       36.86
+       -85.88,
+       37.71
       ],
       [
-       -88.19,
-       36.94
+       -85.93,
+       37.55
       ],
       [
-       -88.19,
-       36.93
+       -86,
+       37.45
       ],
       [
-       -88.18,
-       36.92
+       -86.05,
+       37.44
       ],
       [
-       -88.18,
-       36.9
+       -86.04,
+       37.41
       ],
       [
-       -88.15,
-       36.86
+       -86.03,
+       37.4
       ],
       [
-       -88.14,
-       36.83
+       -86.06,
+       37.39
       ],
       [
-       -88.13,
-       36.79
+       -86.04,
+       37.38
       ],
       [
-       -88.12,
-       36.78
+       -86.07,
+       37.39
       ],
       [
-       -88.12,
-       36.77
+       -86.07,
+       37.34
       ],
       [
-       -88.11,
-       36.76
+       -86.1,
+       37.35
       ],
       [
-       -88.11,
-       36.74
+       -86.11,
+       37.34
       ],
       [
-       -88.25,
-       36.71
+       -86.1,
+       37.33
       ],
       [
-       -88.43,
-       36.66
+       -86.34,
+       37.38
+      ],
+      [
+       -86.23,
+       37.55
       ]
      ]
     ]
@@ -2016,22 +2020,221 @@
    "vtec": true,
    "points": [
     [
-     -88.2741,
-     36.621
+     -86.344,
+     37.4586
     ],
     [
-     -88.3328,
-     36.882
+     -85.9632,
+     37.6958
     ]
    ],
-   "lon": -88.231,
-   "lat": 36.806,
+   "lon": -86.086,
+   "lat": 37.449,
    "countries": [
     "US"
    ]
   },
   {
-   "id": "KMOB.MA.W.0249.2026",
+   "id": "KLMK.SV.W.0250.2026",
+   "event": "Severe Thunderstorm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Louisville KY",
+   "areas": [
+    "Butler, KY",
+    "Edmonson, KY",
+    "Grayson, KY",
+    "Warren, KY"
+   ],
+   "counties": [
+    "21031",
+    "21061",
+    "21085",
+    "21227"
+   ],
+   "sent": "2026-11-29T22:58:00Z",
+   "onset": "2026-11-29T22:58:00Z",
+   "ends": "2026-11-29T23:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b7b0a07efbe7285472ff014eaa5f086a4e809ace.002.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -86.65,
+       36.99
+      ],
+      [
+       -86.65,
+       37.17
+      ],
+      [
+       -86.66,
+       37.32
+      ],
+      [
+       -86.24,
+       37.48
+      ],
+      [
+       -86.27,
+       37.05
+      ],
+      [
+       -86.65,
+       36.99
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -86.6825,
+     37.207
+    ],
+    [
+     -86.218,
+     37.2275
+    ],
+    [
+     -86.344,
+     37.4586
+    ],
+    [
+     -86.4236,
+     36.9956
+    ]
+   ],
+   "lon": -86.52,
+   "lat": 37.167,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KTAE.MA.W.0475.2026",
+   "event": "Special Marine Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS Tallahassee FL",
+   "areas": [
+    "St. Andrews Bay Waterways",
+    "Coastal waters from Okaloosa-Walton County Line to Mexico Beach out 20 NM",
+    "Coastal Waters from Mexico Beach to Apalachicola out 20 NM",
+    "Waters from Okaloosa-Walton County Line to Mexico Beach from 20 to 60 NM",
+    "Waters from Mexico Beach to Apalachicola FL from 20 to 60 NM"
+   ],
+   "counties": [
+    "77735",
+    "77751",
+    "77752",
+    "77770",
+    "77772"
+   ],
+   "sent": "2026-11-29T22:44:00Z",
+   "onset": "2026-11-29T22:44:00Z",
+   "ends": "2026-11-30T00:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ac1fb91c27d29b4c67fe2418707a2001ed81b44c.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -86.28,
+       30.38
+      ],
+      [
+       -85.9,
+       30.27
+      ],
+      [
+       -85.84,
+       30.37
+      ],
+      [
+       -85.75,
+       30.37
+      ],
+      [
+       -85.7,
+       30.31
+      ],
+      [
+       -85.63,
+       30.36
+      ],
+      [
+       -85.52,
+       30.23
+      ],
+      [
+       -85.6,
+       30.19
+      ],
+      [
+       -85.49,
+       30.18
+      ],
+      [
+       -85.35,
+       30.03
+      ],
+      [
+       -85.41,
+       29.99
+      ],
+      [
+       -85.26,
+       29.82
+      ],
+      [
+       -85.25,
+       29.73
+      ],
+      [
+       -85.2,
+       29.73
+      ],
+      [
+       -85.23,
+       28.6
+      ],
+      [
+       -85.98,
+       28.84
+      ],
+      [
+       -86.24,
+       29.05
+      ],
+      [
+       -86.4,
+       29.25
+      ],
+      [
+       -86.4,
+       30.38
+      ],
+      [
+       -86.28,
+       30.38
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [],
+   "lon": -85.736,
+   "lat": 29.923,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KMOB.MA.W.0252.2026",
    "event": "Special Marine Warning",
    "severity": "Severe",
    "urgency": "Immediate",
@@ -2043,49 +2246,49 @@
    "counties": [
     "77670"
    ],
-   "sent": "2026-11-29T22:16:00Z",
-   "onset": "2026-11-29T22:16:00Z",
-   "ends": "2026-11-29T23:15:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b11c23fb322947b7f7174a549c2030480a63807e.001.1",
+   "sent": "2026-11-29T22:56:00Z",
+   "onset": "2026-11-29T22:56:00Z",
+   "ends": "2026-11-30T00:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.877b1ec700813ec93291469de693746d04c0f11b.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -87.71,
-       29.31
+       -87.97,
+       29.21
       ],
       [
-       -87.75,
-       29.39
+       -88.12,
+       29.52
       ],
       [
-       -87.32,
-       29.63
+       -87.17,
+       29.84
       ],
       [
-       -87.23,
-       29.58
+       -87.12,
+       29.32
       ],
       [
-       -87.19,
-       29.48
+       -87.25,
+       29.32
       ],
       [
-       -87.2,
-       29.41
+       -87.59,
+       29.25
       ],
       [
-       -87.71,
-       29.31
+       -87.97,
+       29.21
       ]
      ]
     ]
    },
    "vtec": true,
    "points": [],
-   "lon": -87.444,
-   "lat": 29.444,
+   "lon": -87.599,
+   "lat": 29.381,
    "countries": [
     "US"
    ]
@@ -2103,103 +2306,45 @@
    "counties": [
     "77650"
    ],
-   "sent": "2026-11-29T22:19:00Z",
-   "onset": "2026-11-29T22:19:00Z",
+   "sent": "2026-11-29T23:03:00Z",
+   "onset": "2026-11-29T23:03:00Z",
    "ends": "2026-11-29T23:15:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.28a8e11fe558957fbdc268c25d5448ab7d4bcef8.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2f3409c724cffa59cb991a1e45544df872ce3f7c.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -88.05,
-       29.97
+       -87.57,
+       30.17
       ],
       [
-       -88.09,
-       30.06
+       -87.61,
+       30.21
+      ],
+      [
+       -87.48,
+       30.28
       ],
       [
        -87.46,
        30.29
       ],
       [
-       -87.36,
-       30.09
-      ],
-      [
-       -88.05,
-       29.97
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [],
-   "lon": -87.802,
-   "lat": 30.076,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KMOB.MA.W.0248.2026",
-   "event": "Special Marine Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Likely",
-   "sender": "NWS Mobile AL",
-   "areas": [
-    "Coastal waters from Okaloosa-Walton County Line to Pensacola FL out 20 NM",
-    "Waters from Okaloosa-Walton County Line to Pensacola FL from 20 to 60 NM"
-   ],
-   "counties": [
-    "77655",
-    "77675"
-   ],
-   "sent": "2026-11-29T22:21:00Z",
-   "onset": "2026-11-29T22:21:00Z",
-   "ends": "2026-11-29T22:45:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.208df5531d4025f0ed42ecc851afd884b8214a4d.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -86.72,
-       29.87
-      ],
-      [
-       -86.8,
-       30.06
-      ],
-      [
-       -86.6,
+       -87.41,
        30.19
       ],
       [
-       -86.47,
-       30.15
-      ],
-      [
-       -86.39,
-       30.05
-      ],
-      [
-       -86.4,
-       29.98
-      ],
-      [
-       -86.72,
-       29.87
+       -87.57,
+       30.17
       ]
      ]
     ]
    },
    "vtec": true,
    "points": [],
-   "lon": -86.586,
-   "lat": 30.024,
+   "lon": -87.517,
+   "lat": 30.218,
    "countries": [
     "US"
    ]
