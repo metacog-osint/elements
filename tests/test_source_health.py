@@ -14,7 +14,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from elements import feed, firms, history, meteoalarm, tsunami  # noqa: E402
+from elements import feed, firms, history, meteoalarm, sources, tsunami  # noqa: E402
 
 _spec = importlib.util.spec_from_file_location("elements_cli", ROOT / "tools" / "elements.py")
 cli = importlib.util.module_from_spec(_spec)
@@ -66,6 +66,12 @@ class Collectors(unittest.TestCase):
         got, err = tsunami.collect(old, NOW, down)
         self.assertEqual([r["id"] for r in got], ["t"])
         self.assertTrue(err.startswith("every centre failed"), err)
+        self.assertFalse(cli.read_this_run(got, err, old))
+
+    def test_an_empty_object_is_not_read(self):
+        old = [{"id": "q"}]
+        got, err = sources.collect_usgs(old, lambda *a, **k: (b"{}", None))
+        self.assertIs(got, old)
         self.assertFalse(cli.read_this_run(got, err, old))
 
 

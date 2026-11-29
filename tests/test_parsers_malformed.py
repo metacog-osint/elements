@@ -14,7 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "tests"))
-from elements import common, emsc, nifc, sources, tsunami, weather  # noqa: E402
+from elements import common, emsc, nifc, sources, tsunami, volcanoes, weather  # noqa: E402
 from test_emsc_nifc import LAST_WEEK, ev, wf  # noqa: E402
 from test_tsunami_drought import atom, cap, tsunami_fetch  # noqa: E402
 
@@ -228,6 +228,41 @@ class Nifc(unittest.TestCase):
         got, err = nifc.collect(["old"], NOW, answer(b"<html>"))
         self.assertEqual(got, ["old"])
         self.assertTrue(err.startswith("parse:"), err)
+
+
+class EmptyObject(unittest.TestCase):
+    """An answer of {} has no list of records at all: a broken feed, reported as a parse failure with the previous
+    records kept (so health counts the source as not read), not read as a quiet feed with nothing happening. An empty
+    list in its usual place is still a quiet feed."""
+
+    def test_an_empty_object_keeps_the_previous_records(self):
+        runs = {"usgs": lambda f: sources.collect_usgs(["old"], f),
+                "gdacs": lambda f: sources.collect_gdacs(["old"], NOW, f),
+                "nhc": lambda f: sources.collect_nhc(["old"], f),
+                "cems": lambda f: sources.collect_cems(["old"], f),
+                "emsc": lambda f: emsc.collect(["old"], NOW, f),
+                "nifc": lambda f: nifc.collect(["old"], NOW, f),
+                "nws": lambda f: weather.collect_nws(["old"], f),
+                "spc": lambda f: weather.collect_spc(["old"], f),
+                "usgs_volcano": lambda f: volcanoes.collect_usgs(["old"], f)}
+        for name, run in runs.items():
+            got, err = run(answer(b"{}"))
+            self.assertEqual(got, ["old"], name)
+            self.assertTrue(err and err.startswith("parse:"), (name, err))
+
+    def test_an_empty_list_is_still_a_quiet_feed(self):
+        self.assertEqual(sources.collect_usgs(["old"], answer(b'{"features": []}')), ([], None))
+        self.assertEqual(sources.collect_nhc(["old"], answer(b'{"activeStorms": []}')), ([], None))
+        self.assertEqual(sources.collect_cems(["old"], answer(b'{"count": 0, "results": []}')), ([], None))
+        self.assertEqual(emsc.collect(["old"], NOW, answer(b'{"features": []}')), ([], None))
+        self.assertEqual(nifc.collect(["old"], NOW, answer(b'{"features": []}')), ([], None))
+        self.assertEqual(weather.collect_spc(["old"], answer(b'{"features": []}')), ([], None))
+        self.assertEqual(volcanoes.collect_usgs(["old"], answer(b"[]")), ([], None))
+
+    def test_the_nws_catch_up_reports_an_empty_object(self):
+        got, err = weather.collect_nws_since("2026-11-04T00:00:00Z", answer(b"{}"))
+        self.assertEqual(got, [])
+        self.assertTrue(err and err.startswith("parse:"), err)
 
 
 class WrongShapeJson(unittest.TestCase):

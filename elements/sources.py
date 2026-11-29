@@ -43,6 +43,15 @@ def _naive_utc(s) -> str | None:
     return (t if m.group(2) else t + ":00") + "Z"
 
 
+def json_doc(body: bytes, key: str) -> dict:
+    """A JSON answer that holds its list of records under `key`. Without that list (an empty object, an error page
+    in JSON) the feed is broken, not quiet: ValueError, which each collector reports as a parse failure."""
+    doc = json.loads(body)
+    if not isinstance(doc, dict) or not isinstance(doc.get(key), list):
+        raise ValueError(f"no {key} list in the answer")
+    return doc
+
+
 def country_of(lon: float, lat: float) -> list[str]:
     cc = country_at(lat, lon)
     return [cc] if cc else []
@@ -70,7 +79,7 @@ def collect_usgs(old, fetch=fetch_or_none):
     if body is None:
         return old or [], err
     try:
-        return parse_usgs(json.loads(body)), None
+        return parse_usgs(json_doc(body, "features")), None
     except ValueError as e:
         return old or [], f"parse: {e}"
 
@@ -154,7 +163,7 @@ def collect_gdacs(old, now: datetime | None = None, fetch=fetch_or_none):
         if not body.strip():
             continue  # GDACS answers an empty body when nothing matches (no orange or red wildfires): none, not a failure
         try:
-            for e in parse_gdacs(json.loads(body)):
+            for e in parse_gdacs(json_doc(body, "features")):
                 events[e["id"]] = e
         except ValueError as e:
             errors.append(f"parse: {e}")
@@ -186,7 +195,7 @@ def collect_nhc(old, fetch=fetch_or_none):
     if body is None:
         return old or [], err
     try:
-        return parse_nhc(json.loads(body)), None
+        return parse_nhc(json_doc(body, "activeStorms")), None
     except ValueError as e:
         return old or [], f"parse: {e}"
 
@@ -230,7 +239,7 @@ def collect_cems(old, fetch=fetch_or_none):
     if body is None:
         return old or [], err
     try:
-        return parse_cems(json.loads(body)), None
+        return parse_cems(json_doc(body, "results")), None
     except ValueError as e:
         return old or [], f"parse: {e}"
 

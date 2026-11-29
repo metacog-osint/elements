@@ -5,11 +5,11 @@ EMSC is a second catalogue, independent of USGS. Each USGS earthquake that EMSC 
 150 km) is marked corroborated and gains EMSC as a second source; an EMSC earthquake with no USGS match becomes its own
 item. A missing match is not an error by either agency: their magnitudes differ, so an event can sit just above 4.5
 in one catalogue and just below it in the other."""
-import json
 import math
 from datetime import datetime, timedelta, timezone
 
 from .common import country_at, fetch_or_none, to_utc
+from .sources import json_doc
 
 URL = "https://www.seismicportal.eu/fdsnws/event/1/query?format=json&minmag=4.5&starttime={start}&limit=1000"
 EVENT_PAGE = "https://www.seismicportal.eu/eventdetails.html?unid={unid}"
@@ -46,7 +46,7 @@ def collect(old, now: datetime | None = None, fetch=fetch_or_none):
     if not body.strip():
         return [], None   # FDSN services answer an empty body (HTTP 204) when nothing matches
     try:
-        return parse(json.loads(body)), None
+        return parse(json_doc(body, "features")), None
     except ValueError as e:
         return old or [], f"parse: {e}"
 

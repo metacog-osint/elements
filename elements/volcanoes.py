@@ -54,7 +54,10 @@ def collect_usgs(old, fetch=fetch_or_none):
     if not body.strip():
         return old or [], "empty answer"
     try:
-        return parse_usgs(json.loads(body)), None
+        doc = json.loads(body)
+        if not isinstance(doc, list):   # the API answers a list, empty when no volcano is elevated
+            raise ValueError("answer is not a list")
+        return parse_usgs(doc), None
     except ValueError as e:
         return old or [], f"parse: {e}"
 

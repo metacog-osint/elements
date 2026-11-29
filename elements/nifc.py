@@ -56,8 +56,10 @@ def collect(old, now: datetime | None = None, fetch=fetch_or_none):
         return old or [], err
     try:
         doc = json.loads(body)
+        if isinstance(doc, dict) and "error" in doc:
+            return old or [], f"service error {doc['error'].get('code')}"
+        if not isinstance(doc, dict) or not isinstance(doc.get("features"), list):
+            raise ValueError("no features list in the answer")
+        return parse(doc, now), None
     except ValueError as e:
         return old or [], f"parse: {e}"
-    if "error" in doc:
-        return old or [], f"service error {doc['error'].get('code')}"
-    return parse(doc, now), None
