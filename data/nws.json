@@ -1829,12 +1829,6 @@
    "certainty": "Likely",
    "sender": "NWS Lubbock TX",
    "areas": [
-    "Parmer",
-    "Castro",
-    "Swisher",
-    "Bailey",
-    "Lamb",
-    "Hale",
     "Cochran",
     "Hockley",
     "Lubbock",
@@ -1845,6 +1839,12 @@
     "Garza",
     "Kent",
     "Stonewall",
+    "Parmer",
+    "Castro",
+    "Swisher",
+    "Bailey",
+    "Lamb",
+    "Hale",
     "Briscoe",
     "Hall",
     "Childress",
@@ -1883,7 +1883,7 @@
    "sent": "2026-11-29T05:34:00Z",
    "onset": "2026-11-29T05:34:00Z",
    "ends": "2026-11-29T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3c61bd5976f2703fcb2f8fa3f9908642bcfe7c17.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3c61bd5976f2703fcb2f8fa3f9908642bcfe7c17.003.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2224,6 +2224,55 @@
    ],
    "lon": -123.373,
    "lat": 45.436,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KCYS.HW.A.0047.2026",
+   "event": "High Wind Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Cheyenne WY",
+   "areas": [
+    "Central Laramie Range and Southwest Platte County",
+    "South Laramie Range",
+    "South Laramie Range Foothills",
+    "North Snowy Range Foothills"
+   ],
+   "counties": [
+    "56001",
+    "56007",
+    "56021",
+    "56031"
+   ],
+   "sent": "2026-11-29T07:26:00Z",
+   "onset": "2026-11-29T21:00:00Z",
+   "ends": "2026-12-01T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3cd670d1d6da5c8e12c28fcef823d16855589b14.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -105.7219,
+     41.6655
+    ],
+    [
+     -106.9332,
+     41.7036
+    ],
+    [
+     -104.6604,
+     41.2928
+    ],
+    [
+     -104.954,
+     42.1316
+    ]
+   ],
+   "lon": -105.567,
+   "lat": 41.698,
    "countries": [
     "US"
    ]
