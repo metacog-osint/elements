@@ -10,6 +10,7 @@ from datetime import datetime, timedelta, timezone
 from urllib.parse import quote
 
 from .common import fetch_or_none
+from .sources import PARSE_ERRORS
 
 FIELDS = ("IncidentName,IncidentSize,PercentContained,FireDiscoveryDateTime,ModifiedOnDateTime_dt,POOState,POOCounty,"
           "IncidentTypeCategory,IrwinID,UniqueFireIdentifier,FireCause,IncidentComplexityLevel,FireOutDateTime")
@@ -56,8 +57,10 @@ def collect(old, now: datetime | None = None, fetch=fetch_or_none):
         return old or [], err
     try:
         doc = json.loads(body)
-    except ValueError as e:
-        return old or [], f"parse: {e}"
-    if "error" in doc:
-        return old or [], f"service error {doc['error'].get('code')}"
-    return parse(doc, now), None
+        if isinstance(doc, dict) and "error" in doc:
+            return old or [], f"service error {doc['error'].get('code')}"
+        if not isinstance(doc, dict) or not isinstance(doc.get("features"), list):
+            raise ValueError("no features list in the answer")
+        return parse(doc, now), None
+    except PARSE_ERRORS as e:
+        return old or [], f"parse: {type(e).__name__}: {e}"

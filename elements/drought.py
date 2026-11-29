@@ -92,7 +92,7 @@ def collect(old, now: datetime | None = None, fetch=fetch_or_none):
         return rec, f"map: {err} (statistics are current; the map is from {old.get('map_date') or 'no week'})"
     try:
         polys = simplify(json.loads(body))
-    except (ValueError, TypeError, IndexError) as e:
+    except (ValueError, TypeError, IndexError, AttributeError) as e:
         return rec, f"map: parse: {type(e).__name__}"
     # usdm_current.json is the map the statistics' newest week describes, once both have been released
     rec.update({"map_date": weeks[0]["map_date"], "polygons": polys})

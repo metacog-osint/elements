@@ -10,13 +10,14 @@ import sys
 import unittest
 from datetime import datetime, timezone
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "tests"))
-from elements import common, emsc, nifc, sources, tsunami, weather  # noqa: E402
+from elements import common, drought, emsc, nifc, sources, tsunami, volcanoes, weather  # noqa: E402
 from test_emsc_nifc import LAST_WEEK, ev, wf  # noqa: E402
-from test_tsunami_drought import atom, cap, tsunami_fetch  # noqa: E402
+from test_tsunami_drought import STATS, atom, cap, drought_fetch, tsunami_fetch  # noqa: E402
 
 NOW = datetime(2026, 11, 4, 22, 0, tzinfo=timezone.utc)
 
@@ -173,6 +174,16 @@ class Tsunami(unittest.TestCase):
         self.assertIn("PTWC message: parse:", err)
         self.assertFalse(err.startswith("every centre failed"), err)   # PTWC's feed answered
 
+    def test_a_message_without_a_readable_origin_time_is_reported(self):
+        bad, good = "https://www.tsunami.gov/events/x/PAAQCAP.xml", "https://www.tsunami.gov/events/y/PHEBCAP.xml"
+        live = {tsunami.CENTRES["NTWC"]: atom(bad), tsunami.CENTRES["PTWC"]: atom(good),
+                bad: cap("Tsunami Information Statement", "Unknown", "2026-11-04T20:00:00-00:00", "unknown"),
+                good: cap("Tsunami Information Statement", "Unknown", "2026-11-04T21:00:00-00:00",
+                          "2026-11-04T20:50:00-00:00")}
+        got, err = tsunami.collect([], NOW, tsunami_fetch(live))
+        self.assertEqual([r["id"] for r in got], ["PTWC-20261104T205000Z"])
+        self.assertEqual(err, "NTWC message: no readable origin time, not kept (2026-11-04T20:00:00Z)")
+
     def test_a_cap_link_failing_is_reported(self):
         link = "https://www.tsunami.gov/events/x/PAAQCAP.xml"
         live = {tsunami.CENTRES["NTWC"]: atom(link), tsunami.CENTRES["PTWC"]: atom(link)}
@@ -230,6 +241,41 @@ class Nifc(unittest.TestCase):
         self.assertTrue(err.startswith("parse:"), err)
 
 
+class EmptyObject(unittest.TestCase):
+    """An answer of {} has no list of records at all: a broken feed, reported as a parse failure with the previous
+    records kept (so health counts the source as not read), not read as a quiet feed with nothing happening. An empty
+    list in its usual place is still a quiet feed."""
+
+    def test_an_empty_object_keeps_the_previous_records(self):
+        runs = {"usgs": lambda f: sources.collect_usgs(["old"], f),
+                "gdacs": lambda f: sources.collect_gdacs(["old"], NOW, f),
+                "nhc": lambda f: sources.collect_nhc(["old"], f),
+                "cems": lambda f: sources.collect_cems(["old"], f),
+                "emsc": lambda f: emsc.collect(["old"], NOW, f),
+                "nifc": lambda f: nifc.collect(["old"], NOW, f),
+                "nws": lambda f: weather.collect_nws(["old"], f),
+                "spc": lambda f: weather.collect_spc(["old"], f),
+                "usgs_volcano": lambda f: volcanoes.collect_usgs(["old"], f)}
+        for name, run in runs.items():
+            got, err = run(answer(b"{}"))
+            self.assertEqual(got, ["old"], name)
+            self.assertTrue(err and err.startswith("parse:"), (name, err))
+
+    def test_an_empty_list_is_still_a_quiet_feed(self):
+        self.assertEqual(sources.collect_usgs(["old"], answer(b'{"features": []}')), ([], None))
+        self.assertEqual(sources.collect_nhc(["old"], answer(b'{"activeStorms": []}')), ([], None))
+        self.assertEqual(sources.collect_cems(["old"], answer(b'{"count": 0, "results": []}')), ([], None))
+        self.assertEqual(emsc.collect(["old"], NOW, answer(b'{"features": []}')), ([], None))
+        self.assertEqual(nifc.collect(["old"], NOW, answer(b'{"features": []}')), ([], None))
+        self.assertEqual(weather.collect_spc(["old"], answer(b'{"features": []}')), ([], None))
+        self.assertEqual(volcanoes.collect_usgs(["old"], answer(b"[]")), ([], None))
+
+    def test_the_nws_catch_up_reports_an_empty_object(self):
+        got, err = weather.collect_nws_since("2026-11-04T00:00:00Z", answer(b"{}"))
+        self.assertEqual(got, [])
+        self.assertTrue(err and err.startswith("parse:"), err)
+
+
 class WrongShapeJson(unittest.TestCase):
     """Valid JSON of the wrong shape (null, a list, a feature that is null) is an unreadable answer: the collector
     should keep its previous records and report it, as it does for a body that is not JSON."""
@@ -245,11 +291,6 @@ class WrongShapeJson(unittest.TestCase):
         "spc": lambda f: weather.collect_spc(["old"], f),
     }
 
-    # Known gap: the collectors in sources.py and emsc.py catch ValueError only, nifc.py calls parse() outside its
-    # try, and weather.py's _collect does not catch AttributeError, so the AttributeError or TypeError a
-    # wrong-shape document raises in a parser escapes collect() and stops the whole collection run. NHC and
-    # Copernicus instead read {"features": [null]} as no storms and no activations, with no error.
-    @unittest.expectedFailure
     def test_wrong_shape_json_keeps_the_previous_records(self):
         problems = []
         for name, run in self.COLLECTORS.items():
@@ -262,6 +303,44 @@ class WrongShapeJson(unittest.TestCase):
                 if got != ["old"] or not err:
                     problems.append(f"{name} {body!r}: {got!r}, {err!r}")
         self.assertEqual(problems, [])
+
+    def test_volcanoes_the_drought_map_and_the_nws_catch_up(self):
+        for body in (b"null", b"[null]", b'{"vName": "x"}'):
+            got, err = volcanoes.collect_usgs(["old"], answer(body))
+            self.assertEqual(got, ["old"], body)
+            self.assertTrue(err.startswith("parse:"), err)
+        for body in (b"[]", b'{"features": [null]}'):
+            rec, err = drought.collect({}, NOW, drought_fetch(STATS, body, []))
+            self.assertEqual(rec["weeks"][0]["map_date"], "2026-10-27", body)    # the statistics are still current
+            self.assertNotIn("polygons", rec)
+            self.assertTrue(err.startswith("map: parse:"), err)
+        for body in (b"null", b"[]", b'{"features": [null]}'):
+            got, err = weather.collect_nws_since("2026-11-04T00:00:00Z", answer(body))
+            self.assertEqual(got, [], body)
+            self.assertTrue(err.startswith("parse:"), err)
+
+    def test_one_odd_source_does_not_stop_the_others(self):
+        """The whole hourly collection with USGS answering a feature that is null and every other source unreachable
+        except NHC: USGS is one failure, and every other lane is still collected."""
+        nhc = json.dumps({"activeStorms": [{"id": "al01", "latitudeNumeric": 20.0, "longitudeNumeric": -60.0}]})
+
+        def fetch(url, *a, **k):
+            if url == sources.USGS_URL:
+                return b'{"features": [null]}'
+            if url == sources.NHC_URL:
+                return nhc.encode()
+            raise TimeoutError()
+
+        prev = {"usgs": ["old quake"], "cems": ["old activation"]}
+        # common.fetch answers; urlopen refuses, so a collector that opens URLs some other way stays offline too
+        with mock.patch.object(common, "fetch", fetch), \
+                mock.patch.object(common.urllib.request, "urlopen", mock.Mock(side_effect=OSError("offline"))):
+            got = sources.collect_all(prev)
+        self.assertEqual(got["usgs"][0], ["old quake"])
+        self.assertTrue(got["usgs"][1].startswith("parse:"), got["usgs"][1])
+        self.assertEqual([s["id"] for s in got["nhc"][0]], ["al01"])
+        self.assertIsNone(got["nhc"][1])
+        self.assertEqual(got["cems"], (["old activation"], "TimeoutError"))
 
 
 if __name__ == "__main__":
