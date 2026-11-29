@@ -978,6 +978,46 @@
    ]
   },
   {
+   "id": "KVEF.FA.A.0008.2026",
+   "event": "Flood Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Las Vegas NV",
+   "areas": [
+    "Death Valley National Park",
+    "Western Mojave Desert",
+    "Eastern Mojave Desert, Including the Mojave National Preserve",
+    "Morongo Basin",
+    "Owens Valley South"
+   ],
+   "counties": [
+    "06027",
+    "06071"
+   ],
+   "sent": "2026-11-29T19:23:00Z",
+   "onset": "2026-12-01T09:00:00Z",
+   "ends": "2026-12-02T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.dfecd72b14c9a15dd9a1b205567780c54fc0e568.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -117.4042,
+     36.5622
+    ],
+    [
+     -116.1816,
+     34.8567
+    ]
+   ],
+   "lon": -116.793,
+   "lat": 35.709,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "PAFG.UP.W.5247.2026",
    "event": "Heavy Freezing Spray Warning",
    "severity": "Severe",
@@ -1301,48 +1341,6 @@
    ]
   },
   {
-   "id": "KMFR.HW.W.0009.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Medford OR",
-   "areas": [
-    "South Central Oregon Coast",
-    "Curry County Coast"
-   ],
-   "counties": [
-    "41011",
-    "41015",
-    "41019"
-   ],
-   "sent": "2026-11-29T17:47:00Z",
-   "onset": "2026-11-30T06:00:00Z",
-   "ends": "2026-11-30T21:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4f6746d1847115653a80c5fb3eb0018de75e91d7.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -124.0941,
-     43.1859
-    ],
-    [
-     -124.2109,
-     42.4664
-    ],
-    [
-     -123.1545,
-     43.2863
-    ]
-   ],
-   "lon": -123.82,
-   "lat": 42.98,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KMRX.HW.W.0004.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -1464,6 +1462,54 @@
    ],
    "lon": -123.478,
    "lat": 44.684,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KMFR.HW.W.0009.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Medford OR",
+   "areas": [
+    "Central Siskiyou County",
+    "South Central Oregon Coast",
+    "Curry County Coast"
+   ],
+   "counties": [
+    "06093",
+    "41011",
+    "41015",
+    "41019"
+   ],
+   "sent": "2026-11-29T19:29:00Z",
+   "onset": "2026-11-29T19:29:00Z",
+   "ends": "2026-11-30T21:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0b2a829bf44e4142eab65693c2b9c3bb0719a823.001.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -122.5333,
+     41.588
+    ],
+    [
+     -124.0941,
+     43.1859
+    ],
+    [
+     -124.2109,
+     42.4664
+    ],
+    [
+     -123.1545,
+     43.2863
+    ]
+   ],
+   "lon": -123.498,
+   "lat": 42.632,
    "countries": [
     "US"
    ]
@@ -1681,121 +1727,51 @@
    ]
   },
   {
-   "id": "KLIX.MA.W.0359.2026",
-   "event": "Special Marine Warning",
+   "id": "KLOX.HW.A.0007.2026",
+   "event": "High Wind Watch",
    "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Likely",
-   "sender": "NWS New Orleans LA",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Los Angeles/Oxnard CA",
    "areas": [
-    "Mississippi Sound",
-    "Lake Borgne",
-    "Chandeleur Sound"
+    "Santa Ynez Mountains Western Range",
+    "Santa Ynez Mountains Eastern Range",
+    "Santa Barbara County Interior Mountains",
+    "Southern Ventura County Mountains",
+    "Northern Ventura County Mountains",
+    "Interstate 5 Corridor",
+    "Western San Gabriel Mountains and Highway 14 Corridor",
+    "Eastern San Gabriel Mountains",
+    "Western Antelope Valley Foothills",
+    "Eastern Antelope Valley Foothills"
    ],
    "counties": [
-    "77532",
-    "77534",
-    "77536"
+    "06037",
+    "06083",
+    "06111"
    ],
-   "sent": "2026-11-29T18:29:00Z",
-   "onset": "2026-11-29T18:29:00Z",
-   "ends": "2026-11-29T19:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7ca5d64314a1146d7a2ac9a5b515758d3c3ad42.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -89.86,
-       29.93
-      ],
-      [
-       -89.82,
-       30.06
-      ],
-      [
-       -89.7,
-       30.1
-      ],
-      [
-       -89.68,
-       30.14
-      ],
-      [
-       -89.7,
-       30.18
-      ],
-      [
-       -89.46,
-       30.22
-      ],
-      [
-       -89.37,
-       30.31
-      ],
-      [
-       -89.41,
-       30.33
-      ],
-      [
-       -89.27,
-       30.39
-      ],
-      [
-       -89.24,
-       30.34
-      ],
-      [
-       -88.84,
-       30.46
-      ],
-      [
-       -88.73,
-       30.38
-      ],
-      [
-       -88.63,
-       30.4
-      ],
-      [
-       -88.8,
-       30.21
-      ],
-      [
-       -88.94,
-       29.95
-      ],
-      [
-       -89.45,
-       29.92
-      ],
-      [
-       -89.48,
-       30.01
-      ],
-      [
-       -89.47,
-       30.04
-      ],
-      [
-       -89.56,
-       29.98
-      ],
-      [
-       -89.61,
-       29.85
-      ],
-      [
-       -89.86,
-       29.93
-      ]
-     ]
-    ]
-   },
+   "sent": "2026-11-29T19:25:00Z",
+   "onset": "2026-12-01T12:00:00Z",
+   "ends": "2026-12-02T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d21b7df8c2024dbdd3d73b2248f186fa6183ddad.001.1",
+   "geometry": null,
    "vtec": true,
-   "points": [],
-   "lon": -89.375,
-   "lat": 30.149,
+   "points": [
+    [
+     -118.2619,
+     34.1964
+    ],
+    [
+     -120.0384,
+     34.5367
+    ],
+    [
+     -119.1331,
+     34.3587
+    ]
+   ],
+   "lon": -119.144,
+   "lat": 34.364,
    "countries": [
     "US"
    ]
@@ -2382,12 +2358,12 @@
    "certainty": "Likely",
    "sender": "NWS Fairbanks AK",
    "areas": [
-    "Bering Strait Coast",
-    "Southern Seward Peninsula Coast",
-    "Interior Seward Peninsula",
     "Yukon Delta Coast",
     "Lower Yukon River",
-    "Lower Yukon and Innoko Valleys"
+    "Lower Yukon and Innoko Valleys",
+    "Bering Strait Coast",
+    "Southern Seward Peninsula Coast",
+    "Interior Seward Peninsula"
    ],
    "counties": [
     "02158",
@@ -2395,9 +2371,9 @@
     "02290"
    ],
    "sent": "2026-11-29T09:46:00Z",
-   "onset": "2026-11-30T09:00:00Z",
+   "onset": "2026-11-30T15:00:00Z",
    "ends": "2026-12-01T15:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e5a334e541d0733a3dfc9863431ff825aad6ae2b.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e5a334e541d0733a3dfc9863431ff825aad6ae2b.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
