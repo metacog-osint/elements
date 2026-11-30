@@ -60,6 +60,10 @@ jobs:
         with: { ref: main }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
+      # The same offline tests ci.yml and tests-extra.yml run, before anything is collected, committed or deployed:
+      # a broken parser or site build stops the job here and the live site and data/ stay as they were.
+      - name: Tests
+        run: bash tools/run_tests.sh
       - name: Collect
         id: collect
         env:

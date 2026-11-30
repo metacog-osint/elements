@@ -68,6 +68,24 @@ class Collectors(unittest.TestCase):
         self.assertTrue(err.startswith("every centre failed"), err)
         self.assertFalse(cli.read_this_run(got, err, old))
 
+    def test_gdacs_answering_empty_everywhere_after_events_is_not_read(self):
+        old = [{"id": "TC-1001"}]
+        got, err = sources.collect_gdacs(old, NOW, lambda *a, **k: (b"", None))
+        self.assertIs(got, old)
+        self.assertFalse(cli.read_this_run(got, err, old))
+        # the same answers with nothing kept from before: read, and nothing is happening
+        got, err = sources.collect_gdacs([], NOW, lambda *a, **k: (b"", None))
+        self.assertTrue(cli.read_this_run(got, err, []))
+
+    def test_usgs_answering_no_features_after_quakes_is_not_read(self):
+        empty = json.dumps({"type": "FeatureCollection", "features": []}).encode()
+        old = [{"id": "us1"}]
+        got, err = sources.collect_usgs(old, lambda *a, **k: (empty, None))
+        self.assertIs(got, old)
+        self.assertFalse(cli.read_this_run(got, err, old))
+        got, err = sources.collect_usgs([], lambda *a, **k: (empty, None))
+        self.assertTrue(cli.read_this_run(got, err, []))
+
     def test_an_empty_object_is_not_read(self):
         old = [{"id": "q"}]
         got, err = sources.collect_usgs(old, lambda *a, **k: (b"{}", None))

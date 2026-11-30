@@ -172,9 +172,19 @@ class Sources(unittest.TestCase):
                                                               (json.dumps(GDACS_GREEN).encode(), None)]))
         self.assertIsNone(err)
         self.assertEqual(sorted(x["id"] for x in got), ["DR-1002", "FL-1003", "TC-1001"])
-        # an empty body means nothing matched: no events, no error
-        got, err = sources.collect_gdacs(["old"], NOW, fake_fetch([(b"", None), (b"  ", None)]))
+        # an empty body means nothing matched: with no events kept from before, no events and no error
+        got, err = sources.collect_gdacs([], NOW, fake_fetch([(b"", None), (b"  ", None)]))
         self.assertEqual((got, err), ([], None))
+        # every query answering empty while the last copy held events is a broken answer, not an all clear: the
+        # last good copy is kept and the error says so
+        old = [{"id": "TC-1001"}]
+        got, err = sources.collect_gdacs(old, NOW, fake_fetch([(b"", None), (b"  ", None)]))
+        self.assertIs(got, old)
+        self.assertTrue(err.startswith("every GDACS query answered empty"), err)
+        # one query empty and the other with events is an ordinary read
+        got, err = sources.collect_gdacs(old, NOW, fake_fetch([(b"", None), (json.dumps(GDACS_GREEN).encode(), None)]))
+        self.assertIsNone(err)
+        self.assertEqual(sorted(x["id"] for x in got), sorted(x["id"] for x in sources.parse_gdacs(GDACS_GREEN)))
         # both queries failing keeps the last good data and reports why
         got, err = sources.collect_gdacs(["old"], NOW, fake_fetch([(None, "HTTP 503"), (None, "HTTP 503")]))
         self.assertEqual(got, ["old"])
@@ -206,6 +216,17 @@ class Sources(unittest.TestCase):
         got, err = sources.collect_nhc(["old"], fake_fetch([(b"not json", None)]))
         self.assertEqual(got, ["old"])
         self.assertTrue(err.startswith("parse"))
+
+    def test_usgs_no_features(self):
+        empty = json.dumps({"type": "FeatureCollection", "features": []}).encode()
+        # no quakes in the week's M4.5+ feed while the last copy held some: kept, with an error
+        old = [{"id": "us1"}]
+        got, err = sources.collect_usgs(old, fake_fetch([(empty, None)]))
+        self.assertIs(got, old)
+        self.assertTrue(err.startswith("USGS answered no earthquakes"), err)
+        # with nothing kept from before, an empty feed is an ordinary empty read
+        self.assertEqual(sources.collect_usgs([], fake_fetch([(empty, None)])), ([], None))
+        self.assertEqual(sources.collect_usgs(None, fake_fetch([(empty, None)])), ([], None))
 
 
 class Feed(unittest.TestCase):
