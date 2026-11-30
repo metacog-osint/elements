@@ -9,6 +9,8 @@ import importlib.util
 import json
 import math
 import re
+import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -175,6 +177,39 @@ class BuildFromNothing(BuildChecks, unittest.TestCase):
         self.assertEqual(self.read("data/feed.geojson")["features"], [])
         self.assertEqual(self.read("data/ended.geojson")["features"], [])
         self.assertFalse(self.data_dir.exists())    # the build only reads data/
+
+    def test_no_drought_map_is_written_as_no_map(self):
+        """No map week: the page reads that as map not available, not as a US without drought."""
+        self.assertEqual(self.read("data/drought.json"), {"map_date": None, "polygons": []})
+
+
+DROUGHT_HARNESS = """
+var label = { text: "US drought", append: function (s) { this.text += s; } };
+var box = { disabled: false, parentNode: label };
+var document = { querySelector: function (q) { return q.indexOf('data-layer="drought"') >= 0 ? box : null; } };
+var drought = JSON.parse(process.argv[1]);
+%s
+console.log(JSON.stringify([box.disabled, label.text]));
+"""
+
+
+@unittest.skipUnless(shutil.which("node"), "node is not installed")
+class DroughtToggle(unittest.TestCase):
+    """The page's US drought switch, run under node with a stand-in for the page."""
+
+    def toggle(self, drought):
+        src = (SRC / "app.js").read_text(encoding="utf-8")
+        block = re.search(r"// DROUGHT-MAP-BEGIN.*?// DROUGHT-MAP-END", src, re.S).group(0)
+        out = subprocess.run([shutil.which("node"), "-e", DROUGHT_HARNESS % block, json.dumps(drought)],
+                             capture_output=True, text=True, check=True)
+        return json.loads(out.stdout)
+
+    def test_no_map_says_so(self):
+        for d in (None, {"map_date": None, "polygons": []}):
+            self.assertEqual(self.toggle(d), [True, "US drought (map not available)"], d)
+
+    def test_a_map_with_no_drought_is_still_a_map(self):
+        self.assertEqual(self.toggle({"map_date": "2026-10-27", "polygons": []}), [False, "US drought"])
 
 
 class RebuildReplacesTheSite(unittest.TestCase):

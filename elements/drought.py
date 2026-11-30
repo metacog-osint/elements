@@ -8,10 +8,10 @@ licence; Elements credits all three and links to droughtmonitor.unl.edu.
   0.05-degree grid (about 5 km) with slivers dropped: about 400 KB, for display only."""
 import csv
 import io
-import json
 from datetime import datetime, timedelta, timezone
 
 from .common import fetch_or_none
+from .sources import json_doc
 
 STATS = ("https://usdmdataservices.unl.edu/api/USStatistics/GetDroughtSeverityStatisticsByAreaPercent"
          "?aoi=total&startdate={start}&enddate={end}&statisticsType=1")
@@ -91,7 +91,7 @@ def collect(old, now: datetime | None = None, fetch=fetch_or_none):
     if body is None:
         return rec, f"map: {err} (statistics are current; the map is from {old.get('map_date') or 'no week'})"
     try:
-        polys = simplify(json.loads(body))
+        polys = simplify(json_doc(body, "features"))    # no features list (an empty object) is no data, not no drought
     except (ValueError, TypeError, IndexError, AttributeError) as e:
         return rec, f"map: parse: {type(e).__name__}"
     # usdm_current.json is the map the statistics' newest week describes, once both have been released

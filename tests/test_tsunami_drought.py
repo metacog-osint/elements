@@ -169,6 +169,22 @@ class Drought(unittest.TestCase):
         rec2, err2 = drought.collect({"weeks": ["old"]}, NOW, drought_fetch(None, None, []))
         self.assertEqual(rec2, {"weeks": ["old"]})
 
+    def test_a_map_answer_without_features_keeps_the_old_map(self):
+        """An empty object is no data, not a US without drought: the last map and its week stay, with a problem."""
+        old = {"weeks": [], "map_date": "2026-10-20", "polygons": [{"dm": 1, "coordinates": [[SQUARE]]}]}
+        for body in (b"{}", b'{"type": "FeatureCollection"}', b'{"features": null}'):
+            rec, err = drought.collect(old, NOW, drought_fetch(STATS, body, []))
+            self.assertEqual(rec["weeks"][0]["map_date"], "2026-10-27", body)    # the statistics are still current
+            self.assertEqual((rec["map_date"], rec["polygons"]), (old["map_date"], old["polygons"]), body)
+            self.assertTrue(err.startswith("map: parse:"), err)
+
+    def test_a_map_with_an_empty_features_list_is_accepted(self):
+        body = json.dumps({"type": "FeatureCollection", "features": []}).encode()
+        old = {"map_date": "2026-10-20", "polygons": [{"dm": 1, "coordinates": [[SQUARE]]}]}
+        rec, err = drought.collect(old, NOW, drought_fetch(STATS, body, []))
+        self.assertIsNone(err)
+        self.assertEqual((rec["map_date"], rec["polygons"]), ("2026-10-27", []))
+
     def test_stored_compactly(self):
         """The drought file is mostly coordinates, so it is saved without indentation."""
         import importlib.util

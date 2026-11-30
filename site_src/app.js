@@ -149,6 +149,12 @@
         { pane: "drought", interactive: false, style: { stroke: false, fillColor: DM_COLORS[p.dm], fillOpacity: 0.55 } })
         .addTo(layers.drought);
     });
+    // DROUGHT-MAP-BEGIN: no map in this build (never fetched yet) is no data, not a US without drought.
+    if (!drought || !drought.map_date) {
+      var dbox = document.querySelector('.layers input[data-layer="drought"]');
+      if (dbox) { dbox.disabled = true; dbox.parentNode.append(" (map not available)"); }
+    }
+    // DROUGHT-MAP-END
 
     // Fire cells, thousands of them, as dots on a canvas under every other layer. A half-degree cell is about a pixel
     // wide at world zoom, so each dot has a minimum size and grows with zoom to fill its cell.
