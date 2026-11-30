@@ -119,198 +119,6 @@
    ]
   },
   {
-   "id": "KPSR.FA.W.0045.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Likely",
-   "sender": "NWS Phoenix AZ",
-   "areas": [
-    "Yuma, AZ"
-   ],
-   "counties": [
-    "04027"
-   ],
-   "sent": "2026-11-25T21:07:00Z",
-   "onset": "2026-11-25T21:07:00Z",
-   "ends": "2026-11-30T22:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b87422c8387cacdb27191764a8716c1238184ff4.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -113.56,
-       32.83
-      ],
-      [
-       -114.02,
-       32.69
-      ],
-      [
-       -114.08,
-       32.72
-      ],
-      [
-       -114.11,
-       32.68
-      ],
-      [
-       -114.16,
-       32.69
-      ],
-      [
-       -114.22,
-       32.66
-      ],
-      [
-       -114.3,
-       32.67
-      ],
-      [
-       -114.37,
-       32.75
-      ],
-      [
-       -114.43,
-       32.74
-      ],
-      [
-       -114.44,
-       32.78
-      ],
-      [
-       -114.35,
-       32.78
-      ],
-      [
-       -114.27,
-       32.7
-      ],
-      [
-       -114.21,
-       32.7
-      ],
-      [
-       -114.16,
-       32.73
-      ],
-      [
-       -114.13,
-       32.72
-      ],
-      [
-       -114.11,
-       32.75
-      ],
-      [
-       -114.06,
-       32.76
-      ],
-      [
-       -114.01,
-       32.73
-      ],
-      [
-       -113.95,
-       32.77
-      ],
-      [
-       -113.58,
-       32.88
-      ],
-      [
-       -113.56,
-       32.83
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -113.9109,
-     32.7739
-    ]
-   ],
-   "lon": -114.099,
-   "lat": 32.741,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KIND.FL.W.0186.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Indianapolis IN",
-   "areas": [
-    "Delaware, IN",
-    "Randolph, IN"
-   ],
-   "counties": [
-    "18035",
-    "18135"
-   ],
-   "sent": "2026-11-30T09:21:00Z",
-   "onset": "2026-11-30T09:24:00Z",
-   "ends": "2026-12-01T02:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.633d7dd2cdce56f1d8847f20b5e8f4088db7662b.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -84.96,
-       40.26
-      ],
-      [
-       -85.28,
-       40.24
-      ],
-      [
-       -85.51,
-       40.38
-      ],
-      [
-       -85.43,
-       40.41
-      ],
-      [
-       -85.27,
-       40.3
-      ],
-      [
-       -84.95,
-       40.29
-      ],
-      [
-       -84.96,
-       40.26
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -85.3993,
-     40.2275
-    ],
-    [
-     -85.0058,
-     40.1641
-    ]
-   ],
-   "lon": -85.194,
-   "lat": 40.306,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KMLB.FL.W.0003.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -874,79 +682,122 @@
    ]
   },
   {
-   "id": "KLOX.FA.A.0005.2026",
-   "event": "Flood Watch",
+   "id": "KPSR.FA.W.0045.2026",
+   "event": "Flood Warning",
    "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Los Angeles/Oxnard CA",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Phoenix AZ",
    "areas": [
-    "Cuyama Valley",
-    "Catalina and Santa Barbara Islands",
-    "Santa Clarita Valley",
-    "Santa Barbara County Central Coast Beaches",
-    "Santa Barbara County Inland Central Coast",
-    "Santa Ynez Valley",
-    "Santa Barbara County Southwestern Coast",
-    "Santa Barbara County Southeastern Coast",
-    "Santa Ynez Mountains Western Range",
-    "Santa Ynez Mountains Eastern Range",
-    "Santa Barbara County Interior Mountains",
-    "Ventura County Beaches",
-    "Ventura County Inland Coast",
-    "Lake Casitas",
-    "Ojai Valley",
-    "Central Ventura County Valleys",
-    "Malibu Coast",
-    "Los Angeles County Beaches",
-    "Palos Verdes Hills",
-    "Los Angeles County Inland Coast including Downtown Los Angeles",
-    "Western Santa Monica Mountains Recreational Area",
-    "Eastern Santa Monica Mountains Recreational Area",
-    "Calabasas and Agoura Hills",
-    "Western San Fernando Valley",
-    "Eastern San Fernando Valley",
-    "Southeastern Ventura County Valleys",
-    "Santa Susana Mountains",
-    "Southern Ventura County Mountains",
-    "Northern Ventura County Mountains",
-    "Interstate 5 Corridor",
-    "Western San Gabriel Mountains and Highway 14 Corridor",
-    "Eastern San Gabriel Mountains",
-    "Western Antelope Valley Foothills",
-    "Eastern Antelope Valley Foothills",
-    "Antelope Valley",
-    "Los Angeles County San Gabriel Valley",
-    "San Miguel and Santa Rosa Islands",
-    "Santa Cruz and Anacapa Islands"
+    "Yuma, AZ"
    ],
    "counties": [
-    "06037",
-    "06083",
-    "06111"
+    "04027"
    ],
-   "sent": "2026-11-29T18:56:00Z",
-   "onset": "2026-12-01T09:00:00Z",
-   "ends": "2026-12-02T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7d856d64c1d57ef98980a59d33395769b7688b6a.001.1",
-   "geometry": null,
+   "sent": "2026-11-30T19:12:00Z",
+   "onset": "2026-11-30T19:12:00Z",
+   "ends": "2026-12-07T22:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.526aee45f6cbd2fb813ab22721508c6369e6f3f0.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -113.56,
+       32.83
+      ],
+      [
+       -114.02,
+       32.69
+      ],
+      [
+       -114.08,
+       32.72
+      ],
+      [
+       -114.11,
+       32.68
+      ],
+      [
+       -114.16,
+       32.69
+      ],
+      [
+       -114.22,
+       32.66
+      ],
+      [
+       -114.3,
+       32.67
+      ],
+      [
+       -114.37,
+       32.75
+      ],
+      [
+       -114.43,
+       32.74
+      ],
+      [
+       -114.44,
+       32.78
+      ],
+      [
+       -114.35,
+       32.78
+      ],
+      [
+       -114.27,
+       32.7
+      ],
+      [
+       -114.21,
+       32.7
+      ],
+      [
+       -114.16,
+       32.73
+      ],
+      [
+       -114.13,
+       32.72
+      ],
+      [
+       -114.11,
+       32.75
+      ],
+      [
+       -114.06,
+       32.76
+      ],
+      [
+       -114.01,
+       32.73
+      ],
+      [
+       -113.95,
+       32.77
+      ],
+      [
+       -113.58,
+       32.88
+      ],
+      [
+       -113.56,
+       32.83
+      ]
+     ]
+    ]
+   },
    "vtec": true,
    "points": [
     [
-     -118.2619,
-     34.1964
-    ],
-    [
-     -120.0384,
-     34.5367
-    ],
-    [
-     -119.1331,
-     34.3587
+     -113.9109,
+     32.7739
     ]
    ],
-   "lon": -119.144,
-   "lat": 34.364,
+   "lon": -114.099,
+   "lat": 32.741,
    "countries": [
     "US"
    ]
@@ -1252,6 +1103,95 @@
    ],
    "lon": -123.173,
    "lat": 47.351,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLOX.FA.A.0005.2026",
+   "event": "Flood Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Los Angeles/Oxnard CA",
+   "areas": [
+    "San Luis Obispo County Beaches",
+    "San Luis Obispo County Inland Central Coast",
+    "Santa Lucia Mountains",
+    "Southern Salinas Valley",
+    "San Luis Obispo County Interior Valleys",
+    "San Luis Obispo County Mountains",
+    "Catalina and Santa Barbara Islands",
+    "Santa Clarita Valley",
+    "Santa Barbara County Southwestern Coast",
+    "Santa Barbara County Southeastern Coast",
+    "Santa Ynez Mountains Western Range",
+    "Santa Ynez Mountains Eastern Range",
+    "Ventura County Beaches",
+    "Ventura County Inland Coast",
+    "Lake Casitas",
+    "Ojai Valley",
+    "Central Ventura County Valleys",
+    "Malibu Coast",
+    "Los Angeles County Beaches",
+    "Palos Verdes Hills",
+    "Los Angeles County Inland Coast including Downtown Los Angeles",
+    "Western Santa Monica Mountains Recreational Area",
+    "Eastern Santa Monica Mountains Recreational Area",
+    "Calabasas and Agoura Hills",
+    "Western San Fernando Valley",
+    "Eastern San Fernando Valley",
+    "Southeastern Ventura County Valleys",
+    "Santa Susana Mountains",
+    "Southern Ventura County Mountains",
+    "Northern Ventura County Mountains",
+    "Interstate 5 Corridor",
+    "Western San Gabriel Mountains and Highway 14 Corridor",
+    "Eastern San Gabriel Mountains",
+    "Western Antelope Valley Foothills",
+    "Eastern Antelope Valley Foothills",
+    "Antelope Valley",
+    "Los Angeles County San Gabriel Valley",
+    "San Miguel and Santa Rosa Islands",
+    "Santa Cruz and Anacapa Islands",
+    "Cuyama Valley",
+    "Santa Barbara County Central Coast Beaches",
+    "Santa Barbara County Inland Central Coast",
+    "Santa Ynez Valley",
+    "Santa Barbara County Interior Mountains"
+   ],
+   "counties": [
+    "06037",
+    "06079",
+    "06083",
+    "06111"
+   ],
+   "sent": "2026-11-30T19:29:00Z",
+   "onset": "2026-12-01T09:00:00Z",
+   "ends": "2026-12-02T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5641d0a8600a4890a96a56e1f32732600283980f.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -118.2619,
+     34.1964
+    ],
+    [
+     -120.4489,
+     35.3882
+    ],
+    [
+     -120.0384,
+     34.5367
+    ],
+    [
+     -119.1331,
+     34.3587
+    ]
+   ],
+   "lon": -119.471,
+   "lat": 34.62,
    "countries": [
     "US"
    ]
