@@ -1,32 +1,6 @@
 {
  "records": [
   {
-   "id": "PGUM.FW.A.0001.2026",
-   "event": "Fire Weather Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Tiyan GU",
-   "areas": [
-    "Guam"
-   ],
-   "counties": [
-    "66010"
-   ],
-   "sent": "2026-12-02T18:03:00Z",
-   "onset": "2026-12-02T18:03:00Z",
-   "ends": "2026-12-03T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.66767cea6791c9935bf5ae0ebebb4964c9bad5c9.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "GU"
-   ]
-  },
-  {
    "id": "KPSR.FA.W.0045.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -742,198 +716,6 @@
    ]
   },
   {
-   "id": "KFGZ.FA.W.0044.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Flagstaff AZ",
-   "areas": [
-    "Yavapai, AZ"
-   ],
-   "counties": [
-    "04025"
-   ],
-   "sent": "2026-12-03T01:56:00Z",
-   "onset": "2026-12-03T01:56:00Z",
-   "ends": "2026-12-03T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2081a1c81d522e89cb56be2dc90a14ed8a3812d3.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -111.73,
-       34.66
-      ],
-      [
-       -111.73,
-       34.64
-      ],
-      [
-       -111.77,
-       34.64
-      ],
-      [
-       -111.8,
-       34.62
-      ],
-      [
-       -111.82,
-       34.61
-      ],
-      [
-       -111.85,
-       34.57
-      ],
-      [
-       -111.86,
-       34.57
-      ],
-      [
-       -111.86,
-       34.61
-      ],
-      [
-       -111.84,
-       34.62
-      ],
-      [
-       -111.83,
-       34.64
-      ],
-      [
-       -111.81,
-       34.63
-      ],
-      [
-       -111.78,
-       34.65
-      ],
-      [
-       -111.76,
-       34.65
-      ],
-      [
-       -111.73,
-       34.66
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -112.5772,
-     34.6311
-    ]
-   ],
-   "lon": -111.798,
-   "lat": 34.626,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KFGZ.FA.W.0043.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Likely",
-   "sender": "NWS Flagstaff AZ",
-   "areas": [
-    "Coconino, AZ",
-    "Yavapai, AZ"
-   ],
-   "counties": [
-    "04005",
-    "04025"
-   ],
-   "sent": "2026-12-03T02:19:00Z",
-   "onset": "2026-12-03T02:19:00Z",
-   "ends": "2026-12-03T08:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.abc73bc735c63ffded91990dca4bd09f084b524d.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -111.73,
-       34.93
-      ],
-      [
-       -111.71,
-       34.91
-      ],
-      [
-       -111.8,
-       34.8
-      ],
-      [
-       -111.87,
-       34.78
-      ],
-      [
-       -111.9,
-       34.72
-      ],
-      [
-       -111.89,
-       34.68
-      ],
-      [
-       -111.95,
-       34.67
-      ],
-      [
-       -111.96,
-       34.68
-      ],
-      [
-       -111.93,
-       34.7
-      ],
-      [
-       -111.94,
-       34.74
-      ],
-      [
-       -111.91,
-       34.76
-      ],
-      [
-       -111.9,
-       34.81
-      ],
-      [
-       -111.8,
-       34.84
-      ],
-      [
-       -111.73,
-       34.93
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -111.7737,
-     35.8297
-    ],
-    [
-     -112.5772,
-     34.6311
-    ]
-   ],
-   "lon": -111.859,
-   "lat": 34.782,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KPSR.FA.W.0051.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -1293,6 +1075,184 @@
    ],
    "lon": -111.659,
    "lat": 33.707,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KFGZ.FA.W.0043.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS Flagstaff AZ",
+   "areas": [
+    "Yavapai, AZ"
+   ],
+   "counties": [
+    "04025"
+   ],
+   "sent": "2026-12-03T05:47:00Z",
+   "onset": "2026-12-03T05:47:00Z",
+   "ends": "2026-12-03T08:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.34fb40372dc66fc1b0992c61a2c9ca1aa3ceb0e6.002.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -111.9,
+       34.8
+      ],
+      [
+       -111.87,
+       34.78
+      ],
+      [
+       -111.88,
+       34.77
+      ],
+      [
+       -111.9,
+       34.72
+      ],
+      [
+       -111.89,
+       34.68
+      ],
+      [
+       -111.95,
+       34.67
+      ],
+      [
+       -111.96,
+       34.68
+      ],
+      [
+       -111.94,
+       34.69
+      ],
+      [
+       -111.93,
+       34.7
+      ],
+      [
+       -111.94,
+       34.74
+      ],
+      [
+       -111.91,
+       34.76
+      ],
+      [
+       -111.9,
+       34.8
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -112.5772,
+     34.6311
+    ]
+   ],
+   "lon": -111.914,
+   "lat": 34.733,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KFGZ.FA.W.0044.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Flagstaff AZ",
+   "areas": [
+    "Yavapai, AZ"
+   ],
+   "counties": [
+    "04025"
+   ],
+   "sent": "2026-12-03T05:52:00Z",
+   "onset": "2026-12-03T05:52:00Z",
+   "ends": "2026-12-03T08:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.092697419a4e945fc90b69efddfcf25141a46ad2.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -111.73,
+       34.66
+      ],
+      [
+       -111.73,
+       34.64
+      ],
+      [
+       -111.77,
+       34.64
+      ],
+      [
+       -111.8,
+       34.62
+      ],
+      [
+       -111.82,
+       34.61
+      ],
+      [
+       -111.85,
+       34.57
+      ],
+      [
+       -111.86,
+       34.57
+      ],
+      [
+       -111.86,
+       34.61
+      ],
+      [
+       -111.84,
+       34.62
+      ],
+      [
+       -111.83,
+       34.64
+      ],
+      [
+       -111.81,
+       34.63
+      ],
+      [
+       -111.78,
+       34.65
+      ],
+      [
+       -111.76,
+       34.65
+      ],
+      [
+       -111.73,
+       34.66
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -112.5772,
+     34.6311
+    ]
+   ],
+   "lon": -111.798,
+   "lat": 34.626,
    "countries": [
     "US"
    ]
@@ -1771,11 +1731,11 @@
    ]
   },
   {
-   "id": "KMAF.HW.A.0019.2026",
-   "event": "High Wind Watch",
+   "id": "KMAF.HW.W.0026.2026",
+   "event": "High Wind Warning",
    "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
+   "urgency": "Expected",
+   "certainty": "Likely",
    "sender": "NWS Midland/Odessa TX",
    "areas": [
     "Guadalupe Mountains of Eddy County",
@@ -1786,10 +1746,10 @@
     "35015",
     "48109"
    ],
-   "sent": "2026-12-02T17:46:00Z",
-   "onset": "2026-12-03T20:00:00Z",
-   "ends": "2026-12-04T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b193206f0209a74bc01988b3edadaf0cc14a112c.001.2",
+   "sent": "2026-12-03T05:49:00Z",
+   "onset": "2026-12-03T19:00:00Z",
+   "ends": "2026-12-04T01:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1bca36fbc2a3e2a38e35cf1310a1909abb790452.001.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2043,10 +2003,10 @@
     "49055",
     "49057"
    ],
-   "sent": "2026-12-02T21:26:00Z",
+   "sent": "2026-12-03T05:59:00Z",
    "onset": "2026-12-04T06:00:00Z",
    "ends": "2026-12-06T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1f8ce48f3671e41ea028ea5de6d9914db8d43a6c.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c9a797d0f5634d85afd46c9586bd8be6dd8dccf7.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
