@@ -1,0 +1,18 @@
+name: tests-extra
+# Test files that ci.yml does not list: source health, the collect step's writes to data/, the committed data files'
+# shape, the site build's output and the feed parsers on malformed answers. Offline, standard library only.
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Tests
+        run: bash tools/run_tests.sh extra   # the file list is in tools/run_tests.sh, shared with update.yml

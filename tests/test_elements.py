@@ -172,9 +172,19 @@ class Sources(unittest.TestCase):
                                                               (json.dumps(GDACS_GREEN).encode(), None)]))
         self.assertIsNone(err)
         self.assertEqual(sorted(x["id"] for x in got), ["DR-1002", "FL-1003", "TC-1001"])
-        # an empty body means nothing matched: no events, no error
-        got, err = sources.collect_gdacs(["old"], NOW, fake_fetch([(b"", None), (b"  ", None)]))
+        # an empty body means nothing matched: with no events kept from before, no events and no error
+        got, err = sources.collect_gdacs([], NOW, fake_fetch([(b"", None), (b"  ", None)]))
         self.assertEqual((got, err), ([], None))
+        # every query answering empty while the last copy held events is a broken answer, not an all clear: the
+        # last good copy is kept and the error says so
+        old = [{"id": "TC-1001"}]
+        got, err = sources.collect_gdacs(old, NOW, fake_fetch([(b"", None), (b"  ", None)]))
+        self.assertIs(got, old)
+        self.assertTrue(err.startswith("every GDACS query answered empty"), err)
+        # one query empty and the other with events is an ordinary read
+        got, err = sources.collect_gdacs(old, NOW, fake_fetch([(b"", None), (json.dumps(GDACS_GREEN).encode(), None)]))
+        self.assertIsNone(err)
+        self.assertEqual(sorted(x["id"] for x in got), sorted(x["id"] for x in sources.parse_gdacs(GDACS_GREEN)))
         # both queries failing keeps the last good data and reports why
         got, err = sources.collect_gdacs(["old"], NOW, fake_fetch([(None, "HTTP 503"), (None, "HTTP 503")]))
         self.assertEqual(got, ["old"])
@@ -207,6 +217,17 @@ class Sources(unittest.TestCase):
         self.assertEqual(got, ["old"])
         self.assertTrue(err.startswith("parse"))
 
+    def test_usgs_no_features(self):
+        empty = json.dumps({"type": "FeatureCollection", "features": []}).encode()
+        # no quakes in the week's M4.5+ feed while the last copy held some: kept, with an error
+        old = [{"id": "us1"}]
+        got, err = sources.collect_usgs(old, fake_fetch([(empty, None)]))
+        self.assertIs(got, old)
+        self.assertTrue(err.startswith("USGS answered no earthquakes"), err)
+        # with nothing kept from before, an empty feed is an ordinary empty read
+        self.assertEqual(sources.collect_usgs([], fake_fetch([(empty, None)])), ([], None))
+        self.assertEqual(sources.collect_usgs(None, fake_fetch([(empty, None)])), ([], None))
+
 
 class Feed(unittest.TestCase):
     def setUp(self):
@@ -224,6 +245,72 @@ class Feed(unittest.TestCase):
         self.assertEqual(p["measures"]["to"], "2026-11-01T01:00:00Z")
         past = next(f["properties"] for f in self.fc["features"] if f["properties"]["id"] == f"elements:gdacs:{rec['id']}")
         self.assertEqual(past["data_as_of"], "2026-10-28T06:00:00Z", "an end date before the fetch is kept")
+
+    def test_an_ended_gdacs_event_leaves_the_feed_and_a_current_one_stays(self):
+        # 23 Nov 2026: 36 of 48 GDACS items carried GDACS's own iscurrent=false (four anomaly-tier droughts among
+        # them) and were shown as current. DR-1002 is an orange drought GDACS has ended; TC-1001 is current.
+        d = dataset()
+        dr = next(r for r in d["gdacs"]["records"] if r["id"] == "DR-1002")
+        dr["current"] = False
+        gone = []
+        fc = feed.build(d, NOW, ended=gone)
+        ids = {f["properties"]["id"] for f in fc["features"]}
+        self.assertNotIn("elements:gdacs:DR-1002", ids)
+        self.assertIn("elements:gdacs:TC-1001", ids)
+        self.assertEqual([f["properties"]["id"] for f in gone], ["elements:gdacs:DR-1002"])
+        g = gone[0]["properties"]
+        self.assertEqual((g["tier"], g["measures"]["current"], g["valid_until"]), ("routine", False, "2026-10-28T06:00:00Z"))
+        self.assertNotIn("baseline_ref", g)
+        self.assertEqual(g["event_end"], "2026-10-28T06:00:00Z")
+        regs = registers.ids(ROOT / "doctrine")
+        self.assertEqual([m for _, sev, m in contract.check(gone[0], regs) if sev == "error"], [])
+        tc = next(f["properties"] for f in fc["features"] if f["properties"]["id"] == "elements:gdacs:TC-1001")
+        self.assertEqual((tc["tier"], tc["valid_until"]), ("anomaly", "2026-11-04T06:00:00Z"))  # to + 7 days
+        self.assertNotIn("anomaly", [f["properties"]["tier"] for f in gone])
+
+    def test_a_current_gdacs_event_with_no_report_for_a_week_counts_as_ended(self):
+        e = {"current": True, "to": "2026-10-24T21:00:00Z"}
+        self.assertTrue(feed.gdacs_ended(e, NOW))
+        self.assertFalse(feed.gdacs_ended({**e, "to": "2026-10-25T00:00:00Z"}, NOW))
+        self.assertFalse(feed.gdacs_ended({"current": True, "to": None}, NOW))
+        self.assertTrue(feed.gdacs_ended({"current": False, "to": "2026-11-01T01:00:00Z"}, NOW))
+
+    def test_a_gdacs_event_does_not_age_out_while_gdacs_is_not_read(self):
+        # The lane last read GDACS on 31 Oct (FETCHED); the build runs on 5 Nov from that copy. TC-1001's latest report
+        # (28 Oct 06:00) is more than a week before the build but not before the read: no read has shown GDACS
+        # stopped reporting it, so it stays, as the copy's other events do. GDACS's own iscurrent=false still ends one.
+        later = datetime(2026, 11, 5, 0, 0, tzinfo=timezone.utc)
+        d = dataset()
+        next(r for r in d["gdacs"]["records"] if r["id"] == "DR-1002")["current"] = False
+        gone = []
+        ids = {f["properties"]["id"] for f in feed.build(d, later, ended=gone)["features"]}
+        self.assertIn("elements:gdacs:TC-1001", ids)
+        self.assertEqual([f["properties"]["id"] for f in gone], ["elements:gdacs:DR-1002"])
+        d["gdacs"]["fetched_at"] = "2026-11-04T23:56:00Z"          # a good read on 4-5 Nov with no later report
+        gone = []
+        ids = {f["properties"]["id"] for f in feed.build(d, later, ended=gone)["features"]}
+        self.assertNotIn("elements:gdacs:TC-1001", ids)
+        self.assertIn("elements:gdacs:TC-1001", [f["properties"]["id"] for f in gone])
+
+    def test_the_history_step_logs_the_ended_gdacs_version(self):
+        import importlib.util
+        from elements import history
+        spec = importlib.util.spec_from_file_location("elements_tool", ROOT / "tools" / "elements.py")
+        tool = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(tool)
+        before = feed.build(dataset(), NOW)                       # the run before: DR-1002 current
+        state, _ = history.update({}, before, None, NOW)
+        d = dataset()
+        next(r for r in d["gdacs"]["records"] if r["id"] == "DR-1002")["current"] = False
+        gone = []
+        fc = feed.build(d, NOW, ended=gone)
+        self.assertEqual(tool.keep_ended_version(state, gone), 1)
+        state, lines = history.update(state, fc, None, NOW)
+        end = [x for x in lines if x["change"] == "ended"]
+        self.assertEqual([x["id"] for x in end], ["elements:gdacs:DR-1002"])
+        self.assertIs(end[0]["item"]["properties"]["measures"]["current"], False)
+        self.assertEqual(end[0]["peak_tier"], "anomaly", "the record keeps the tier it reached")
+        self.assertNotIn("elements:gdacs:DR-1002", state["open"])
 
     def test_nothing_dropped_and_contract(self):
         self.assertEqual(self.fc["dropped"], [])
@@ -362,6 +449,29 @@ class Firms(unittest.TestCase):
         self.assertFalse(any("/api/" in u for u in seen))
         self.assertIn("not a 32-character key", err)
 
+    def test_a_satellite_with_no_rows_is_named(self):
+        # Suomi-NPP's data delivery ended on 2 Nov 2026; its public files have been header-only (112 bytes) since 12 Nov.
+        seen = []
+        def fetch(url, timeout=40, max_bytes=None):
+            seen.append(url)
+            if "mapkey_status" in url:
+                return json.dumps({"transaction_limit": 5000, "current_transactions": 6}).encode(), None
+            return (FIRMS_HEAD.encode() if "VIIRS_SNPP_NRT" in url else firms_csv(FIRE_ROWS, "letter")), None
+        with patch.dict(os.environ, {"FIRMS_MAP_KEY": KEY}):
+            p, err = firms.collect_firms(None, NOW, fetch)
+        self.assertIsNone(err, "a header-only answer is a good read, not a failure")
+        self.assertEqual(p["via"], {"VIIRS_NOAA20_NRT": "api", "VIIRS_NOAA21_NRT": "api", "VIIRS_SNPP_NRT": "api (no rows)"})
+        self.assertEqual(p["rows"]["VIIRS_SNPP_NRT"], 0)
+        self.assertEqual(p["rows"]["VIIRS_NOAA20_NRT"], len(FIRE_ROWS))
+        s = firms.summary(p)
+        self.assertIn("cells via api; no rows from Suomi-NPP; key used 6 of 5000 transactions", s)
+        self.assertNotIn(KEY, s + json.dumps(p))
+        with patch.dict(os.environ, {"FIRMS_MAP_KEY": ""}):
+            p, _ = firms.collect_firms(None, NOW, lambda url, *a: ((FIRMS_HEAD.encode() if "SUOMI" in url
+                                                                     else firms_csv(FIRE_ROWS)), None))
+        self.assertEqual(p["via"]["VIIRS_SNPP_NRT"], "public files (no rows)")
+        self.assertIn("via public files; no rows from Suomi-NPP", firms.summary(p))
+
     def test_all_fail_keeps_old(self):
         with patch.dict(os.environ, {"FIRMS_MAP_KEY": ""}):
             p, err = firms.collect_firms({"cells": ["old"]}, NOW, firms_fetch({}, []))
@@ -396,6 +506,136 @@ class Firms(unittest.TestCase):
         self.assertEqual((p["precision_class"], p["tier"], p["countries"]), ("country", "routine", ["BR"]))
         self.assertEqual(p["data_as_of"], "2026-10-31T15:30:00Z")
 
+    def test_feed_fire_baseline(self):
+        # 28-day median; anomaly at 3 times it and at least 50; routine under 14 days of history.
+        from datetime import date, timedelta
+        today = NOW.date()
+        days = {(today - timedelta(days=i)).isoformat(): {"BR": 100, "GR": 0} for i in range(1, 21)}
+        days[(today - timedelta(days=1)).isoformat()]["AR"] = 5
+        days[today.isoformat()] = {"BR": 9999}                  # today is still filling: not in the baseline
+        cell = lambda n, cc: [-50.0, -10.0, n, n, 30.0, 9.0, "2026-10-31T15:30Z", cc]
+        d = dataset()
+        d["firms_climatology"] = None                            # no seasonal record: the 28-day rule alone
+        d["firms_daily"] = {"days": days}
+        d["firms"] = {"records": {"cells": [cell(300, "BR"), cell(60, "GR"), cell(40, "AR")], "window": [None, None],
+                                  "cell_deg": 0.5}, "fetched_at": FETCHED}
+        fc = feed.build(d, NOW)
+        self.assertEqual(fc["dropped"], [])
+        fire = {f["properties"]["id"]: f["properties"] for f in fc["features"] if f["properties"]["id"].startswith("elements:firms:")}
+        br, gr, ar = fire["elements:firms:BR"], fire["elements:firms:GR"], fire["elements:firms:AR"]
+        self.assertEqual((br["tier"], br["signal"]["expected"], br["signal"]["baseline_n"]), ("anomaly", 100, 20))
+        self.assertEqual((br["baseline_ref"]["id"], br["baseline_ref"]["type"]), ("firms-country-median", "rolling"))
+        self.assertEqual(gr["tier"], "anomaly")                  # median 0, 60 detections: over the floor of 50
+        self.assertEqual(ar["tier"], "routine")                  # under the floor of 50
+        d["firms"]["records"]["cells"][0] = cell(299, "BR")
+        self.assertEqual({f["properties"]["id"]: f["properties"]["tier"] for f in feed.build(d, NOW)["features"]}["elements:firms:BR"], "routine")
+        d["firms_daily"] = {"days": dict(sorted(days.items())[-14:])}   # 13 complete days and today
+        fc = feed.build(d, NOW)
+        br = [f["properties"] for f in fc["features"] if f["properties"]["id"] == "elements:firms:BR"][0]
+        self.assertEqual(br["tier"], "routine")
+        self.assertNotIn("expected", br["signal"])
+        self.assertNotIn("baseline_ref", br)
+
+    @staticmethod
+    def clim(values, first="2020-01-01", last="2025-12-31", gaps=()):
+        """A climatology like catalog/firms_climatology.json.gz: values(day) is a country's NOAA-20 count."""
+        from datetime import date, timedelta
+        a, b = date.fromisoformat(first), date.fromisoformat(last)
+        days = [(a + timedelta(i)).isoformat() for i in range((b - a).days + 1)]
+        return {"first": first, "last": last, "gaps": list(gaps),
+                "countries": {cc: [None if d in gaps else f(d) for d in days] for cc, f in values.items()}}
+
+    def test_fire_percentile(self):
+        # Nearest rank: no more than 5% of the readings are above the 95th percentile.
+        self.assertEqual(feed._percentile([4, 1, 3, 2], 50), 2)
+        self.assertEqual(feed._percentile(list(range(1, 11)), 95), 10)
+        self.assertEqual(feed._percentile(list(range(1, 21)), 95), 19)
+        self.assertEqual(feed._percentile(list(range(1, 156)), 95), 148)   # 7 of 155 above: 4.5%
+        self.assertEqual(feed._percentile([7], 95), 7)
+
+    def test_fire_seasonal(self):
+        # 95th percentile of the same +-15-day window in each earlier year, times 2 for two satellites.
+        c = self.clim({"GH": lambda d: 100 if d[5:7] == "11" else 10})
+        s = feed.fire_seasonal(c, "GH", "2026-11-20")                # window 5 Nov-5 Dec: 26 days of 100, 5 of 10
+        self.assertEqual((s["threshold"], s["first_year"], s["last_year"], s["years"], s["readings"]),
+                         (200.0, 2020, 2025, 6, 186))
+        self.assertEqual(s["flag_rate"], 0.0)
+        self.assertEqual(feed.fire_seasonal(c, "GH", "2026-07-01")["threshold"], 20.0)
+        self.assertEqual(feed.fire_seasonal(c, "GH", "2023-11-20")["years"], 3)   # earlier years only
+        self.assertIsNone(feed.fire_seasonal(c, "GH", "2022-11-20"))             # 2 earlier years: too few
+        self.assertIsNone(feed.fire_seasonal(c, "BR", "2026-11-20"))             # no record for the country
+        self.assertIsNone(feed.fire_seasonal(None, "GH", "2026-11-20"))
+        self.assertEqual(feed.fire_seasonal(c, "GH", "2028-02-29")["years"], 6)  # 29 Feb matched with 28 Feb
+        gap = [f"2021-11-{k:02d}" for k in range(1, 31)]                         # most of 2021's window missing
+        g = self.clim({"GH": lambda d: 100 if d[5:7] == "11" else 10}, gaps=gap)
+        self.assertEqual(feed.fire_seasonal(g, "GH", "2026-11-20")["years"], 5)
+        r = self.clim({"GH": lambda d: int(d[8:10])})                            # 1..31: the top 5% are above
+        self.assertLessEqual(feed.fire_seasonal(r, "GH", "2026-11-20")["flag_rate"], 0.05)
+
+    def test_feed_fire_seasonal(self):
+        # elements-feed-1.3: 3 times the 28-day median and the floor, and above the seasonal threshold.
+        from datetime import timedelta
+        today = NOW.date()
+        days = {(today - timedelta(days=i)).isoformat(): {"GH": 30, "TG": 100, "BR": 30} for i in range(1, 21)}
+        cell = lambda n, cc: [-1.0, 7.0, n, n, 30.0, 9.0, "2026-10-31T15:30Z", cc]
+        d = dataset()
+        d["firms_climatology"] = self.clim({"GH": lambda x: 100 if x[5:7] in ("10", "11") else 10,
+                                            "TG": lambda x: 10})
+        d["firms_daily"] = {"days": days}
+
+        def tiers(cells):
+            d["firms"] = {"records": {"cells": cells, "window": [None, None], "cell_deg": 0.5}, "fetched_at": FETCHED}
+            fc = feed.build(d, NOW)
+            self.assertEqual(fc["dropped"], [])
+            return {f["properties"]["countries"][0]: f["properties"] for f in fc["features"]
+                    if f["properties"]["id"].startswith("elements:firms:")}
+
+        f = tiers([cell(150, "GH"), cell(250, "TG"), cell(150, "BR")])
+        gh, tg, br = f["GH"], f["TG"], f["BR"]
+        # The season's onset: 5 times its 28-day median, but usual for the season (threshold 2 x 100). Under
+        # elements-feed-1.2 this was an anomaly.
+        self.assertEqual(gh["tier"], "routine")
+        self.assertIn("usual for the season", gh["measures"]["held_routine"])
+        self.assertEqual((gh["measures"]["seasonal_threshold"], gh["measures"]["seasonal_years"]), (200.0, 6))
+        self.assertEqual((gh["baseline_ref"]["id"], gh["baseline_ref"]["type"], gh["baseline_ref"]["flag_rate"]),
+                         ("firms-country-seasonal", "both", 0.0))
+        self.assertIn("2020-2025", gh["baseline_ref"]["window"])
+        self.assertEqual(gh["signal"]["expected"], 30)
+        self.assertEqual(tg["tier"], "routine")          # above its season (20) but under 3 x its median of 100
+        self.assertNotIn("held_routine", tg["measures"])
+        self.assertEqual(br["tier"], "anomaly")          # no seasonal record: the 28-day rule alone
+        self.assertEqual(br["baseline_ref"]["id"], "firms-country-median")
+        self.assertEqual(tiers([cell(201, "GH")])["GH"]["tier"], "anomaly")   # above both
+        self.assertEqual(tiers([cell(200, "GH")])["GH"]["tier"], "routine")   # at the threshold is not above it
+        self.assertEqual(tiers([cell(49, "TG")])["TG"]["tier"], "routine")    # under the floor of 50
+
+    def test_fire_climatology_file(self):
+        # The committed record: NOAA-20 from 1 Apr 2018, the archive's gap days null, and the Evros fire of
+        # August 2023 above Greece's seasonal threshold.
+        c = feed.fire_climatology()
+        self.assertGreaterEqual(len(c["countries"]), 200)
+        self.assertEqual(c["first"], "2018-04-01")
+        self.assertTrue({"2023-07-19", "2023-07-22", "2023-09-30", "2024-02-04"} <= set(c["gaps"]))
+        from datetime import date
+        i = (date(2023, 8, 22) - date(2018, 4, 1)).days
+        self.assertIsNone(c["countries"]["GR"][(date(2023, 7, 20) - date(2018, 4, 1)).days])
+        s = feed.fire_seasonal(c, "GR", "2023-08-22")
+        self.assertGreater(c["countries"]["GR"][i] * feed.FIRE_CLIM_SATS, s["threshold"])
+        self.assertLessEqual(s["flag_rate"], 0.05)
+
+    def test_feed_floor_keeps_open_items(self):
+        # An open country item stays down to 5 detections; a new one still needs 10.
+        d = dataset()
+        cells = [[-50.0, -10.0, 6, 6, 30.0, 9.0, "2026-10-31T15:30Z", "BR"],
+                 [121.0, 23.7, 6, 6, 30.0, 9.0, "2026-10-31T15:30Z", "TW"],
+                 [30.0, 0.0, 4, 4, 10.0, 3.0, "2026-10-31T15:30Z", "UG"]]
+        d["firms"] = {"records": {"cells": cells, "window": [None, None], "cell_deg": 0.5}, "fetched_at": FETCHED}
+        ids = lambda fc: sorted(f["properties"]["id"] for f in fc["features"] if f["properties"]["id"].startswith("elements:firms:"))
+        self.assertEqual(ids(feed.build(d, NOW)), [])
+        held = {"elements:firms:BR", "elements:firms:UG"}
+        self.assertEqual(ids(feed.build(d, NOW, open_ids=held)), ["elements:firms:BR"])
+        self.assertEqual(ids(feed.build(d, NOW, state={"open": {k: {"first_seen": "2026-10-31T00:00:00Z"} for k in held}})), ["elements:firms:BR"])
+
     def test_country_names_and_taiwan(self):
         from elements.common import country_at, country_name
         self.assertEqual(country_at(23.7, 121.0), "TW")
@@ -409,7 +649,7 @@ class Registers(unittest.TestCase):
         self.assertEqual(registers.check(ROOT / "doctrine"), [])
 
     def test_area_menu_states(self):
-        # The Area menu (tic-area.js; Tom, 16 Nov 2026): every state with a name and boxes; Alaska gets one box per
+        # The Area menu (tic-area.js; 16 Nov 2026): every state with a name and boxes; Alaska gets one box per
         # side of 180 degrees, so its Aleutians do not make a box around the world.
         import importlib.util
         spec = importlib.util.spec_from_file_location("elements_tool", ROOT / "tools" / "elements.py")
@@ -421,6 +661,43 @@ class Registers(unittest.TestCase):
         w, s, e, n = by["US-HI"]["boxes"][0]
         self.assertTrue(w < -155.28 < e and s < 19.41 < n)  # Kilauea is in Hawaii's box
         self.assertTrue(all(len(b) == 4 for st in by.values() for b in st["boxes"]))
+
+
+class TownCountry(unittest.TestCase):
+    def test_place_text(self):
+        tc = feed.town_country
+        self.assertEqual(tc("85 km S of Gorontalo, Indonesia"), "ID")
+        self.assertEqual(tc("207 km ESE of Sarangani, Philippines"), "PH")
+        self.assertEqual(tc("74 km E of Petropavlovsk-Kamchatsky, Russia"), "RU")
+        self.assertEqual(tc("12 km SW of Adak, Alaska"), "US")
+        self.assertEqual(tc("5.3 km NNE of Ridgecrest, CA"), "US")
+        self.assertIsNone(tc("Fiji region"))
+        self.assertIsNone(tc("Volcano Islands, Japan region"))
+        self.assertIsNone(tc("south of the Fiji Islands"))
+        self.assertIsNone(tc(None))
+
+    def test_georgia_by_hemisphere(self):
+        # "Georgia" names both a US state and a country: the epicentre's longitude decides which
+        tc = feed.town_country
+        self.assertEqual(tc("20 km W of Poti, Georgia", lon=41.4), "GE")          # Black Sea
+        self.assertEqual(tc("30 km SE of Savannah, Georgia", lon=-80.9), "US")    # off the US Atlantic coast
+        self.assertIsNone(tc("20 km W of Poti, Georgia"))                         # no longitude: no guess
+        self.assertEqual(tc("12 km SW of Adak, Alaska", lon=-176.7), "US")        # other states unchanged
+        self.assertEqual(tc("85 km S of Gorontalo, Indonesia", lon=123.0), "ID")
+
+    def test_offshore_georgia_in_the_feed(self):
+        def placed(eid, lon, lat, place):
+            q = quake(eid, 4.8, lon, lat)
+            q["properties"]["place"] = place
+            return q
+        recs = sources.parse_usgs({"type": "FeatureCollection", "features": [
+            placed("usge", 41.42, 42.15, "20 km W of Poti, Georgia"),            # Black Sea, in no country
+            placed("usga", -80.85, 31.9, "30 km SE of Savannah, Georgia")]})     # US Atlantic shelf, in no country
+        self.assertEqual([r["countries"] for r in recs], [[], []])
+        fc = feed.build({**dataset(), "usgs": {"records": recs, "fetched_at": FETCHED}}, NOW)
+        tc = {f["properties"]["id"]: f["properties"]["measures"].get("town_country") for f in fc["features"]}
+        self.assertEqual(tc["elements:usgs:usge"], "GE")
+        self.assertEqual(tc["elements:usgs:usga"], "US")
 
 
 if __name__ == "__main__":

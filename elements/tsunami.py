@@ -90,7 +90,10 @@ def collect(old, now: datetime | None = None, fetch=fetch_or_none):
             except ET.ParseError as e:
                 problems.append(f"{centre} message: parse: {e}")
                 continue
-            if rec and rec["origin"]:
+            if rec and not rec["origin"]:   # its record is keyed by the origin time, so it cannot be kept: say so
+                problems.append(f"{centre} message: no readable origin time, not kept ({rec['sent'] or 'sent unknown'})")
+                continue
+            if rec:
                 prev = records.get(rec["id"])
                 if not prev or (rec["sent"] or "") >= (prev.get("sent") or ""):
                     records[rec["id"]] = rec

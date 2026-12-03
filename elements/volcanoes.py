@@ -10,6 +10,7 @@ import json
 import re
 
 from .common import country_at, fetch_or_none
+from .sources import PARSE_ERRORS
 
 USGS_URL = "https://volcanoes.usgs.gov/vsc/api/volcanoApi/elevated"
 ALERT_RANK = {"UNASSIGNED": -1, "NORMAL": 0, "ADVISORY": 1, "WATCH": 2, "WARNING": 3}
@@ -54,9 +55,12 @@ def collect_usgs(old, fetch=fetch_or_none):
     if not body.strip():
         return old or [], "empty answer"
     try:
-        return parse_usgs(json.loads(body)), None
-    except ValueError as e:
-        return old or [], f"parse: {e}"
+        doc = json.loads(body)
+        if not isinstance(doc, list):   # the API answers a list, empty when no volcano is elevated
+            raise ValueError("answer is not a list")
+        return parse_usgs(doc), None
+    except PARSE_ERRORS as e:
+        return old or [], f"parse: {type(e).__name__}: {e}"
 
 
 def change(rec: dict) -> str | None:

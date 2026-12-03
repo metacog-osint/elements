@@ -2,16 +2,17 @@
 published, with its own alert ladder as response_stage (pager:*, gdacs:*, cems:*). An alert above the bottom rung
 (PAGER yellow or worse, GDACS orange or red) is an anomaly against that ladder's baseline. Each item passes the
 doctrine kit's linter or is dropped and listed."""
+import gzip
 import json
 import re
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from functools import cache
 
 from .common import ROOT, country_name, country_point  # first: puts the doctrine kit on sys.path
 from tic_doctrine import CONTRACT, __version__ as KIT, contract, geo, registers, vocab  # noqa: E402
 from . import rev21  # noqa: E402
 
-METHOD = "elements-feed-1.2"
+METHOD = "elements-feed-1.4"
 CEMS_DAYS = 60
 SRC = {
     "usgs": {"id": "usgs-earthquakes", "publisher": "US Geological Survey", "licence": "US public domain", "grade": "A1",
@@ -77,6 +78,16 @@ SRC["nrc_status"] = {"id": "nrc-reactor-status", "publisher": "US Nuclear Regula
 NEIC = "NEIC"        # USGS's National Earthquake Information Center: an EMSC event carrying its solution is not independent
 FIRE_ACRES_MIN = 100  # a wildfire needs this size to get a feed item (the map shows every one)
 FIRE_MIN = 10  # a country needs this many detections in 24 hours to get a feed item (the map shows every cell)
+FIRE_BASE_DAYS = 28  # a country's fire baseline: the median of its daily detections over the past 28 complete UTC days
+FIRE_BASE_MIN = 14   # routine until the baseline holds this many days
+FIRE_MULT = 3        # anomaly at 3 times the baseline median...
+FIRE_FLOOR = 50      # ...and at least this many detections in 24 hours...
+FIRE_CLIM_PCT = 95   # ...and above this percentile of the country's detections in the same calendar window of earlier
+FIRE_CLIM_WIN = 15   # years (this many days either side of the date) in catalog/firms_climatology.json.gz...
+FIRE_CLIM_YEARS = 3  # ...once at least this many earlier years hold that window
+FIRE_CLIM_SATS = 2   # the archive is NOAA-20 alone; the live count is NOAA-20 and NOAA-21
+FIRE_KEEP = 5  # a country item already open in the history state stays while it has this many, so it does not
+               # end and reopen each time its count crosses FIRE_MIN
 TSUNAMI_WORDS = {"information": "information statement", "threat": "threat message", "watch": "watch",
                  "advisory": "advisory", "warning": "warning"}
 MONTHS3 = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
@@ -309,6 +320,18 @@ def _nrc_status_items(d: dict, now: datetime) -> list[dict]:
     return out
 
 
+USDM_NEXT_DAYS = 9     # a map dated Tuesday is released that Thursday; the next one, nine days after its date
+USDM_MARGIN_DAYS = 2   # a late release (a holiday week) before the reading counts as out of date
+
+
+def usdm_valid_until(map_date: str) -> str:
+    """The Drought Monitor's own valid period ends the Monday after its map date, three days before the next map is
+    released, so a reading valid only to then sat on the feed past its end every week (24 Nov 2026: valid_until
+    23 Nov, still current 16 h later). The reading stands until the next scheduled release plus a margin."""
+    day = datetime.strptime(map_date, "%Y-%m-%d").replace(hour=12, tzinfo=timezone.utc)
+    return (day + timedelta(days=USDM_NEXT_DAYS + USDM_MARGIN_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
 def _drought_item(d: dict, now: datetime) -> list[dict]:
     rec = (d.get("usdm") or {}).get("records") or {}
     weeks = rec.get("weeks") or [] if isinstance(rec, dict) else []
@@ -320,7 +343,7 @@ def _drought_item(d: dict, now: datetime) -> list[dict]:
     p = {**_base(f), "id": "elements:usdm:us",
          "title": (f"US Drought Monitor, week of {_day(w['map_date'])}: {w['d1']:.1f}% of the US in drought, "
                    f"{w['d2']:.1f}% severe or worse"),
-         "tier": "routine", "data_as_of": f"{w['map_date']}T12:00:00Z", "valid_until": f"{w['valid_end']}T12:00:00Z" if w.get("valid_end") else None,
+         "tier": "routine", "data_as_of": f"{w['map_date']}T12:00:00Z", "valid_until": usdm_valid_until(w["map_date"]),
          "countries": ["US"], "precision_class": "country", "requirement_ids": ["EL-PIR-9"],
          "sources": [{**SRC["usdm"], "accessed_at": f}], "link": SRC["usdm"]["url"],
          "measures": {"map_date": w["map_date"], "valid_end": w.get("valid_end"), "cumulative_percent_area": True,
@@ -328,8 +351,8 @@ def _drought_item(d: dict, now: datetime) -> list[dict]:
                       "previous_week": {k: prev[k] for k in ("map_date", "d0", "d1", "d2", "d3", "d4")} if prev else None,
                       "change_d1": round(w["d1"] - prev["d1"], 2) if prev else None,
                       "change_d2": round(w["d2"] - prev["d2"], 2) if prev else None}}
-    if p["valid_until"] is None:
-        p.pop("valid_until")
+    if p["valid_until"] < now.strftime("%Y-%m-%dT%H:%M:%SZ"):
+        return []   # no newer map by the next release and its margin: the reading has ended (the history keeps it)
     return [{"type": "Feature", "geometry": _pt(lp[1], lp[0]) if lp else None, "properties": p}]
 
 
@@ -349,7 +372,7 @@ def _county_states() -> dict:
 
 def subdivide(feats: list[dict]) -> None:
     """Add `subdivisions` (kit 0.5.7, ISO 3166-2 codes such as US-HI) to US items, so consumers can tell a hazard in
-    Hawaii from one for all of the US (Tom, 15 Nov 2026). From NWS's own county codes when the item lists them, else
+    Hawaii from one for all of the US (15 Nov 2026). From NWS's own county codes when the item lists them, else
     from the item's point or shape on the kit's 1:10m state outlines (right to about 1 km at a state line). An item
     for the whole country (precision country, at the label point) gets none."""
     states = _county_states()
@@ -366,7 +389,7 @@ def subdivide(feats: list[dict]) -> None:
 
 
 def _volcano_items(d: dict, now: datetime) -> list[dict]:
-    """USGS elevated volcanoes, each measured against NORMAL. An anomaly only when it matters as news (Tom, 15 Nov
+    """USGS elevated volcanoes, each measured against NORMAL. An anomaly only when it matters as news (15 Nov
     2026: a standing or lowered alert is not one): the alert was raised, it is newly elevated, USGS gives no earlier
     level to compare with, or it stands at WARNING or aviation code RED (an eruption under way). A re-sent or
     lowered alert below WARNING is routine. The response_stage needs the kit's usgs_volcano
@@ -544,6 +567,36 @@ def _not_after(when: str, limit: str) -> str:
         return when
 
 
+GDACS_GRACE_DAYS = 7
+
+
+def gdacs_ended(e: dict, now: datetime) -> bool:
+    """GDACS marks an event that has ended `iscurrent` false; the 14-day query returns it until it ages out, so it is
+    not a current hazard. A current event whose latest report (its `to`) is more than GDACS_GRACE_DAYS old counts as
+    ended too: GDACS's current events are re-reported every day or so (measured 26 Nov 2026: the oldest `to` among the
+    11 current events was 3.9 days back, a cyclone's last advisory). `now` is the time of the read that returned the
+    event (build passes it): while the lane fails, the copy's events are not aged out on the clock alone."""
+    if not e.get("current"):
+        return True
+    try:
+        to = datetime.fromisoformat(str(e.get("to")).replace("Z", "+00:00"))
+    except (TypeError, ValueError):
+        return False
+    return to + timedelta(days=GDACS_GRACE_DAYS) < now
+
+
+def gdacs_valid_until(e: dict) -> str | None:
+    """An ended event is valid until GDACS's own `to`; a current one until `to` plus the grace, when Elements would
+    end it if GDACS sent no later report."""
+    try:
+        to = datetime.fromisoformat(str(e.get("to")).replace("Z", "+00:00"))
+    except (TypeError, ValueError):
+        return None
+    if e.get("current"):
+        to += timedelta(days=GDACS_GRACE_DAYS)
+    return to.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
 def _base(fetched):
     return {"contract": CONTRACT, "program": "elements", "kind": "observation", "status": "actual", "msg_type": "new",
             "human_review": "none", "us_person_data": "none", "status_class": "reported", "method_version": METHOD,
@@ -555,9 +608,120 @@ def _pt(lon, lat):
     return {"type": "Point", "coordinates": [lon, lat]} if lon is not None and lat is not None else None
 
 
-def build(d: dict, now: datetime | None = None, state: dict | None = None, since: str | None = None) -> dict:
+US_STATES = {"AL", "AK", "AZ", "AR", "CA", "CO", "CT", "DE", "FL", "GA", "HI", "ID", "IL", "IN", "IA", "KS", "KY", "LA",
+             "ME", "MD", "MA", "MI", "MN", "MS", "MO", "MT", "NE", "NV", "NH", "NJ", "NM", "NY", "NC", "ND", "OH", "OK",
+             "OR", "PA", "RI", "SC", "SD", "TN", "TX", "UT", "VT", "VA", "WA", "WV", "WI", "WY",
+             "Alabama", "Alaska", "Arizona", "Arkansas", "California", "Colorado", "Connecticut", "Delaware", "Florida",
+             "Georgia", "Hawaii", "Idaho", "Illinois", "Indiana", "Iowa", "Kansas", "Kentucky", "Louisiana", "Maine",
+             "Maryland", "Massachusetts", "Michigan", "Minnesota", "Mississippi", "Missouri", "Montana", "Nebraska",
+             "Nevada", "New Hampshire", "New Jersey", "New Mexico", "New York", "North Carolina", "North Dakota", "Ohio",
+             "Oklahoma", "Oregon", "Pennsylvania", "Rhode Island", "South Carolina", "South Dakota", "Tennessee", "Texas",
+             "Utah", "Vermont", "Virginia", "Washington", "West Virginia", "Wisconsin", "Wyoming"}
+PLACE_ALIASES = {"Burma (Myanmar)": "MM", "Myanmar": "MM", "U.S. Virgin Islands": "VI", "Puerto Rico": "PR",
+                 "Congo": "CG", "Democratic Republic of the Congo": "CD", "Timor Leste": "TL", "Timor-Leste": "TL",
+                 "Turkey": "TR", "Türkiye": "TR", "Czech Republic": "CZ", "North Macedonia": "MK", "Eswatini": "SZ"}
+TOWN_PLACE = re.compile(r"^\d+(?:\.\d+)? km [NSEW]{1,3} of .+, ([^,]+)$")
+
+
+@cache
+def _name_codes() -> dict:
+    return {v: k for k, v in geo._names().items()} | {"United States": "US"}
+
+
+def town_country(place: str | None, lon: float | None = None) -> str | None:
+    """The ISO code of the country USGS's place text names after its reference town ("85 km S of Gorontalo,
+    Indonesia" -> ID; a US state -> US), or None for a region name ("Fiji region") or a name not matched. The town is
+    the one USGS chose to describe the location, not a measured nearest coast. A name that is both a US state and a
+    country ("Georgia") is read by the epicentre's longitude: the state west of the prime meridian, the country east
+    of it, and None when lon is not given."""
+    m = TOWN_PLACE.match((place or "").strip())
+    if not m:
+        return None
+    name = m.group(1).strip()
+    country = PLACE_ALIASES.get(name) or _name_codes().get(name)
+    if name in US_STATES:
+        if not country:
+            return "US"
+        if lon is None:
+            return None
+        return "US" if lon < 0 else country
+    return country
+
+
+def fire_baseline(days: dict, cc: str, today: str) -> dict | None:
+    """The country's baseline from data/firms_daily.json: the median of its detections over the past FIRE_BASE_DAYS
+    complete UTC days before today (a day the file holds without the country counts 0), or None under
+    FIRE_BASE_MIN days."""
+    prior = sorted(k for k in days if k < today)[-FIRE_BASE_DAYS:]
+    if len(prior) < FIRE_BASE_MIN:
+        return None
+    v = sorted((days[k] or {}).get(cc, 0) for k in prior)
+    m = len(v) // 2
+    med = v[m] if len(v) % 2 else (v[m - 1] + v[m]) / 2
+    return {"median": med, "n": len(prior), "start": prior[0], "end": prior[-1]}
+
+
+@cache
+def fire_climatology() -> dict | None:
+    """catalog/firms_climatology.json.gz (tools/firms_climatology.py), or None when the file is absent."""
+    p = ROOT / "catalog" / "firms_climatology.json.gz"
+    if not p.exists():
+        return None
+    with gzip.open(p, "rt", encoding="utf-8") as f:
+        return json.load(f)
+
+
+def _percentile(v: list, q: float) -> float:
+    """The q-th percentile by nearest rank: the smallest reading with at least q% of the readings at or below it, so
+    no more than (100 - q)% are above it."""
+    v = sorted(v)
+    return v[max(0, -(-len(v) * q // 100) - 1)]
+
+
+def fire_seasonal(clim: dict | None, cc: str, today: str) -> dict | None:
+    """The country's seasonal baseline: the FIRE_CLIM_PCT percentile of its daily detections in the window of
+    FIRE_CLIM_WIN days either side of today's date in each earlier year of the climatology, times FIRE_CLIM_SATS.
+    A year counts when more than half its window is on file (the archive's gap days are null and left out; 29 Feb
+    is matched with 28 Feb in other years). flag_rate is the share of those readings above the threshold: at most
+    5% at the 95th percentile, by nearest rank. None without the file, without the country or under FIRE_CLIM_YEARS years."""
+    series = (clim or {}).get("countries", {}).get(cc)
+    if series is None:
+        return None
+    first, d = date.fromisoformat(clim["first"]), date.fromisoformat(today)
+    vals, years = [], []
+    for y in range(first.year, d.year):
+        anchor = date(y, d.month, min(d.day, 28) if (d.month, d.day) == (2, 29) else d.day)
+        w = [series[i] for k in range(-FIRE_CLIM_WIN, FIRE_CLIM_WIN + 1)
+             if 0 <= (i := (anchor - first).days + k) < len(series) and series[i] is not None]
+        if len(w) > FIRE_CLIM_WIN:
+            years.append(y)
+            vals += w
+    if len(years) < FIRE_CLIM_YEARS:
+        return None
+    thr = _percentile(vals, FIRE_CLIM_PCT) * FIRE_CLIM_SATS
+    return {"threshold": round(thr, 1), "first_year": years[0], "last_year": years[-1], "years": len(years),
+            "readings": len(vals), "flag_rate": round(sum(1 for v in vals if v * FIRE_CLIM_SATS > thr) / len(vals), 4)}
+
+
+def fire_rule(n: int, base: dict, seas: dict | None) -> tuple[bool, str | None]:
+    """(anomaly, why it is held routine): at least FIRE_FLOOR detections and FIRE_MULT times the 28-day median, and
+    above the seasonal threshold when the country has one."""
+    if n < FIRE_FLOOR or n < FIRE_MULT * base["median"]:
+        return False, None
+    if seas is not None and n <= seas["threshold"]:
+        return False, (f"over {FIRE_MULT} times the 28-day median, but not above the {FIRE_CLIM_PCT}th percentile of "
+                       f"the same calendar window in {seas['first_year']}-{seas['last_year']} "
+                       f"({seas['threshold']:,.0f} detections): usual for the season")
+    return True, None
+
+
+def build(d: dict, now: datetime | None = None, state: dict | None = None, since: str | None = None,
+          ended: list | None = None, open_ids: set | None = None) -> dict:
     """d: {'usgs': {...records, fetched_at}, 'gdacs': ..., 'nhc': ..., 'cems': ...}. state and since: the history
-    state after this run's history step and the log's first run, to fill last_change (contract revision 2.1)."""
+    state after this run's history step and the log's first run, to fill last_change (contract revision 2.1).
+    ended: a list to receive the GDACS events that have ended (gdacs_ended), built like feed items; they are not in
+    the feed, and the history step keeps them as the last version of the items they end.
+    open_ids: the item keys open in the history state (default: state's), for the FIRMS floor's hysteresis."""
     now = now or datetime.now(timezone.utc)
     feats = []
     from .emsc import match
@@ -575,6 +739,10 @@ def build(d: dict, now: datetime | None = None, state: dict | None = None, since
                                                 "tsunami_flag": q.get("tsunami"), "significance": q.get("sig")}}
         if alert:
             p["response_stage"] = f"pager:{alert}"
+        if not q["countries"]:
+            tc = town_country(q.get("place"), q.get("lon"))
+            if tc:
+                p["measures"]["town_country"] = tc       # a hint for an offshore quake; countries stays empty
         if hot:
             p["baseline_ref"] = {"id": "pager-green", "window": "USGS PAGER alert scale (green: little or no impact)",
                                  "type": "fixed", "version": "1"}
@@ -604,8 +772,14 @@ def build(d: dict, now: datetime | None = None, state: dict | None = None, since
         feats.append({"type": "Feature", "geometry": _pt(e["lon"], e["lat"]), "properties": p})
 
     f = d["gdacs"].get("fetched_at") or now.strftime("%Y-%m-%dT%H:%M:%SZ")
+    try:   # ended-by-age is judged at the last good read: a failing lane's copy is not aged out on the clock alone
+        read_at = min(now, datetime.fromisoformat(f.replace("Z", "+00:00")))
+    except (TypeError, ValueError):
+        read_at = now
+    gone = []
     for e in d["gdacs"].get("records") or []:
-        hot = e["alert"] in ("orange", "red")
+        over = gdacs_ended(e, read_at)
+        hot = e["alert"] in ("orange", "red") and not over
         name = e["name"] or e["kind"]
         if len(name) > 90:  # drought names list every country; the full list stays in countries
             name = name[:87].rsplit(",", 1)[0] + ", and others"
@@ -626,12 +800,16 @@ def build(d: dict, now: datetime | None = None, state: dict | None = None, since
                                                    "severity": sev, "alert_score": e.get("score"),
                                                    "latest_alert": e.get("latest_alert"), "current": e.get("current"),
                                                    "from": e["from"], "to": e["to"]}}
+        if gdacs_valid_until(e):
+            p["valid_until"] = gdacs_valid_until(e)
         if e["alert"] in ("green", "orange", "red"):
             p["response_stage"] = f"gdacs:{e['alert']}"
         if hot:
             p["baseline_ref"] = {"id": "gdacs-green", "window": "GDACS alert scale (green: low humanitarian impact)",
                                  "type": "fixed", "version": "1"}
-        feats.append({"type": "Feature", "geometry": _pt(e["lon"], e["lat"]), "properties": p})
+        if over:
+            p["measures"]["current"] = False
+        (gone if over else feats).append({"type": "Feature", "geometry": _pt(e["lon"], e["lat"]), "properties": p})
 
     f = d["nhc"].get("fetched_at") or now.strftime("%Y-%m-%dT%H:%M:%SZ")
     for s in d["nhc"].get("records") or []:
@@ -685,8 +863,13 @@ def build(d: dict, now: datetime | None = None, state: dict | None = None, since
         a["sx"] += lon * n
         a["sy"] += lat * n
     window = fp.get("window") or [None, None]
+    if open_ids is None:
+        open_ids = set((state or {}).get("open") or {})
+    fire_days = (d.get("firms_daily") or {}).get("days") or {}
+    clim = d["firms_climatology"] if "firms_climatology" in d else fire_climatology()
+    today = now.strftime("%Y-%m-%d")
     for cc, a in sorted(by_cc.items()):
-        if a["n"] < FIRE_MIN:
+        if a["n"] < (FIRE_KEEP if f"elements:firms:{cc}" in open_ids else FIRE_MIN):
             continue
         name = country_name(cc)
         lp = country_point(cc)  # [lat, lon]; the detections' centre when the kit has no label point
@@ -700,10 +883,38 @@ def build(d: dict, now: datetime | None = None, state: dict | None = None, since
                           "frp_sum_mw": round(a["frp"], 1), "frp_max_mw": round(a["max"], 1), "cells": a["cells"],
                           "cell_deg": fp.get("cell_deg"), "window_start": window[0], "window_end": window[1],
                           "note": "Detections, not fires: each overpass counts, and gas flares and other heat sources are included"}}
+        base = fire_baseline(fire_days, cc, today)
+        if base is not None:
+            med = base["median"]
+            seas = fire_seasonal(clim, cc, today)
+            p["measures"].update({"baseline_median": med, "baseline_days": base["n"]})
+            window = (f"median of daily detections, {base['start']} to {base['end']} ({base['n']} complete UTC days); "
+                      f"anomaly at {FIRE_MULT} times the median and at least {FIRE_FLOOR} detections")
+            if seas is None:
+                p["baseline_ref"] = {"id": "firms-country-median", "type": "rolling", "version": "1",
+                                     "window": window + " (no seasonal record for this country)"}
+            else:
+                p["measures"].update({"seasonal_threshold": seas["threshold"], "seasonal_years": seas["years"],
+                                      "seasonal_readings": seas["readings"]})
+                p["baseline_ref"] = {"id": "firms-country-seasonal", "type": "both", "version": "1",
+                                     "window": window + f", and above the {FIRE_CLIM_PCT}th percentile of daily "
+                                               f"detections {FIRE_CLIM_WIN} days either side of this date in "
+                                               f"{seas['first_year']}-{seas['last_year']} ({seas['readings']} days; "
+                                               f"NOAA-20 archive, times {FIRE_CLIM_SATS} for two satellites)",
+                                     "flag_rate": seas["flag_rate"]}
+            flagged, held = fire_rule(a["n"], base, seas)
+            if flagged:
+                p["tier"] = "anomaly"
+            elif held:
+                p["measures"]["held_routine"] = held
         feats.append({"type": "Feature", "geometry": g, "properties": p})
 
     subdivide(feats)
     rev21.finish(feats, state, since)
+    if ended is not None and gone:
+        subdivide(gone)
+        rev21.finish(gone, state, since)
+        ended.extend(gone)
     regs = registers.ids(ROOT / "doctrine")
     kept, dropped = [], []
     for x in feats:

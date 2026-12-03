@@ -93,7 +93,7 @@ def collect() -> dict:
 def data() -> dict:
     h = load("health.json", {})
     return {k: {"records": (load(f"{k}.json", {}) or {}).get("records") or [], "fetched_at": (h.get(src) or {}).get("last_ok")}
-            for k, src in LANES.items()} | {"health": h}
+            for k, src in LANES.items()} | {"health": h, "firms_daily": load("firms_daily.json", {})}
 
 
 def caught_items(d: dict, now: datetime) -> list:
@@ -111,12 +111,29 @@ def caught_items(d: dict, now: datetime) -> list:
     return [x for x in items if not any(sev == "error" for _, sev, _ in contract.check(x, regs))]
 
 
+def keep_ended_version(state: dict, gone: list) -> int:
+    """GDACS events that ended leave the feed, so the history step ends their open items. Give each open item the
+    version that says so (measures.current false, valid_until GDACS's `to`) first, so the log's ended line and
+    ended.geojson carry it rather than the last version that called the event current. Returns how many."""
+    open_ = (state or {}).get("open") or {}
+    n = 0
+    for f in gone:
+        e = open_.get(history.key(f)) or open_.get(f["properties"]["id"])
+        if e is not None:
+            e["item"] = f
+            n += 1
+    return n
+
+
 def log_history(now: datetime | None = None) -> list:
     """Compare the feed of this run's data with the items open after the last run; append the changes to the log."""
     now = now or datetime.now(timezone.utc)
     d = data()
-    fc = feed.build(d, now)
-    state, lines = history.update(history.load_state(HIST), fc, d["health"], now, caught_items(d, now))
+    gone = []
+    state = history.load_state(HIST)
+    fc = feed.build(d, now, ended=gone, open_ids=set(state.get("open") or {}))
+    keep_ended_version(state, gone)
+    state, lines = history.update(state, fc, d["health"], now, caught_items(d, now), edits=True)   # edited lines: kit 0.6.20
     history.append_log(HIST, lines)
     history.close_days(HIST, now.strftime("%Y-%m-%d"))
     history.save_state(HIST, state)
@@ -167,7 +184,7 @@ def build() -> dict:
     (OUT / "data" / "ended.geojson").write_text(json.dumps(ended, ensure_ascii=False, separators=(",", ":")) + "\n",
                                                 encoding="utf-8", newline="\n")
     fp = d["firms"]["records"] or {}
-    fires = {k: fp.get(k) for k in ("window", "detections", "newest", "cell_deg", "columns", "cells", "via")}
+    fires = {k: fp.get(k) for k in ("window", "detections", "newest", "cell_deg", "columns", "cells", "via", "rows")}
     fires["names"] = {cc: country_name(cc) for cc in sorted({c[7] for c in fp.get("cells") or [] if c[7]})}
     wildfires = {"fires": [{k: w.get(k) for k in ("name", "acres", "contained", "discovered", "updated", "state", "county", "lon", "lat")}
                            for w in d["nifc"]["records"] or []]}
@@ -217,8 +234,8 @@ def main(argv=None) -> int:
         return 0
     if cmd == "history":
         lines = log_history()
-        n = {c: sum(1 for x in lines if x["change"] == c) for c in ("new", "changed", "ended")}
-        print(f"history: {n['new']} new, {n['changed']} changed, {n['ended']} ended "
+        n = {c: sum(1 for x in lines if x["change"] == c) for c in ("new", "changed", "edited", "ended")}
+        print(f"history: {n['new']} new, {n['changed']} changed, {n['edited']} edited, {n['ended']} ended "
               f"({sum(1 for x in lines if x.get('seen_live') is False) // 2} caught between runs)")
         # Record-only lanes outside the feed (ideas#233). A failed lane is a warning and never fails this step.
         for line in wider.update_all(HIST, datetime.now(timezone.utc)):

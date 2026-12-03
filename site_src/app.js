@@ -68,7 +68,7 @@
   var DM_NAMES = ["Abnormally dry", "Moderate drought", "Severe drought", "Extreme drought", "Exceptional drought"];
   var TSU = { information: "information statement", threat: "threat message", watch: "watch", advisory: "advisory", warning: "warning" };
 
-  // "My area" (tic-area.js; Tom, 16 Nov 2026, after Cordon): hazards outside the viewer's area are dimmed on the map
+  // "My area" (tic-area.js; 16 Nov 2026, after Cordon): hazards outside the viewer's area are dimmed on the map
   // and in the tables, never hidden. An item is judged by the state its feed item names (`subdivisions`), else by its
   // point or shape. Country tables (Europe by country, fires by country, GDACS by hazard, US drought) are not dimmed.
   var A = window.TicArea;
@@ -157,6 +157,12 @@
         { pane: "drought", interactive: false, style: { stroke: false, fillColor: DM_COLORS[p.dm], fillOpacity: 0.55 } })
         .addTo(layers.drought);
     });
+    // DROUGHT-MAP-BEGIN: no map in this build (never fetched yet) is no data, not a US without drought.
+    if (!drought || !drought.map_date) {
+      var dbox = document.querySelector('.layers input[data-layer="drought"]');
+      if (dbox) { dbox.disabled = true; dbox.parentNode.append(" (map not available)"); }
+    }
+    // DROUGHT-MAP-END
 
     // Fire cells, thousands of them, as dots on a canvas under every other layer. A half-degree cell is about a pixel
     // wide at world zoom, so each dot has a minimum size and grows with zoom to fill its cell.
@@ -305,8 +311,11 @@
       if (!f.geometry) return;
       var p = f.properties, m = p.measures, c = f.geometry.coordinates;
       var cls = m.level === "warning" ? "a-red" : m.level === "information" ? "a-none" : "a-orange";
-      tag(L.marker([c[1], c[0]], { keyboard: true, title: p.title, zIndexOffset: 500,
-        icon: L.divIcon({ className: "ts-icon " + cls, html: "", iconSize: [30, 18] }) }), f)
+      // Not a tab stop, like the GDACS icons: messages for one earthquake from both centres share a point and
+      // neighbouring ones overlap, so the tsunami table below is the keyboard and touch route to each message
+      // (WCAG 2.5.8's equivalent control). The icon's 24 px box still gives pointers a full-size target.
+      tag(L.marker([c[1], c[0]], { keyboard: false, title: p.title, zIndexOffset: 500,
+        icon: L.divIcon({ className: "ts-icon " + cls, html: "", iconSize: [30, 24] }) }), f)
         .bindTooltip(tip(p.title + "\n" + m.centre + ", " + when(p.data_as_of) + (m.headline ? "\n" + m.headline : "")
           + (m.origin_note ? "\n" + m.origin_note : "")))
         .on("add", function (ev) { ev.target.getElement().textContent = "TSU"; })
@@ -319,8 +328,10 @@
       if (!f.geometry) return;
       var p = f.properties, m = p.measures, c = f.geometry.coordinates;
       var col = (m.aviation_color || "").toLowerCase();
-      tag(L.marker([c[1], c[0]], { keyboard: true, title: p.title, zIndexOffset: 400,
-        icon: L.divIcon({ className: "vo-icon a-" + (col || "none"), html: "", iconSize: [18, 16] }) }), f)
+      // Not a tab stop either: volcanoes in one arc sit closer than 24 px at the map's zoom, so the US volcanoes table
+      // is the keyboard and touch route to each one (WCAG 2.5.8's equivalent control).
+      tag(L.marker([c[1], c[0]], { keyboard: false, title: p.title, zIndexOffset: 400,
+        icon: L.divIcon({ className: "vo-icon a-" + (col || "none"), html: "", iconSize: [24, 24] }) }), f)
         .bindTooltip(tip(p.title + "\n" + (m.synopsis || "") + "\n" + (m.observatory || "USGS") + ", " + when(p.data_as_of)
           + (m.nvews_threat ? "\nUSGS threat ranking: " + m.nvews_threat : "")))
         .addTo(layers.volcano);
@@ -588,10 +599,10 @@
       var m = p.measures, a = (p.response_stage || ":").split(":")[1];
       return mark([link(p.link, (m.name || "").replace(/^Tropical Cyclone /, "")),
         h("span", null, [badge(a), m.latest_alert && m.latest_alert !== a ? h("span", { "class": "small muted" }, [" (latest: " + m.latest_alert + ")"]) : null]),
-        (m.severity || "").replace(/^maximum wind /, ""), when(m.to) + (m.current ? " (GDACS: current)" : "")], p);
+        (m.severity || "").replace(/^maximum wind /, ""), when(m.to)], p);
     }));
     document.getElementById("cyclones").replaceChildren(rows.length ? table(["Storm", "Alert", "Maximum wind", "Last report"], rows, { 2: 1 })
-      : empty("No tropical cyclones reported in the past 14 days."));
+      : empty("No current tropical cyclone from NHC or GDACS."));
 
     var cems = by.cems.slice().sort(function (x, y) { return (y.measures.activated || "").localeCompare(x.measures.activated || ""); });
     document.getElementById("cems").replaceChildren(cems.length ? table(["Code", "Event", "Activated", "Maps", "Status"], cems.map(function (p) {
@@ -609,7 +620,7 @@
       return (grid[b].red * 100 + grid[b].orange * 10 + grid[b].green) - (grid[a].red * 100 + grid[a].orange * 10 + grid[a].green); });
     document.getElementById("gdacs").replaceChildren(hz.length ? table(["Hazard", "Green", "Orange", "Red"], hz.map(function (k) {
       return [(HAZ[k] || [0, cap(k)])[1], grid[k].green || "—", grid[k].orange || "—", grid[k].red || "—"]; }), { 1: 1, 2: 1, 3: 1 })
-      : empty("GDACS listed no alerts in the past 14 days."));
+      : empty("GDACS lists no current alerts."));
 
     // Every GDACS alert beside the map, green included, strongest first and then newest.
     function showOnMap(id) {
@@ -633,7 +644,7 @@
         h("span", { "class": "sub" }, [when(m.from) + " to " + when(m.to)
           + (m.latest_alert && m.latest_alert !== a ? " · latest episode: " + m.latest_alert : "")])]), btn], p);
     });
-    var gdList = gdRows.length ? table(["Alert", "Event", "Map"], gdRows) : empty("GDACS listed no alerts in the past 14 days.");
+    var gdList = gdRows.length ? table(["Alert", "Event", "Map"], gdRows) : empty("GDACS lists no current alerts.");
     if (gdRows.length) gdList.id = "gd-list-table";
     document.getElementById("gd-count").textContent = gdRows.length ? " (" + gdRows.length + ")" : "";
     document.getElementById("gd-list").replaceChildren(gdList);
@@ -641,10 +652,14 @@
     var fz = by.firms.slice().sort(function (x, y) { return y.measures.detections - x.measures.detections; });
     var fsum = document.getElementById("fires-sum");
     if (fires && fires.cells && fires.cells.length) {
-      var via = Object.keys(fires.via || {}).map(function (k) { return fires.via[k]; });
+      var SAT = { VIIRS_NOAA20_NRT: "NOAA-20", VIIRS_NOAA21_NRT: "NOAA-21", VIIRS_SNPP_NRT: "Suomi-NPP" };
+      var vk = Object.keys(fires.via || {});
+      var pub = vk.some(function (k) { return fires.via[k].indexOf("public files") === 0; });
+      var none = vk.filter(function (k) { return / \(no rows\)$/.test(fires.via[k]); }).map(function (k) { return SAT[k] || k; });
       fsum.replaceChildren(num(fires.detections) + " detections in " + num(fires.cells.length) + " half-degree cells, "
         + when(fires.window[0]) + " to " + when(fires.window[1]) + "; newest " + when(fires.newest)
-        + (via.indexOf("public files") >= 0 ? " (FIRMS public files, about three hours behind)" : " (FIRMS API)") + ".");
+        + (pub ? " (FIRMS public files, about three hours behind)" : " (FIRMS API)") + "."
+        + (none.length ? " No detections from " + none.join(" or ") + " in this read." : ""));
     } else {
       fsum.replaceChildren("No FIRMS data in this build.");
     }
@@ -677,7 +692,7 @@
         m.changed_on ? day(m.changed_on) : "at least " + day(m.at_this_power_since)], p); }), { 1: 1, 2: 1 })
       : empty("Every unit on the NRC's newest report is at 100%, or there is no report in this build."));
 
-    var names = { "usgs-earthquakes": "USGS earthquakes (M4.5+, past 7 days)", gdacs: "GDACS alerts (past 14 days)",
+    var names = { "usgs-earthquakes": "USGS earthquakes (M4.5+, past 7 days)", gdacs: "GDACS alerts (current events)",
       nhc: "NOAA National Hurricane Center", "copernicus-ems": "Copernicus EMS rapid mapping",
       "nasa-firms": "NASA FIRMS (VIIRS, past 24 hours)", "usgs-volcanoes": "USGS volcano alerts (US volcanoes)",
       "nws-alerts": "NWS alerts (Severe and Extreme)", "spc-outlook": "SPC Day 1 convective outlook",

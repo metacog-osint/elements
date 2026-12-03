@@ -276,7 +276,58 @@ class Workflow(unittest.TestCase):
         self.assertLess(wf.index("tools/elements.py build"), wf.index("Fail the run if history or the push failed"))
         self.assertLess(wf.index("git push"), wf.index("actions/upload-artifact@v4"))
         ci = (ROOT / ".github/workflows/ci.yml").read_text(encoding="utf-8")
-        self.assertIn("tests/test_history.py", ci)
+        self.assertIn("bash tools/run_tests.sh ci", ci)
+        ci_group = (ROOT / "tools/run_tests.sh").read_text(encoding="utf-8").split('if [ "$group" != ci ]', 1)[0]
+        self.assertIn("python tests/test_history.py", ci_group)
+
+    def test_tests_run_before_anything_is_collected_committed_or_deployed(self):
+        wf = (ROOT / ".github/workflows/update.yml").read_text(encoding="utf-8")
+        job = wf.split("\n  update:\n", 1)[1]
+        # the whole suite (no group named), so a broken parser or site build stops the job before it writes anything
+        self.assertIn("        run: bash tools/run_tests.sh\n", job)
+        self.assertLess(job.index("bash tools/run_tests.sh"), job.index("tools/elements.py collect"))
+        self.assertNotIn("continue-on-error", job[:job.index("tools/elements.py collect")])
+        self.assertIn("bash tools/run_tests.sh extra", (ROOT / ".github/workflows/tests-extra.yml").read_text())
+
+    def test_deploy_is_retried_after_a_transient_pages_failure(self):
+        wf = (ROOT / ".github/workflows/update.yml").read_text(encoding="utf-8")
+        self.assertEqual(wf.count("uses: actions/deploy-pages@v4"), 3)
+        first, retry, last = (wf.index(f"- id: {i}\n") for i in ("deployment", "deployment_retry", "deployment_last"))
+        self.assertLess(wf.index("actions/upload-pages-artifact@v3"), first)
+        # a pause between the upload and the first attempt, so the artifact list has caught up
+        pause = wf.index("Let GitHub list the uploaded artifact before deploying")
+        self.assertLess(wf.index("actions/upload-pages-artifact@v3"), pause)
+        self.assertLess(pause, first)
+        self.assertIn("sleep 10", wf[pause:first])
+        self.assertLess(first, retry)
+        self.assertLess(retry, last)
+        self.assertLess(last, wf.index("Fail the run if history or the push failed"))
+        # the first two attempts may fail; the last one fails the job if Pages is still refusing
+        self.assertIn("continue-on-error: true", wf[first:retry])
+        self.assertIn("continue-on-error: true", wf[retry:last])
+        self.assertNotIn("continue-on-error", wf[last:wf.index("Fail the run if history or the push failed")])
+        self.assertIn("steps.deployment_retry.outputs.page_url", wf)
+
+    def test_each_deploy_retry_runs_only_when_the_attempts_before_it_failed(self):
+        wf = (ROOT / ".github/workflows/update.yml").read_text(encoding="utf-8")
+
+        def step_if(marker):
+            """The `if:` lines of the one step that starts with `marker` (an id or a name), up to the next step."""
+            start = wf.index(f"      - {marker}\n")
+            self.assertEqual(wf.count(f"      - {marker}\n"), 1, marker)
+            end = wf.find("\n      - ", start + 1)
+            block = wf[start:end if end != -1 else len(wf)]
+            return [ln.strip()[len("if:"):].strip() for ln in block.splitlines()[1:] if ln.strip().startswith("if:")]
+
+        once = "steps.deployment.outcome == 'failure'"
+        twice = "steps.deployment.outcome == 'failure' && steps.deployment_retry.outcome == 'failure'"
+        # the first attempt always runs; each later step only after every attempt before it failed, so a deploy that
+        # worked is never sent again and the job waits no longer than it must
+        self.assertEqual(step_if("id: deployment"), [])
+        self.assertEqual(step_if("name: Wait before the second deploy attempt"), [once])
+        self.assertEqual(step_if("id: deployment_retry"), [once])
+        self.assertEqual(step_if("name: Wait before the last deploy attempt"), [twice])
+        self.assertEqual(step_if("id: deployment_last"), [twice])
 
 
 class BackfillForce(unittest.TestCase):

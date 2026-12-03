@@ -1,4 +1,4 @@
-"""US nuclear power reactors and fuel facilities, from the US Nuclear Regulatory Commission (method elements-feed-1.2,
+"""US nuclear power reactors and fuel facilities, from the US Nuclear Regulatory Commission (method elements-feed-1.4,
 26 Nov 2026). Two lanes:
 
 - nrc-events: the NRC Operations Center's Event Notification Reports, one page per business day. Each event is a

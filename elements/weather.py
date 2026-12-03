@@ -13,6 +13,7 @@ from datetime import datetime, timedelta, timezone
 from functools import lru_cache
 
 from .common import ROOT, fetch_or_none
+from .sources import PARSE_ERRORS, json_doc
 
 NWS_URL = "https://api.weather.gov/alerts/active?status=actual&message_type=alert,update"
 # Alerts issued since a time, active or not (NWS keeps about 7 days). The catch-up: a warning issued and ended between
@@ -59,7 +60,7 @@ def _centre(geom, pts):
 
 def chain_key(p: dict) -> str:
     """The key of an alert without VTEC: the first message in its CAP chain (the earliest of its references, else
-    itself), so an update is the same alert (Tom, 19 Nov 2026; MeteoAlarm keys its warnings the same way)."""
+    itself), so an update is the same alert (19 Nov 2026; MeteoAlarm keys its warnings the same way)."""
     refs = [r for r in p.get("references") or [] if isinstance(r, dict) and (r.get("identifier") or r.get("@id"))]
     if not refs:
         return _oid_tail(p.get("id"))
@@ -135,8 +136,8 @@ def _collect(url, parse, old, fetch, timeout=60):
     if body is None:
         return old or [], err
     try:
-        return parse(json.loads(body)), None
-    except (ValueError, KeyError, TypeError, IndexError) as e:
+        return parse(json_doc(body, "features")), None
+    except PARSE_ERRORS as e:
         return old or [], f"parse: {type(e).__name__}: {e}"
 
 
@@ -170,7 +171,7 @@ def collect_nws_since(start: str, fetch=fetch_or_none):
     while url and pages < CATCHUP_PAGES:
         body, err = fetch(url, 60)
         try:
-            doc = json.loads(body) if body is not None else None
+            doc = json_doc(body, "features") if body is not None else None
         except ValueError as e:
             body, err = None, f"parse: {e}"
         if body is None:
@@ -185,7 +186,7 @@ def collect_nws_since(start: str, fetch=fetch_or_none):
         url = nxt if got and nxt and nxt != url else None
     try:
         return parse_nws({"features": feats}), partial
-    except (ValueError, KeyError, TypeError, IndexError) as e:
+    except PARSE_ERRORS as e:
         return [], f"parse: {type(e).__name__}: {e}"
 
 

@@ -1,4 +1,4 @@
-"""Offline tests for Elements' NRC lanes (method elements-feed-1.2): event notifications with their emergency classes,
+"""Offline tests for Elements' NRC lanes (method elements-feed-1.4): event notifications with their emergency classes,
 and the daily power reactor status. Fixtures in tests/fixtures/nrc/ (MANIFEST.json says which are cut from real NRC
 pages and which are rebuilt from values read on 25 Nov 2026); the shutdown cases are synthetic."""
 import importlib.util
