@@ -6,6 +6,7 @@ import sys
 import tarfile
 import tempfile
 import unittest
+import zlib
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -200,6 +201,196 @@ class PutTests(Base):
             ta.Archive(self.store, "orbit", "raw/x")
 
 
+class LaneNameTests(Base):
+    """A lane whose name extends another's with a hyphen (raw and raw-daily) shares its tag prefix
+    (testprog-raw-). Each lane must still see only its own releases."""
+
+    def other(self, lane, files, now):
+        src = Path(self.td.name) / f"src-{lane}-{now:%H%M%S}"
+        for rel, data in files.items():
+            (src / rel).parent.mkdir(parents=True, exist_ok=True)
+            (src / rel).write_bytes(data)
+        return ta.Archive(self.store, "testprog", lane).put(src, now=now)
+
+    def test_restore_returns_this_lane_not_a_longer_lane_with_the_same_prefix(self):
+        self.write("f.txt", "raw lane")
+        self.put()
+        self.other("raw-daily", {"f.txt": b"raw-daily lane"}, T0 - timedelta(days=1))
+        self.assertEqual(sorted(p.name for p in self.store.root.iterdir()),
+                         ["testprog-raw-2026-11", "testprog-raw-daily-2026-11"])
+        self.assertEqual(self.restored(), {"f.txt": b"raw lane"})
+        doc = ta.Archive(self.store, "testprog", "raw-daily").restore(Path(self.td.name) / "daily")
+        self.assertEqual(doc["lane"], "raw-daily")
+
+    def test_put_compares_with_its_own_lane_only(self):
+        # The longer lane holds the same bytes first: this lane's put must still upload its own snapshot,
+        # not call it unchanged against the other lane's.
+        self.other("raw-daily", {"f.txt": b"same"}, T0 - timedelta(days=1))
+        self.write("f.txt", "same")
+        r = self.put()
+        self.assertEqual(r["status"], "uploaded")
+        self.assertEqual(r["doc"]["previous"], None)
+        self.assertEqual({f["release"] for f in r["doc"]["files"]}, {"testprog-raw-2026-11"})
+
+    def test_snapshot_by_name_and_list_stay_in_the_lane(self):
+        r = self.other("raw-daily", {"f.txt": b"daily"}, T0)
+        (index,) = [n for n in r["assets"] if n.endswith(".files.json")]
+        self.write("f.txt", "raw")
+        self.put(now=T0 + timedelta(hours=1))
+        with self.assertRaises(ta.ArchiveError):
+            self.restored(index)
+        self.assertEqual(ta.lane_tags(self.store, ta.lane_prefix("testprog", "raw")), ["testprog-raw-2026-11"])
+
+    def test_month_and_rollover_tags_are_the_lane_s(self):
+        for t in ("testprog-raw-2026-11", "testprog-raw-2026-11.2", "testprog-raw-2026-12", "testprog-raw-x-2026-11",
+                  "testprog-raw-2026-11-2026-11", "testprog-raw-2026-1"):
+            self.store.create(t)
+        self.assertEqual(ta.lane_tags(self.store, "testprog-raw-"),
+                         ["testprog-raw-2026-11", "testprog-raw-2026-11.2", "testprog-raw-2026-12"])
+
+
+def gz(data: bytes, mtime: int) -> bytes:
+    """gzip as a program writes it: the header carries the write time, so equal content gives unequal bytes."""
+    return gzip.compress(data, 6, mtime=mtime)
+
+
+def damaged_gz(data: bytes) -> bytes:
+    """A valid gzip header followed by damaged deflate data: decompressing it raises zlib.error, not OSError."""
+    g = bytearray(gz(data, 1))
+    for i in range(12, 40):
+        g[i] ^= 0xFF
+    return bytes(g)
+
+
+class GzipMatchTests(Base):
+    def index(self, r):
+        return {f["path"]: f for f in r["doc"]["files"]}
+
+    def test_same_content_new_gzip_header_is_unchanged(self):
+        self.write("who/a.json.gz", gz(b'{"n": 1}', 1000))
+        self.put()
+        self.write("who/a.json.gz", gz(b'{"n": 1}', 2000))
+        r = self.put(now=T0 + timedelta(hours=6))
+        self.assertEqual(r["status"], "unchanged")
+        self.assertEqual(len(self.store.assets("testprog-raw-2026-11")), 2)
+
+    def test_only_real_changes_uploaded_and_restore_gives_stored_gzip(self):
+        first_a = gz(b"A" * 5000, 1000)
+        self.write("a.json.gz", first_a)
+        self.write("b.json.gz", gz(b"B1", 1000))
+        self.put()
+        self.write("a.json.gz", gz(b"A" * 5000, 2000))
+        self.write("b.json.gz", gz(b"B2", 2000))
+        r = self.put(now=T0 + timedelta(hours=6))
+        self.assertEqual((r["doc"]["new_files"], r["doc"]["file_count"]), (1, 2))
+        e = self.index(r)["a.json.gz"]
+        self.assertEqual(e["sha256"], ta.hashlib.sha256(first_a).hexdigest())
+        self.assertEqual(e["bytes"], len(first_a))
+        self.assertEqual(e["source_sha256"], ta.hashlib.sha256((self.src / "a.json.gz").read_bytes()).hexdigest())
+        self.assertEqual(e["content_sha256"], ta.hashlib.sha256(b"A" * 5000).hexdigest())
+        self.assertNotIn("source_sha256", self.index(r)["b.json.gz"])
+        out = self.restored()
+        self.assertEqual(out["a.json.gz"], first_a)
+        self.assertEqual(gzip.decompress(out["a.json.gz"]), b"A" * 5000)
+        self.assertEqual(gzip.decompress(out["b.json.gz"]), b"B2")
+
+    def test_every_snapshot_still_restores_after_reuse(self):
+        self.write("x.gz", gz(b"x1", 1))
+        r1 = self.put()
+        self.write("x.gz", gz(b"x1", 2))
+        self.write("y.txt", "y")
+        r2 = self.put(now=T0 + timedelta(hours=1))
+        self.write("x.gz", gz(b"x2", 3))
+        self.put(now=T0 + timedelta(hours=2))
+        name = lambda r: [n for n in r["assets"] if n.endswith(".files.json")][0]
+        self.assertEqual(gzip.decompress(self.restored(name(r1))["x.gz"]), b"x1")
+        self.assertEqual({k: gzip.decompress(v) if k.endswith(".gz") else v
+                          for k, v in self.restored(name(r2)).items()}, {"x.gz": b"x1", "y.txt": b"y"})
+        self.assertEqual(gzip.decompress(self.restored()["x.gz"]), b"x2")
+
+    def test_repeat_gzip_in_one_snapshot_stored_once(self):
+        self.write("a.gz", gz(b"same", 1))
+        self.write("b.gz", gz(b"same", 2))
+        r = self.put()
+        self.assertEqual(r["doc"]["new_files"], 1)
+        out = self.restored()
+        self.assertEqual(gzip.decompress(out["a.gz"]), gzip.decompress(out["b.gz"]))
+
+    def test_gzip_and_plain_file_never_share_a_member(self):
+        self.write("plain.json", b"X" * 100)
+        self.put()
+        self.write("packed.json.gz", gz(b"X" * 100, 1))
+        r = self.put(now=T0 + timedelta(hours=1))
+        self.assertEqual(r["doc"]["new_files"], 1)
+        out = self.restored()
+        self.assertEqual(out["plain.json"], b"X" * 100)
+        self.assertEqual(gzip.decompress(out["packed.json.gz"]), b"X" * 100)
+
+    def test_index_from_before_content_keys(self):
+        # An index written before content_sha256 existed: exact bytes still match; a new header uploads once.
+        self.write("a.gz", gz(b"a", 1))
+        self.write("b.gz", gz(b"b", 1))
+        r = self.put()
+        d = self.store.root / r["tag"]
+        idx = [n for n in r["assets"] if n.endswith(".files.json")][0]
+        doc = json.loads((d / idx).read_text(encoding="utf-8"))
+        for f in doc["files"]:
+            f.pop("content_sha256", None)
+        doc["snapshot_sha256"] = "0" * 64
+        (d / idx).write_text(json.dumps(doc), encoding="utf-8")
+        self.write("b.gz", gz(b"b", 2))
+        r = self.put(now=T0 + timedelta(hours=1))
+        self.assertEqual(r["doc"]["new_files"], 1)
+        self.write("b.gz", gz(b"b", 3))
+        self.assertEqual(self.put(now=T0 + timedelta(hours=2))["status"], "unchanged")
+
+    def test_file_named_gz_that_is_not_gzip_matched_on_its_bytes(self):
+        self.write("broken.gz", b"not gzip at all")
+        r = self.put()
+        self.assertNotIn("content_sha256", self.index(r)["broken.gz"])
+        self.assertEqual(self.put(now=T0 + timedelta(hours=1))["status"], "unchanged")
+        self.assertEqual(self.restored(), {"broken.gz": b"not gzip at all"})
+
+    def test_damaged_or_truncated_gzip_archived_on_its_bytes_and_the_run_goes_on(self):
+        bad = damaged_gz(os.urandom(2000) + b"x" * 3000)
+        with self.assertRaises(zlib.error):
+            gzip.decompress(bad)
+        cut = gz(b"y" * 5000, 1)[:30]
+        self.write("bad.json.gz", bad)
+        self.write("cut.json.gz", cut)
+        self.write("ok.json.gz", gz(b"ok", 1))
+        r = self.put()
+        self.assertEqual((r["status"], r["doc"]["new_files"]), ("uploaded", 3))
+        self.assertNotIn("content_sha256", self.index(r)["bad.json.gz"])
+        self.assertNotIn("content_sha256", self.index(r)["cut.json.gz"])
+        self.assertIn("content_sha256", self.index(r)["ok.json.gz"])
+        self.assertEqual(self.put(now=T0 + timedelta(hours=1))["status"], "unchanged")
+        out = self.restored()
+        self.assertEqual((out["bad.json.gz"], out["cut.json.gz"]), (bad, cut))
+
+    def test_snapshot_bytes_total_is_what_restore_writes(self):
+        # Same content gzipped at another level: the found file is smaller than the stored member it reuses.
+        data = os.urandom(500) + b"abc" * 4000
+        self.write("a.gz", gzip.compress(data, 1, mtime=1))
+        self.write("n.txt", "1")
+        self.put()
+        self.write("a.gz", gzip.compress(data, 9, mtime=2))
+        self.write("n.txt", "2")
+        r = self.put(now=T0 + timedelta(hours=1))
+        self.assertNotEqual(self.index(r)["a.gz"]["bytes"], (self.src / "a.gz").stat().st_size)
+        self.assertEqual(r["doc"]["bytes"], sum(f["bytes"] for f in r["doc"]["files"]))
+        self.assertEqual(r["doc"]["bytes"], sum(len(v) for v in self.restored().values()))
+
+    def test_dry_run_with_reuse(self):
+        self.write("a.gz", gz(b"a", 1))
+        self.put()
+        self.write("a.gz", gz(b"a", 2))
+        self.write("n.txt", "new")
+        r = self.put(now=T0 + timedelta(hours=1), dry_run=True)
+        self.assertEqual(r["doc"]["new_files"], 1)
+        self.assertTrue(self.index(r)["n.txt"]["asset"].endswith("-part0.tar.gz"))
+
+
 class RedactTests(Base):
     def test_env_value_and_param_removed_from_plain_and_gz(self):
         os.environ["TA_TEST_APPNAME"] = "secret-app-name"
@@ -218,6 +409,38 @@ class RedactTests(Base):
             self.assertNotIn(b"other-value", blob)
             self.assertIn(b"REDACTED", blob)
         self.assertIn(b"limit=1", plain)
+
+    def test_gzip_header_change_unchanged_with_redaction_on(self):
+        os.environ["TA_TEST_APPNAME"] = "secret-app-name"
+        try:
+            red = ta.Redactor(["TA_TEST_APPNAME"], ["appname"])
+            self.write("rw/1.json.gz", gz(b"?appname=secret-app-name", 1))
+            self.write("who/2.json.gz", gz(b"no secret here", 1))
+            self.put(redactor=red)
+            self.write("rw/1.json.gz", gz(b"?appname=secret-app-name", 2))
+            self.write("who/2.json.gz", gz(b"no secret here", 2))
+            r = self.put(now=T0 + timedelta(hours=1), redactor=red)
+        finally:
+            del os.environ["TA_TEST_APPNAME"]
+        self.assertEqual(r["status"], "unchanged")
+        self.assertNotIn(b"secret-app-name", gzip.decompress(self.restored()["rw/1.json.gz"]))
+
+    def test_damaged_or_truncated_gzip_redacted_on_its_raw_bytes(self):
+        # A gzip header, then plain text where the deflate data should be (zlib.error), and a cut-off gzip
+        # (EOFError): both are archived, redacted as plain bytes, and the run goes on.
+        header = gz(b"", 0)[:10]
+        os.environ["TA_TEST_APPNAME"] = "secret-app-name"
+        try:
+            red = ta.Redactor(["TA_TEST_APPNAME"], [])
+            self.write("rw/bad.json.gz", header + b"?appname=secret-app-name&x=1")
+            self.write("rw/cut.json.gz", gz(b"z" * 5000, 1)[:30])
+            r = self.put(redactor=red)
+        finally:
+            del os.environ["TA_TEST_APPNAME"]
+        self.assertEqual(r["status"], "uploaded")
+        out = self.restored()
+        self.assertEqual(out["rw/bad.json.gz"], header + b"?appname=REDACTED&x=1")
+        self.assertEqual(out["rw/cut.json.gz"], gz(b"z" * 5000, 1)[:30])
 
     def test_missing_env_value_refuses(self):
         os.environ.pop("TA_TEST_UNSET", None)
