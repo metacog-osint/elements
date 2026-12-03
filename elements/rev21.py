@@ -8,8 +8,8 @@ Rules adopted 19 Nov 2026:
 - An NWS alert without VTEC is one subject along its CAP chain (weather.py keys it on the chain's first message, as
   MeteoAlarm does), so an update is a change, not a new alert and an end.
 - A USGS earthquake that EMSC also locates, from a solution that is not USGS's own (authority other than NEIC), is
-  corroborated by two independent origins. first_reported_at is the origin time (neither catalogue gives the time it
-  first published); corroborated_at is the later of the two catalogues' last-update times, the time by which both had
+  verified by two independent origins (event ladder, kit 0.6.13). first_reported_at is the origin time (neither
+  catalogue gives the time it first published); verified_at is the later of the two catalogues' last-update times, the time by which both had
   reported. Unmatched quakes carry no corroboration.
 - The US Drought Monitor's map is raised or lowered when the area in severe drought or worse (D2-D4, cumulative) moves
   by more than 1 percentage point week on week; a smaller move reads none (standing).
@@ -19,11 +19,10 @@ country), never the run that read it.
 from datetime import datetime, timedelta, timezone
 
 from . import common  # noqa: F401  (first: puts the doctrine kit on sys.path)
-from tic_doctrine import contract, geo, history  # noqa: E402
+from tic_doctrine import contract, geo, history, ladder  # noqa: E402
 
 STALE_HOURS = 48      # a source with no good read for this long is stale (COP's stale_hours for Elements)
 USDM_POINTS = 1.0     # percentage points of US area in D2-D4 that make a weekly move raised or lowered
-RULE = "corroborate-1: two independent origins, or one official source within its remit"
 
 ALERT_RANK = {"UNASSIGNED": 0, "NORMAL": 0, "ADVISORY": 1, "WATCH": 2, "WARNING": 3}
 COLOR_RANK = {"GREEN": 0, "YELLOW": 1, "ORANGE": 2, "RED": 3}
@@ -75,13 +74,14 @@ def stamp(p: dict, change: str, at) -> None:
 
 
 def corroboration(q: dict, e: dict) -> dict | None:
-    """Two independent catalogues (USGS and EMSC, not NEIC) report one earthquake (decision 2)."""
+    """Two independent catalogues (USGS and EMSC, not NEIC) report one earthquake (decision 2): verified on origins."""
     first = _utc(q.get("time"))
     later = max(x for x in (_utc(q.get("updated")), _utc(e.get("updated")), first) if x) if first else None
     if not first:
         return None
-    return {"state": "corroborated", "basis": "origins", "origins": 2, "official": None, "party_claim": False,
-            "first_reported_at": first, "corroborated_at": later, "rule": RULE}
+    return {"state": "verified", "basis": "origins", "origins": 2, "official": None, "geolocation": None,
+            "party_claim": False, "first_reported_at": first, "confirmed_at": None, "verified_at": later,
+            "rule": ladder.rule()}
 
 
 def usdm_change(m: dict) -> str:

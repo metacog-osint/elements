@@ -49,9 +49,10 @@ class Decisions(unittest.TestCase):
     def test_corroboration_times_in_order(self):
         q = {"time": "2026-11-19T18:41:19Z", "updated": "2026-11-19T19:00:00Z"}
         c = rev21.corroboration(q, {"updated": "2026-11-19T20:49:28Z"})
-        self.assertEqual((c["state"], c["basis"], c["origins"]), ("corroborated", "origins", 2))
+        self.assertEqual((c["state"], c["basis"], c["origins"]), ("verified", "origins", 2))
         self.assertEqual(c["first_reported_at"], "2026-11-19T18:41:19Z")
-        self.assertEqual(c["corroborated_at"], "2026-11-19T20:49:28Z")
+        self.assertEqual(c["verified_at"], "2026-11-19T20:49:28Z")
+        self.assertTrue(c["rule"].startswith("ladder-1:"))
         errs = []
         contract.check_corroboration(c, contract.parse_utc(F), lambda std, msg: errs.append(msg))
         self.assertEqual(errs, [])
