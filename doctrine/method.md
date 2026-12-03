@@ -231,8 +231,8 @@ level, and a shutdown's reason, when an event notification gives it, is in that 
   latest change in reported power in percentage points (expected 0, tail low), with `event_start` the day of that
   change (day precision) and `last_change: changed` on the day it happened; `baseline_n` is the unit's day pairs
   before that change and `exceedance` the share of them with a change as low or lower, (k+1)/(n+1).
-- **Tiers for status.** A shutdown is a unit reported at 0% after a report of 20% or more (a drop from 100% to 0% day
-  over day is one). It is an anomaly while the unit is still at 0% and the day of the drop ended within 72 hours,
+- **Tiers for status.** A shutdown is a unit that fell to 0% from a report of 20% or more (a drop from 100% to 0% day
+  over day is one), and it stays one on every later report while the unit is still at 0%. It is an anomaly while the unit is still at 0% and the day of the drop ended within 72 hours,
   against the unit's own baseline (`nrc-unit-day-pairs:<unit>`, rolling): at least 7 earlier day pairs, with such
   drops on 5% or fewer of them (`flag_rate`). A unit that shuts down often, or one with too short a record, stays
   routine and says why. Everything else is routine.

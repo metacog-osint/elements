@@ -255,6 +255,23 @@ class Assess(unittest.TestCase):
         self.assertTrue(a["shutdown"])
         self.assertFalse(a["anomaly"])
 
+    def test_a_shutdown_stays_one_while_the_unit_stays_at_zero(self):
+        # Fell from 100% to 0% on 22 Feb; the newest report (24 Feb) is the second after the fall and reads 0% like the
+        # one before it. Still a shutdown, with the fall's day and the power before it.
+        recs = series({"Cooper 1": lambda i: 0 if i <= 2 else 100}, "2026-02-24")
+        a = nrc.assess(recs, NOW)[0]
+        self.assertEqual((a["power"], a["previous_power"], a["power_before"]), (0, 0, 100))
+        self.assertEqual((a["changed_on"], a["reports_at_power"]), ("2026-02-22", 3))
+        self.assertTrue(a["shutdown"])
+        # Back above 0%: no longer a shutdown.
+        recs = series({"Cooper 1": lambda i: 15 if i == 0 else 0 if i <= 2 else 100}, "2026-02-24")
+        self.assertFalse(nrc.assess(recs, NOW)[0]["shutdown"])
+
+    def test_the_page_states_the_shutdown_rule_as_assessed(self):
+        page = (ROOT / "site_src" / "index.html").read_text(encoding="utf-8")
+        self.assertIn("for as long as it stays at 0%", " ".join(page.split()))
+        self.assertNotIn("after 20% or more the report before", " ".join(page.split()))
+
     def test_a_drop_from_low_power_is_not_a_shutdown(self):
         recs = series({"Low 1": lambda i: 0 if i == 0 else 10}, "2026-02-24")
         a = nrc.assess(recs, NOW)[0]

@@ -248,7 +248,7 @@ def _nrc_event_items(d: dict, now: datetime) -> list[dict]:
 
 def _nrc_status_items(d: dict, now: datetime) -> list[dict]:
     """The NRC's daily power reactor status: one item per unit below 100% or just changed, as the NRC's numbers, and
-    one count for the US. A unit reported at 0% after 20% or more is a shutdown; it is an anomaly while that report is
+    one count for the US. A unit that fell to 0% from 20% or more is a shutdown while it stays at 0%; it is an anomaly while that fall is
     within 72 hours and the unit is still at 0%, against the unit's own earlier day pairs (at least 7, flagged on 5% or
     fewer). No cause is given or implied: the report gives none."""
     from . import nrc

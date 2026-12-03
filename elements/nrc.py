@@ -277,7 +277,7 @@ def collect_status(old, now: datetime | None = None, fetch=fetch_start):
 def assess(records: list[dict], now: datetime) -> list[dict]:
     """Per unit on the newest report: its power, the one before, and its latest change in the store (the run of reports
     at its present power and what came before it). Units steady at 100% are left out unless they just changed. A
-    shutdown is a unit at 0% after a report of SHUTDOWN_FROM% or more; it is an anomaly when that report is within
+    shutdown is a unit still at 0% since a fall from a report of SHUTDOWN_FROM% or more; it is an anomaly when that report is within
     HOLD_HOURS, the unit is still at 0%, and the unit's own earlier day pairs (BASELINE_MIN or more) show such
     shutdowns on no more than FLAG_RATE_CAP of them."""
     if not records:
