@@ -248,7 +248,9 @@ class TestEveryRunFileIsArchived(unittest.TestCase):
         shutil.rmtree(cls.work, ignore_errors=True)
 
     def snapshot(self, lane: str, when: datetime) -> str:
-        (name,) = [p.name for p in (self.store / f"{PROGRAM}-{lane}-{when:%Y-%m}").iterdir()
+        # The store names a release by the month it runs in (the real clock), not by the run's stamp, so look
+        # in every release of the lane.
+        (name,) = [p.name for p in self.store.glob(f"{PROGRAM}-{lane}-*/*")
                    if p.name.startswith(STAMP[when]) and p.name.endswith(".files.json")]
         return name
 
