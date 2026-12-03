@@ -1,81 +1,49 @@
 {
  "records": [
   {
-   "id": "KSHV.TO.W.0059.2026",
+   "id": "KSHV.TO.W.0061.2026",
    "event": "Tornado Warning",
    "severity": "Extreme",
    "urgency": "Immediate",
    "certainty": "Observed",
    "sender": "NWS Shreveport LA",
    "areas": [
-    "Natchitoches, LA"
+    "Grant, LA",
+    "Natchitoches, LA",
+    "Winn, LA"
    ],
    "counties": [
-    "22069"
+    "22043",
+    "22069",
+    "22127"
    ],
-   "sent": "2026-12-03T21:29:00Z",
-   "onset": "2026-12-03T21:29:00Z",
-   "ends": "2026-12-03T22:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.919f31f8636e468a5ae2d1ce28ad97174c2badf0.002.1",
+   "sent": "2026-12-03T21:55:00Z",
+   "onset": "2026-12-03T21:55:00Z",
+   "ends": "2026-12-03T22:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.589d49c25ab2b7162b6465314ccb0495e960b63b.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -93.23,
-       31.36
+       -93,
+       31.56
       ],
       [
-       -93.24,
-       31.39
+       -93.11,
+       31.61
       ],
       [
-       -93.24,
-       31.54
+       -92.86,
+       31.97
       ],
       [
-       -93.21,
-       31.6
+       -92.61,
+       31.88
       ],
       [
-       -93.14,
-       31.72
-      ],
-      [
-       -92.96,
-       31.69
-      ],
-      [
-       -92.97,
-       31.68
-      ],
-      [
-       -92.93,
-       31.68
-      ],
-      [
-       -92.93,
-       31.67
-      ],
-      [
-       -92.92,
-       31.67
-      ],
-      [
-       -92.92,
-       31.66
-      ],
-      [
-       -92.9,
-       31.66
-      ],
-      [
-       -93.2,
-       31.36
-      ],
-      [
-       -93.23,
-       31.36
+       -93,
+       31.56
       ]
      ]
     ]
@@ -83,12 +51,147 @@
    "vtec": true,
    "points": [
     [
+     -92.5617,
+     31.5978
+    ],
+    [
      -93.0825,
      31.7325
+    ],
+    [
+     -92.6413,
+     31.9412
     ]
    ],
-   "lon": -93.073,
-   "lat": 31.574,
+   "lon": -92.916,
+   "lat": 31.716,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KSHV.TO.W.0060.2026",
+   "event": "Tornado Warning",
+   "severity": "Extreme",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Shreveport LA",
+   "areas": [
+    "De Soto, LA",
+    "Sabine, LA"
+   ],
+   "counties": [
+    "22031",
+    "22085"
+   ],
+   "sent": "2026-12-03T22:00:00Z",
+   "onset": "2026-12-03T22:00:00Z",
+   "ends": "2026-12-03T22:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9c93167d36567cdd5d2e90db9249208b3bd7ba84.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -93.8,
+       31.88
+      ],
+      [
+       -93.6,
+       32.16
+      ],
+      [
+       -93.54,
+       32.11
+      ],
+      [
+       -93.5,
+       32.06
+      ],
+      [
+       -93.48,
+       32.06
+      ],
+      [
+       -93.48,
+       32.03
+      ],
+      [
+       -93.46,
+       32.02
+      ],
+      [
+       -93.44,
+       31.99
+      ],
+      [
+       -93.42,
+       31.99
+      ],
+      [
+       -93.42,
+       31.98
+      ],
+      [
+       -93.41,
+       31.99
+      ],
+      [
+       -93.37,
+       31.96
+      ],
+      [
+       -93.37,
+       31.94
+      ],
+      [
+       -93.35,
+       31.93
+      ],
+      [
+       -93.4,
+       31.92
+      ],
+      [
+       -93.42,
+       31.93
+      ],
+      [
+       -93.44,
+       31.91
+      ],
+      [
+       -93.44,
+       31.88
+      ],
+      [
+       -93.73,
+       31.81
+      ],
+      [
+       -93.78,
+       31.85
+      ],
+      [
+       -93.8,
+       31.88
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -93.7408,
+     32.0592
+    ],
+    [
+     -93.5596,
+     31.5604
+    ]
+   ],
+   "lon": -93.507,
+   "lat": 31.966,
    "countries": [
     "US"
    ]
@@ -403,107 +506,6 @@
    ]
   },
   {
-   "id": "KSHV.FF.W.0084.2026",
-   "event": "Flash Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Likely",
-   "sender": "NWS Shreveport LA",
-   "areas": [
-    "Nacogdoches, TX"
-   ],
-   "counties": [
-    "48347"
-   ],
-   "sent": "2026-12-03T19:18:00Z",
-   "onset": "2026-12-03T19:18:00Z",
-   "ends": "2026-12-03T22:15:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f4eabe2a5f60c55597c4cf498be5149fa5009403.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -94.57,
-       31.83
-      ],
-      [
-       -94.43,
-       31.8
-      ],
-      [
-       -94.43,
-       31.77
-      ],
-      [
-       -94.41,
-       31.75
-      ],
-      [
-       -94.41,
-       31.67
-      ],
-      [
-       -94.39,
-       31.64
-      ],
-      [
-       -94.56,
-       31.43
-      ],
-      [
-       -94.58,
-       31.43
-      ],
-      [
-       -94.59,
-       31.45
-      ],
-      [
-       -94.62,
-       31.44
-      ],
-      [
-       -94.66,
-       31.46
-      ],
-      [
-       -94.69,
-       31.45
-      ],
-      [
-       -94.73,
-       31.46
-      ],
-      [
-       -94.86,
-       31.51
-      ],
-      [
-       -94.63,
-       31.75
-      ],
-      [
-       -94.57,
-       31.83
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -94.6202,
-     31.6206
-    ]
-   ],
-   "lon": -94.571,
-   "lat": 31.604,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KSHV.FF.W.0078.2026",
    "event": "Flash Flood Warning",
    "severity": "Severe",
@@ -628,6 +630,107 @@
    ],
    "lon": -95.0,
    "lat": 31.52,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KSHV.FF.W.0084.2026",
+   "event": "Flash Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS Shreveport LA",
+   "areas": [
+    "Nacogdoches, TX"
+   ],
+   "counties": [
+    "48347"
+   ],
+   "sent": "2026-12-03T21:55:00Z",
+   "onset": "2026-12-03T21:55:00Z",
+   "ends": "2026-12-04T00:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a2580e091b13d27df1e99f2d1258b15aedb31e84.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -94.57,
+       31.83
+      ],
+      [
+       -94.43,
+       31.8
+      ],
+      [
+       -94.43,
+       31.77
+      ],
+      [
+       -94.41,
+       31.75
+      ],
+      [
+       -94.41,
+       31.67
+      ],
+      [
+       -94.39,
+       31.64
+      ],
+      [
+       -94.56,
+       31.43
+      ],
+      [
+       -94.58,
+       31.43
+      ],
+      [
+       -94.59,
+       31.45
+      ],
+      [
+       -94.62,
+       31.44
+      ],
+      [
+       -94.66,
+       31.46
+      ],
+      [
+       -94.69,
+       31.45
+      ],
+      [
+       -94.73,
+       31.46
+      ],
+      [
+       -94.86,
+       31.51
+      ],
+      [
+       -94.63,
+       31.75
+      ],
+      [
+       -94.57,
+       31.83
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -94.6202,
+     31.6206
+    ]
+   ],
+   "lon": -94.571,
+   "lat": 31.604,
    "countries": [
     "US"
    ]
@@ -2409,73 +2512,6 @@
    ]
   },
   {
-   "id": "KSHV.SV.W.0307.2026",
-   "event": "Severe Thunderstorm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Shreveport LA",
-   "areas": [
-    "Natchitoches, LA",
-    "Sabine, LA"
-   ],
-   "counties": [
-    "22069",
-    "22085"
-   ],
-   "sent": "2026-12-03T21:07:00Z",
-   "onset": "2026-12-03T21:07:00Z",
-   "ends": "2026-12-03T21:45:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4c4cc421aa478376691bd2cd2908882ef7b3c6c2.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -93.39,
-       31.41
-      ],
-      [
-       -93.19,
-       31.72
-      ],
-      [
-       -92.96,
-       31.59
-      ],
-      [
-       -93.2,
-       31.36
-      ],
-      [
-       -93.31,
-       31.36
-      ],
-      [
-       -93.39,
-       31.41
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -93.0825,
-     31.7325
-    ],
-    [
-     -93.5596,
-     31.5604
-    ]
-   ],
-   "lon": -93.24,
-   "lat": 31.475,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KSHV.SV.W.0308.2026",
    "event": "Severe Thunderstorm Warning",
    "severity": "Severe",
@@ -2484,29 +2520,27 @@
    "sender": "NWS Shreveport LA",
    "areas": [
     "De Soto, LA",
-    "Sabine, LA",
-    "Shelby, TX"
+    "Sabine, LA"
    ],
    "counties": [
     "22031",
-    "22085",
-    "48419"
+    "22085"
    ],
-   "sent": "2026-12-03T21:33:00Z",
-   "onset": "2026-12-03T21:33:00Z",
+   "sent": "2026-12-03T22:03:00Z",
+   "onset": "2026-12-03T22:03:00Z",
    "ends": "2026-12-03T22:15:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5c8cbde2b60ba6c3920c29dbf35e4c9a4a7648ae.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4165918173b1da5d82017741ab4a653cfcfae38f.002.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -94.02,
-       31.71
+       -93.85,
+       31.88
       ],
       [
-       -93.86,
-       32.19
+       -93.77,
+       32.15
       ],
       [
        -93.48,
@@ -2529,24 +2563,20 @@
        32.01
       ],
       [
-       -93.87,
-       31.64
+       -93.72,
+       31.78
       ],
       [
-       -93.9,
-       31.64
+       -93.78,
+       31.84
       ],
       [
-       -93.92,
-       31.66
+       -93.82,
+       31.86
       ],
       [
-       -93.95,
-       31.68
-      ],
-      [
-       -94.02,
-       31.71
+       -93.85,
+       31.88
       ]
      ]
     ]
@@ -2560,14 +2590,10 @@
     [
      -93.5596,
      31.5604
-    ],
-    [
-     -94.1426,
-     31.7901
     ]
    ],
-   "lon": -93.741,
-   "lat": 31.864,
+   "lon": -93.649,
+   "lat": 31.957,
    "countries": [
     "US"
    ]
@@ -2667,6 +2693,110 @@
    "onset": "2026-12-04T14:00:00Z",
    "ends": "2026-12-05T02:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e8fd5ee9c52df5bbee51f63f8519f525b8a0b833.027.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.7211.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Kiska to Attu Bering Side"
+   ],
+   "counties": [
+    "58786"
+   ],
+   "sent": "2026-12-03T21:59:00Z",
+   "onset": "2026-12-04T14:00:00Z",
+   "ends": "2026-12-05T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d759ffdf4ba5e32b74e1795b46b6586748e13562.028.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.7212.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Kiska to Attu Pacific Side"
+   ],
+   "counties": [
+    "58787"
+   ],
+   "sent": "2026-12-03T21:59:00Z",
+   "onset": "2026-12-04T14:00:00Z",
+   "ends": "2026-12-05T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d759ffdf4ba5e32b74e1795b46b6586748e13562.029.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.7209.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Adak to Kiska Bering Side"
+   ],
+   "counties": [
+    "58784"
+   ],
+   "sent": "2026-12-03T21:59:00Z",
+   "onset": "2026-12-04T14:00:00Z",
+   "ends": "2026-12-05T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d759ffdf4ba5e32b74e1795b46b6586748e13562.026.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.7210.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Adak to Kiska Pacific Side"
+   ],
+   "counties": [
+    "58785"
+   ],
+   "sent": "2026-12-03T21:59:00Z",
+   "onset": "2026-12-04T14:00:00Z",
+   "ends": "2026-12-05T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d759ffdf4ba5e32b74e1795b46b6586748e13562.027.1",
    "geometry": null,
    "vtec": true,
    "points": [],
