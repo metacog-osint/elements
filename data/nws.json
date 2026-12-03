@@ -209,67 +209,6 @@
    ]
   },
   {
-   "id": "KSGX.FL.W.0002.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS San Diego CA",
-   "areas": [
-    "San Diego, CA"
-   ],
-   "counties": [
-    "06073"
-   ],
-   "sent": "2026-12-02T12:00:00Z",
-   "onset": "2026-12-02T12:00:00Z",
-   "ends": "2026-12-03T01:23:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.52807d31119d3edccb0ac59554209d55f6b63e22.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -117.26,
-       32.79
-      ],
-      [
-       -116.9,
-       32.91
-      ],
-      [
-       -116.86,
-       32.85
-      ],
-      [
-       -117.16,
-       32.73
-      ],
-      [
-       -117.27,
-       32.73
-      ],
-      [
-       -117.26,
-       32.79
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -116.7761,
-     33.0236
-    ]
-   ],
-   "lon": -117.118,
-   "lat": 32.8,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KMLB.FL.W.0003.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -562,87 +501,6 @@
    ],
    "lon": -81.402,
    "lat": 28.982,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KMHX.FL.W.0004.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Newport/Morehead City NC",
-   "areas": [
-    "Greene, NC",
-    "Lenoir, NC",
-    "Pitt, NC"
-   ],
-   "counties": [
-    "37079",
-    "37107",
-    "37147"
-   ],
-   "sent": "2026-12-02T14:30:00Z",
-   "onset": "2026-12-02T14:30:00Z",
-   "ends": "2026-12-05T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a7d5ee1638120a294478fc01797fa7354b092bb7.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -77.66,
-       35.5
-      ],
-      [
-       -77.46,
-       35.44
-      ],
-      [
-       -77.5,
-       35.39
-      ],
-      [
-       -77.74,
-       35.45
-      ],
-      [
-       -77.83,
-       35.59
-      ],
-      [
-       -77.8,
-       35.59
-      ],
-      [
-       -77.77,
-       35.61
-      ],
-      [
-       -77.66,
-       35.5
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -77.6817,
-     35.482
-    ],
-    [
-     -77.6355,
-     35.2401
-    ],
-    [
-     -77.3727,
-     35.5925
-    ]
-   ],
-   "lon": -77.677,
-   "lat": 35.509,
    "countries": [
     "US"
    ]
@@ -1004,10 +862,91 @@
    ]
   },
   {
+   "id": "KMHX.FL.W.0004.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Newport/Morehead City NC",
+   "areas": [
+    "Greene, NC",
+    "Lenoir, NC",
+    "Pitt, NC"
+   ],
+   "counties": [
+    "37079",
+    "37107",
+    "37147"
+   ],
+   "sent": "2026-12-03T00:41:00Z",
+   "onset": "2026-12-03T00:41:00Z",
+   "ends": "2026-12-05T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9568978cf588089fe5d0b024f325a2cfb7606e10.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.66,
+       35.5
+      ],
+      [
+       -77.46,
+       35.44
+      ],
+      [
+       -77.5,
+       35.39
+      ],
+      [
+       -77.74,
+       35.45
+      ],
+      [
+       -77.83,
+       35.59
+      ],
+      [
+       -77.8,
+       35.59
+      ],
+      [
+       -77.77,
+       35.61
+      ],
+      [
+       -77.66,
+       35.5
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -77.6817,
+     35.482
+    ],
+    [
+     -77.6355,
+     35.2401
+    ],
+    [
+     -77.3727,
+     35.5925
+    ]
+   ],
+   "lon": -77.677,
+   "lat": 35.509,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KFGZ.FA.W.0043.2026",
    "event": "Flood Warning",
    "severity": "Severe",
-   "urgency": "Expected",
+   "urgency": "Immediate",
    "certainty": "Likely",
    "sender": "NWS Flagstaff AZ",
    "areas": [
@@ -1018,14 +957,18 @@
     "04005",
     "04025"
    ],
-   "sent": "2026-12-02T22:57:00Z",
-   "onset": "2026-12-02T22:57:00Z",
+   "sent": "2026-12-03T00:47:00Z",
+   "onset": "2026-12-03T00:47:00Z",
    "ends": "2026-12-03T08:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.93e37976c9a593d03a07f2df53b96665478452e1.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7f5d8224320d20ef323231453158e427e5a829cf.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
+      [
+       -111.73,
+       34.93
+      ],
       [
        -111.71,
        34.91
@@ -1077,10 +1020,6 @@
       [
        -111.73,
        34.93
-      ],
-      [
-       -111.71,
-       34.91
       ]
      ]
     ]
@@ -1096,8 +1035,119 @@
      34.6311
     ]
    ],
-   "lon": -111.857,
-   "lat": 34.781,
+   "lon": -111.859,
+   "lat": 34.782,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KVEF.FA.W.0010.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Las Vegas NV",
+   "areas": [
+    "Inyo, CA",
+    "San Bernardino, CA"
+   ],
+   "counties": [
+    "06027",
+    "06071"
+   ],
+   "sent": "2026-12-03T01:03:00Z",
+   "onset": "2026-12-03T01:03:00Z",
+   "ends": "2026-12-03T07:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.862c3718755ab0071140472d5e2ac2564183c0f1.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -116.23,
+       35.78
+      ],
+      [
+       -116.23,
+       35.8
+      ],
+      [
+       -116.25,
+       35.83
+      ],
+      [
+       -116.25,
+       35.85
+      ],
+      [
+       -116.26,
+       35.87
+      ],
+      [
+       -116.24,
+       35.88
+      ],
+      [
+       -116.22,
+       35.88
+      ],
+      [
+       -116.18,
+       35.81
+      ],
+      [
+       -116.18,
+       35.75
+      ],
+      [
+       -116.23,
+       35.68
+      ],
+      [
+       -116.25,
+       35.64
+      ],
+      [
+       -116.22,
+       35.61
+      ],
+      [
+       -116.3,
+       35.6
+      ],
+      [
+       -116.31,
+       35.66
+      ],
+      [
+       -116.28,
+       35.69
+      ],
+      [
+       -116.26,
+       35.72
+      ],
+      [
+       -116.23,
+       35.78
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -117.4042,
+     36.5622
+    ],
+    [
+     -116.1816,
+     34.8567
+    ]
+   ],
+   "lon": -116.242,
+   "lat": 35.755,
    "countries": [
     "US"
    ]
@@ -1483,6 +1533,240 @@
    "onset": "2026-12-02T12:00:00Z",
    "ends": "2026-12-03T14:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f65e0460cc857f0fc0e2ffab76254c4140425b6d.019.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFG.UP.W.1963.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Fairbanks AK",
+   "areas": [
+    "Western US Arctic Offshore"
+   ],
+   "counties": [
+    "58500"
+   ],
+   "sent": "2026-12-03T00:45:00Z",
+   "onset": "2026-12-03T01:00:00Z",
+   "ends": "2026-12-04T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.35b8b714f5e7ff3321f600558aa6b9f2d7906058.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFG.UP.W.8036.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Fairbanks AK",
+   "areas": [
+    "Cape Thompson to Cape Beaufort out to 15 NM"
+   ],
+   "counties": [
+    "58811"
+   ],
+   "sent": "2026-12-03T00:48:00Z",
+   "onset": "2026-12-03T00:00:00Z",
+   "ends": "2026-12-04T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3566734f2ad4b6a2c2c6095322a749b43b70efbf.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFG.UP.W.8042.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Fairbanks AK",
+   "areas": [
+    "Cape Beaufort to Point Franklin from 15 to 85 NM"
+   ],
+   "counties": [
+    "58858"
+   ],
+   "sent": "2026-12-03T00:48:00Z",
+   "onset": "2026-12-03T00:00:00Z",
+   "ends": "2026-12-04T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3566734f2ad4b6a2c2c6095322a749b43b70efbf.007.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFG.UP.W.8040.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Fairbanks AK",
+   "areas": [
+    "Cape Thompson to Cape Beaufort from 15 to 85 NM"
+   ],
+   "counties": [
+    "58857"
+   ],
+   "sent": "2026-12-03T00:48:00Z",
+   "onset": "2026-12-03T00:00:00Z",
+   "ends": "2026-12-04T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3566734f2ad4b6a2c2c6095322a749b43b70efbf.006.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFG.UP.W.9578.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Fairbanks AK",
+   "areas": [
+    "Cape Stephens to Moses Point out to 15 NM"
+   ],
+   "counties": [
+    "58804"
+   ],
+   "sent": "2026-12-03T00:49:00Z",
+   "onset": "2026-12-03T00:00:00Z",
+   "ends": "2026-12-03T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7f0b0d5c030236bc7cfa594dc040a16a6810916.004.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFG.UP.W.9583.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Fairbanks AK",
+   "areas": [
+    "Wales to Cape Espenberg out to 15 NM"
+   ],
+   "counties": [
+    "58807"
+   ],
+   "sent": "2026-12-03T00:49:00Z",
+   "onset": "2026-12-03T00:00:00Z",
+   "ends": "2026-12-04T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7f0b0d5c030236bc7cfa594dc040a16a6810916.007.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFG.UP.W.9592.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Fairbanks AK",
+   "areas": [
+    "Wales to Cape Thompson greater than 15 NM"
+   ],
+   "counties": [
+    "58856"
+   ],
+   "sent": "2026-12-03T00:49:00Z",
+   "onset": "2026-12-03T00:00:00Z",
+   "ends": "2026-12-03T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7f0b0d5c030236bc7cfa594dc040a16a6810916.019.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFG.UP.W.9582.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Fairbanks AK",
+   "areas": [
+    "Sledge Island to Wales out to 15 NM"
+   ],
+   "counties": [
+    "58806"
+   ],
+   "sent": "2026-12-03T00:49:00Z",
+   "onset": "2026-12-03T14:00:00Z",
+   "ends": "2026-12-04T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7f0b0d5c030236bc7cfa594dc040a16a6810916.006.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFG.UP.W.9587.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Fairbanks AK",
+   "areas": [
+    "Cape Krusenstern to Cape Thompson out to 15 NM"
+   ],
+   "counties": [
+    "58810"
+   ],
+   "sent": "2026-12-03T00:49:00Z",
+   "onset": "2026-12-03T00:00:00Z",
+   "ends": "2026-12-04T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7f0b0d5c030236bc7cfa594dc040a16a6810916.010.1",
    "geometry": null,
    "vtec": true,
    "points": [],
