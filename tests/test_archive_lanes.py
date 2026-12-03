@@ -183,12 +183,27 @@ class TestWorkflowLanes(unittest.TestCase):
         text = STEPS[ARCHIVE_STEP]
         self.assertIn("if: ${{ !cancelled() }}", text)
         self.assertIn("GH_TOKEN: ${{ secrets.TIC_ARCHIVE_TOKEN }}", text)
-        self.assertNotIn("github.token", text)
+        # The workflow token is there only for the public FIRMS fallback, and only that command gets it.
+        self.assertEqual(text.count("github.token"), 1)
+        self.assertIn("ELEMENTS_TOKEN: ${{ github.token }}", text)
+        self.assertEqual(text.count("$ELEMENTS_TOKEN"), 1)
+        self.assertIn('GH_TOKEN="$ELEMENTS_TOKEN" python tools/elements.py firms-publish', text)
         self.assertNotIn("|| true", text)
         self.assertNotIn("continue-on-error", text)
         self.assertIn('[ -z "$GH_TOKEN" ]', text)
         self.assertEqual(text.count("exit 1"), 2)            # token missing; any lane failed
-        self.assertEqual(text.count("|| failed=1"), 4)       # each lane tried even if another failed
+        self.assertEqual(text.count("|| failed=1"), 3)       # each lane tried even if another failed
+        self.assertEqual(text.count("failed=1\n"), 4)        # ... the firms-cells lane in its if, with the fallback
+
+    def test_a_failed_firms_cells_put_publishes_the_hour(self):
+        # Once public uploads stop, the lane is the hour's only copy: a failed put sends it to the public release.
+        flat = STEPS[ARCHIVE_STEP].replace("\\\n", " ")
+        self.assertRegex(flat, r"if ! python tools/tic_archive\.py put --program elements --lane firms-cells "
+                               r"--src \.firms-cells; then\s+failed=1\s+GH_TOKEN=\"\$ELEMENTS_TOKEN\" python "
+                               r"tools/elements\.py firms-publish")
+        store = step("Store this hour's FIRMS cells")
+        self.assertIn("TIC_ARCHIVE_TOKEN: ${{ secrets.TIC_ARCHIVE_TOKEN }}", store)
+        self.assertIn("GH_TOKEN: ${{ github.token }}", store)
 
     def test_each_lane_only_after_the_step_that_writes_it(self):
         text = STEPS[ARCHIVE_STEP]
@@ -207,7 +222,8 @@ class TestWorkflowLanes(unittest.TestCase):
                 "firms-cells": r'if \[ -d \.firms-cells \] && \[ -n "\$\(ls -A \.firms-cells\)" \]; then',
                 "site": r'if \[ "\$DEPLOYED" = "true" \]; then'}
         for lane, cond in gate.items():
-            self.assertRegex(flat, cond + r"\s+python tools/tic_archive\.py put --program elements --lane " + lane + " ")
+            self.assertRegex(flat, cond + r"\s+(if ! )?python tools/tic_archive\.py put --program elements --lane "
+                             + lane + " ")
 
     def test_every_run_output_is_inside_an_archived_folder(self):
         # Where the code writes: data/ (collect), history/ (history), .firms-cells/ (firms-store), site/ (build).
