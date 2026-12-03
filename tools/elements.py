@@ -124,7 +124,7 @@ def log_history(now: datetime | None = None) -> list:
     state = history.load_state(HIST)
     fc = feed.build(d, now, ended=gone, open_ids=set(state.get("open") or {}))
     keep_ended_version(state, gone)
-    state, lines = history.update(state, fc, d["health"], now, caught_items(d, now))
+    state, lines = history.update(state, fc, d["health"], now, caught_items(d, now), edits=True)   # edited lines: kit 0.6.20
     history.append_log(HIST, lines)
     history.close_days(HIST, now.strftime("%Y-%m-%d"))
     history.save_state(HIST, state)
@@ -222,8 +222,8 @@ def main(argv=None) -> int:
         return 0
     if cmd == "history":
         lines = log_history()
-        n = {c: sum(1 for x in lines if x["change"] == c) for c in ("new", "changed", "ended")}
-        print(f"history: {n['new']} new, {n['changed']} changed, {n['ended']} ended "
+        n = {c: sum(1 for x in lines if x["change"] == c) for c in ("new", "changed", "edited", "ended")}
+        print(f"history: {n['new']} new, {n['changed']} changed, {n['edited']} edited, {n['ended']} ended "
               f"({sum(1 for x in lines if x.get('seen_live') is False) // 2} caught between runs)")
         # Record-only lanes outside the feed (ideas#233). A failed lane is a warning and never fails this step.
         for line in wider.update_all(HIST, datetime.now(timezone.utc)):
