@@ -1112,6 +1112,71 @@
    ]
   },
   {
+   "id": "KPSR.FA.W.0051.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Phoenix AZ",
+   "areas": [
+    "Gila, AZ"
+   ],
+   "counties": [
+    "04007"
+   ],
+   "sent": "2026-12-03T02:44:00Z",
+   "onset": "2026-12-03T02:44:00Z",
+   "ends": "2026-12-03T15:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.611971d9f404cbbe8f79374aa69034994fadadd9.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -111.18,
+       33.82
+      ],
+      [
+       -111.26,
+       33.76
+      ],
+      [
+       -111.32,
+       33.84
+      ],
+      [
+       -111.33,
+       33.87
+      ],
+      [
+       -111.32,
+       33.93
+      ],
+      [
+       -111.26,
+       33.9
+      ],
+      [
+       -111.18,
+       33.82
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -110.8119,
+     33.7896
+    ]
+   ],
+   "lon": -111.264,
+   "lat": 33.849,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "PAFG.UP.W.4701.2026",
    "event": "Heavy Freezing Spray Warning",
    "severity": "Severe",
@@ -1549,44 +1614,6 @@
    "points": [],
    "lon": null,
    "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KMAF.HW.W.0025.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Midland/Odessa TX",
-   "areas": [
-    "Guadalupe Mountains of Eddy County",
-    "Guadalupe Mountains Above 7000 Feet",
-    "Guadalupe and Delaware Mountains"
-   ],
-   "counties": [
-    "35015",
-    "48109"
-   ],
-   "sent": "2026-12-02T17:46:00Z",
-   "onset": "2026-12-02T22:00:00Z",
-   "ends": "2026-12-03T03:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b193206f0209a74bc01988b3edadaf0cc14a112c.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -104.3064,
-     32.4578
-    ],
-    [
-     -104.5269,
-     31.4459
-    ]
-   ],
-   "lon": -104.417,
-   "lat": 31.952,
    "countries": [
     "US"
    ]
