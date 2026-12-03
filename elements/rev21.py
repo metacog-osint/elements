@@ -59,9 +59,11 @@ def event(p: dict, start, end=None, precision: str | None = None) -> None:
         p["event_time_precision"] = precision
 
 
-def signal(p: dict, name: str, value, unit: str) -> None:
+def signal(p: dict, name: str, value, unit: str, tail: str = "high") -> None:
+    """The one number an item's tier rests on. tail is the direction that is unusual: every Elements signal is an
+    issuer's level or a count, where higher is the rarer reading, so COP can rank it (contract field signal.tail)."""
     if isinstance(value, (int, float)) and not isinstance(value, bool):
-        p["signal"] = {"name": name, "value": value, "unit": unit}
+        p["signal"] = {"name": name, "value": value, "unit": unit, "tail": tail}
 
 
 def stamp(p: dict, change: str, at) -> None:
@@ -137,7 +139,7 @@ def _lane_fields(p: dict) -> None:
         event(p, m.get("window_start"), m.get("window_end"))
         signal(p, "VIIRS fire and heat detections, past 24 hours", m.get("detections"), "detections")
         if "signal" in p and m.get("baseline_median") is not None:   # the country's baseline (feed.fire_baseline)
-            p["signal"].update({"expected": m["baseline_median"], "tail": "high", "baseline_n": m["baseline_days"]})
+            p["signal"].update({"expected": m["baseline_median"], "baseline_n": m["baseline_days"]})
 
 
 def regrade(p: dict) -> None:
