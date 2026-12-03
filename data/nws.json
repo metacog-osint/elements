@@ -39,10 +39,10 @@
    "counties": [
     "04025"
    ],
-   "sent": "2026-12-03T01:47:00Z",
-   "onset": "2026-12-03T01:47:00Z",
+   "sent": "2026-12-03T04:57:00Z",
+   "onset": "2026-12-03T04:57:00Z",
    "ends": "2026-12-03T05:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fb28720c309924167e5e3ffcc777833ca4b53184.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3205e888819f64669162dd2379c9da7bcb38a037.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
@@ -1278,6 +1278,95 @@
    ]
   },
   {
+   "id": "KTWC.FA.W.0022.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Tucson AZ",
+   "areas": [
+    "Pima, AZ"
+   ],
+   "counties": [
+    "04019"
+   ],
+   "sent": "2026-12-03T04:41:00Z",
+   "onset": "2026-12-03T04:41:00Z",
+   "ends": "2026-12-03T16:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8b25e7257fad62635e4b8ae9443bc66fd60d31c8.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -112.43,
+       31.76
+      ],
+      [
+       -112.38,
+       31.88
+      ],
+      [
+       -112.36,
+       31.97
+      ],
+      [
+       -112.26,
+       31.97
+      ],
+      [
+       -112.21,
+       31.95
+      ],
+      [
+       -112.14,
+       31.88
+      ],
+      [
+       -112.16,
+       31.86
+      ],
+      [
+       -112.22,
+       31.91
+      ],
+      [
+       -112.26,
+       31.94
+      ],
+      [
+       -112.33,
+       31.95
+      ],
+      [
+       -112.33,
+       31.87
+      ],
+      [
+       -112.38,
+       31.75
+      ],
+      [
+       -112.43,
+       31.76
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -111.7837,
+     32.128
+    ]
+   ],
+   "lon": -112.299,
+   "lat": 31.881,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "PAFG.UP.W.4701.2026",
    "event": "Heavy Freezing Spray Warning",
    "severity": "Severe",
@@ -1838,37 +1927,6 @@
    ]
   },
   {
-   "id": "PAJK.WS.W.0018.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Juneau AK",
-   "areas": [
-    "Municipality of Skagway"
-   ],
-   "counties": [
-    "02230"
-   ],
-   "sent": "2026-12-02T20:57:00Z",
-   "onset": "2026-12-03T18:00:00Z",
-   "ends": "2026-12-04T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fee35c84505f76c8164a74ac14f374cb629efc4c.001.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -135.3383,
-     59.5604
-    ]
-   ],
-   "lon": -135.338,
-   "lat": 59.56,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KPUB.WS.W.0008.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -1936,6 +1994,37 @@
    ],
    "lon": -104.457,
    "lat": 39.428,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAJK.WS.W.0018.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Juneau AK",
+   "areas": [
+    "Municipality of Skagway"
+   ],
+   "counties": [
+    "02230"
+   ],
+   "sent": "2026-12-03T04:37:00Z",
+   "onset": "2026-12-03T18:00:00Z",
+   "ends": "2026-12-04T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1d55dd790ecec8f0687b878894be335428e3f99b.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -135.3383,
+     59.5604
+    ]
+   ],
+   "lon": -135.338,
+   "lat": 59.56,
    "countries": [
     "US"
    ]
