@@ -1,63 +1,6 @@
 {
  "records": [
   {
-   "id": "KSHV.TO.W.0061.2026",
-   "event": "Tornado Warning",
-   "severity": "Extreme",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Shreveport LA",
-   "areas": [
-    "Winn, LA"
-   ],
-   "counties": [
-    "22127"
-   ],
-   "sent": "2026-12-03T22:35:00Z",
-   "onset": "2026-12-03T22:35:00Z",
-   "ends": "2026-12-03T22:45:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.14b26a97ec0c26fcc2480ddbf914a42c98ef9548.002.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -92.61,
-       31.88
-      ],
-      [
-       -92.79,
-       31.77
-      ],
-      [
-       -92.89,
-       31.85
-      ],
-      [
-       -92.8,
-       31.95
-      ],
-      [
-       -92.61,
-       31.88
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -92.6413,
-     31.9412
-    ]
-   ],
-   "lon": -92.74,
-   "lat": 31.866,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KSHV.TO.A.0707.2026",
    "event": "Tornado Watch",
    "severity": "Extreme",
@@ -2373,47 +2316,73 @@
    ]
   },
   {
-   "id": "KHGX.SV.W.0111.2026",
+   "id": "KLCH.SV.W.0104.2026",
    "event": "Severe Thunderstorm Warning",
    "severity": "Severe",
    "urgency": "Immediate",
    "certainty": "Observed",
-   "sender": "NWS Houston/Galveston TX",
+   "sender": "NWS Lake Charles LA",
    "areas": [
-    "Polk, TX",
-    "San Jacinto, TX"
+    "Vernon, LA"
    ],
    "counties": [
-    "48373",
-    "48407"
+    "22115"
    ],
-   "sent": "2026-12-03T22:29:00Z",
-   "onset": "2026-12-03T22:29:00Z",
-   "ends": "2026-12-03T23:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f2a54fbd4efc992b629b84c461c9a2c953064ca2.001.1",
+   "sent": "2026-12-03T22:49:00Z",
+   "onset": "2026-12-03T22:49:00Z",
+   "ends": "2026-12-03T23:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9ad648babcacb23f8ebcee1d7f4da227670526a9.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -95.14,
-       30.58
+       -93.31,
+       31.14
       ],
       [
-       -95.06,
-       30.73
+       -93.19,
+       31.36
       ],
       [
-       -94.95,
-       30.68
+       -92.99,
+       31.36
       ],
       [
-       -95.08,
-       30.55
+       -92.98,
+       31.35
       ],
       [
-       -95.14,
-       30.58
+       -92.98,
+       31.34
+      ],
+      [
+       -92.96,
+       31.34
+      ],
+      [
+       -92.96,
+       31.33
+      ],
+      [
+       -92.93,
+       31.33
+      ],
+      [
+       -92.93,
+       31.32
+      ],
+      [
+       -92.91,
+       31.32
+      ],
+      [
+       -93.22,
+       31.09
+      ],
+      [
+       -93.31,
+       31.14
       ]
      ]
     ]
@@ -2421,16 +2390,205 @@
    "vtec": true,
    "points": [
     [
-     -94.8373,
-     30.7846
-    ],
-    [
-     -95.1631,
-     30.5744
+     -93.1883,
+     31.1028
     ]
    ],
-   "lon": -95.074,
-   "lat": 30.624,
+   "lon": -93.056,
+   "lat": 31.285,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLCH.SV.W.0105.2026",
+   "event": "Severe Thunderstorm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Lake Charles LA",
+   "areas": [
+    "Beauregard, LA",
+    "Vernon, LA"
+   ],
+   "counties": [
+    "22011",
+    "22115"
+   ],
+   "sent": "2026-12-03T22:59:00Z",
+   "onset": "2026-12-03T22:59:00Z",
+   "ends": "2026-12-03T23:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c63efd9ee6e4d29f9e3e467398948e03d6c5d35e.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -93.46,
+       30.78
+      ],
+      [
+       -93.53,
+       30.82
+      ],
+      [
+       -93.53,
+       30.94
+      ],
+      [
+       -93.5,
+       31.03
+      ],
+      [
+       -93.2,
+       30.98
+      ],
+      [
+       -93.46,
+       30.78
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -93.3403,
+     30.645
+    ],
+    [
+     -93.1883,
+     31.1028
+    ]
+   ],
+   "lon": -93.447,
+   "lat": 30.888,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KHGX.SV.W.0113.2026",
+   "event": "Severe Thunderstorm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Houston/Galveston TX",
+   "areas": [
+    "Harris, TX"
+   ],
+   "counties": [
+    "48201"
+   ],
+   "sent": "2026-12-03T22:59:00Z",
+   "onset": "2026-12-03T22:59:00Z",
+   "ends": "2026-12-03T23:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a51dac26ef2e017d67dec709ea8d2b7c66a62e02.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -95.71,
+       29.87
+      ],
+      [
+       -95.76,
+       29.91
+      ],
+      [
+       -95.62,
+       30.1
+      ],
+      [
+       -95.49,
+       29.98
+      ],
+      [
+       -95.71,
+       29.87
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -95.393,
+     29.8573
+    ]
+   ],
+   "lon": -95.658,
+   "lat": 29.946,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KSHV.SV.W.0309.2026",
+   "event": "Severe Thunderstorm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Shreveport LA",
+   "areas": [
+    "Grant, LA",
+    "Natchitoches, LA",
+    "Winn, LA"
+   ],
+   "counties": [
+    "22043",
+    "22069",
+    "22127"
+   ],
+   "sent": "2026-12-03T23:04:00Z",
+   "onset": "2026-12-03T23:04:00Z",
+   "ends": "2026-12-03T23:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e81788cc032548d4ae1fa2d3235863f0b07aa3ce.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -93.01,
+       31.43
+      ],
+      [
+       -93.14,
+       31.6
+      ],
+      [
+       -92.85,
+       31.91
+      ],
+      [
+       -92.57,
+       31.74
+      ],
+      [
+       -93.01,
+       31.43
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -92.5617,
+     31.5978
+    ],
+    [
+     -93.0825,
+     31.7325
+    ],
+    [
+     -92.6413,
+     31.9412
+    ]
+   ],
+   "lon": -92.916,
+   "lat": 31.622,
    "countries": [
     "US"
    ]
