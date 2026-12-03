@@ -42,6 +42,7 @@
   function lane(f) { return f.properties.id.split(":")[1]; }
   // The NRC's emergency classes on the page's colours: Unusual Event yellow, Alert orange, Site Area and General
   // Emergency red (the classes' own words go with every use).
+  var NRC_W = 30, NRC_H = 16, NRC_GAP = 3;   // event badge size on the map, and the clear space kept between badges
   function nrcColour(level) { return level >= 3 ? "red" : level === 2 ? "orange" : level === 1 ? "yellow" : "none"; }
   function cap(s) { return s ? s.charAt(0).toUpperCase() + s.slice(1) : s; }
 
@@ -363,17 +364,52 @@
         + "\nAs the licensee reported it; the report gives no reason"))
         .addTo(layers.nrc);
     });
+    var nrcBadges = [];
     by["nrc-event"].forEach(function (f) {
       if (!f.geometry) return;
       var p = f.properties, m = p.measures, c = f.geometry.coordinates;
       var cls = "a-" + (p.tier === "anomaly" ? nrcColour(m.emergency_level) : "none");
-      tag(L.marker([c[1], c[0]], { keyboard: true, title: p.title, zIndexOffset: 450,
-        icon: L.divIcon({ className: "nrc-icon " + cls, html: "", iconSize: [30, 16] }) }), f)
+      var mk = L.marker([c[1], c[0]], { keyboard: true, title: p.title, zIndexOffset: 450,
+        icon: L.divIcon({ className: "nrc-icon " + cls, html: "", iconSize: [NRC_W, NRC_H] }) });
+      nrcBadges.push({ m: mk, lv: p.tier === "anomaly" ? m.emergency_level || 0 : 0, at: m.notified || "" });
+      tag(mk, f)
         .bindTooltip(tip(p.title + "\n" + (m.emergency_class || "Emergency class not given") + ", notified " + when(m.notified)
           + (m.retracted ? "\nRetracted" : "") + (m.text_reports_termination ? "\nThe NRC's text reports the emergency terminated" : "")))
-        .on("add", function (ev) { ev.target.getElement().textContent = "NRC"; })
+        .on("add", function (ev) { ev.target.getElement().textContent = "NRC"; spreadNrcSoon(); })
         .addTo(layers.nrc);
     });
+    // Badges for events at nearby facilities would sit on one another at a wide zoom. Each badge keeps its own point
+    // if it is clear of the others; otherwise it moves up in steps until it is, highest emergency class placed first,
+    // with a leader line down to its facility.
+    var nrcTimer = null;
+    function spreadNrcSoon() { if (!nrcTimer) nrcTimer = setTimeout(function () { nrcTimer = null; spreadNrc(); }, 0); }
+    function spreadNrc() {
+      var placed = [];
+      nrcBadges.slice().sort(function (x, y) { return y.lv - x.lv || y.at.localeCompare(x.at); }).forEach(function (b) {
+        var el = b.m.getElement();
+        if (!b.m._map || !el) return;
+        var pt = map.latLngToLayerPoint(b.m.getLatLng()), dy = 0;
+        for (var k = 0; k < 60; k++) {
+          dy = -k * (NRC_H + NRC_GAP);
+          var x = pt.x, y = pt.y + dy;
+          if (!placed.some(function (q) { return Math.abs(q.x - x) < NRC_W + NRC_GAP && Math.abs(q.y - y) < NRC_H + NRC_GAP; })) break;
+        }
+        placed.push({ x: pt.x, y: pt.y + dy, py: pt.y, el: el });
+        el.style.marginTop = (dy - NRC_H / 2) + "px";
+      });
+      // The leader runs from the badge's foot to its point, stopping clear of any badge in its way.
+      placed.forEach(function (b) {
+        var foot = b.y + NRC_H / 2, end = b.py;
+        placed.forEach(function (q) {
+          if (q !== b && Math.abs(q.x - b.x) < NRC_W / 2 + NRC_GAP && q.y > b.y && q.y - NRC_H / 2 - NRC_GAP < end)
+            end = q.y - NRC_H / 2 - NRC_GAP;
+        });
+        var lead = Math.max(0, end - foot);
+        b.el.style.setProperty("--lead", lead + "px");
+        b.el.classList.toggle("moved", b.y !== b.py && lead >= NRC_GAP);
+      });
+    }
+    map.on("zoomend", spreadNrc);
     layers.nrc.addTo(map);
 
     document.querySelectorAll(".layers input").forEach(function (box) {

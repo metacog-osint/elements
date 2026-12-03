@@ -100,6 +100,9 @@ a { color: var(--link); }
 .nrc-icon.a-yellow { background: var(--a-yellow); color: var(--on-orange); }
 .nrc-icon.a-orange { background: var(--a-orange); color: var(--on-orange); } .nrc-icon.a-red { background: var(--a-red); color: var(--on-red); }
 .legend .lg-nrc { display: inline-block; width: 30px; margin-right: 4px; }
+/* A badge moved up off its facility, clear of another badge, draws a line down to the facility's point. */
+.leaflet-marker-icon.nrc-icon.moved::after { content: ""; position: absolute; left: 50%; top: 100%; width: 1.5px;
+  margin-left: -.75px; height: var(--lead, 0); background: var(--ink); pointer-events: none; }
 /* On the map, volcano and tsunami markers are focusable buttons, so each is a box at least 24 px each way (WCAG 2.2
    target size, 2.5.8) with the same visible shape drawn inside it; the legend keeps the plain shape. */
 .leaflet-marker-icon.vo-icon, .leaflet-marker-icon.ts-icon { background: none; box-shadow: none; clip-path: none; filter: none; }
