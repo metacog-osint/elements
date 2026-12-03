@@ -582,8 +582,8 @@ def build(d: dict, now: datetime | None = None, state: dict | None = None, since
             if independent:   # a second, independent catalogue reports the same earthquake
                 p["sources"].append({**SRC["emsc"], "url": e["url"], "accessed_at": fe})
                 c = rev21.corroboration(q, e)
-                if c and c["corroborated_at"] > p["published_at"]:
-                    c["corroborated_at"] = max(c["first_reported_at"], p["published_at"])
+                if c and c["verified_at"] > p["published_at"]:
+                    c["verified_at"] = max(c["first_reported_at"], p["published_at"])
                 if c and c["first_reported_at"] <= p["published_at"]:
                     p["corroboration"] = c
         feats.append({"type": "Feature", "geometry": _pt(q["lon"], q["lat"]), "properties": p})
