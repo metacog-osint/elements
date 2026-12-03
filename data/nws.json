@@ -1,6 +1,117 @@
 {
  "records": [
   {
+   "id": "KFGZ.FF.W.0224.2026",
+   "event": "Flash Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS Flagstaff AZ",
+   "areas": [
+    "Coconino, AZ",
+    "Navajo, AZ"
+   ],
+   "counties": [
+    "04005",
+    "04017"
+   ],
+   "sent": "2026-12-03T06:49:00Z",
+   "onset": "2026-12-03T06:49:00Z",
+   "ends": "2026-12-03T12:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.99ca692ed1ebdf00e03ad8ac729298d5faf5c955.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -110.79,
+       35.28
+      ],
+      [
+       -110.73,
+       35.23
+      ],
+      [
+       -110.68,
+       35.21
+      ],
+      [
+       -110.64,
+       35.16
+      ],
+      [
+       -110.64,
+       35.04
+      ],
+      [
+       -110.68,
+       35.04
+      ],
+      [
+       -110.68,
+       35.13
+      ],
+      [
+       -110.72,
+       35.16
+      ],
+      [
+       -110.75,
+       35.16
+      ],
+      [
+       -110.79,
+       35.22
+      ],
+      [
+       -110.85,
+       35.25
+      ],
+      [
+       -110.96,
+       35.26
+      ],
+      [
+       -111.03,
+       35.34
+      ],
+      [
+       -111.02,
+       35.35
+      ],
+      [
+       -110.96,
+       35.3
+      ],
+      [
+       -110.87,
+       35.3
+      ],
+      [
+       -110.79,
+       35.28
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -111.7737,
+     35.8297
+    ],
+    [
+     -110.321,
+     35.3908
+    ]
+   ],
+   "lon": -110.799,
+   "lat": 35.218,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KPSR.FA.W.0045.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -198,117 +309,6 @@
    ],
    "lon": -77.677,
    "lat": 35.509,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KVEF.FA.W.0010.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Las Vegas NV",
-   "areas": [
-    "Inyo, CA",
-    "San Bernardino, CA"
-   ],
-   "counties": [
-    "06027",
-    "06071"
-   ],
-   "sent": "2026-12-03T01:03:00Z",
-   "onset": "2026-12-03T01:03:00Z",
-   "ends": "2026-12-03T07:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.862c3718755ab0071140472d5e2ac2564183c0f1.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -116.23,
-       35.78
-      ],
-      [
-       -116.23,
-       35.8
-      ],
-      [
-       -116.25,
-       35.83
-      ],
-      [
-       -116.25,
-       35.85
-      ],
-      [
-       -116.26,
-       35.87
-      ],
-      [
-       -116.24,
-       35.88
-      ],
-      [
-       -116.22,
-       35.88
-      ],
-      [
-       -116.18,
-       35.81
-      ],
-      [
-       -116.18,
-       35.75
-      ],
-      [
-       -116.23,
-       35.68
-      ],
-      [
-       -116.25,
-       35.64
-      ],
-      [
-       -116.22,
-       35.61
-      ],
-      [
-       -116.3,
-       35.6
-      ],
-      [
-       -116.31,
-       35.66
-      ],
-      [
-       -116.28,
-       35.69
-      ],
-      [
-       -116.26,
-       35.72
-      ],
-      [
-       -116.23,
-       35.78
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -117.4042,
-     36.5622
-    ],
-    [
-     -116.1816,
-     34.8567
-    ]
-   ],
-   "lon": -116.242,
-   "lat": 35.755,
    "countries": [
     "US"
    ]
@@ -1165,10 +1165,121 @@
    ]
   },
   {
-   "id": "KFGZ.FA.W.0044.2026",
+   "id": "KVEF.FA.W.0010.2026",
    "event": "Flood Warning",
    "severity": "Severe",
    "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Las Vegas NV",
+   "areas": [
+    "Inyo, CA",
+    "San Bernardino, CA"
+   ],
+   "counties": [
+    "06027",
+    "06071"
+   ],
+   "sent": "2026-12-03T06:52:00Z",
+   "onset": "2026-12-03T06:52:00Z",
+   "ends": "2026-12-03T09:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1cfb38073b2e125d064e7df82be7460063e318e9.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -116.23,
+       35.78
+      ],
+      [
+       -116.23,
+       35.8
+      ],
+      [
+       -116.25,
+       35.83
+      ],
+      [
+       -116.25,
+       35.85
+      ],
+      [
+       -116.26,
+       35.87
+      ],
+      [
+       -116.24,
+       35.88
+      ],
+      [
+       -116.22,
+       35.88
+      ],
+      [
+       -116.18,
+       35.81
+      ],
+      [
+       -116.18,
+       35.75
+      ],
+      [
+       -116.23,
+       35.68
+      ],
+      [
+       -116.25,
+       35.64
+      ],
+      [
+       -116.22,
+       35.61
+      ],
+      [
+       -116.3,
+       35.6
+      ],
+      [
+       -116.31,
+       35.66
+      ],
+      [
+       -116.28,
+       35.69
+      ],
+      [
+       -116.26,
+       35.72
+      ],
+      [
+       -116.23,
+       35.78
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -117.4042,
+     36.5622
+    ],
+    [
+     -116.1816,
+     34.8567
+    ]
+   ],
+   "lon": -116.242,
+   "lat": 35.755,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KFGZ.FA.W.0044.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
    "certainty": "Likely",
    "sender": "NWS Flagstaff AZ",
    "areas": [
@@ -1177,10 +1288,10 @@
    "counties": [
     "04025"
    ],
-   "sent": "2026-12-03T05:52:00Z",
-   "onset": "2026-12-03T05:52:00Z",
+   "sent": "2026-12-03T06:59:00Z",
+   "onset": "2026-12-03T06:59:00Z",
    "ends": "2026-12-03T08:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.092697419a4e945fc90b69efddfcf25141a46ad2.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b70a98931436bc4f55529dc2690b338b4174f447.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
@@ -1769,86 +1880,6 @@
    ]
   },
   {
-   "id": "KLKN.WS.W.0004.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Elko NV",
-   "areas": [
-    "Northern Elko County",
-    "White Pine County",
-    "Southern Lander County and Southern Eureka County",
-    "Ruby Mountains and East Humboldt Range"
-   ],
-   "counties": [
-    "32007",
-    "32011",
-    "32015",
-    "32033"
-   ],
-   "sent": "2026-12-02T20:13:00Z",
-   "onset": "2026-12-04T06:00:00Z",
-   "ends": "2026-12-05T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3c5c8a0686b6d8bedba784e434b3093f0f76df44.002.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -115.3514,
-     41.1411
-    ],
-    [
-     -116.2722,
-     39.9778
-    ],
-    [
-     -117.0472,
-     39.9002
-    ],
-    [
-     -114.9006,
-     39.4182
-    ]
-   ],
-   "lon": -115.893,
-   "lat": 40.109,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KPUB.WS.W.0008.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Pueblo CO",
-   "areas": [
-    "Northern El Paso County/Monument Ridge/Rampart Range Below 7500 Ft"
-   ],
-   "counties": [
-    "08041"
-   ],
-   "sent": "2026-12-03T01:15:00Z",
-   "onset": "2026-12-03T09:00:00Z",
-   "ends": "2026-12-03T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a6230b08c3f0793c7941af3e2c479f54495274fb.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -104.5277,
-     38.8311
-    ]
-   ],
-   "lon": -104.528,
-   "lat": 38.831,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KBOU.WS.W.0008.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -1916,6 +1947,86 @@
    ],
    "lon": -135.338,
    "lat": 59.56,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLKN.WS.W.0004.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Elko NV",
+   "areas": [
+    "Ruby Mountains and East Humboldt Range",
+    "Northern Elko County",
+    "White Pine County",
+    "Southern Lander County and Southern Eureka County"
+   ],
+   "counties": [
+    "32007",
+    "32011",
+    "32015",
+    "32033"
+   ],
+   "sent": "2026-12-03T06:50:00Z",
+   "onset": "2026-12-04T00:00:00Z",
+   "ends": "2026-12-05T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2552cbf6333ef488302d1542ebc516d0de1cf3cf.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -115.3514,
+     41.1411
+    ],
+    [
+     -116.2722,
+     39.9778
+    ],
+    [
+     -117.0472,
+     39.9002
+    ],
+    [
+     -114.9006,
+     39.4182
+    ]
+   ],
+   "lon": -115.893,
+   "lat": 40.109,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPUB.WS.W.0008.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Pueblo CO",
+   "areas": [
+    "Northern El Paso County/Monument Ridge/Rampart Range Below 7500 Ft"
+   ],
+   "counties": [
+    "08041"
+   ],
+   "sent": "2026-12-03T07:04:00Z",
+   "onset": "2026-12-03T09:00:00Z",
+   "ends": "2026-12-03T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6eb51814cda214e947a7d5cea5da1d7373f1edb5.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -104.5277,
+     38.8311
+    ]
+   ],
+   "lon": -104.528,
+   "lat": 38.831,
    "countries": [
     "US"
    ]
@@ -2110,6 +2221,42 @@
    ],
    "lon": -111.99,
    "lat": 45.326,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KRIW.WS.A.0008.2026",
+   "event": "Winter Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Riverton WY",
+   "areas": [
+    "Salt River and Wyoming Ranges"
+   ],
+   "counties": [
+    "56023",
+    "56035"
+   ],
+   "sent": "2026-12-03T06:53:00Z",
+   "onset": "2026-12-04T06:00:00Z",
+   "ends": "2026-12-06T03:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.921a0c311ae600f6ee8e234c66dd8bbf57473f52.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -110.683,
+     42.23
+    ],
+    [
+     -109.9162,
+     42.7679
+    ]
+   ],
+   "lon": -110.3,
+   "lat": 42.499,
    "countries": [
     "US"
    ]
