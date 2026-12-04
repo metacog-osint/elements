@@ -566,87 +566,6 @@
    ]
   },
   {
-   "id": "KMHX.FL.W.0004.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Newport/Morehead City NC",
-   "areas": [
-    "Greene, NC",
-    "Lenoir, NC",
-    "Pitt, NC"
-   ],
-   "counties": [
-    "37079",
-    "37107",
-    "37147"
-   ],
-   "sent": "2026-12-04T01:00:00Z",
-   "onset": "2026-12-04T01:00:00Z",
-   "ends": "2026-12-05T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.80415b5b48740f9ed4e1ca93f4b63b8b61dd4e1a.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -77.66,
-       35.5
-      ],
-      [
-       -77.46,
-       35.44
-      ],
-      [
-       -77.5,
-       35.39
-      ],
-      [
-       -77.74,
-       35.45
-      ],
-      [
-       -77.83,
-       35.59
-      ],
-      [
-       -77.8,
-       35.59
-      ],
-      [
-       -77.77,
-       35.61
-      ],
-      [
-       -77.66,
-       35.5
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -77.6817,
-     35.482
-    ],
-    [
-     -77.6355,
-     35.2401
-    ],
-    [
-     -77.3727,
-     35.5925
-    ]
-   ],
-   "lon": -77.677,
-   "lat": 35.509,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KTWC.FA.W.0022.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -1834,40 +1753,32 @@
    ]
   },
   {
-   "id": "KPSR.FZ.A.0003.2026",
-   "event": "Freeze Watch",
+   "id": "KLOX.FZ.W.0005.2026",
+   "event": "Freeze Warning",
    "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Phoenix AZ",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Los Angeles/Oxnard CA",
    "areas": [
-    "San Carlos",
-    "Globe/Miami",
-    "Mazatzal Mountains",
-    "Aguila Valley"
+    "Antelope Valley"
    ],
    "counties": [
-    "04007",
-    "04013"
+    "06037"
    ],
-   "sent": "2026-12-04T06:54:00Z",
-   "onset": "2026-12-06T09:00:00Z",
-   "ends": "2026-12-06T16:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d026f9ad65b705f0d594467827298661a3dc796e.003.1",
+   "sent": "2026-12-04T18:49:00Z",
+   "onset": "2026-12-05T06:00:00Z",
+   "ends": "2026-12-05T16:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b523ec76b98318251fe5d51ec91e979b9054ae57.001.2",
    "geometry": null,
    "vtec": true,
    "points": [
     [
-     -110.8119,
-     33.7896
-    ],
-    [
-     -112.4989,
-     33.3452
+     -118.2619,
+     34.1964
     ]
    ],
-   "lon": -111.655,
-   "lat": 33.567,
+   "lon": -118.262,
+   "lat": 34.196,
    "countries": [
     "US"
    ]
@@ -1927,32 +1838,40 @@
    ]
   },
   {
-   "id": "KLOX.FZ.A.0002.2026",
+   "id": "KPSR.FZ.A.0003.2026",
    "event": "Freeze Watch",
    "severity": "Severe",
    "urgency": "Future",
    "certainty": "Possible",
-   "sender": "NWS Los Angeles/Oxnard CA",
+   "sender": "NWS Phoenix AZ",
    "areas": [
-    "Antelope Valley"
+    "San Carlos",
+    "Globe/Miami",
+    "Mazatzal Mountains",
+    "Aguila Valley"
    ],
    "counties": [
-    "06037"
+    "04007",
+    "04013"
    ],
-   "sent": "2026-12-04T12:43:00Z",
-   "onset": "2026-12-05T06:00:00Z",
-   "ends": "2026-12-05T16:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3574633e62ee7fd6bb7443c2551201e0179a3d6c.003.1",
+   "sent": "2026-12-04T18:54:00Z",
+   "onset": "2026-12-06T09:00:00Z",
+   "ends": "2026-12-06T16:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.098e5823c4a4fd140138db276ad6a7bf2ecaa721.003.1",
    "geometry": null,
    "vtec": true,
    "points": [
     [
-     -118.2619,
-     34.1964
+     -110.8119,
+     33.7896
+    ],
+    [
+     -112.4989,
+     33.3452
     ]
    ],
-   "lon": -118.262,
-   "lat": 34.196,
+   "lon": -111.655,
+   "lat": 33.567,
    "countries": [
     "US"
    ]
@@ -2964,37 +2883,6 @@
    ],
    "lon": -104.778,
    "lat": 42.014,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KUNR.WS.A.0003.2026",
-   "event": "Winter Storm Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Rapid City SD",
-   "areas": [
-    "Southern Campbell"
-   ],
-   "counties": [
-    "56005"
-   ],
-   "sent": "2026-12-04T13:03:00Z",
-   "onset": "2026-12-05T01:00:00Z",
-   "ends": "2026-12-06T13:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.43109834eecc4f0a7403a9c307da1945e5e9701e.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -105.5261,
-     44.1897
-    ]
-   ],
-   "lon": -105.526,
-   "lat": 44.19,
    "countries": [
     "US"
    ]
