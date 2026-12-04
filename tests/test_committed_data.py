@@ -25,7 +25,7 @@ _spec.loader.exec_module(cli)
 
 # The field that identifies a record, per list lane.
 ID_FIELD = {"usgs": "id", "gdacs": "id", "nhc": "id", "cems": "code", "usgs_volcano": "vnum", "nws": "id",
-            "tsunami": "id", "emsc": "id", "nifc": "id", "meteoalarm": "id"}
+            "tsunami": "id", "emsc": "id", "nifc": "id", "meteoalarm": "id", "nrc_events": "number"}
 STAMP = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}")
 DAY = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 CC = re.compile(r"^[A-Z]{2}$")
@@ -35,6 +35,14 @@ def strict_load(path: Path):
     def refuse(name):
         raise ValueError(f"non-standard JSON constant {name}")
     return json.loads(path.read_text(encoding="utf-8"), parse_constant=refuse)
+
+
+def collected_lanes():
+    """Lanes the update has collected at least once. A lane added in a code change has neither a file in data/ nor a
+    health entry until the first scheduled run after it lands, and that run tests the committed data before it
+    collects anything; test_collect_save.py checks that a collect writes both for every lane."""
+    h = strict_load(DATA / "health.json")
+    return {k for k, src in cli.LANES.items() if (DATA / f"{k}.json").exists() or src in h}
 
 
 def lane_files():
@@ -53,7 +61,7 @@ class CommittedData(unittest.TestCase):
     def test_the_committed_lanes_are_present(self):
         # Every lane the update writes is in data/, except those .gitignore keeps out of git.
         ignored = (ROOT / ".gitignore").read_text(encoding="utf-8").splitlines()
-        for k in cli.LANES:
+        for k in collected_lanes():
             if f"data/{k}.json" not in ignored:
                 self.assertTrue((DATA / f"{k}.json").is_file(), k)
 
@@ -125,7 +133,8 @@ class CommittedData(unittest.TestCase):
 
     def test_health_has_every_lane(self):
         h = strict_load(DATA / "health.json")
-        self.assertTrue(set(cli.LANES.values()) <= set(h), set(cli.LANES.values()) - set(h))
+        want = {cli.LANES[k] for k in collected_lanes()}
+        self.assertTrue(want <= set(h), want - set(h))
         for src, e in h.items():
             with self.subTest(src):
                 self.assertIsInstance(e.get("failures"), int)

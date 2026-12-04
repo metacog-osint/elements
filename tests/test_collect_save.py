@@ -44,6 +44,8 @@ def lane_records(n: int) -> dict:
         elif k == "meteoalarm":
             out[k] = [{"id": f"m{i}", "country": "DE", "colour": "yellow", "level": 2, "expires": "2026-11-21T00:00:00Z",
                        "headline": "Glätte – Straßen"} for i in range(n)]
+        elif k == "nrc_status":
+            out[k] = [{"date": f"2026-11-{19 - i:02d}", "units": {"Ölüdeniz 1": 100, "Ölüdeniz 2": 0}} for i in range(n)]
         else:
             out[k] = [{"id": f"{k}-{i}", "name": f"Ölüdeniz {i}", "lat": 36.5, "lon": 29.1} for i in range(n)]
     return out
