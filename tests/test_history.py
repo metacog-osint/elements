@@ -280,14 +280,35 @@ class Workflow(unittest.TestCase):
         ci_group = (ROOT / "tools/run_tests.sh").read_text(encoding="utf-8").split('if [ "$group" != ci ]', 1)[0]
         self.assertIn("python tests/test_history.py", ci_group)
 
-    def test_tests_run_before_anything_is_collected_committed_or_deployed(self):
+    def test_tests_run_first_and_a_failure_keeps_collecting_but_writes_nothing_public(self):
         wf = (ROOT / ".github/workflows/update.yml").read_text(encoding="utf-8")
         job = wf.split("\n  update:\n", 1)[1]
-        # the whole suite (no group named), so a broken parser or site build stops the job before it writes anything
+        # the whole suite (no group named), before anything is collected
         self.assertIn("        run: bash tools/run_tests.sh\n", job)
         self.assertLess(job.index("bash tools/run_tests.sh"), job.index("tools/elements.py collect"))
-        self.assertNotIn("continue-on-error", job[:job.index("tools/elements.py collect")])
         self.assertIn("bash tools/run_tests.sh extra", (ROOT / ".github/workflows/tests-extra.yml").read_text())
+        # a failure lets the collection, history and private archive run ...
+        tests = job[job.index("      - name: Tests\n"):job.index("      - name: Collect\n")]
+        self.assertIn("id: tests", tests)
+        self.assertIn("continue-on-error: true", tests)
+        ok = "if: steps.tests.outcome == 'success'"
+
+        def block(marker):
+            start = job.index(marker)
+            end = job.find("\n      - ", start + 1)
+            return job[start:end]
+        for marker in ("      - name: Collect\n", "      - name: History"):
+            self.assertNotIn("if:", block(marker))
+        # ... but nothing public is written: no commit, no build or deploy, and the FIRMS hour stays private
+        for marker in ("      - name: Commit data and history", "      - name: Build site", "      - uses: actions/configure-pages",
+                       "      - uses: actions/upload-pages-artifact", "      - name: Let GitHub list the uploaded",
+                       "      - id: deployment\n"):
+            self.assertIn(ok, block(marker), marker)
+        self.assertIn("FIRMS_PRIVATE_ONLY: ${{ steps.tests.outcome != 'success'", block("      - name: Store this hour's FIRMS"))
+        # and the run still ends red
+        fail = block("      - name: Fail the run if the tests failed")
+        self.assertIn("if: always() && steps.tests.outcome == 'failure'", fail)
+        self.assertIn("exit 1", fail)
 
     def test_deploy_is_retried_after_a_transient_pages_failure(self):
         wf = (ROOT / ".github/workflows/update.yml").read_text(encoding="utf-8")
@@ -321,9 +342,9 @@ class Workflow(unittest.TestCase):
 
         once = "steps.deployment.outcome == 'failure'"
         twice = "steps.deployment.outcome == 'failure' && steps.deployment_retry.outcome == 'failure'"
-        # the first attempt always runs; each later step only after every attempt before it failed, so a deploy that
-        # worked is never sent again and the job waits no longer than it must
-        self.assertEqual(step_if("id: deployment"), [])
+        # the first attempt runs whenever the tests passed; each later step only after every attempt before it failed,
+        # so a deploy that worked is never sent again and the job waits no longer than it must
+        self.assertEqual(step_if("id: deployment"), ["steps.tests.outcome == 'success'"])
         self.assertEqual(step_if("name: Wait before the second deploy attempt"), [once])
         self.assertEqual(step_if("id: deployment_retry"), [once])
         self.assertEqual(step_if("name: Wait before the last deploy attempt"), [twice])
