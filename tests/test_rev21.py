@@ -49,9 +49,10 @@ class Decisions(unittest.TestCase):
     def test_corroboration_times_in_order(self):
         q = {"time": "2026-11-19T18:41:19Z", "updated": "2026-11-19T19:00:00Z"}
         c = rev21.corroboration(q, {"updated": "2026-11-19T20:49:28Z"})
-        self.assertEqual((c["state"], c["basis"], c["origins"]), ("corroborated", "origins", 2))
+        self.assertEqual((c["state"], c["basis"], c["origins"]), ("verified", "origins", 2))
         self.assertEqual(c["first_reported_at"], "2026-11-19T18:41:19Z")
-        self.assertEqual(c["corroborated_at"], "2026-11-19T20:49:28Z")
+        self.assertEqual(c["verified_at"], "2026-11-19T20:49:28Z")
+        self.assertTrue(c["rule"].startswith("ladder-1:"))
         errs = []
         contract.check_corroboration(c, contract.parse_utc(F), lambda std, msg: errs.append(msg))
         self.assertEqual(errs, [])
@@ -94,6 +95,33 @@ class Finish(unittest.TestCase):
             p = f["properties"]
             self.assertEqual(p["subject_id"], p["id"])
             self.assertEqual([m for _, sev, m in contract.check(f, None, "2.1") if sev == "error"], [], p["id"])
+
+    def test_every_signal_kind_states_its_tail(self):
+        pt = {"type": "Point", "coordinates": [-118.2, 34.1]}
+        feats = [
+            item("elements:usgs:q", {"pager": "yellow"}, pt),
+            item("elements:gdacs:eq:1", {"from": F}, pt, response_stage="gdacs:orange"),
+            item("elements:usgs-volcano:a", {"alert_level": "WATCH"}, pt),
+            item("elements:usgs-volcano:c", {"aviation_color": "ORANGE"}, pt),
+            item("elements:nws:x", {"severity": "Extreme"}, pt, countries=["US"]),
+            item("elements:spc:day1", {"level": 3}, pt, countries=["US"]),
+            item("elements:tsunami:x", {"level": "warning"}, pt),
+            item("elements:usdm:us", {"map_date": "2026-11-17", "d2": 17.4}, pt, countries=["US"]),
+            item("elements:meteoalarm:de:1", {"level": 3}, pt, countries=["DE"]),
+            item("elements:firms:us", {"detections": 400}, pt, countries=["US"]),
+            item("elements:firms:mx", {"detections": 90, "baseline_median": 30, "baseline_days": 28}, pt, countries=["MX"]),
+        ]
+        rev21.finish(feats)
+        names = set()
+        for f in feats:
+            p = f["properties"]
+            with self.subTest(p["id"]):
+                self.assertIn("signal", p)
+                self.assertEqual(p["signal"]["tail"], "high")
+                self.assertEqual([m for _, sev, m in contract.check(f, None, "2.1") if sev == "error"], [])
+                names.add(p["signal"]["name"])
+        self.assertEqual(len(names), 10)                   # every signal() call in rev21._lane_fields
+        self.assertEqual(feats[-1]["properties"]["signal"]["baseline_n"], 28)
 
     def test_filled_change_never_after_publication(self):
         x = item("elements:usgs:late")

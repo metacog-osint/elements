@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from elements import feed, firms, firms_store, history, meteoalarm, meteoalarm_log, sources, weather, wider  # noqa: E402
+from elements import feed, firms, firms_store, history, meteoalarm, meteoalarm_log, nrc, sources, weather, wider  # noqa: E402
 from elements.common import country_name, health, load, now_utc, save  # noqa: E402
 from tic_doctrine import contract, geo, registers  # noqa: E402
 from tic_doctrine.history import first_run  # noqa: E402
@@ -23,13 +23,21 @@ from tic_doctrine.history import first_run  # noqa: E402
 SRC, OUT, HIST = ROOT / "site_src", ROOT / "site", ROOT / "history"
 LANES = {"usgs": "usgs-earthquakes", "gdacs": "gdacs", "nhc": "nhc", "cems": "copernicus-ems", "firms": "nasa-firms",
          "usgs_volcano": "usgs-volcanoes", "nws": "nws-alerts", "spc": "spc-outlook", "tsunami": "noaa-tsunami",
-         "usdm": "us-drought-monitor", "meteoalarm": "meteoalarm", "emsc": "emsc", "nifc": "nifc-wfigs"}
+         "usdm": "us-drought-monitor", "meteoalarm": "meteoalarm", "emsc": "emsc", "nifc": "nifc-wfigs",
+         "nrc_events": "nrc-events", "nrc_status": "nrc-reactor-status"}
 COMPACT = {"usdm", "firms", "meteoalarm"}   # mostly coordinates: indenting them would triple their size
 
 
 def drought_summary(rec) -> str:
     w = (rec or {}).get("weeks") or [] if isinstance(rec, dict) else []
     return f"week of {w[0]['map_date']}: {w[0]['d1']}% in drought, map of {rec.get('map_date') or 'no week'}" if w else "no data"
+
+
+def status_summary(records) -> str:
+    """The NRC status lane's detail: its newest report and how many units it gives."""
+    s = nrc.summary(records or [])
+    return (f"{len(records)} report dates, newest {s['date']}: {s['units']} units, {s['zero']} at 0%" if s
+            else "no data")
 
 
 def read_this_run(records, err, prev_records) -> bool:
@@ -67,7 +75,8 @@ def collect() -> dict:
         if records is not prev[k]:
             save(f"{k}.json", {"records": records}, compact=k in COMPACT)
         detail = (firms.summary(records) if k == "firms" else drought_summary(records) if k == "usdm"
-                  else meteoalarm.summary(records) if k == "meteoalarm" else f"{len(records)} records")
+                  else meteoalarm.summary(records) if k == "meteoalarm"
+                  else status_summary(records) if k == "nrc_status" else f"{len(records)} records")
         if err:
             detail = f"{detail} ({err})" if records else err
         health(src, read_this_run(records, err, prev[k]), detail, when)
@@ -125,7 +134,7 @@ def log_history(now: datetime | None = None) -> list:
     state = history.load_state(HIST)
     fc = feed.build(d, now, ended=gone, open_ids=set(state.get("open") or {}))
     keep_ended_version(state, gone)
-    state, lines = history.update(state, fc, d["health"], now, caught_items(d, now))
+    state, lines = history.update(state, fc, d["health"], now, caught_items(d, now), edits=True)   # edited lines: kit 0.6.20
     history.append_log(HIST, lines)
     history.close_days(HIST, now.strftime("%Y-%m-%d"))
     history.save_state(HIST, state)
@@ -187,6 +196,9 @@ def build() -> dict:
                "polygons": dr.get("polygons") or [] if isinstance(dr, dict) else []}
     (OUT / "data" / "drought.json").write_text(json.dumps(drought, separators=(",", ":")) + "\n",
                                                encoding="utf-8", newline="\n")
+    (OUT / "data" / "reactors.json").write_text(json.dumps(nrc.reactors_map(d["nrc_status"]["records"] or []),
+                                                           ensure_ascii=False, separators=(",", ":")) + "\n",
+                                                encoding="utf-8", newline="\n")
     (OUT / "data" / "fires.json").write_text(json.dumps(fires, ensure_ascii=False, separators=(",", ":")) + "\n",
                                              encoding="utf-8", newline="\n")
     (OUT / "data" / "meteoalarm.json").write_text(json.dumps(warnings_map(d["meteoalarm"]), ensure_ascii=False,
@@ -223,8 +235,8 @@ def main(argv=None) -> int:
         return 0
     if cmd == "history":
         lines = log_history()
-        n = {c: sum(1 for x in lines if x["change"] == c) for c in ("new", "changed", "ended")}
-        print(f"history: {n['new']} new, {n['changed']} changed, {n['ended']} ended "
+        n = {c: sum(1 for x in lines if x["change"] == c) for c in ("new", "changed", "edited", "ended")}
+        print(f"history: {n['new']} new, {n['changed']} changed, {n['edited']} edited, {n['ended']} ended "
               f"({sum(1 for x in lines if x.get('seen_live') is False) // 2} caught between runs)")
         # Record-only lanes outside the feed (ideas#233). A failed lane is a warning and never fails this step.
         for line in wider.update_all(HIST, datetime.now(timezone.utc)):
