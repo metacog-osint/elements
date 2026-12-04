@@ -7,6 +7,7 @@
     python tools/elements.py check      the feed passes the doctrine kit's linter; registers are valid
 """
 import json
+import os
 import shutil
 import sys
 from datetime import datetime, timezone
@@ -242,7 +243,14 @@ def main(argv=None) -> int:
             print(("::warning::" if "failed" in line or "partial" in line or "page " in line else "") + line)
         return 0
     if cmd == "firms-store":
-        print(firms_store.store_run((load("firms.json", {}) or {}).get("records") or {}, ROOT / ".firms-cells"))
+        archive_env = {**os.environ, "GH_TOKEN": os.environ.get("TIC_ARCHIVE_TOKEN", "")}
+        green, why = firms_store.archive_green(env=archive_env)
+        print(f"firms store: {why}; " + ("public upload skipped" if green else "this hour also goes to the public release"))
+        print(firms_store.store_run((load("firms.json", {}) or {}).get("records") or {}, ROOT / ".firms-cells",
+                                    public=not green))
+        return 0
+    if cmd == "firms-publish":
+        print(firms_store.publish_folder(ROOT / ".firms-cells"))
         return 0
     if cmd == "build":
         fc = build()
