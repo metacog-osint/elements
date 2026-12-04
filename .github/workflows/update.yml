@@ -60,9 +60,14 @@ jobs:
         with: { ref: main }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      # The same offline tests ci.yml and tests-extra.yml run, before anything is collected, committed or deployed:
-      # a broken parser or site build stops the job here and the live site and data/ stay as they were.
+      # The same offline tests ci.yml and tests-extra.yml run, before anything is collected, committed or deployed.
+      # A failure never stops the collection, so the hour is still read and kept in the private archive, but nothing
+      # public changes: data/ and history/ are not committed, the site is not rebuilt or deployed, and the FIRMS hour
+      # is not uploaded to the public release. The last steps fail the run. (On 1-2 Dec 2026 a date-bound test failed
+      # for 48 hours and, because it stopped the job, nothing at all was collected in that time.)
       - name: Tests
+        id: tests
+        continue-on-error: true
         run: bash tools/run_tests.sh
       - name: Collect
         id: collect
@@ -81,10 +86,12 @@ jobs:
       - name: Store this hour's FIRMS cells
         env:
           GH_TOKEN: ${{ github.token }}
+          FIRMS_PRIVATE_ONLY: ${{ steps.tests.outcome != 'success' && 'tests failed' || '' }}
           TIC_ARCHIVE_TOKEN: ${{ secrets.TIC_ARCHIVE_TOKEN }}   # read-only use here: lists the lane's snapshots
         run: python tools/elements.py firms-store || echo "::warning::FIRMS cell store failed; this hour is missing from the release"
       - name: Commit data and history when their content changed
         id: commit
+        if: steps.tests.outcome == 'success'
         run: |
           if [ -n "$(git status --porcelain -- data history ':!data/health.json' ':!data/nws_recent.json')" ]; then
             git config user.name "elements-bot"
@@ -118,9 +125,12 @@ jobs:
           retention-days: 30
           if-no-files-found: error
       - name: Build site
+        if: steps.tests.outcome == 'success'
         run: python tools/elements.py build
       - uses: actions/configure-pages@v5
+        if: steps.tests.outcome == 'success'
       - uses: actions/upload-pages-artifact@v3
+        if: steps.tests.outcome == 'success'
         with: { path: site }
       # GitHub's Pages side fails now and then with nothing wrong in the run: deploy-pages reads the artifact list
       # half a second after the upload and finds 0 artifacts, or Pages answers "Deployment failed, try again later".
@@ -128,8 +138,10 @@ jobs:
       # about 100 runs on 24-25 Nov, every one "Found 0 artifact(s)", though the artifact is listed when read later.
       # So wait 10 seconds for GitHub's artifact list to catch up, then try, and try again twice, after 20 and 60 s.
       - name: Let GitHub list the uploaded artifact before deploying
+        if: steps.tests.outcome == 'success'
         run: sleep 10
       - id: deployment
+        if: steps.tests.outcome == 'success'
         continue-on-error: true
         uses: actions/deploy-pages@v4
       - name: Wait before the second deploy attempt
@@ -150,6 +162,11 @@ jobs:
         if: always() && (steps.history.outcome == 'failure' || steps.commit.outputs.unpushed == 'yes')
         run: |
           echo "::error::history step: ${{ steps.history.outcome }}; data push failed: ${{ steps.commit.outputs.unpushed == 'yes' }}. The site was still deployed; see the unpushed-data artifact and tools/history_backfill.py --continue."
+          exit 1
+      - name: Fail the run if the tests failed
+        if: always() && steps.tests.outcome == 'failure'
+        run: |
+          echo "::error::tests failed: this hour was collected and goes to the private archive, but data/ and history/ were not committed, the site was not deployed and the FIRMS hour was not published."
           exit 1
       # What this public repository replaces each run or never commits, to the PRIVATE repo metacog-osint/tic-archive,
       # one lane each (release elements-<lane>-YYYY-MM; a snapshot per run, only changed files uploaded, nothing

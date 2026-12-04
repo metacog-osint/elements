@@ -244,7 +244,12 @@ def main(argv=None) -> int:
         return 0
     if cmd == "firms-store":
         archive_env = {**os.environ, "GH_TOKEN": os.environ.get("TIC_ARCHIVE_TOKEN", "")}
-        green, why = firms_store.archive_green(env=archive_env)
+        held = os.environ.get("FIRMS_PRIVATE_ONLY", "").strip()
+        if held:
+            # The run's tests failed: untested code never writes to the create-only public release.
+            green, why = True, f"{held}, so the public release is not written"
+        else:
+            green, why = firms_store.archive_green(env=archive_env)
         print(f"firms store: {why}; " + ("public upload skipped" if green else "this hour also goes to the public release"))
         print(firms_store.store_run((load("firms.json", {}) or {}).get("records") or {}, ROOT / ".firms-cells",
                                     public=not green))
