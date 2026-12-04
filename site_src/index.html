@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Elements: natural hazards as the authorities report them</title>
-<meta name="description" content="USGS earthquakes with PAGER impact alerts, GDACS multi-hazard alerts, NOAA hurricane center storms, European weather warnings from MeteoAlarm, Copernicus EMS disaster-mapping activations and NASA FIRMS fire detections on one map. A project of The Intelligence Company.">
+<meta name="description" content="USGS earthquakes with PAGER impact alerts, checked against EMSC, US volcano alerts, GDACS multi-hazard alerts, NOAA hurricane, weather-warning, severe-storm and tsunami products, European weather warnings from MeteoAlarm, US drought and wildfires, Copernicus EMS disaster-mapping activations and NASA FIRMS fire detections on one map. A project of The Intelligence Company.">
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="tic-time.css">
@@ -54,11 +54,11 @@
       <dl>
         <dt>PAGER</dt><dd>USGS's Prompt Assessment of Global Earthquakes for Response: a model estimate of deaths and
           economic losses, issued within minutes as green, yellow, orange or red.</dd>
-        <dt>GDACS</dt><dd>Global Disaster Alert and Coordination System, run by the European Commission's Joint Research
+        <dt><a href="https://theintelligence.company/glossary/#gdacs" title="GDACS: Global Disaster Alert and Coordination System">GDACS</a></dt><dd>Global Disaster Alert and Coordination System, run by the European Commission's Joint Research
           Centre and UN OCHA: a model estimate of humanitarian impact as green, orange or red. On the map its hazards are
           lettered TC tropical cyclone, FL flood, DR drought, VO volcano, EQ earthquake, WF wildfire.</dd>
         <dt>M4.5</dt><dd>Earthquake magnitude 4.5. Each whole step up releases about 32 times more energy.</dd>
-        <dt>USGS, EMSC</dt><dd>US Geological Survey; European-Mediterranean Seismological Centre. Each keeps its own
+        <dt>USGS, <a href="https://theintelligence.company/glossary/#emsc" title="EMSC: European-Mediterranean Seismological Centre">EMSC</a></dt><dd>US Geological Survey; European-Mediterranean Seismological Centre. Each keeps its own
           earthquake catalogue.</dd>
         <dt>NWS, NHC, SPC</dt><dd>The US National Weather Service, its National Hurricane Center and its Storm
           Prediction Center. The two letters after a weather office's name, as in Eureka CA, are its US state.</dd>
@@ -67,7 +67,7 @@
         <dt>TSU</dt><dd>A tsunami message from NOAA's two tsunami warning centres.</dd>
         <dt>D0 to D4</dt><dd>US Drought Monitor categories: abnormally dry, then moderate, severe, extreme and exceptional
           drought.</dd>
-        <dt>FIRMS, VIIRS</dt><dd>NASA's Fire Information for Resource Management System, and the Visible Infrared Imaging
+        <dt><a href="https://theintelligence.company/glossary/#firms" title="FIRMS: NASA's Fire Information for Resource Management System">FIRMS</a>, VIIRS</dt><dd>NASA's Fire Information for Resource Management System, and the Visible Infrared Imaging
           Radiometer Suite, the satellite sensor whose heat detections it serves.</dd>
         <dt>NIFC</dt><dd>The US National Interagency Fire Center, which publishes wildfire incidents.</dd>
         <dt>Copernicus EMS, EMSR</dt><dd>The EU's Copernicus Emergency Management Service; EMSR and a number is one
@@ -104,8 +104,9 @@
     <div class="map-row">
       <div id="map" role="region" aria-label="Map of natural-hazard alerts"></div>
       <aside class="gd-side" aria-labelledby="gd-list-h">
-        <h2 id="gd-list-h">GDACS alerts, current events<span id="gd-count"></span></h2>
-        <p class="muted small">Strongest first, then newest. Each colour is the highest the event has reached.</p>
+        <h2 id="gd-list-h" title="GDACS alerts, current events">Disaster alerts now (GDACS)<span id="gd-count"></span></h2>
+        <p class="muted small">Strongest first, then newest. Each colour is the highest the event has reached. These are
+          model estimates of impact, not reports of damage.</p>
         <div id="gd-list"></div>
       </aside>
     </div>
@@ -148,7 +149,8 @@
         <h2 id="eu-h">Weather warnings in Europe</h2>
         <p class="muted small" id="eu-sum"></p>
         <p class="muted small">Official warnings from the national weather services of 39 countries (the EU, the UK, Norway,
-          Switzerland, the Balkans, Ukraine, Moldova and Israel), gathered by MeteoAlarm. Its levels: yellow, potentially
+          Switzerland, the Balkans, Ukraine, Moldova and Israel), gathered by
+          <a href="https://theintelligence.company/glossary/#meteoalarm" title="MeteoAlarm: the European national weather services' shared warning site (EUMETNET)">MeteoAlarm</a>. Its levels: yellow, potentially
           dangerous; orange, dangerous; red, very dangerous (green, no particular awareness, is left out). Warnings that start
           later today or tomorrow are included. Each is drawn as the polygon its service drew, or as a dot at each region it
           names.</p>
@@ -192,7 +194,9 @@
       <section class="card" aria-labelledby="fires-h">
         <h2 id="fires-h">Fire and heat detections by country, past 24 hours</h2>
         <p class="muted small" id="fires-sum"></p>
-        <p class="muted small">VIIRS on NOAA-20 and NOAA-21 (Suomi-NPP's data delivery ended on 2 Nov 2026), nominal and high confidence. These are detections,
+        <p class="muted small">Heat seen from space by the VIIRS sensor on the NOAA-20 and NOAA-21 satellites, served by NASA
+          <a href="https://theintelligence.company/glossary/#firms" title="FIRMS: NASA's Fire Information for Resource Management System">FIRMS</a>
+          (Suomi-NPP's data delivery ended on 2 Nov 2026), nominal and high confidence. These are detections,
           not fires: a fire is counted again on each overpass, and gas flares, volcanoes and industrial heat sources are
           detected too. Each half-degree cell is counted to the country at its centre of detections. Radiative power (fire
           radiative power, in megawatts) is a rough measure of how much is burning.</p>
@@ -209,13 +213,13 @@
     <div id="sec-disasters" data-tab-label="Disasters">
       <div class="two">
         <section class="card" aria-labelledby="cems-h">
-          <h2 id="cems-h">Copernicus EMS activations</h2>
+          <h2 id="cems-h" title="Copernicus EMS rapid-mapping activations">Disasters the EU is mapping from satellite images</h2>
           <p class="muted small">An authority asked the EU to map a disaster from satellite imagery. Open activations, and
             any from the last 60 days.</p>
           <div id="cems"></div>
         </section>
         <section class="card" aria-labelledby="gd-h">
-          <h2 id="gd-h">GDACS alerts by hazard, current events</h2>
+          <h2 id="gd-h" title="GDACS alerts by hazard, current events">Disaster alerts by hazard (GDACS)</h2>
           <p class="muted small">Green earthquakes are left to USGS, and green wildfires (hundreds a fortnight) are not
             collected.</p>
           <div id="gdacs"></div>
@@ -274,10 +278,12 @@
 <footer class="wrap foot small muted">
   <p>A project of The Intelligence Company. Collected <time id="asof" data-tic="datetime"></time>. Elements reports what
     each authority published; it adds no judgment of its own. Each event is drawn at the point its source gives;
-    cyclones, floods and droughts reach well beyond it.</p>
+    cyclones, floods and droughts reach well beyond it. Each row says how we know it: measured, an official warning,
+    alert or report, a forecast, or a model estimate; hover over a label for its source and grade.</p>
   <nav class="tic-data" aria-label="Data and downloads"><span class="tic-data-k">Data and downloads</span>
     <a href="data/feed.geojson">Feed (GeoJSON)</a>
-    <a href="https://github.com/metacog-osint/elements">Source code</a></nav>
+    <a href="https://github.com/metacog-osint/elements">Source code</a>
+    <a href="https://theintelligence.company/glossary/">Plain-language glossary</a></nav>
 </footer>
 <script src="app.js"></script>
 </body>

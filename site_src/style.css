@@ -150,3 +150,6 @@ tr.outside { opacity: .45; }
 .terms dl { margin: 4px 0 0; }
 .terms dt { font-weight: 600; margin-top: 8px; }
 .terms dd { margin: 2px 0 0 0; color: var(--muted); }
+/* Plain reliability label on each row (app.js rel()); the hover text gives the source type, status and grade. */
+.rel { display: inline-block; font-size: 12px; line-height: 1.4; padding: 1px 7px; border-radius: 999px; white-space: nowrap;
+  border: 1px solid var(--line); background: var(--soft, transparent); color: var(--ink); cursor: help; }
