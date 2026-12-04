@@ -194,9 +194,9 @@ hazard from a new or a changed one:
   on land and for country-level items.
 - **Signal.** The rung each item's tier rests on: PAGER, GDACS, CAP severity, SPC category, tsunami message level,
   MeteoAlarm awareness level, volcano alert level (else aviation colour), FIRMS detections, D2-D4 drought area.
-- **Corroboration.** An earthquake that EMSC locates from a solution not USGS's own is corroborated by two independent
-  origins. `first_reported_at` is the origin time, since neither catalogue gives the time it first published;
-  `corroborated_at` is the later of the two catalogues' last-update times, by when both had reported.
+- **Corroboration.** An earthquake that EMSC locates from a solution not USGS's own is verified by two independent
+  origins (event ladder, rule `ladder-1`). `first_reported_at` is the origin time, since neither catalogue gives the time it first published;
+  `verified_at` is the later of the two catalogues' last-update times, by when both had reported.
 - **Grades.** Credibility 1 means confirmed by other sources (kit 0.6.2), so an item resting on one independence group
   grades its sources 2 at most (A1 becomes A2); an earthquake EMSC independently locates keeps USGS's A1.
 - **Health.** Each source lane in the feed header carries a state: fresh (read on this run), failing (not read on this

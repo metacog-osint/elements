@@ -754,8 +754,8 @@ def build(d: dict, now: datetime | None = None, state: dict | None = None, since
             if independent:   # a second, independent catalogue reports the same earthquake
                 p["sources"].append({**SRC["emsc"], "url": e["url"], "accessed_at": fe})
                 c = rev21.corroboration(q, e)
-                if c and c["corroborated_at"] > p["published_at"]:
-                    c["corroborated_at"] = max(c["first_reported_at"], p["published_at"])
+                if c and c["verified_at"] > p["published_at"]:
+                    c["verified_at"] = max(c["first_reported_at"], p["published_at"])
                 if c and c["first_reported_at"] <= p["published_at"]:
                     p["corroboration"] = c
         feats.append({"type": "Feature", "geometry": _pt(q["lon"], q["lat"]), "properties": p})
@@ -888,16 +888,16 @@ def build(d: dict, now: datetime | None = None, state: dict | None = None, since
             med = base["median"]
             seas = fire_seasonal(clim, cc, today)
             p["measures"].update({"baseline_median": med, "baseline_days": base["n"]})
-            window = (f"median of daily detections, {base['start']} to {base['end']} ({base['n']} complete UTC days); "
+            base_text = (f"median of daily detections, {base['start']} to {base['end']} ({base['n']} complete UTC days); "
                       f"anomaly at {FIRE_MULT} times the median and at least {FIRE_FLOOR} detections")
             if seas is None:
                 p["baseline_ref"] = {"id": "firms-country-median", "type": "rolling", "version": "1",
-                                     "window": window + " (no seasonal record for this country)"}
+                                     "window": base_text + " (no seasonal record for this country)"}
             else:
                 p["measures"].update({"seasonal_threshold": seas["threshold"], "seasonal_years": seas["years"],
                                       "seasonal_readings": seas["readings"]})
                 p["baseline_ref"] = {"id": "firms-country-seasonal", "type": "both", "version": "1",
-                                     "window": window + f", and above the {FIRE_CLIM_PCT}th percentile of daily "
+                                     "window": base_text + f", and above the {FIRE_CLIM_PCT}th percentile of daily "
                                                f"detections {FIRE_CLIM_WIN} days either side of this date in "
                                                f"{seas['first_year']}-{seas['last_year']} ({seas['readings']} days; "
                                                f"NOAA-20 archive, times {FIRE_CLIM_SATS} for two satellites)",

@@ -517,12 +517,16 @@ class Firms(unittest.TestCase):
         d = dataset()
         d["firms_climatology"] = None                            # no seasonal record: the 28-day rule alone
         d["firms_daily"] = {"days": days}
-        d["firms"] = {"records": {"cells": [cell(300, "BR"), cell(60, "GR"), cell(40, "AR")], "window": [None, None],
+        d["firms"] = {"records": {"cells": [cell(300, "BR"), cell(60, "GR"), cell(40, "AR")],
+                                  "window": ["2026-10-30T22:00Z", "2026-10-31T22:00Z"],
                                   "cell_deg": 0.5}, "fetched_at": FETCHED}
         fc = feed.build(d, NOW)
         self.assertEqual(fc["dropped"], [])
         fire = {f["properties"]["id"]: f["properties"] for f in fc["features"] if f["properties"]["id"].startswith("elements:firms:")}
         br, gr, ar = fire["elements:firms:BR"], fire["elements:firms:GR"], fire["elements:firms:AR"]
+        for p in (ar, br, gr):                                   # every country keeps the FIRMS window, baseline or not
+            self.assertEqual((p["measures"]["window_start"], p["measures"]["window_end"]),
+                             ("2026-10-30T22:00Z", "2026-10-31T22:00Z"))
         self.assertEqual((br["tier"], br["signal"]["expected"], br["signal"]["baseline_n"]), ("anomaly", 100, 20))
         self.assertEqual((br["baseline_ref"]["id"], br["baseline_ref"]["type"]), ("firms-country-median", "rolling"))
         self.assertEqual(gr["tier"], "anomaly")                  # median 0, 60 detections: over the floor of 50
