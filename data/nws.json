@@ -1,53 +1,47 @@
 {
  "records": [
   {
-   "id": "KJAN.TO.W.0046.2026",
+   "id": "KJAN.TO.W.0048.2026",
    "event": "Tornado Warning",
    "severity": "Extreme",
    "urgency": "Immediate",
    "certainty": "Observed",
    "sender": "NWS Jackson MS",
    "areas": [
-    "Hinds, MS"
+    "Madison, MS",
+    "Rankin, MS"
    ],
    "counties": [
-    "28049"
+    "28089",
+    "28121"
    ],
-   "sent": "2026-12-04T13:04:00Z",
-   "onset": "2026-12-04T13:04:00Z",
-   "ends": "2026-12-04T13:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.65ac5c5f7f1797af514781e46497277462280f05.001.1",
+   "sent": "2026-12-04T13:31:00Z",
+   "onset": "2026-12-04T13:31:00Z",
+   "ends": "2026-12-04T14:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ca22debcd5527167258ff14f3a2206aa270b0e31.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -90.3,
-       32.36
+       -89.77,
+       32.45
       ],
       [
-       -90.24,
-       32.4
+       -90.07,
+       32.41
       ],
       [
-       -90.13,
-       32.4
+       -90.12,
+       32.46
       ],
       [
-       -90.11,
-       32.35
+       -89.85,
+       32.62
       ],
       [
-       -90.11,
-       32.34
-      ],
-      [
-       -90.27,
-       32.32
-      ],
-      [
-       -90.3,
-       32.36
+       -89.77,
+       32.45
       ]
      ]
     ]
@@ -55,12 +49,79 @@
    "vtec": true,
    "points": [
     [
-     -90.466,
-     32.2678
+     -90.0342,
+     32.6344
+    ],
+    [
+     -89.9461,
+     32.2671
     ]
    ],
-   "lon": -90.209,
-   "lat": 32.361,
+   "lon": -89.916,
+   "lat": 32.478,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KJAN.TO.W.0047.2026",
+   "event": "Tornado Warning",
+   "severity": "Extreme",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Jackson MS",
+   "areas": [
+    "Madison, MS",
+    "Rankin, MS"
+   ],
+   "counties": [
+    "28089",
+    "28121"
+   ],
+   "sent": "2026-12-04T13:34:00Z",
+   "onset": "2026-12-04T13:34:00Z",
+   "ends": "2026-12-04T14:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.697adeda052614e30a09636beed1bc3643e2c387.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -89.77,
+       32.45
+      ],
+      [
+       -90.07,
+       32.41
+      ],
+      [
+       -90.12,
+       32.46
+      ],
+      [
+       -89.85,
+       32.62
+      ],
+      [
+       -89.77,
+       32.45
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -90.0342,
+     32.6344
+    ],
+    [
+     -89.9461,
+     32.2671
+    ]
+   ],
+   "lon": -89.916,
+   "lat": 32.478,
    "countries": [
     "US"
    ]
@@ -2326,50 +2387,52 @@
    "certainty": "Likely",
    "sender": "NWS Mobile AL",
    "areas": [
-    "South Mobile Bay",
     "Perdido Bay Area",
     "Coastal waters from Pensacola FL to Pascagoula MS out 20 NM"
    ],
    "counties": [
-    "77631",
     "77633",
     "77650"
    ],
-   "sent": "2026-12-04T12:58:00Z",
-   "onset": "2026-12-04T12:58:00Z",
+   "sent": "2026-12-04T13:20:00Z",
+   "onset": "2026-12-04T13:20:00Z",
    "ends": "2026-12-04T14:15:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ae552f5200a5e14de50cb2967ba406e482ffb3f3.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.74a1141772f551d612887ebeb1496606d91c3e33.002.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -87.76,
-       30.15
-      ],
-      [
-       -87.76,
-       30.33
-      ],
-      [
-       -87.71,
-       30.35
-      ],
-      [
-       -87.69,
-       30.34
-      ],
-      [
        -87.68,
-       30.32
+       30.28
       ],
       [
        -87.65,
-       30.32
+       30.28
+      ],
+      [
+       -87.64,
+       30.29
+      ],
+      [
+       -87.69,
+       30.28
+      ],
+      [
+       -87.65,
+       30.29
+      ],
+      [
+       -87.65,
+       30.31
       ],
       [
        -87.64,
        30.33
+      ],
+      [
+       -87.65,
+       30.36
       ],
       [
        -87.65,
@@ -2392,28 +2455,28 @@
        30.4
       ],
       [
-       -87.41,
-       30.33
+       -87.46,
+       30.35
       ],
       [
-       -87.64,
-       30.14
+       -87.6,
+       30.21
       ],
       [
-       -87.71,
-       30.13
+       -87.68,
+       30.23
       ],
       [
-       -87.76,
-       30.15
+       -87.68,
+       30.28
       ]
      ]
     ]
    },
    "vtec": true,
    "points": [],
-   "lon": -87.644,
-   "lat": 30.301,
+   "lon": -87.621,
+   "lat": 30.318,
    "countries": [
     "US"
    ]
@@ -2617,6 +2680,110 @@
    "onset": "2026-12-04T14:00:00Z",
    "ends": "2026-12-05T02:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d759ffdf4ba5e32b74e1795b46b6586748e13562.027.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.5679.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Adak to Kiska Pacific Side"
+   ],
+   "counties": [
+    "58785"
+   ],
+   "sent": "2026-12-04T13:30:00Z",
+   "onset": "2026-12-04T14:00:00Z",
+   "ends": "2026-12-05T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b8273c27da81516c4a21dfad609292c4e265c0d1.027.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.5681.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Kiska to Attu Pacific Side"
+   ],
+   "counties": [
+    "58787"
+   ],
+   "sent": "2026-12-04T13:30:00Z",
+   "onset": "2026-12-04T13:00:00Z",
+   "ends": "2026-12-05T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b8273c27da81516c4a21dfad609292c4e265c0d1.029.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.5680.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Kiska to Attu Bering Side"
+   ],
+   "counties": [
+    "58786"
+   ],
+   "sent": "2026-12-04T13:30:00Z",
+   "onset": "2026-12-04T13:00:00Z",
+   "ends": "2026-12-05T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b8273c27da81516c4a21dfad609292c4e265c0d1.028.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.5678.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Adak to Kiska Bering Side"
+   ],
+   "counties": [
+    "58784"
+   ],
+   "sent": "2026-12-04T13:30:00Z",
+   "onset": "2026-12-04T13:00:00Z",
+   "ends": "2026-12-05T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b8273c27da81516c4a21dfad609292c4e265c0d1.026.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -3047,49 +3214,6 @@
    ]
   },
   {
-   "id": "KPUB.WS.A.0005.2026",
-   "event": "Winter Storm Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Pueblo CO",
-   "areas": [
-    "Teller County/Rampart Range above 7500fT/Pike's Peak Between 7500 And 11000 Ft",
-    "Pikes Peak above 11000 Ft",
-    "Northern El Paso County/Monument Ridge/Rampart Range Below 7500 Ft"
-   ],
-   "counties": [
-    "08041",
-    "08043",
-    "08119"
-   ],
-   "sent": "2026-12-04T05:55:00Z",
-   "onset": "2026-12-05T21:00:00Z",
-   "ends": "2026-12-06T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.96f62789057eb10db69addc3f959b6ff4942cc1f.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -104.5277,
-     38.8311
-    ],
-    [
-     -105.425,
-     38.4552
-    ],
-    [
-     -105.1874,
-     38.87
-    ]
-   ],
-   "lon": -105.047,
-   "lat": 38.719,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAJK.WS.A.0011.2026",
    "event": "Winter Storm Watch",
    "severity": "Severe",
@@ -3233,6 +3357,49 @@
    ],
    "lon": -105.526,
    "lat": 44.19,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPUB.WS.A.0005.2026",
+   "event": "Winter Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Pueblo CO",
+   "areas": [
+    "Teller County/Rampart Range above 7500fT/Pike's Peak Between 7500 And 11000 Ft",
+    "Pikes Peak above 11000 Ft",
+    "Northern El Paso County/Monument Ridge/Rampart Range Below 7500 Ft"
+   ],
+   "counties": [
+    "08041",
+    "08043",
+    "08119"
+   ],
+   "sent": "2026-12-04T13:25:00Z",
+   "onset": "2026-12-05T21:00:00Z",
+   "ends": "2026-12-06T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e16393fee6922e368bceb3fefefd9b3239b66589.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -104.5277,
+     38.8311
+    ],
+    [
+     -105.425,
+     38.4552
+    ],
+    [
+     -105.1874,
+     38.87
+    ]
+   ],
+   "lon": -105.047,
+   "lat": 38.719,
    "countries": [
     "US"
    ]
