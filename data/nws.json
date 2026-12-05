@@ -2062,11 +2062,11 @@
    ]
   },
   {
-   "id": "KABQ.HW.A.0009.2026",
-   "event": "High Wind Watch",
+   "id": "KABQ.HW.W.0014.2026",
+   "event": "High Wind Warning",
    "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
+   "urgency": "Expected",
+   "certainty": "Likely",
    "sender": "NWS Albuquerque NM",
    "areas": [
     "Johnson and Bartlett Mesas Including Raton Pass",
@@ -2076,10 +2076,10 @@
     "35007",
     "35059"
    ],
-   "sent": "2026-12-05T06:32:00Z",
+   "sent": "2026-12-05T16:33:00Z",
    "onset": "2026-12-06T09:00:00Z",
    "ends": "2026-12-06T21:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6c72aca6dfb6793861aa43ac2716677a825e898e.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.614b14e18ce9f357a8570930acce046811abadd6.001.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2343,64 +2343,6 @@
    "points": [],
    "lon": null,
    "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KRIW.WS.W.0007.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Riverton WY",
-   "areas": [
-    "Lander Foothills",
-    "Salt River and Wyoming Ranges",
-    "Upper Wind River Basin",
-    "Wind River Basin",
-    "Natrona County Lower Elevations",
-    "Casper Mountain",
-    "Green Mountains and Rattlesnake Range",
-    "Wind River Mountains East"
-   ],
-   "counties": [
-    "56013",
-    "56023",
-    "56025",
-    "56035",
-    "56037"
-   ],
-   "sent": "2026-12-05T07:07:00Z",
-   "onset": "2026-12-05T07:07:00Z",
-   "ends": "2026-12-06T15:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b4bdb62aa273853dfed5a195569ddf9b5890b1bf.003.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -108.6089,
-     43.0548
-    ],
-    [
-     -110.683,
-     42.23
-    ],
-    [
-     -106.7682,
-     42.9776
-    ],
-    [
-     -109.9162,
-     42.7679
-    ],
-    [
-     -108.8757,
-     41.6603
-    ]
-   ],
-   "lon": -108.97,
-   "lat": 42.538,
    "countries": [
     "US"
    ]
@@ -2739,6 +2681,48 @@
    ],
    "lon": -104.778,
    "lat": 42.014,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KRIW.WS.W.0007.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Riverton WY",
+   "areas": [
+    "Casper Mountain",
+    "Wind River Mountains East"
+   ],
+   "counties": [
+    "56013",
+    "56025",
+    "56035"
+   ],
+   "sent": "2026-12-05T16:13:00Z",
+   "onset": "2026-12-05T16:13:00Z",
+   "ends": "2026-12-06T15:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.114fa2e0c41d9b4ca5ad27304043428c230c5592.008.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -108.6089,
+     43.0548
+    ],
+    [
+     -106.7682,
+     42.9776
+    ],
+    [
+     -109.9162,
+     42.7679
+    ]
+   ],
+   "lon": -108.431,
+   "lat": 42.933,
    "countries": [
     "US"
    ]
