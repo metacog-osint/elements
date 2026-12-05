@@ -1176,10 +1176,10 @@
     "06027",
     "06071"
    ],
-   "sent": "2026-12-05T04:50:00Z",
-   "onset": "2026-12-05T04:50:00Z",
-   "ends": "2026-12-05T07:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f51312b505e74fd81e5851b5075a51bb72a769d5.001.1",
+   "sent": "2026-12-05T06:42:00Z",
+   "onset": "2026-12-05T06:42:00Z",
+   "ends": "2026-12-05T09:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.51971c30edf896f3196e100a63f1b43ae295437e.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
@@ -1585,45 +1585,6 @@
    ]
   },
   {
-   "id": "KPSR.FZ.A.0003.2026",
-   "event": "Freeze Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Phoenix AZ",
-   "areas": [
-    "San Carlos",
-    "Globe/Miami",
-    "Mazatzal Mountains",
-    "Aguila Valley"
-   ],
-   "counties": [
-    "04007",
-    "04013"
-   ],
-   "sent": "2026-12-04T18:54:00Z",
-   "onset": "2026-12-06T09:00:00Z",
-   "ends": "2026-12-06T16:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.098e5823c4a4fd140138db276ad6a7bf2ecaa721.003.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -110.8119,
-     33.7896
-    ],
-    [
-     -112.4989,
-     33.3452
-    ]
-   ],
-   "lon": -111.655,
-   "lat": 33.567,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KTWC.FZ.A.0002.2026",
    "event": "Freeze Watch",
    "severity": "Severe",
@@ -1673,6 +1634,45 @@
    ],
    "lon": -110.305,
    "lat": 32.333,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPSR.FZ.A.0003.2026",
+   "event": "Freeze Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Phoenix AZ",
+   "areas": [
+    "Aguila Valley",
+    "Mazatzal Mountains",
+    "San Carlos",
+    "Globe/Miami"
+   ],
+   "counties": [
+    "04007",
+    "04013"
+   ],
+   "sent": "2026-12-05T06:41:00Z",
+   "onset": "2026-12-06T09:00:00Z",
+   "ends": "2026-12-06T16:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3ade3168c991a5bda1941d9c5a48fac4f93a4c0d.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -110.8119,
+     33.7896
+    ],
+    [
+     -112.4989,
+     33.3452
+    ]
+   ],
+   "lon": -111.655,
+   "lat": 33.567,
    "countries": [
     "US"
    ]
@@ -2443,8 +2443,8 @@
     "Lander Foothills",
     "Upper Wind River Basin",
     "Wind River Basin",
-    "Salt River and Wyoming Ranges",
     "Green Mountains and Rattlesnake Range",
+    "Salt River and Wyoming Ranges",
     "Natrona County Lower Elevations"
    ],
    "counties": [
@@ -2573,42 +2573,6 @@
    ],
    "lon": -112.503,
    "lat": 42.724,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KTFX.WS.W.0010.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Great Falls MT",
-   "areas": [
-    "Ruby Mountains and Southern Beaverhead Mountains"
-   ],
-   "counties": [
-    "30001",
-    "30057"
-   ],
-   "sent": "2026-12-05T03:10:00Z",
-   "onset": "2026-12-05T03:10:00Z",
-   "ends": "2026-12-05T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f90c15e96722e4912da578fe94789070f6c5e753.003.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -112.8929,
-     45.1339
-    ],
-    [
-     -111.9138,
-     45.3253
-    ]
-   ],
-   "lon": -112.403,
-   "lat": 45.23,
    "countries": [
     "US"
    ]
@@ -2824,6 +2788,42 @@
    ],
    "lon": -104.528,
    "lat": 38.831,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KTFX.WS.W.0010.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Great Falls MT",
+   "areas": [
+    "Ruby Mountains and Southern Beaverhead Mountains"
+   ],
+   "counties": [
+    "30001",
+    "30057"
+   ],
+   "sent": "2026-12-05T07:02:00Z",
+   "onset": "2026-12-05T07:02:00Z",
+   "ends": "2026-12-05T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f852cce7d27ddb89dbe667c705042545572cb94f.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -112.8929,
+     45.1339
+    ],
+    [
+     -111.9138,
+     45.3253
+    ]
+   ],
+   "lon": -112.403,
+   "lat": 45.23,
    "countries": [
     "US"
    ]
