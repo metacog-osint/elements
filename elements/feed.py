@@ -928,7 +928,7 @@ def build(d: dict, now: datetime | None = None, state: dict | None = None, since
         k = (p.get("sources") or [{}])[0].get("id")
         if k and p.get("data_as_of") and p["data_as_of"] > newest.get(k, ""):
             newest[k] = p["data_as_of"]
-    return {"type": "FeatureCollection", "contract": CONTRACT, "contract_rev": contract.CONTRACT_REV, "kit": KIT,
+    return {"type": "FeatureCollection", "contract": CONTRACT, "contract_rev": "2.2", "kit": KIT,
             "program": "elements", "generated_at": stamp,
             "licence": "Elements code GNU AGPL-3.0; USGS, NOAA and NASA content US public domain or open; GDACS and Copernicus content "
                        "with attribution; MeteoAlarm and EMSC content CC BY 4.0; NRC content a US Government work, not "
