@@ -1162,101 +1162,6 @@
    ]
   },
   {
-   "id": "KVEF.FA.W.0011.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Las Vegas NV",
-   "areas": [
-    "Inyo, CA",
-    "San Bernardino, CA"
-   ],
-   "counties": [
-    "06027",
-    "06071"
-   ],
-   "sent": "2026-12-05T06:42:00Z",
-   "onset": "2026-12-05T06:42:00Z",
-   "ends": "2026-12-05T09:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.51971c30edf896f3196e100a63f1b43ae295437e.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -116.27,
-       35.88
-      ],
-      [
-       -116.23,
-       35.88
-      ],
-      [
-       -116.18,
-       35.81
-      ],
-      [
-       -116.18,
-       35.74
-      ],
-      [
-       -116.25,
-       35.65
-      ],
-      [
-       -116.26,
-       35.64
-      ],
-      [
-       -116.21,
-       35.6
-      ],
-      [
-       -116.25,
-       35.58
-      ],
-      [
-       -116.31,
-       35.64
-      ],
-      [
-       -116.31,
-       35.66
-      ],
-      [
-       -116.25,
-       35.73
-      ],
-      [
-       -116.23,
-       35.79
-      ],
-      [
-       -116.27,
-       35.88
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -117.4042,
-     36.5622
-    ],
-    [
-     -116.1816,
-     34.8567
-    ]
-   ],
-   "lon": -116.246,
-   "lat": 35.729,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KOHX.FA.A.0007.2026",
    "event": "Flood Watch",
    "severity": "Severe",
@@ -2431,95 +2336,6 @@
    ]
   },
   {
-   "id": "KPIH.WS.W.0004.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Pocatello ID",
-   "areas": [
-    "Eastern Magic Valley",
-    "Southern Hills/Albion Mountains",
-    "Raft River Region",
-    "Marsh and Arbon Highlands",
-    "Franklin/Eastern Oneida Region",
-    "Bear River Range",
-    "Bear Lake Valley",
-    "Blackfoot Mountains",
-    "Caribou Range"
-   ],
-   "counties": [
-    "16005",
-    "16007",
-    "16011",
-    "16013",
-    "16019",
-    "16029",
-    "16031",
-    "16041",
-    "16067",
-    "16071",
-    "16077"
-   ],
-   "sent": "2026-12-05T02:39:00Z",
-   "onset": "2026-12-05T02:39:00Z",
-   "ends": "2026-12-06T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.da46acef14f521f14d98a429e52f216d640cb2dd.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -112.229,
-     42.6929
-    ],
-    [
-     -111.3275,
-     42.2859
-    ],
-    [
-     -112.3992,
-     43.2164
-    ],
-    [
-     -113.9554,
-     43.3942
-    ],
-    [
-     -111.6219,
-     43.3952
-    ],
-    [
-     -111.5443,
-     42.7861
-    ],
-    [
-     -113.6263,
-     42.2823
-    ],
-    [
-     -111.823,
-     42.1736
-    ],
-    [
-     -113.6398,
-     42.8572
-    ],
-    [
-     -112.5204,
-     42.1839
-    ],
-    [
-     -112.8444,
-     42.6941
-    ]
-   ],
-   "lon": -112.503,
-   "lat": 42.724,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KGLD.WS.W.0002.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -2824,6 +2640,77 @@
    ],
    "lon": -104.778,
    "lat": 42.014,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPIH.WS.W.0004.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Pocatello ID",
+   "areas": [
+    "Marsh and Arbon Highlands",
+    "Franklin/Eastern Oneida Region",
+    "Bear River Range",
+    "Bear Lake Valley",
+    "Blackfoot Mountains",
+    "Caribou Range"
+   ],
+   "counties": [
+    "16005",
+    "16007",
+    "16011",
+    "16019",
+    "16029",
+    "16041",
+    "16071",
+    "16077"
+   ],
+   "sent": "2026-12-05T08:39:00Z",
+   "onset": "2026-12-05T08:39:00Z",
+   "ends": "2026-12-06T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8c03f9e482de56aed06c1538621868437407ec51.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -112.229,
+     42.6929
+    ],
+    [
+     -111.3275,
+     42.2859
+    ],
+    [
+     -112.3992,
+     43.2164
+    ],
+    [
+     -111.6219,
+     43.3952
+    ],
+    [
+     -111.5443,
+     42.7861
+    ],
+    [
+     -111.823,
+     42.1736
+    ],
+    [
+     -112.5204,
+     42.1839
+    ],
+    [
+     -112.8444,
+     42.6941
+    ]
+   ],
+   "lon": -112.039,
+   "lat": 42.679,
    "countries": [
     "US"
    ]
