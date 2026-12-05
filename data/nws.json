@@ -705,71 +705,6 @@
    ]
   },
   {
-   "id": "KPSR.FA.W.0055.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Phoenix AZ",
-   "areas": [
-    "Gila, AZ"
-   ],
-   "counties": [
-    "04007"
-   ],
-   "sent": "2026-12-05T10:53:00Z",
-   "onset": "2026-12-05T10:53:00Z",
-   "ends": "2026-12-05T19:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c1a8b86b21e3853a35a148d672c253afa60cb8b3.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -111.18,
-       33.82
-      ],
-      [
-       -111.26,
-       33.76
-      ],
-      [
-       -111.32,
-       33.84
-      ],
-      [
-       -111.33,
-       33.87
-      ],
-      [
-       -111.32,
-       33.93
-      ],
-      [
-       -111.26,
-       33.9
-      ],
-      [
-       -111.18,
-       33.82
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -110.8119,
-     33.7896
-    ]
-   ],
-   "lon": -111.264,
-   "lat": 33.849,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KMLB.FL.W.0006.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -1062,6 +997,71 @@
    ],
    "lon": -81.536,
    "lat": 29.186,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPSR.FA.W.0055.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Phoenix AZ",
+   "areas": [
+    "Gila, AZ"
+   ],
+   "counties": [
+    "04007"
+   ],
+   "sent": "2026-12-05T18:24:00Z",
+   "onset": "2026-12-05T18:24:00Z",
+   "ends": "2026-12-05T23:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8b200047c562458b36ac2c15886bf55a083c17b1.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -111.18,
+       33.82
+      ],
+      [
+       -111.26,
+       33.76
+      ],
+      [
+       -111.32,
+       33.84
+      ],
+      [
+       -111.33,
+       33.87
+      ],
+      [
+       -111.32,
+       33.93
+      ],
+      [
+       -111.26,
+       33.9
+      ],
+      [
+       -111.18,
+       33.82
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -110.8119,
+     33.7896
+    ]
+   ],
+   "lon": -111.264,
+   "lat": 33.849,
    "countries": [
     "US"
    ]
@@ -2029,97 +2029,6 @@
    ]
   },
   {
-   "id": "KJKL.FA.A.0014.2026",
-   "event": "Flood Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Jackson KY",
-   "areas": [
-    "Rockcastle",
-    "Jackson",
-    "Pulaski",
-    "Laurel",
-    "Wayne",
-    "McCreary",
-    "Whitley",
-    "Knox",
-    "Bell",
-    "Harlan",
-    "Clay"
-   ],
-   "counties": [
-    "21013",
-    "21051",
-    "21095",
-    "21109",
-    "21121",
-    "21125",
-    "21147",
-    "21199",
-    "21203",
-    "21231",
-    "21235"
-   ],
-   "sent": "2026-12-05T17:03:00Z",
-   "onset": "2026-12-06T12:00:00Z",
-   "ends": "2026-12-07T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1d202831c4240e25f56799fa563fa422c3d0a338.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -83.6807,
-     36.7289
-    ],
-    [
-     -83.7155,
-     37.1643
-    ],
-    [
-     -83.2215,
-     36.8592
-    ],
-    [
-     -84.0206,
-     37.4035
-    ],
-    [
-     -83.8556,
-     36.8885
-    ],
-    [
-     -84.1194,
-     37.1133
-    ],
-    [
-     -84.4911,
-     36.7311
-    ],
-    [
-     -84.577,
-     37.1074
-    ],
-    [
-     -84.3144,
-     37.361
-    ],
-    [
-     -84.8266,
-     36.8008
-    ],
-    [
-     -84.1446,
-     36.758
-    ]
-   ],
-   "lon": -84.088,
-   "lat": 36.992,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KFFC.FA.A.0008.2026",
    "event": "Flood Watch",
    "severity": "Severe",
@@ -2608,6 +2517,121 @@
    ]
   },
   {
+   "id": "KJKL.FA.A.0014.2026",
+   "event": "Flood Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Jackson KY",
+   "areas": [
+    "Montgomery",
+    "Bath",
+    "Estill",
+    "Powell",
+    "Rockcastle",
+    "Jackson",
+    "Pulaski",
+    "Laurel",
+    "Wayne",
+    "McCreary",
+    "Whitley",
+    "Knox",
+    "Bell",
+    "Harlan",
+    "Clay"
+   ],
+   "counties": [
+    "21011",
+    "21013",
+    "21051",
+    "21065",
+    "21095",
+    "21109",
+    "21121",
+    "21125",
+    "21147",
+    "21173",
+    "21197",
+    "21199",
+    "21203",
+    "21231",
+    "21235"
+   ],
+   "sent": "2026-12-05T18:11:00Z",
+   "onset": "2026-12-06T12:00:00Z",
+   "ends": "2026-12-07T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e1a77acffddfece53b8e58b7c02ea8ad1c5cd123.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -83.7376,
+     38.1522
+    ],
+    [
+     -83.6807,
+     36.7289
+    ],
+    [
+     -83.7155,
+     37.1643
+    ],
+    [
+     -83.964,
+     37.6924
+    ],
+    [
+     -83.2215,
+     36.8592
+    ],
+    [
+     -84.0206,
+     37.4035
+    ],
+    [
+     -83.8556,
+     36.8885
+    ],
+    [
+     -84.1194,
+     37.1133
+    ],
+    [
+     -84.4911,
+     36.7311
+    ],
+    [
+     -83.9124,
+     38.0381
+    ],
+    [
+     -83.8312,
+     37.8096
+    ],
+    [
+     -84.577,
+     37.1074
+    ],
+    [
+     -84.3144,
+     37.361
+    ],
+    [
+     -84.8266,
+     36.8008
+    ],
+    [
+     -84.1446,
+     36.758
+    ]
+   ],
+   "lon": -84.027,
+   "lat": 37.241,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KTWC.FZ.W.0003.2026",
    "event": "Freeze Warning",
    "severity": "Severe",
@@ -2662,15 +2686,15 @@
    ]
   },
   {
-   "id": "KPSR.FZ.A.0003.2026",
-   "event": "Freeze Watch",
+   "id": "KPSR.FZ.W.0005.2026",
+   "event": "Freeze Warning",
    "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
+   "urgency": "Expected",
+   "certainty": "Likely",
    "sender": "NWS Phoenix AZ",
    "areas": [
-    "Aguila Valley",
     "Mazatzal Mountains",
+    "Aguila Valley",
     "San Carlos",
     "Globe/Miami"
    ],
@@ -2678,10 +2702,10 @@
     "04007",
     "04013"
    ],
-   "sent": "2026-12-05T16:43:00Z",
+   "sent": "2026-12-05T18:09:00Z",
    "onset": "2026-12-06T09:00:00Z",
    "ends": "2026-12-06T16:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.04cb7124a70d13ccdace6391c461a2757eaffe8f.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1acec3b612101fb4b8b71d35f0b947d4d19b7814.002.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2996,9 +3020,9 @@
    "certainty": "Likely",
    "sender": "NWS Buffalo NY",
    "areas": [
-    "Jefferson",
     "Chautauqua",
-    "Southern Erie"
+    "Southern Erie",
+    "Jefferson"
    ],
    "counties": [
     "36013",
@@ -3006,9 +3030,9 @@
     "36045"
    ],
    "sent": "2026-12-05T17:44:00Z",
-   "onset": "2026-12-07T00:00:00Z",
+   "onset": "2026-12-06T18:00:00Z",
    "ends": "2026-12-07T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.002.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.001.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -3027,6 +3051,37 @@
    ],
    "lon": -78.08,
    "lat": 43.018,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAJK.HW.W.0015.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Juneau AK",
+   "areas": [
+    "Ketchikan Gateway Borough"
+   ],
+   "counties": [
+    "02130"
+   ],
+   "sent": "2026-12-05T18:13:00Z",
+   "onset": "2026-12-05T18:13:00Z",
+   "ends": "2026-12-06T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.977809f3eeaaff96a5f0ce9e9a5ff679c745592d.001.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -131.1067,
+     55.4499
+    ]
+   ],
+   "lon": -131.107,
+   "lat": 55.45,
    "countries": [
     "US"
    ]
