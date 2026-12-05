@@ -474,63 +474,6 @@
    ]
   },
   {
-   "id": "KLIX.FL.W.0093.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS New Orleans LA",
-   "areas": [
-    "Harrison, MS"
-   ],
-   "counties": [
-    "28047"
-   ],
-   "sent": "2026-12-05T01:19:00Z",
-   "onset": "2026-12-05T06:00:00Z",
-   "ends": "2026-12-06T02:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cacc65dd157552dbd3717761ffc5cf65ac658813.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -89.17,
-       30.39
-      ],
-      [
-       -89.22,
-       30.37
-      ],
-      [
-       -89.22,
-       30.41
-      ],
-      [
-       -89.19,
-       30.42
-      ],
-      [
-       -89.17,
-       30.39
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -89.0834,
-     30.4165
-    ]
-   ],
-   "lon": -89.194,
-   "lat": 30.396,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KPSR.FA.W.0052.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -3114,10 +3057,10 @@
     "47155",
     "47171"
    ],
-   "sent": "2026-12-05T09:25:00Z",
+   "sent": "2026-12-05T19:15:00Z",
    "onset": "2026-12-06T18:00:00Z",
    "ends": "2026-12-07T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a9de3162efd70b0ad4c6fcf91cc41da25155c45a.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e91d2328c833bfe4529071c1963c73bd17adc095.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -3156,6 +3099,87 @@
    ],
    "lon": -83.009,
    "lat": 35.982,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KSHV.SV.W.0316.2026",
+   "event": "Severe Thunderstorm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Shreveport LA",
+   "areas": [
+    "Smith, TX",
+    "Upshur, TX",
+    "Wood, TX"
+   ],
+   "counties": [
+    "48423",
+    "48459",
+    "48499"
+   ],
+   "sent": "2026-12-05T19:28:00Z",
+   "onset": "2026-12-05T19:28:00Z",
+   "ends": "2026-12-05T20:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.16f38e703ad8be2a97b4c47547c562a25a4c0d5d.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -95.3,
+       32.49
+      ],
+      [
+       -95.18,
+       32.63
+      ],
+      [
+       -94.99,
+       32.53
+      ],
+      [
+       -94.99,
+       32.5
+      ],
+      [
+       -95.21,
+       32.36
+      ],
+      [
+       -95.33,
+       32.45
+      ],
+      [
+       -95.31,
+       32.48
+      ],
+      [
+       -95.3,
+       32.49
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -95.2689,
+     32.3751
+    ],
+    [
+     -94.9412,
+     32.7353
+    ],
+    [
+     -95.3822,
+     32.7836
+    ]
+   ],
+   "lon": -95.201,
+   "lat": 32.491,
    "countries": [
     "US"
    ]
@@ -3234,77 +3258,6 @@
    "points": [],
    "lon": null,
    "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KPIH.WS.W.0004.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Pocatello ID",
-   "areas": [
-    "Marsh and Arbon Highlands",
-    "Franklin/Eastern Oneida Region",
-    "Bear River Range",
-    "Bear Lake Valley",
-    "Blackfoot Mountains",
-    "Caribou Range"
-   ],
-   "counties": [
-    "16005",
-    "16007",
-    "16011",
-    "16019",
-    "16029",
-    "16041",
-    "16071",
-    "16077"
-   ],
-   "sent": "2026-12-05T10:28:00Z",
-   "onset": "2026-12-05T10:28:00Z",
-   "ends": "2026-12-06T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cb107f05860621f417d48399ffb90014383a19bb.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -112.229,
-     42.6929
-    ],
-    [
-     -111.3275,
-     42.2859
-    ],
-    [
-     -112.3992,
-     43.2164
-    ],
-    [
-     -111.6219,
-     43.3952
-    ],
-    [
-     -111.5443,
-     42.7861
-    ],
-    [
-     -111.823,
-     42.1736
-    ],
-    [
-     -112.5204,
-     42.1839
-    ],
-    [
-     -112.8444,
-     42.6941
-    ]
-   ],
-   "lon": -112.039,
-   "lat": 42.679,
    "countries": [
     "US"
    ]
@@ -3539,6 +3492,77 @@
    ],
    "lon": -102.603,
    "lat": 39.305,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPIH.WS.W.0004.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Pocatello ID",
+   "areas": [
+    "Marsh and Arbon Highlands",
+    "Franklin/Eastern Oneida Region",
+    "Bear River Range",
+    "Bear Lake Valley",
+    "Blackfoot Mountains",
+    "Caribou Range"
+   ],
+   "counties": [
+    "16005",
+    "16007",
+    "16011",
+    "16019",
+    "16029",
+    "16041",
+    "16071",
+    "16077"
+   ],
+   "sent": "2026-12-05T19:13:00Z",
+   "onset": "2026-12-05T19:13:00Z",
+   "ends": "2026-12-06T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.897240602ecce1a91cbf716b8d16463420280380.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -112.229,
+     42.6929
+    ],
+    [
+     -111.3275,
+     42.2859
+    ],
+    [
+     -112.3992,
+     43.2164
+    ],
+    [
+     -111.6219,
+     43.3952
+    ],
+    [
+     -111.5443,
+     42.7861
+    ],
+    [
+     -111.823,
+     42.1736
+    ],
+    [
+     -112.5204,
+     42.1839
+    ],
+    [
+     -112.8444,
+     42.6941
+    ]
+   ],
+   "lon": -112.039,
+   "lat": 42.679,
    "countries": [
     "US"
    ]
