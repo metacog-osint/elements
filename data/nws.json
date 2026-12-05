@@ -2608,11 +2608,11 @@
    ]
   },
   {
-   "id": "KTWC.FZ.A.0002.2026",
-   "event": "Freeze Watch",
+   "id": "KTWC.FZ.W.0003.2026",
+   "event": "Freeze Warning",
    "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
+   "urgency": "Expected",
+   "certainty": "Likely",
    "sender": "NWS Tucson AZ",
    "areas": [
     "Upper Santa Cruz River and Altar Valleys including Nogales",
@@ -2627,10 +2627,10 @@
     "04019",
     "04023"
    ],
-   "sent": "2026-12-05T09:41:00Z",
+   "sent": "2026-12-05T18:00:00Z",
    "onset": "2026-12-06T06:00:00Z",
    "ends": "2026-12-06T15:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.57979c1c2fac5d820e82415450a683a0405b7d74.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f58175c27975438955aa03d258fc0b4d7cebf992.001.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2989,6 +2989,49 @@
    ]
   },
   {
+   "id": "KBUF.HW.W.0005.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Buffalo NY",
+   "areas": [
+    "Jefferson",
+    "Chautauqua",
+    "Southern Erie"
+   ],
+   "counties": [
+    "36013",
+    "36029",
+    "36045"
+   ],
+   "sent": "2026-12-05T17:44:00Z",
+   "onset": "2026-12-07T00:00:00Z",
+   "ends": "2026-12-07T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.76bb9b2293397404c29825023facd52ab7702f25.002.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -79.4076,
+     42.3042
+    ],
+    [
+     -78.7782,
+     42.7528
+    ],
+    [
+     -76.053,
+     43.9964
+    ]
+   ],
+   "lon": -78.08,
+   "lat": 43.018,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KMRX.HW.A.0004.2026",
    "event": "High Wind Watch",
    "severity": "Severe",
@@ -3057,49 +3100,6 @@
    ],
    "lon": -83.009,
    "lat": 35.982,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KBUF.HW.A.0003.2026",
-   "event": "High Wind Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Buffalo NY",
-   "areas": [
-    "Chautauqua",
-    "Southern Erie",
-    "Jefferson"
-   ],
-   "counties": [
-    "36013",
-    "36029",
-    "36045"
-   ],
-   "sent": "2026-12-05T14:59:00Z",
-   "onset": "2026-12-06T18:00:00Z",
-   "ends": "2026-12-07T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3e00818ec530e1430c61ca2e718839b21a4741e1.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -79.4076,
-     42.3042
-    ],
-    [
-     -78.7782,
-     42.7528
-    ],
-    [
-     -76.053,
-     43.9964
-    ]
-   ],
-   "lon": -78.08,
-   "lat": 43.018,
    "countries": [
     "US"
    ]
@@ -3280,65 +3280,6 @@
    ],
    "lon": -102.603,
    "lat": 39.305,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KLKN.WS.W.0004.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Elko NV",
-   "areas": [
-    "Ruby Mountains and East Humboldt Range",
-    "Southeastern Elko County",
-    "Northern Lander County and Northern Eureka County",
-    "Southwest Elko County",
-    "South Central Elko County",
-    "Northeastern Nye County",
-    "Northern Elko County",
-    "White Pine County",
-    "Southern Lander County and Southern Eureka County"
-   ],
-   "counties": [
-    "32007",
-    "32011",
-    "32015",
-    "32023",
-    "32033"
-   ],
-   "sent": "2026-12-05T13:49:00Z",
-   "onset": "2026-12-05T13:49:00Z",
-   "ends": "2026-12-05T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e4bf981a7c468e7e0a496850d3bb8ae88d16062b.003.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -115.3514,
-     41.1411
-    ],
-    [
-     -116.2722,
-     39.9778
-    ],
-    [
-     -117.0472,
-     39.9002
-    ],
-    [
-     -116.459,
-     37.9659
-    ],
-    [
-     -114.9006,
-     39.4182
-    ]
-   ],
-   "lon": -116.006,
-   "lat": 39.681,
    "countries": [
     "US"
    ]
