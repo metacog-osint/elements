@@ -516,8 +516,11 @@
     }
     // A country's fire count above its own usual level is a statistic, not an issuer's alert: it is marked in the
     // Fires table and stays out of this list, whose every row is a rung on an issuer's scale.
+    // A warning whose own end time has passed since the build is no longer current, so it leaves this list, the
+    // reading and the count when the page is opened (a tornado warning lasts under an hour; builds are hourly).
+    var nowIso = new Date().toISOString();
     var hot = feats.map(function (f) { return f.properties; })
-      .filter(function (p) { return p.tier === "anomaly" && lane({ properties: p }) !== "firms"; })
+      .filter(function (p) { return p.tier === "anomaly" && lane({ properties: p }) !== "firms" && !(p.valid_until && p.valid_until < nowIso); })
       .sort(function (x, y) { return leadOrder(x, y, alertOf); });
     document.getElementById("alerts").replaceChildren(hot.length ? table(["Alert", "Event"], hot.map(function (p) {
       var st = [null, alertOf(p)[0]];
