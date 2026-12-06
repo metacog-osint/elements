@@ -118,6 +118,31 @@ class Tsunami(unittest.TestCase):
         p = [f["properties"] for f in fc["features"] if f["properties"]["id"].startswith("elements:tsunami:NTWC")][0]
         self.assertEqual((p["tier"], p["baseline_ref"]["id"]), ("anomaly", "tsunami-message-levels"))
 
+    def test_cancellation_with_a_revised_origin_replaces_the_warning(self):
+        """The centre restates the origin time by a few seconds, so the cancellation is a second record: the feed
+        gives the later message only, and the store keeps both."""
+        live = dict(LIVE)
+        live[NTWC_CAP] = cap("Tsunami Warning", "Extreme", "2026-10-25T02:16:00-00:00", "2026-10-25T02:09:24-00:00",
+                             latlon="51.623,176.986 0.000")
+        recs, _ = tsunami.collect([], NOW, tsunami_fetch(live))
+        live[NTWC_CAP] = cap("Tsunami Cancellation", "Minor", "2026-10-25T04:00:00-00:00", "2026-10-25T02:09:20-00:00",
+                             latlon="51.770,177.150 0.000")
+        recs, _ = tsunami.collect(recs, NOW, tsunami_fetch(live))
+        self.assertEqual(sorted(r["level"] for r in recs if r["centre"] == "NTWC"), ["information", "warning"])
+        d = {k: {"records": [], "fetched_at": FETCHED} for k in ("usgs", "gdacs", "nhc", "cems")}
+        d["tsunami"] = {"records": recs, "fetched_at": FETCHED}
+        ntwc = [f["properties"] for f in feed.build(d, NOW)["features"]
+                if f["properties"]["id"].startswith("elements:tsunami:NTWC")]
+        self.assertEqual([(p["id"], p["tier"]) for p in ntwc], [("elements:tsunami:NTWC-20261025T020920Z", "routine")])
+
+    def test_a_second_earthquake_minutes_later_is_not_replaced(self):
+        a = {"centre": "NTWC", "origin": "2026-10-25T02:09:24Z", "lat": 51.6, "lon": 177.0}
+        self.assertTrue(feed._same_quake(a, {**a, "origin": "2026-10-25T02:09:20Z", "lat": 51.8, "lon": 177.2}))
+        self.assertTrue(feed._same_quake({**a, "lon": 179.5}, {**a, "lon": -179.6}))        # across the date line
+        self.assertFalse(feed._same_quake(a, {**a, "origin": "2026-10-25T02:19:24Z"}))      # an aftershock
+        self.assertFalse(feed._same_quake(a, {**a, "lat": 16.4, "lon": -93.8}))             # elsewhere, same minute
+        self.assertFalse(feed._same_quake(a, {**a, "centre": "PTWC"}))                      # each centre has its own
+
 
 STATS = (b"MapDate,AreaOfInterest,None,D0,D1,D2,D3,D4,ValidStart,ValidEnd,StatisticFormatID\r\n"
          b"20261027,Total,39.01,60.99,41.39,22.36,7.83,1.38,2026-10-27,2026-11-02,1\r\n"

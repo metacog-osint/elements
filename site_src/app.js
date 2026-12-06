@@ -514,7 +514,10 @@
       var st = (p.response_stage || ":").split(":");
       return [st[1], st[0] === "pager" ? "USGS PAGER" : "GDACS"];
     }
-    var hot = feats.map(function (f) { return f.properties; }).filter(function (p) { return p.tier === "anomaly"; })
+    // A country's fire count above its own usual level is a statistic, not an issuer's alert: it is marked in the
+    // Fires table and stays out of this list, whose every row is a rung on an issuer's scale.
+    var hot = feats.map(function (f) { return f.properties; })
+      .filter(function (p) { return p.tier === "anomaly" && lane({ properties: p }) !== "firms"; })
       .sort(function (x, y) { return leadOrder(x, y, alertOf); });
     document.getElementById("alerts").replaceChildren(hot.length ? table(["Alert", "Event"], hot.map(function (p) {
       var st = [null, alertOf(p)[0]];
@@ -700,9 +703,11 @@
       fsum.replaceChildren("No FIRMS data in this build.");
     }
     document.getElementById("fires").replaceChildren(fz.length ? table(["Country", "Detections", "High confidence", "Radiative power (MW)"],
-      fz.slice(0, 15).map(function (p) {
+      fz.filter(function (p, i) { return i < 15 || p.tier === "anomaly"; }).map(function (p) {
         var m = p.measures;
-        return [m.country_name, num(m.detections), num(m.high_confidence), num(Math.round(m.frp_sum_mw))]; }), { 1: 1, 2: 1, 3: 1 })
+        var name = p.tier !== "anomaly" ? m.country_name : h("span", null, [m.country_name, h("span", { "class": "sub" },
+          ["Above this country’s usual level" + (m.baseline_median != null ? " (median of the last " + num(m.baseline_days) + " days: " + num(m.baseline_median) + ")" : "")])]);
+        return [name, num(m.detections), num(m.high_confidence), num(Math.round(m.frp_sum_mw))]; }), { 1: 1, 2: 1, 3: 1 })
       : empty("No country had 10 or more detections in the past 24 hours."));
 
     var nev = by["nrc-event"].slice().sort(function (x, y) {

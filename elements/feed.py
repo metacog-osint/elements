@@ -103,15 +103,41 @@ def _tidy_place(s: str) -> str:
     return s.title() if s.isupper() else s
 
 
+TSUNAMI_SAME_S = 120     # a centre's later message may restate the origin time by a few seconds...
+TSUNAMI_SAME_DEG = 2.0   # ...and the epicentre by a fraction of a degree: within both, it is the same earthquake
+
+
+def _same_quake(a: dict, b: dict) -> bool:
+    """True when two messages from one centre describe the same earthquake, though their origin times differ."""
+    if a.get("centre") != b.get("centre") or not a.get("origin") or not b.get("origin"):
+        return False
+    try:
+        gap = abs((datetime.fromisoformat(a["origin"].replace("Z", "+00:00"))
+                   - datetime.fromisoformat(b["origin"].replace("Z", "+00:00"))).total_seconds())
+    except ValueError:
+        return False
+    if gap > TSUNAMI_SAME_S:
+        return False
+    if None in (a.get("lat"), a.get("lon"), b.get("lat"), b.get("lon")):
+        return True
+    dlon = abs(a["lon"] - b["lon"])
+    return abs(a["lat"] - b["lat"]) <= TSUNAMI_SAME_DEG and min(dlon, 360 - dlon) <= TSUNAMI_SAME_DEG
+
+
 def _tsunami_items(d: dict, now: datetime) -> list[dict]:
     """Messages from the last 7 days, one per centre and earthquake. Anything above an information statement is an
-    anomaly against the warning centres' own scale."""
+    anomaly against the warning centres' own scale. A record is keyed by the origin time, so when a centre revises
+    that time its later message (often the cancellation) lands in a second record: the earlier one is then left out
+    here, or a cancelled warning would stay current for a week. data/tsunami.json keeps both."""
     from .tsunami import CENTRE_NAMES, SHOW_DAYS
     out = []
     f = (d.get("tsunami") or {}).get("fetched_at") or now.strftime("%Y-%m-%dT%H:%M:%SZ")
     since = (now - timedelta(days=SHOW_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    for r in (d.get("tsunami") or {}).get("records") or []:
+    records = (d.get("tsunami") or {}).get("records") or []
+    for r in records:
         if (r.get("sent") or "") < since:
+            continue
+        if any(o is not r and (o.get("sent") or "") > (r.get("sent") or "") and _same_quake(r, o) for o in records):
             continue
         hot = r["level"] != "information"
         mag = f"preliminary M{r['magnitude']:.1f} " if r.get("magnitude") is not None else ""
