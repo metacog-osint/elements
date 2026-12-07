@@ -1,37 +1,6 @@
 {
  "records": [
   {
-   "id": "PAFG.BZ.W.0039.2026",
-   "event": "Blizzard Warning",
-   "severity": "Extreme",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Fairbanks AK",
-   "areas": [
-    "St Lawrence Island"
-   ],
-   "counties": [
-    "02180"
-   ],
-   "sent": "2026-12-06T21:13:00Z",
-   "onset": "2026-12-06T21:13:00Z",
-   "ends": "2026-12-07T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c2302f462e4c105eb01ffd3c3831c077b79df506.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -164.1889,
-     64.7837
-    ]
-   ],
-   "lon": -164.189,
-   "lat": 64.784,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KPSR.FA.W.0045.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -1810,6 +1779,69 @@
    ],
    "lon": -92.675,
    "lat": 38.908,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KALY.FL.W.0025.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Albany NY",
+   "areas": [
+    "Dutchess, NY",
+    "Ulster, NY"
+   ],
+   "counties": [
+    "36027",
+    "36111"
+   ],
+   "sent": "2026-12-07T15:21:00Z",
+   "onset": "2026-12-07T15:21:00Z",
+   "ends": "2026-12-07T22:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6ab28a98ab688fb866f19991080e8b4dbe37d767.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -74.02,
+       41.94
+      ],
+      [
+       -73.85,
+       41.95
+      ],
+      [
+       -73.88,
+       41.59
+      ],
+      [
+       -74.03,
+       41.6
+      ],
+      [
+       -74.02,
+       41.94
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -73.74,
+     41.7548
+    ],
+    [
+     -74.2655,
+     41.9472
+    ]
+   ],
+   "lon": -73.96,
+   "lat": 41.804,
    "countries": [
     "US"
    ]
