@@ -1089,71 +1089,6 @@
    ]
   },
   {
-   "id": "KPSR.FA.W.0052.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Phoenix AZ",
-   "areas": [
-    "Maricopa, AZ"
-   ],
-   "counties": [
-    "04013"
-   ],
-   "sent": "2026-12-07T16:41:00Z",
-   "onset": "2026-12-07T16:41:00Z",
-   "ends": "2026-12-10T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.64a21d6f71ef7d2529e514d91c545db592805560.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -111.67,
-       33.55
-      ],
-      [
-       -111.65,
-       33.55
-      ],
-      [
-       -111.67,
-       33.51
-      ],
-      [
-       -111.69,
-       33.51
-      ],
-      [
-       -111.69,
-       33.52
-      ],
-      [
-       -111.68,
-       33.53
-      ],
-      [
-       -111.67,
-       33.55
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -112.4989,
-     33.3452
-    ]
-   ],
-   "lon": -111.674,
-   "lat": 33.531,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KPSR.FA.W.0049.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -1254,6 +1189,71 @@
    ],
    "lon": -111.8,
    "lat": 33.477,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPSR.FA.W.0052.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Phoenix AZ",
+   "areas": [
+    "Maricopa, AZ"
+   ],
+   "counties": [
+    "04013"
+   ],
+   "sent": "2026-12-07T16:41:00Z",
+   "onset": "2026-12-07T16:41:00Z",
+   "ends": "2026-12-10T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.64a21d6f71ef7d2529e514d91c545db592805560.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -111.67,
+       33.55
+      ],
+      [
+       -111.65,
+       33.55
+      ],
+      [
+       -111.67,
+       33.51
+      ],
+      [
+       -111.69,
+       33.51
+      ],
+      [
+       -111.69,
+       33.52
+      ],
+      [
+       -111.68,
+       33.53
+      ],
+      [
+       -111.67,
+       33.55
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -112.4989,
+     33.3452
+    ]
+   ],
+   "lon": -111.674,
+   "lat": 33.531,
    "countries": [
     "US"
    ]
@@ -1737,10 +1737,10 @@
     "30099",
     "30101"
    ],
-   "sent": "2026-12-07T07:19:00Z",
-   "onset": "2026-12-08T05:00:00Z",
+   "sent": "2026-12-07T18:17:00Z",
+   "onset": "2026-12-08T01:00:00Z",
    "ends": "2026-12-09T19:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6259b0bfbfefd6d55f9d46dfbd7633c5c650ea28.001.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f71d7271b1fc872bd5eafdb774abd5604927098a.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -1816,112 +1816,6 @@
    ]
   },
   {
-   "id": "KTFX.HW.A.0035.2026",
-   "event": "High Wind Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Great Falls MT",
-   "areas": [
-    "Eastern Toole and Liberty",
-    "Eastern Pondera and Eastern Teton",
-    "Western and Central Chouteau County",
-    "Bears Paw Mountains and Southern Blaine",
-    "Cascade County below 5000ft",
-    "Judith Basin County and Judith Gap",
-    "Fergus County below 4500ft",
-    "Upper Blackfoot and MacDonald Pass",
-    "Gates of the Mountains",
-    "Big Belt, Bridger and Castle Mountains",
-    "Little Belt and Highwood Mountains"
-   ],
-   "counties": [
-    "30005",
-    "30007",
-    "30013",
-    "30015",
-    "30027",
-    "30031",
-    "30041",
-    "30045",
-    "30049",
-    "30051",
-    "30059",
-    "30073",
-    "30099",
-    "30101"
-   ],
-   "sent": "2026-12-07T07:19:00Z",
-   "onset": "2026-12-08T19:00:00Z",
-   "ends": "2026-12-09T19:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6259b0bfbfefd6d55f9d46dfbd7633c5c650ea28.003.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -108.9676,
-     48.4283
-    ],
-    [
-     -111.4979,
-     46.3298
-    ],
-    [
-     -111.3503,
-     47.3166
-    ],
-    [
-     -110.4362,
-     47.8868
-    ],
-    [
-     -109.233,
-     47.2218
-    ],
-    [
-     -111.1639,
-     45.5181
-    ],
-    [
-     -110.1063,
-     48.632
-    ],
-    [
-     -110.3053,
-     47.0326
-    ],
-    [
-     -112.3829,
-     47.1221
-    ],
-    [
-     -111.0369,
-     48.5597
-    ],
-    [
-     -110.9217,
-     46.5857
-    ],
-    [
-     -112.2208,
-     48.2286
-    ],
-    [
-     -112.2817,
-     47.819
-    ],
-    [
-     -111.7335,
-     48.6451
-    ]
-   ],
-   "lon": -110.974,
-   "lat": 47.523,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KCYS.HW.A.0049.2026",
    "event": "High Wind Watch",
    "severity": "Severe",
@@ -1966,6 +1860,119 @@
    ],
    "lon": -105.567,
    "lat": 41.698,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KTFX.HW.A.0035.2026",
+   "event": "High Wind Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Great Falls MT",
+   "areas": [
+    "Helena Valley",
+    "Madison River Valley",
+    "Eastern Toole and Liberty",
+    "Eastern Pondera and Eastern Teton",
+    "Western and Central Chouteau County",
+    "Bears Paw Mountains and Southern Blaine",
+    "Cascade County below 5000ft",
+    "Judith Basin County and Judith Gap",
+    "Fergus County below 4500ft",
+    "Upper Blackfoot and MacDonald Pass",
+    "Gates of the Mountains",
+    "Little Belt and Highwood Mountains",
+    "Big Belt, Bridger and Castle Mountains"
+   ],
+   "counties": [
+    "30005",
+    "30007",
+    "30013",
+    "30015",
+    "30027",
+    "30031",
+    "30041",
+    "30045",
+    "30049",
+    "30051",
+    "30057",
+    "30059",
+    "30073",
+    "30099",
+    "30101"
+   ],
+   "sent": "2026-12-07T18:17:00Z",
+   "onset": "2026-12-08T19:00:00Z",
+   "ends": "2026-12-09T19:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f71d7271b1fc872bd5eafdb774abd5604927098a.003.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -108.9676,
+     48.4283
+    ],
+    [
+     -111.4979,
+     46.3298
+    ],
+    [
+     -111.3503,
+     47.3166
+    ],
+    [
+     -110.4362,
+     47.8868
+    ],
+    [
+     -109.233,
+     47.2218
+    ],
+    [
+     -111.1639,
+     45.5181
+    ],
+    [
+     -110.1063,
+     48.632
+    ],
+    [
+     -110.3053,
+     47.0326
+    ],
+    [
+     -112.3829,
+     47.1221
+    ],
+    [
+     -111.0369,
+     48.5597
+    ],
+    [
+     -111.9138,
+     45.3253
+    ],
+    [
+     -110.9217,
+     46.5857
+    ],
+    [
+     -112.2208,
+     48.2286
+    ],
+    [
+     -112.2817,
+     47.819
+    ],
+    [
+     -111.7335,
+     48.6451
+    ]
+   ],
+   "lon": -111.037,
+   "lat": 47.377,
    "countries": [
     "US"
    ]
