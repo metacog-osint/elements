@@ -978,71 +978,6 @@
    ]
   },
   {
-   "id": "KPSR.FA.W.0052.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Phoenix AZ",
-   "areas": [
-    "Maricopa, AZ"
-   ],
-   "counties": [
-    "04013"
-   ],
-   "sent": "2026-12-07T16:41:00Z",
-   "onset": "2026-12-07T16:41:00Z",
-   "ends": "2026-12-10T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.64a21d6f71ef7d2529e514d91c545db592805560.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -111.67,
-       33.55
-      ],
-      [
-       -111.65,
-       33.55
-      ],
-      [
-       -111.67,
-       33.51
-      ],
-      [
-       -111.69,
-       33.51
-      ],
-      [
-       -111.69,
-       33.52
-      ],
-      [
-       -111.68,
-       33.53
-      ],
-      [
-       -111.67,
-       33.55
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -112.4989,
-     33.3452
-    ]
-   ],
-   "lon": -111.674,
-   "lat": 33.531,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KPSR.FA.W.0049.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -1143,6 +1078,71 @@
    ],
    "lon": -111.8,
    "lat": 33.477,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPSR.FA.W.0052.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Phoenix AZ",
+   "areas": [
+    "Maricopa, AZ"
+   ],
+   "counties": [
+    "04013"
+   ],
+   "sent": "2026-12-07T16:41:00Z",
+   "onset": "2026-12-07T16:41:00Z",
+   "ends": "2026-12-10T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.64a21d6f71ef7d2529e514d91c545db592805560.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -111.67,
+       33.55
+      ],
+      [
+       -111.65,
+       33.55
+      ],
+      [
+       -111.67,
+       33.51
+      ],
+      [
+       -111.69,
+       33.51
+      ],
+      [
+       -111.69,
+       33.52
+      ],
+      [
+       -111.68,
+       33.53
+      ],
+      [
+       -111.67,
+       33.55
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -112.4989,
+     33.3452
+    ]
+   ],
+   "lon": -111.674,
+   "lat": 33.531,
    "countries": [
     "US"
    ]
@@ -1609,6 +1609,38 @@
    ],
    "lon": -93.345,
    "lat": 39.643,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLOX.FZ.W.0007.2026",
+   "event": "Freeze Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Los Angeles/Oxnard CA",
+   "areas": [
+    "Southern Salinas Valley",
+    "San Luis Obispo County Interior Valleys"
+   ],
+   "counties": [
+    "06079"
+   ],
+   "sent": "2026-12-07T19:12:00Z",
+   "onset": "2026-12-08T08:00:00Z",
+   "ends": "2026-12-08T17:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e5313b6e725b13558c83483567f0e0795ccb042.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -120.4489,
+     35.3882
+    ]
+   ],
+   "lon": -120.449,
+   "lat": 35.388,
    "countries": [
     "US"
    ]
@@ -2089,146 +2121,75 @@
    ]
   },
   {
-   "id": "KJAX.SV.W.0269.2026",
-   "event": "Severe Thunderstorm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Jacksonville FL",
-   "areas": [
-    "Duval, FL"
-   ],
-   "counties": [
-    "12031"
-   ],
-   "sent": "2026-12-07T19:03:00Z",
-   "onset": "2026-12-07T19:03:00Z",
-   "ends": "2026-12-07T19:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8cc12ef0d3c3097095466a46801bdadf33debba9.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -81.66,
-       30.33
-      ],
-      [
-       -81.56,
-       30.51
-      ],
-      [
-       -81.4,
-       30.51
-      ],
-      [
-       -81.39,
-       30.5
-      ],
-      [
-       -81.39,
-       30.43
-      ],
-      [
-       -81.37,
-       30.41
-      ],
-      [
-       -81.37,
-       30.3
-      ],
-      [
-       -81.66,
-       30.33
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -81.6481,
-     30.3352
-    ]
-   ],
-   "lon": -81.475,
-   "lat": 30.415,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KJAX.MA.W.0275.2026",
+   "id": "KJAX.MA.W.0276.2026",
    "event": "Special Marine Warning",
    "severity": "Severe",
    "urgency": "Immediate",
    "certainty": "Likely",
    "sender": "NWS Jacksonville FL",
    "areas": [
-    "Coastal waters from Fernandina Beach to St. Augustine FL out 20 NM"
+    "Coastal waters from Fernandina Beach to St. Augustine FL out 20 NM",
+    "Waters from Fernandina Beach to St. Augustine FL from 20 to 60 NM"
    ],
    "counties": [
-    "75452"
+    "75452",
+    "75472"
    ],
-   "sent": "2026-12-07T18:57:00Z",
-   "onset": "2026-12-07T18:57:00Z",
-   "ends": "2026-12-07T19:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e3c43ea2f844cc328cc62d279173d098fc98e242.001.1",
+   "sent": "2026-12-07T19:24:00Z",
+   "onset": "2026-12-07T19:24:00Z",
+   "ends": "2026-12-07T20:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aa3c79234f8815fbed7138e360cf22299809326c.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -81.53,
-       30.53
-      ],
-      [
-       -81.53,
-       30.54
-      ],
-      [
-       -81.1,
-       30.61
-      ],
-      [
-       -81.06,
-       30.38
-      ],
-      [
-       -81.03,
+       -81.45,
        30.25
       ],
       [
-       -81.46,
-       30.26
-      ],
-      [
-       -81.45,
-       30.29
-      ],
-      [
-       -81.5,
+       -81.31,
        30.39
       ],
       [
-       -81.49,
-       30.45
+       -81.18,
+       30.66
       ],
       [
-       -81.5,
-       30.51
+       -81.13,
+       30.65
       ],
       [
-       -81.53,
-       30.53
+       -81.03,
+       30.64
+      ],
+      [
+       -80.71,
+       30.59
+      ],
+      [
+       -80.64,
+       30.59
+      ],
+      [
+       -80.59,
+       30.29
+      ],
+      [
+       -80.93,
+       30.24
+      ],
+      [
+       -81.45,
+       30.25
       ]
      ]
     ]
    },
    "vtec": true,
    "points": [],
-   "lon": -81.38,
-   "lat": 30.431,
+   "lon": -81.042,
+   "lat": 30.455,
    "countries": [
     "US"
    ]
