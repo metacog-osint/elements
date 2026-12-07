@@ -2271,32 +2271,6 @@
    ]
   },
   {
-   "id": "PAFG.UP.W.6289.2026",
-   "event": "Heavy Freezing Spray Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Fairbanks AK",
-   "areas": [
-    "Cape Thompson to Cape Beaufort out to 15 NM"
-   ],
-   "counties": [
-    "58811"
-   ],
-   "sent": "2026-12-07T00:48:00Z",
-   "onset": "2026-12-07T00:00:00Z",
-   "ends": "2026-12-07T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.94703d990d56aa17db89ff64d64d41aba0be309c.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFG.UP.W.6291.2026",
    "event": "Heavy Freezing Spray Warning",
    "severity": "Severe",
@@ -2313,6 +2287,32 @@
    "onset": "2026-12-07T00:00:00Z",
    "ends": "2026-12-07T14:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.94703d990d56aa17db89ff64d64d41aba0be309c.006.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFG.UP.W.6289.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Fairbanks AK",
+   "areas": [
+    "Cape Thompson to Cape Beaufort out to 15 NM"
+   ],
+   "counties": [
+    "58811"
+   ],
+   "sent": "2026-12-07T00:48:00Z",
+   "onset": "2026-12-07T00:00:00Z",
+   "ends": "2026-12-07T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.94703d990d56aa17db89ff64d64d41aba0be309c.001.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -2785,7 +2785,7 @@
    ]
   },
   {
-   "id": "KPBZ.SV.W.0379.2026",
+   "id": "KPBZ.SV.W.0380.2026",
    "event": "Severe Thunderstorm Warning",
    "severity": "Severe",
    "urgency": "Immediate",
@@ -2793,43 +2793,55 @@
    "sender": "NWS Pittsburgh PA",
    "areas": [
     "Allegheny, PA",
-    "Washington, PA"
+    "Armstrong, PA",
+    "Fayette, PA",
+    "Indiana, PA",
+    "Washington, PA",
+    "Westmoreland, PA"
    ],
    "counties": [
     "42003",
-    "42125"
+    "42005",
+    "42051",
+    "42063",
+    "42125",
+    "42129"
    ],
-   "sent": "2026-12-07T08:32:00Z",
-   "onset": "2026-12-07T08:32:00Z",
-   "ends": "2026-12-07T09:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ebba2a3889c0654c9e43b0a28cf05172e8d0afcb.002.1",
+   "sent": "2026-12-07T08:57:00Z",
+   "onset": "2026-12-07T08:57:00Z",
+   "ends": "2026-12-07T10:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d6457f988cfe784eca8f8390c85560839dbf0af5.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -80.45,
-       40.01
+       -80.02,
+       40.07
       ],
       [
-       -80.35,
-       40.29
+       -79.78,
+       40.55
       ],
       [
-       -79.97,
-       40.4
+       -78.81,
+       40.83
       ],
       [
-       -79.97,
-       40.04
+       -78.8,
+       40.72
       ],
       [
-       -80.31,
-       40.02
+       -79,
+       40.36
       ],
       [
-       -80.45,
-       40.01
+       -79.16,
+       40.14
+      ],
+      [
+       -80.02,
+       40.07
       ]
      ]
     ]
@@ -2841,12 +2853,28 @@
      40.4698
     ],
     [
+     -79.4641,
+     40.8124
+    ],
+    [
+     -79.6403,
+     39.9189
+    ],
+    [
+     -79.0875,
+     40.6514
+    ],
+    [
      -80.2521,
      40.2
+    ],
+    [
+     -79.4667,
+     40.3111
     ]
    ],
-   "lon": -80.25,
-   "lat": 40.128,
+   "lon": -79.37,
+   "lat": 40.391,
    "countries": [
     "US"
    ]
