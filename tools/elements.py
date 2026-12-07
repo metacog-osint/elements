@@ -134,7 +134,9 @@ def log_history(now: datetime | None = None) -> list:
     state = history.load_state(HIST)
     fc = feed.build(d, now, ended=gone, open_ids=set(state.get("open") or {}))
     keep_ended_version(state, gone)
+    before = history.open_items(state)
     state, lines = history.update(state, fc, d["health"], now, caught_items(d, now), edits=True)   # edited lines: kit 0.6.20
+    lines, _ = history.drop_window_edits(before, lines)       # FIRMS edits that only move the 24-hour window
     history.append_log(HIST, lines)
     history.close_days(HIST, now.strftime("%Y-%m-%d"))
     history.save_state(HIST, state)
