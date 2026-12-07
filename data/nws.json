@@ -32,89 +32,6 @@
    ]
   },
   {
-   "id": "KTAE.TO.W.0062.2026",
-   "event": "Tornado Warning",
-   "severity": "Extreme",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Tallahassee FL",
-   "areas": [
-    "Colquitt, GA",
-    "Grady, GA",
-    "Mitchell, GA",
-    "Thomas, GA"
-   ],
-   "counties": [
-    "13071",
-    "13131",
-    "13205",
-    "13275"
-   ],
-   "sent": "2026-12-07T10:00:00Z",
-   "onset": "2026-12-07T10:00:00Z",
-   "ends": "2026-12-07T10:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.31465b288432131d0efae4e3ac081506de25029c.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -84.18,
-       31.01
-      ],
-      [
-       -84.18,
-       31.09
-      ],
-      [
-       -83.93,
-       31.13
-      ],
-      [
-       -83.88,
-       31.14
-      ],
-      [
-       -83.87,
-       31.11
-      ],
-      [
-       -83.85,
-       30.98
-      ],
-      [
-       -84.18,
-       31.01
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -83.7699,
-     31.1897
-    ],
-    [
-     -84.245,
-     30.8759
-    ],
-    [
-     -84.192,
-     31.229
-    ],
-    [
-     -83.9198,
-     30.8646
-    ]
-   ],
-   "lon": -84.01,
-   "lat": 31.067,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KPSR.FA.W.0045.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -797,77 +714,6 @@
    ],
    "lon": -86.462,
    "lat": 34.648,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KMEG.FL.W.0019.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Memphis TN",
-   "areas": [
-    "Lowndes, MS",
-    "Monroe, MS"
-   ],
-   "counties": [
-    "28087",
-    "28095"
-   ],
-   "sent": "2026-12-07T01:28:00Z",
-   "onset": "2026-12-07T19:12:00Z",
-   "ends": "2026-12-11T16:17:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.32eb9e3f36e59fe3095a48589e822624a5c1654c.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -88.29,
-       34.09
-      ],
-      [
-       -88.21,
-       34.09
-      ],
-      [
-       -88.26,
-       33.73
-      ],
-      [
-       -88.43,
-       33.65
-      ],
-      [
-       -88.44,
-       33.7
-      ],
-      [
-       -88.39,
-       33.75
-      ],
-      [
-       -88.29,
-       34.09
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -88.4397,
-     33.4714
-    ],
-    [
-     -88.485,
-     33.89
-    ]
-   ],
-   "lon": -88.33,
-   "lat": 33.871,
    "countries": [
     "US"
    ]
@@ -1969,6 +1815,77 @@
    ]
   },
   {
+   "id": "KMEG.FL.W.0019.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Memphis TN",
+   "areas": [
+    "Lowndes, MS",
+    "Monroe, MS"
+   ],
+   "counties": [
+    "28087",
+    "28095"
+   ],
+   "sent": "2026-12-07T10:27:00Z",
+   "onset": "2026-12-08T18:40:00Z",
+   "ends": "2026-12-10T10:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cd6f65d4fb6704e7cb25d03718bf90faa9b072bb.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -88.29,
+       34.09
+      ],
+      [
+       -88.21,
+       34.09
+      ],
+      [
+       -88.26,
+       33.73
+      ],
+      [
+       -88.43,
+       33.65
+      ],
+      [
+       -88.44,
+       33.7
+      ],
+      [
+       -88.39,
+       33.75
+      ],
+      [
+       -88.29,
+       34.09
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -88.4397,
+     33.4714
+    ],
+    [
+     -88.485,
+     33.89
+    ]
+   ],
+   "lon": -88.33,
+   "lat": 33.871,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "PAFG.UP.W.8664.2026",
    "event": "Heavy Freezing Spray Warning",
    "severity": "Severe",
@@ -2151,32 +2068,6 @@
    ]
   },
   {
-   "id": "PAFG.UP.W.6289.2026",
-   "event": "Heavy Freezing Spray Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Fairbanks AK",
-   "areas": [
-    "Cape Thompson to Cape Beaufort out to 15 NM"
-   ],
-   "counties": [
-    "58811"
-   ],
-   "sent": "2026-12-07T00:48:00Z",
-   "onset": "2026-12-07T00:00:00Z",
-   "ends": "2026-12-07T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.94703d990d56aa17db89ff64d64d41aba0be309c.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFG.UP.W.6291.2026",
    "event": "Heavy Freezing Spray Warning",
    "severity": "Severe",
@@ -2193,6 +2084,32 @@
    "onset": "2026-12-07T00:00:00Z",
    "ends": "2026-12-07T14:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.94703d990d56aa17db89ff64d64d41aba0be309c.006.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFG.UP.W.6289.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Fairbanks AK",
+   "areas": [
+    "Cape Thompson to Cape Beaufort out to 15 NM"
+   ],
+   "counties": [
+    "58811"
+   ],
+   "sent": "2026-12-07T00:48:00Z",
+   "onset": "2026-12-07T00:00:00Z",
+   "ends": "2026-12-07T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.94703d990d56aa17db89ff64d64d41aba0be309c.001.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -2665,107 +2582,79 @@
    ]
   },
   {
-   "id": "KCTP.SV.W.0361.2026",
+   "id": "KTAE.SV.W.0381.2026",
    "event": "Severe Thunderstorm Warning",
    "severity": "Severe",
    "urgency": "Immediate",
    "certainty": "Observed",
-   "sender": "NWS State College PA",
+   "sender": "NWS Tallahassee FL",
    "areas": [
-    "Cambria, PA",
-    "Clearfield, PA"
+    "Colquitt, GA",
+    "Cook, GA"
    ],
    "counties": [
-    "42021",
-    "42033"
+    "13071",
+    "13075"
    ],
-   "sent": "2026-12-07T09:59:00Z",
-   "onset": "2026-12-07T09:59:00Z",
-   "ends": "2026-12-07T10:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0f1f56c56b82ebce0b3bf47cd30963535082f334.001.1",
+   "sent": "2026-12-07T10:29:00Z",
+   "onset": "2026-12-07T10:29:00Z",
+   "ends": "2026-12-07T11:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c1edc723d155af4d39776d29d2b15386b0bfe5fd.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -78.63,
-       41.1
+       -83.94,
+       31.04
       ],
       [
-       -78.54,
-       41.21
+       -83.92,
+       31.12
       ],
       [
-       -78.17,
-       41.22
+       -83.46,
+       31.2
       ],
       [
-       -78.24,
-       40.87
+       -83.47,
+       31.03
       ],
       [
-       -78.29,
-       40.85
+       -83.5,
+       31.05
       ],
       [
-       -78.38,
-       40.75
+       -83.55,
+       31.05
       ],
       [
-       -78.35,
-       40.72
+       -83.57,
+       31.08
       ],
       [
-       -78.41,
-       40.64
+       -83.57,
+       31.03
       ],
       [
-       -78.44,
-       40.64
+       -83.78,
+       31.04
       ],
       [
-       -78.44,
-       40.6
+       -83.78,
+       31.03
       ],
       [
-       -78.48,
-       40.54
+       -83.8,
+       31.03
       ],
       [
-       -78.54,
-       40.51
+       -83.8,
+       31.04
       ],
       [
-       -78.56,
-       40.37
-      ],
-      [
-       -78.64,
-       40.31
-      ],
-      [
-       -78.66,
-       40.24
-      ],
-      [
-       -78.88,
-       40.24
-      ],
-      [
-       -78.89,
-       40.27
-      ],
-      [
-       -78.93,
-       40.28
-      ],
-      [
-       -78.82,
-       40.47
-      ],
-      [
-       -78.63,
-       41.1
+       -83.94,
+       31.04
       ]
      ]
     ]
@@ -2773,16 +2662,16 @@
    "vtec": true,
    "points": [
     [
-     -78.7105,
-     40.5102
+     -83.7699,
+     31.1897
     ],
     [
-     -78.4777,
-     41.0069
+     -83.4294,
+     31.1525
     ]
    ],
-   "lon": -78.546,
-   "lat": 40.647,
+   "lon": -83.698,
+   "lat": 31.06,
    "countries": [
     "US"
    ]
