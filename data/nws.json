@@ -1549,6 +1549,71 @@
    ]
   },
   {
+   "id": "KSGF.FL.W.0074.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Springfield MO",
+   "areas": [
+    "Vernon, MO"
+   ],
+   "counties": [
+    "29217"
+   ],
+   "sent": "2026-12-07T23:55:00Z",
+   "onset": "2026-12-07T23:55:00Z",
+   "ends": "2026-12-08T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f8703958309f52ec5a9bbeb6cefb33a046ee4751.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -94.41,
+       38
+      ],
+      [
+       -94.31,
+       38.02
+      ],
+      [
+       -94.31,
+       37.99
+      ],
+      [
+       -94.36,
+       37.93
+      ],
+      [
+       -94.44,
+       37.96
+      ],
+      [
+       -94.51,
+       37.96
+      ],
+      [
+       -94.41,
+       38
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -94.3417,
+     37.8502
+    ]
+   ],
+   "lon": -94.393,
+   "lat": 37.98,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KSEW.FA.A.0014.2026",
    "event": "Flood Watch",
    "severity": "Severe",
@@ -1801,10 +1866,10 @@
    "certainty": "Likely",
    "sender": "NWS Cheyenne WY",
    "areas": [
-    "North Snowy Range Foothills",
     "Central Laramie Range and Southwest Platte County",
     "South Laramie Range",
-    "South Laramie Range Foothills"
+    "South Laramie Range Foothills",
+    "North Snowy Range Foothills"
    ],
    "counties": [
     "56001",
@@ -1813,9 +1878,9 @@
     "56031"
    ],
    "sent": "2026-12-07T19:53:00Z",
-   "onset": "2026-12-09T09:00:00Z",
+   "onset": "2026-12-09T06:00:00Z",
    "ends": "2026-12-10T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e0c330d0b7ce0ca53dbf77512822e269b497f8cf.002.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e0c330d0b7ce0ca53dbf77512822e269b497f8cf.001.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2082,37 +2147,6 @@
    ],
    "lon": -156.602,
    "lat": 20.856,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "PAJK.WS.W.0019.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Juneau AK",
-   "areas": [
-    "Municipality of Skagway"
-   ],
-   "counties": [
-    "02230"
-   ],
-   "sent": "2026-12-07T15:55:00Z",
-   "onset": "2026-12-07T15:55:00Z",
-   "ends": "2026-12-08T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.11c8d13419b9840f834ea66e1f0dcf1bd017afef.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -135.3383,
-     59.5604
-    ]
-   ],
-   "lon": -135.338,
-   "lat": 59.56,
    "countries": [
     "US"
    ]
