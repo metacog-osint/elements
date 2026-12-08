@@ -407,6 +407,71 @@
    ]
   },
   {
+   "id": "KPSR.FA.W.0052.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Phoenix AZ",
+   "areas": [
+    "Maricopa, AZ"
+   ],
+   "counties": [
+    "04013"
+   ],
+   "sent": "2026-12-07T16:41:00Z",
+   "onset": "2026-12-07T16:41:00Z",
+   "ends": "2026-12-10T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.64a21d6f71ef7d2529e514d91c545db592805560.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -111.67,
+       33.55
+      ],
+      [
+       -111.65,
+       33.55
+      ],
+      [
+       -111.67,
+       33.51
+      ],
+      [
+       -111.69,
+       33.51
+      ],
+      [
+       -111.69,
+       33.52
+      ],
+      [
+       -111.68,
+       33.53
+      ],
+      [
+       -111.67,
+       33.55
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -112.4989,
+     33.3452
+    ]
+   ],
+   "lon": -111.674,
+   "lat": 33.531,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KPSR.FA.W.0049.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -507,138 +572,6 @@
    ],
    "lon": -111.8,
    "lat": 33.477,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KPSR.FA.W.0052.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Phoenix AZ",
-   "areas": [
-    "Maricopa, AZ"
-   ],
-   "counties": [
-    "04013"
-   ],
-   "sent": "2026-12-07T16:41:00Z",
-   "onset": "2026-12-07T16:41:00Z",
-   "ends": "2026-12-10T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.64a21d6f71ef7d2529e514d91c545db592805560.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -111.67,
-       33.55
-      ],
-      [
-       -111.65,
-       33.55
-      ],
-      [
-       -111.67,
-       33.51
-      ],
-      [
-       -111.69,
-       33.51
-      ],
-      [
-       -111.69,
-       33.52
-      ],
-      [
-       -111.68,
-       33.53
-      ],
-      [
-       -111.67,
-       33.55
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -112.4989,
-     33.3452
-    ]
-   ],
-   "lon": -111.674,
-   "lat": 33.531,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KJAN.FL.W.0030.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Jackson MS",
-   "areas": [
-    "Attala, MS",
-    "Holmes, MS"
-   ],
-   "counties": [
-    "28007",
-    "28051"
-   ],
-   "sent": "2026-12-07T17:39:00Z",
-   "onset": "2026-12-07T22:48:00Z",
-   "ends": "2026-12-12T10:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4eb9297d541a641147d8f58ef9b414aa45c584db.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -90.06,
-       32.91
-      ],
-      [
-       -89.9,
-       33.14
-      ],
-      [
-       -89.81,
-       33.3
-      ],
-      [
-       -89.63,
-       33.22
-      ],
-      [
-       -89.87,
-       32.85
-      ],
-      [
-       -90.06,
-       32.91
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -89.5886,
-     33.0905
-    ],
-    [
-     -90.0912,
-     33.1259
-    ]
-   ],
-   "lon": -89.888,
-   "lat": 33.055,
    "countries": [
     "US"
    ]
@@ -1607,6 +1540,140 @@
    ],
    "lon": -85.984,
    "lat": 38.93,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KJAN.FL.W.0030.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Jackson MS",
+   "areas": [
+    "Attala, MS",
+    "Holmes, MS"
+   ],
+   "counties": [
+    "28007",
+    "28051"
+   ],
+   "sent": "2026-12-08T02:37:00Z",
+   "onset": "2026-12-08T02:37:00Z",
+   "ends": "2026-12-12T09:36:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bbd8e263fc363363e6b2db1f080e42618335651f.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -90.06,
+       32.91
+      ],
+      [
+       -89.9,
+       33.14
+      ],
+      [
+       -89.81,
+       33.3
+      ],
+      [
+       -89.63,
+       33.22
+      ],
+      [
+       -89.87,
+       32.85
+      ],
+      [
+       -90.06,
+       32.91
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -89.5886,
+     33.0905
+    ],
+    [
+     -90.0912,
+     33.1259
+    ]
+   ],
+   "lon": -89.888,
+   "lat": 33.055,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KFFC.FL.W.0036.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Peachtree City GA",
+   "areas": [
+    "Murray, GA",
+    "Whitfield, GA"
+   ],
+   "counties": [
+    "13213",
+    "13313"
+   ],
+   "sent": "2026-12-08T02:47:00Z",
+   "onset": "2026-12-08T02:47:00Z",
+   "ends": "2026-12-08T15:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4f30ea07e445ca7c0b7be6a1359e9b190f866426.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -84.89,
+       34.73
+      ],
+      [
+       -84.85,
+       34.99
+      ],
+      [
+       -84.75,
+       34.99
+      ],
+      [
+       -84.8,
+       34.91
+      ],
+      [
+       -84.83,
+       34.72
+      ],
+      [
+       -84.89,
+       34.73
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -84.738,
+     34.7971
+    ],
+    [
+     -84.9685,
+     34.8017
+    ]
+   ],
+   "lon": -84.835,
+   "lat": 34.845,
    "countries": [
     "US"
    ]
