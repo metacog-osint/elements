@@ -1552,8 +1552,8 @@
    "id": "KSGF.FL.W.0074.2026",
    "event": "Flood Warning",
    "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
+   "urgency": "Immediate",
+   "certainty": "Observed",
    "sender": "NWS Springfield MO",
    "areas": [
     "Vernon, MO"
@@ -1561,10 +1561,10 @@
    "counties": [
     "29217"
    ],
-   "sent": "2026-12-07T23:55:00Z",
-   "onset": "2026-12-07T23:55:00Z",
-   "ends": "2026-12-08T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f8703958309f52ec5a9bbeb6cefb33a046ee4751.001.1",
+   "sent": "2026-12-08T00:20:00Z",
+   "onset": "2026-12-08T00:20:00Z",
+   "ends": "2026-12-08T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.64bafa9ae1f4677241936b269205c148164859a4.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
@@ -1609,6 +1609,77 @@
    ],
    "lon": -94.393,
    "lat": 37.98,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KAKQ.FL.W.0007.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Wakefield VA",
+   "areas": [
+    "Brunswick, VA",
+    "Greensville, VA"
+   ],
+   "counties": [
+    "51025",
+    "51081"
+   ],
+   "sent": "2026-12-08T00:30:00Z",
+   "onset": "2026-12-08T07:12:00Z",
+   "ends": "2026-12-09T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.70d23d8511fd2f24555b3e573de6888cae6a5b08.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -78.02,
+       36.83
+      ],
+      [
+       -77.56,
+       36.76
+      ],
+      [
+       -77.57,
+       36.66
+      ],
+      [
+       -77.83,
+       36.68
+      ],
+      [
+       -77.93,
+       36.66
+      ],
+      [
+       -78.03,
+       36.72
+      ],
+      [
+       -78.02,
+       36.83
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -77.8615,
+     36.7642
+    ],
+    [
+     -77.5603,
+     36.6803
+    ]
+   ],
+   "lon": -77.851,
+   "lat": 36.734,
    "countries": [
     "US"
    ]
@@ -1866,10 +1937,10 @@
    "certainty": "Likely",
    "sender": "NWS Cheyenne WY",
    "areas": [
+    "North Snowy Range Foothills",
     "Central Laramie Range and Southwest Platte County",
     "South Laramie Range",
-    "South Laramie Range Foothills",
-    "North Snowy Range Foothills"
+    "South Laramie Range Foothills"
    ],
    "counties": [
     "56001",
@@ -1878,9 +1949,9 @@
     "56031"
    ],
    "sent": "2026-12-07T19:53:00Z",
-   "onset": "2026-12-09T06:00:00Z",
+   "onset": "2026-12-09T09:00:00Z",
    "ends": "2026-12-10T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e0c330d0b7ce0ca53dbf77512822e269b497f8cf.001.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e0c330d0b7ce0ca53dbf77512822e269b497f8cf.002.2",
    "geometry": null,
    "vtec": true,
    "points": [
