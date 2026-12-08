@@ -1671,6 +1671,75 @@
    ]
   },
   {
+   "id": "KHUN.FL.W.0009.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Huntsville AL",
+   "areas": [
+    "Jackson, AL",
+    "Madison, AL",
+    "Marshall, AL"
+   ],
+   "counties": [
+    "01071",
+    "01089",
+    "01095"
+   ],
+   "sent": "2026-12-08T10:12:00Z",
+   "onset": "2026-12-08T10:12:00Z",
+   "ends": "2026-12-09T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9d748e7b618aa69d29c458afd486999c88c80877.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -86.28,
+       34.91
+      ],
+      [
+       -86.06,
+       34.89
+      ],
+      [
+       -86.37,
+       34.42
+      ],
+      [
+       -86.53,
+       34.5
+      ],
+      [
+       -86.28,
+       34.91
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -85.9801,
+     34.7641
+    ],
+    [
+     -86.5511,
+     34.7642
+    ],
+    [
+     -86.3217,
+     34.3096
+    ]
+   ],
+   "lon": -86.304,
+   "lat": 34.726,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KSEW.FA.A.0014.2026",
    "event": "Flood Watch",
    "severity": "Severe",
@@ -2238,11 +2307,11 @@
    "areas": [
     "Northern Stillwater",
     "Golden Valley",
-    "Crazy Mountains",
     "Judith Gap",
     "Northern Sweet Grass",
     "Melville Foothills",
-    "Southern Wheatland"
+    "Southern Wheatland",
+    "Crazy Mountains"
    ],
    "counties": [
     "30037",
