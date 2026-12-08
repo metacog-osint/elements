@@ -336,71 +336,6 @@
    ]
   },
   {
-   "id": "KPSR.FA.W.0052.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Phoenix AZ",
-   "areas": [
-    "Maricopa, AZ"
-   ],
-   "counties": [
-    "04013"
-   ],
-   "sent": "2026-12-07T16:41:00Z",
-   "onset": "2026-12-07T16:41:00Z",
-   "ends": "2026-12-10T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.64a21d6f71ef7d2529e514d91c545db592805560.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -111.67,
-       33.55
-      ],
-      [
-       -111.65,
-       33.55
-      ],
-      [
-       -111.67,
-       33.51
-      ],
-      [
-       -111.69,
-       33.51
-      ],
-      [
-       -111.69,
-       33.52
-      ],
-      [
-       -111.68,
-       33.53
-      ],
-      [
-       -111.67,
-       33.55
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -112.4989,
-     33.3452
-    ]
-   ],
-   "lon": -111.674,
-   "lat": 33.531,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KPSR.FA.W.0049.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -501,6 +436,71 @@
    ],
    "lon": -111.8,
    "lat": 33.477,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPSR.FA.W.0052.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Phoenix AZ",
+   "areas": [
+    "Maricopa, AZ"
+   ],
+   "counties": [
+    "04013"
+   ],
+   "sent": "2026-12-07T16:41:00Z",
+   "onset": "2026-12-07T16:41:00Z",
+   "ends": "2026-12-10T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.64a21d6f71ef7d2529e514d91c545db592805560.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -111.67,
+       33.55
+      ],
+      [
+       -111.65,
+       33.55
+      ],
+      [
+       -111.67,
+       33.51
+      ],
+      [
+       -111.69,
+       33.51
+      ],
+      [
+       -111.69,
+       33.52
+      ],
+      [
+       -111.68,
+       33.53
+      ],
+      [
+       -111.67,
+       33.55
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -112.4989,
+     33.3452
+    ]
+   ],
+   "lon": -111.674,
+   "lat": 33.531,
    "countries": [
     "US"
    ]
@@ -1968,32 +1968,6 @@
    ]
   },
   {
-   "id": "PAFG.UP.W.1697.2026",
-   "event": "Heavy Freezing Spray Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Fairbanks AK",
-   "areas": [
-    "Moses Point to Sledge Island out to 15 NM"
-   ],
-   "counties": [
-    "58805"
-   ],
-   "sent": "2026-12-08T00:49:00Z",
-   "onset": "2026-12-08T00:00:00Z",
-   "ends": "2026-12-09T02:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c092eb4a84096f9ecd412ab250b66519ab0139dc.005.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFG.UP.W.1702.2026",
    "event": "Heavy Freezing Spray Warning",
    "severity": "Severe",
@@ -2010,6 +1984,32 @@
    "onset": "2026-12-08T00:00:00Z",
    "ends": "2026-12-09T02:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c092eb4a84096f9ecd412ab250b66519ab0139dc.010.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFG.UP.W.1697.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Fairbanks AK",
+   "areas": [
+    "Moses Point to Sledge Island out to 15 NM"
+   ],
+   "counties": [
+    "58805"
+   ],
+   "sent": "2026-12-08T00:49:00Z",
+   "onset": "2026-12-08T00:00:00Z",
+   "ends": "2026-12-09T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c092eb4a84096f9ecd412ab250b66519ab0139dc.005.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -2093,55 +2093,6 @@
    "points": [],
    "lon": null,
    "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KCYS.HW.W.0046.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Cheyenne WY",
-   "areas": [
-    "North Snowy Range Foothills",
-    "Central Laramie Range and Southwest Platte County",
-    "South Laramie Range",
-    "South Laramie Range Foothills"
-   ],
-   "counties": [
-    "56001",
-    "56007",
-    "56021",
-    "56031"
-   ],
-   "sent": "2026-12-07T19:53:00Z",
-   "onset": "2026-12-09T09:00:00Z",
-   "ends": "2026-12-10T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e0c330d0b7ce0ca53dbf77512822e269b497f8cf.002.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -105.7219,
-     41.6655
-    ],
-    [
-     -106.9332,
-     41.7036
-    ],
-    [
-     -104.6604,
-     41.2928
-    ],
-    [
-     -104.954,
-     42.1316
-    ]
-   ],
-   "lon": -105.567,
-   "lat": 41.698,
    "countries": [
     "US"
    ]
@@ -2287,11 +2238,11 @@
    "areas": [
     "Northern Stillwater",
     "Golden Valley",
+    "Crazy Mountains",
     "Judith Gap",
     "Northern Sweet Grass",
     "Melville Foothills",
-    "Southern Wheatland",
-    "Crazy Mountains"
+    "Southern Wheatland"
    ],
    "counties": [
     "30037",
@@ -2330,6 +2281,64 @@
    ],
    "lon": -109.779,
    "lat": 45.962,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KCYS.HW.W.0046.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Cheyenne WY",
+   "areas": [
+    "East Platte County",
+    "Goshen County",
+    "Central Laramie County",
+    "East Laramie County",
+    "North Snowy Range Foothills",
+    "Central Laramie Range and Southwest Platte County",
+    "South Laramie Range",
+    "South Laramie Range Foothills"
+   ],
+   "counties": [
+    "56001",
+    "56007",
+    "56015",
+    "56021",
+    "56031"
+   ],
+   "sent": "2026-12-08T07:58:00Z",
+   "onset": "2026-12-09T06:00:00Z",
+   "ends": "2026-12-10T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.97f1f5b08388478f3c64dfc50177b4fb5b8da9eb.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -105.7219,
+     41.6655
+    ],
+    [
+     -106.9332,
+     41.7036
+    ],
+    [
+     -104.3535,
+     42.0895
+    ],
+    [
+     -104.6604,
+     41.2928
+    ],
+    [
+     -104.954,
+     42.1316
+    ]
+   ],
+   "lon": -105.325,
+   "lat": 41.777,
    "countries": [
     "US"
    ]
