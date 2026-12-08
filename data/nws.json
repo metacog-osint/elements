@@ -336,6 +336,71 @@
    ]
   },
   {
+   "id": "KPSR.FA.W.0052.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Phoenix AZ",
+   "areas": [
+    "Maricopa, AZ"
+   ],
+   "counties": [
+    "04013"
+   ],
+   "sent": "2026-12-07T16:41:00Z",
+   "onset": "2026-12-07T16:41:00Z",
+   "ends": "2026-12-10T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.64a21d6f71ef7d2529e514d91c545db592805560.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -111.67,
+       33.55
+      ],
+      [
+       -111.65,
+       33.55
+      ],
+      [
+       -111.67,
+       33.51
+      ],
+      [
+       -111.69,
+       33.51
+      ],
+      [
+       -111.69,
+       33.52
+      ],
+      [
+       -111.68,
+       33.53
+      ],
+      [
+       -111.67,
+       33.55
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -112.4989,
+     33.3452
+    ]
+   ],
+   "lon": -111.674,
+   "lat": 33.531,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KPSR.FA.W.0049.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -436,71 +501,6 @@
    ],
    "lon": -111.8,
    "lat": 33.477,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KPSR.FA.W.0052.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Phoenix AZ",
-   "areas": [
-    "Maricopa, AZ"
-   ],
-   "counties": [
-    "04013"
-   ],
-   "sent": "2026-12-07T16:41:00Z",
-   "onset": "2026-12-07T16:41:00Z",
-   "ends": "2026-12-10T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.64a21d6f71ef7d2529e514d91c545db592805560.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -111.67,
-       33.55
-      ],
-      [
-       -111.65,
-       33.55
-      ],
-      [
-       -111.67,
-       33.51
-      ],
-      [
-       -111.69,
-       33.51
-      ],
-      [
-       -111.69,
-       33.52
-      ],
-      [
-       -111.68,
-       33.53
-      ],
-      [
-       -111.67,
-       33.55
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -112.4989,
-     33.3452
-    ]
-   ],
-   "lon": -111.674,
-   "lat": 33.531,
    "countries": [
     "US"
    ]
@@ -1618,32 +1618,6 @@
    ]
   },
   {
-   "id": "PAFG.UP.W.9218.2026",
-   "event": "Heavy Freezing Spray Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Fairbanks AK",
-   "areas": [
-    "Cape Krusenstern to Cape Thompson out to 15 NM"
-   ],
-   "counties": [
-    "58810"
-   ],
-   "sent": "2026-12-08T12:46:00Z",
-   "onset": "2026-12-08T12:00:00Z",
-   "ends": "2026-12-09T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d552148b71629e17eb3f4aaf6132eee72e409af0.010.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFG.UP.W.9214.2026",
    "event": "Heavy Freezing Spray Warning",
    "severity": "Severe",
@@ -1660,6 +1634,32 @@
    "onset": "2026-12-08T12:00:00Z",
    "ends": "2026-12-09T14:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d552148b71629e17eb3f4aaf6132eee72e409af0.005.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFG.UP.W.9218.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Fairbanks AK",
+   "areas": [
+    "Cape Krusenstern to Cape Thompson out to 15 NM"
+   ],
+   "counties": [
+    "58810"
+   ],
+   "sent": "2026-12-08T12:46:00Z",
+   "onset": "2026-12-08T12:00:00Z",
+   "ends": "2026-12-09T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d552148b71629e17eb3f4aaf6132eee72e409af0.010.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -1857,9 +1857,9 @@
     "Snowy and Judith Mountains",
     "Helena Valley",
     "Big Belt, Bridger and Castle Mountains",
-    "Madison River Valley",
     "Elkhorn and Boulder Mountains",
     "Missouri Headwaters",
+    "Madison River Valley",
     "Eastern Glacier, Western Toole, and Central Pondera"
    ],
    "counties": [
@@ -2014,9 +2014,9 @@
    "sender": "NWS Cheyenne WY",
    "areas": [
     "North Snowy Range Foothills",
+    "Laramie Valley",
     "East Platte County",
     "Goshen County",
-    "Laramie Valley",
     "Central Laramie Range and Southwest Platte County",
     "South Laramie Range",
     "South Laramie Range Foothills",
@@ -2096,44 +2096,6 @@
    ]
   },
   {
-   "id": "PAJK.HW.A.0011.2026",
-   "event": "High Wind Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Juneau AK",
-   "areas": [
-    "Prince of Wales Island",
-    "Ketchikan Gateway Borough",
-    "Annette Island"
-   ],
-   "counties": [
-    "02130",
-    "02198"
-   ],
-   "sent": "2026-12-08T11:58:00Z",
-   "onset": "2026-12-09T10:00:00Z",
-   "ends": "2026-12-10T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0d65f218cea33ab86a7a64c1339d0124a68e5562.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -131.1067,
-     55.4499
-    ],
-    [
-     -133.1624,
-     55.6828
-    ]
-   ],
-   "lon": -132.135,
-   "lat": 55.566,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KTFX.HW.A.0036.2026",
    "event": "High Wind Watch",
    "severity": "Severe",
@@ -2190,6 +2152,44 @@
    ],
    "lon": -112.254,
    "lat": 47.641,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAJK.HW.A.0011.2026",
+   "event": "High Wind Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Juneau AK",
+   "areas": [
+    "Prince of Wales Island",
+    "Ketchikan Gateway Borough",
+    "Annette Island"
+   ],
+   "counties": [
+    "02130",
+    "02198"
+   ],
+   "sent": "2026-12-08T20:31:00Z",
+   "onset": "2026-12-09T10:00:00Z",
+   "ends": "2026-12-10T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d04651cc88699317081d528a9efd8db2027714aa.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -131.1067,
+     55.4499
+    ],
+    [
+     -133.1624,
+     55.6828
+    ]
+   ],
+   "lon": -132.135,
+   "lat": 55.566,
    "countries": [
     "US"
    ]
@@ -2453,6 +2453,47 @@
    ],
    "lon": -120.619,
    "lat": 47.861,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KMFR.WS.A.0009.2026",
+   "event": "Winter Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Medford OR",
+   "areas": [
+    "South Central Oregon Cascades"
+   ],
+   "counties": [
+    "41019",
+    "41029",
+    "41035"
+   ],
+   "sent": "2026-12-08T20:25:00Z",
+   "onset": "2026-12-10T21:00:00Z",
+   "ends": "2026-12-12T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b2d382b2857e0f47f9dcab4ffa2398c4cdb89b1e.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -123.1545,
+     43.2863
+    ],
+    [
+     -122.6756,
+     42.4116
+    ],
+    [
+     -121.6462,
+     42.6838
+    ]
+   ],
+   "lon": -122.492,
+   "lat": 42.794,
    "countries": [
     "US"
    ]
