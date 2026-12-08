@@ -1617,8 +1617,8 @@
    "id": "KBOX.FL.W.0014.2026",
    "event": "Flood Warning",
    "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
+   "urgency": "Immediate",
+   "certainty": "Observed",
    "sender": "NWS Boston/Norton MA",
    "areas": [
     "Washington, RI"
@@ -1626,10 +1626,10 @@
    "counties": [
     "44009"
    ],
-   "sent": "2026-12-08T03:19:00Z",
-   "onset": "2026-12-08T04:12:00Z",
-   "ends": "2026-12-08T09:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.669ac84a4f700703a156f8769fc63e274c72cf6c.001.1",
+   "sent": "2026-12-08T08:58:00Z",
+   "onset": "2026-12-08T08:58:00Z",
+   "ends": "2026-12-08T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e74730ba2443c486ccabcb3ba61e4a4cb589224b.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
@@ -2426,6 +2426,48 @@
    ],
    "lon": -112.469,
    "lat": 47.969,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KRIW.HW.A.0014.2026",
+   "event": "High Wind Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Riverton WY",
+   "areas": [
+    "Absaroka Mountains",
+    "Cody Foothills"
+   ],
+   "counties": [
+    "56013",
+    "56017",
+    "56029"
+   ],
+   "sent": "2026-12-08T08:51:00Z",
+   "onset": "2026-12-09T06:00:00Z",
+   "ends": "2026-12-09T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cefc0345fdd21ae92f63f381e0a9147fcc94e42f.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -108.6089,
+     43.0548
+    ],
+    [
+     -108.4351,
+     43.7202
+    ],
+    [
+     -109.5936,
+     44.4924
+    ]
+   ],
+   "lon": -108.879,
+   "lat": 43.756,
    "countries": [
     "US"
    ]
