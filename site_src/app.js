@@ -33,7 +33,8 @@
   // and "Show all N", with a find box at 25 rows or more: the hub's tic-fold.js, at every width, as on Cordon.
   function table(head, rows, numCols) {
     numCols = numCols || {};
-    return h("table", { "data-tic-fold": "", "data-tic-fold-find": "" }, [h("thead", null, [h("tr", null, head.map(function (x, i) { return h("th", { "class": numCols[i] ? "num" : null }, [x]); }))]),
+    return h("table", { "data-tic-fold": "", "data-tic-fold-find": "" }, [h("thead", null, [h("tr", null, head.map(function (x, i) {
+      return h("th", { "class": numCols[i] ? "num" : null, title: x && x.th ? x.title : null }, [x && x.th ? x.th : x]); }))]),
       h("tbody", null, rows.map(function (r) {
         return h("tr", { "class": r.cls || null }, r.map(function (c, i) {
         return h("td", { "class": numCols[i] ? "num" : null }, [c]); })); }))]);
@@ -70,6 +71,32 @@
   var DM_COLORS = ["#ffff00", "#fcd37f", "#ffaa00", "#e60000", "#730000"];
   var DM_NAMES = ["Abnormally dry", "Moderate drought", "Severe drought", "Extreme drought", "Exceptional drought"];
   var TSU = { information: "information statement", threat: "threat message", watch: "watch", advisory: "advisory", warning: "warning" };
+
+  // Plain reliability label for an item, from the feed's own fields: its source's source_type, and for earthquakes
+  // the corroboration block (a second, independent catalogue). The scheme words (source type, status class, grade)
+  // go in the hover text. A source type not listed here gets no label.
+  var REL = { "official measurement": "Measured", "automated alert": "Model estimate", "official forecast centre": "Official advisory",
+    "official activation": "Official activation", "satellite detection": "Satellite detection", "official alert": "Official alert",
+    "official warning": "Official warning", "official forecast": "Forecast", "expert assessment": "Expert assessment",
+    "official incident report": "Official incident report" };
+  var LANE_SRC = {};  // lane -> its first item's source, for things drawn from the side files (MeteoAlarm, FIRMS cells)
+  function relOf(p) {
+    var s = (p && p.sources || [])[0] || {}, text = REL[s.source_type];
+    if (!text) return null;
+    var ln = lane({ properties: p }), cr = p.corroboration || {};
+    if (ln === "usgs") text = cr.state === "corroborated" ? "Measured, confirmed by EMSC" : "Measured, USGS only";
+    else if (ln === "emsc") text = "Measured, EMSC only";
+    var why = text + ". Source: " + (s.publisher || s.id) + " (" + s.source_type + "); kept as " + (p.status_class || "reported")
+      + (s.grade ? ", source grade " + s.grade : "") + "."
+      + (cr.state === "corroborated" ? " Two independent catalogues list this earthquake." : "")
+      + (s.source_type === "automated alert" ? " A model's estimate of impact, issued within minutes and revised." : "")
+      + (s.source_type === "official forecast" ? " A forecast of what may happen, not a report of what did." : "");
+    return { text: text, why: why };
+  }
+  var HOW = { th: "How we know", title: "How far each row is checked, from its source's own type: measured, an official warning or alert, a forecast, or a model estimate" };
+  function rel(p) { var r = relOf(p); return r ? h("span", { "class": "rel", title: r.why }, [r.text]) : "\u2014"; }
+  function relLine(p) { var r = relOf(p); return r ? "\n" + r.text : ""; }
+  function laneRel(ln) { var s = LANE_SRC[ln]; return s ? relOf({ id: "elements:" + ln + ":x", sources: [s] }) : null; }
 
   // "My area" (tic-area.js; 16 Nov 2026, after Cordon): hazards outside the viewer's area are dimmed on the map
   // and in the tables, never hidden. An item is judged by the state its feed item names (`subdivisions`), else by its
@@ -160,6 +187,8 @@
         { pane: "drought", interactive: false, style: { stroke: false, fillColor: DM_COLORS[p.dm], fillOpacity: 0.55 } })
         .addTo(layers.drought);
     });
+    // Each lane's source as the feed gives it, for the labels on things drawn from the side files.
+    feats.forEach(function (f) { var ln = lane(f), s = (f.properties.sources || [])[0]; if (s && !LANE_SRC[ln]) LANE_SRC[ln] = s; });
     // DROUGHT-MAP-BEGIN: no map in this build (never fetched yet) is no data, not a US without drought.
     if (!drought || !drought.map_date) {
       var dbox = document.querySelector('.layers input[data-layer="drought"]');
@@ -188,7 +217,8 @@
         .bindTooltip(function () {
           return tip(num(c[2]) + " fire and heat detections" + (c[3] ? " (" + num(c[3]) + " high confidence)" : "")
             + "\nRadiative power " + num(c[4]) + " MW in all, largest " + num(c[5]) + " MW"
-            + "\n" + (c[7] ? names[c[7]] || c[7] : "At sea or unassigned") + "\nLatest " + when(c[6]));
+            + "\n" + (c[7] ? names[c[7]] || c[7] : "At sea or unassigned") + "\nLatest " + when(c[6])
+            + (laneRel("firms") ? "\n" + laneRel("firms").text : ""));
         }, { sticky: true })
         .addTo(layers.firms);
     });
@@ -207,7 +237,8 @@
             + (m.pager ? "\nPAGER " + m.pager : "\nNo PAGER alert issued")
             + (m.emsc ? (m.emsc.independent ? "\nAlso in EMSC's catalogue: M" + m.emsc.magnitude.toFixed(1) + " (" + m.emsc.authority + ")"
               : "\nEMSC carries USGS's own solution (not independent)") : "\nNot matched in EMSC's catalogue")
-            + (m.tsunami_flag ? "\nUSGS tsunami flag set (a large ocean event; it does not mean a tsunami occurred)" : "")))
+            + (m.tsunami_flag ? "\nUSGS tsunami flag set (a large ocean event; it does not mean a tsunami occurred)" : "")
+            + relLine(f.properties)))
           .addTo(layers.usgs);
       });
     // EMSC earthquakes with no USGS match: hollow, dashed circles in the same layer.
@@ -217,7 +248,8 @@
       tag(L.circleMarker([c[1], c[0]], { radius: quakeRadius(m.magnitude), weight: 1.4, color: css("--unrated"), dashArray: "3 2",
         fill: true, fillOpacity: 0 }), f)
         .bindTooltip(tip(f.properties.title + "\n" + when(f.properties.data_as_of) + (m.depth_km != null ? ", depth " + m.depth_km + " km" : "")
-          + "\nSolution: " + (m.authority || "EMSC") + ". Not in USGS's M4.5+ list (the two catalogues' magnitudes differ)."))
+          + "\nSolution: " + (m.authority || "EMSC") + ". Not in USGS's M4.5+ list (the two catalogues' magnitudes differ)."
+          + relLine(f.properties)))
         .addTo(layers.usgs);
     });
     layers.usgs.addTo(map);
@@ -233,7 +265,7 @@
         .bindTooltip(tip(w.name + " (NIFC)\n" + Number(w.acres).toLocaleString("en-US") + " acres"
           + (w.contained != null ? ", " + w.contained + "% contained" : ", containment not reported")
           + "\n" + [w.county ? w.county + " County" : null, w.state].filter(Boolean).join(", ")
-          + (w.discovered ? "\nDiscovered " + when(w.discovered) : "")))
+          + (w.discovered ? "\nDiscovered " + when(w.discovered) : "") + (laneRel("nifc") ? "\n" + laneRel("nifc").text : "")))
         .addTo(layers.nifc);
     });
     layers.nifc.addTo(map);
@@ -253,7 +285,7 @@
           zIndexOffset: 100 * (RANK[a] || 0),
           icon: L.divIcon({ className: "gd-icon a-" + (a || "none"), html: "", iconSize: RANK[a] >= 2 ? [26, 19] : [19, 14] }) }), f)
           .bindTooltip(tip(p.title + "\n" + when(m.from) + " to " + when(m.to)
-            + (m.latest_alert && m.latest_alert !== a ? "\nLatest episode: " + m.latest_alert : "")), { direction: "top" })
+            + (m.latest_alert && m.latest_alert !== a ? "\nLatest episode: " + m.latest_alert : "") + relLine(p)), { direction: "top" })
           .on("add", function (ev) { ev.target.getElement().textContent = code; })
           .addTo(layers.gdacs);
       });
@@ -265,7 +297,8 @@
       var m = f.properties.measures, c = f.geometry.coordinates;
       tag(L.marker([c[1], c[0]], { keyboard: true, title: f.properties.title,
         icon: L.divIcon({ className: "nhc-icon", html: "", iconSize: [26, 26] }) }), f)
-        .bindTooltip(tip(f.properties.title + "\nMoving " + (m.movement || "—") + "\nAdvisory " + when(f.properties.data_as_of)))
+        .bindTooltip(tip(f.properties.title + "\nMoving " + (m.movement || "—") + "\nAdvisory " + when(f.properties.data_as_of)
+          + relLine(f.properties)))
         .on("add", function (ev) { ev.target.getElement().textContent = m.classification || "TC"; })
         .addTo(layers.nhc);
     });
@@ -278,12 +311,12 @@
       if (!f.geometry) return;
       var m = f.properties.measures, col = m.fill || css("--a-orange");
       L.geoJSON(f, { style: { color: col, weight: 1.2, fillColor: col, fillOpacity: 0.28 } })
-        .bindTooltip(tip(f.properties.title + "\nValid until " + when(m.expires)), { sticky: true }).addTo(layers.weather);
+        .bindTooltip(tip(f.properties.title + "\nValid until " + when(m.expires) + relLine(f.properties)), { sticky: true }).addTo(layers.weather);
     });
     by.nws.forEach(function (f) {
       if (!f.geometry) return;
       var p = f.properties, m = p.measures, col = m.severity === "Extreme" ? css("--a-red") : css("--a-orange");
-      var text = p.title + "\nUntil " + when(m.ends) + (m.areas.length > 1 ? "\n" + m.areas.length + " areas" : "");
+      var text = p.title + "\nUntil " + when(m.ends) + (m.areas.length > 1 ? "\n" + m.areas.length + " areas" : "") + relLine(p);
       L.geoJSON(f, {
         style: { color: col, weight: 1.6, fillColor: col, fillOpacity: 0.15 },
         pointToLayer: function (pt, ll) { return L.circleMarker(ll, { radius: 3.5, weight: 1.2, color: col, fillColor: col, fillOpacity: 0.45 }); }
@@ -298,7 +331,7 @@
       var col = css("--a-" + w.colour), lvl = w.level || 2;
       var text = cap(w.colour) + " " + w.type + " warning (" + ((euwx.names || {})[w.country] || w.country) + ")\n"
         + areaList(w.areas || []) + "\n" + (w.sender || "") + "\nFrom " + when(w.onset) + " until " + when(w.expires)
-        + (w.credit ? "\n" + w.credit : "");
+        + (w.credit ? "\n" + w.credit : "") + (laneRel("meteoalarm") ? "\n" + laneRel("meteoalarm").text : "");
       var shape = w.polygons && w.polygons.length ? { type: "MultiPolygon", coordinates: w.polygons }
         : { type: "MultiPoint", coordinates: w.points || [] };
       L.geoJSON({ type: "Feature", geometry: shape, properties: {} }, {
@@ -320,7 +353,7 @@
       tag(L.marker([c[1], c[0]], { keyboard: false, title: p.title, zIndexOffset: 500,
         icon: L.divIcon({ className: "ts-icon " + cls, html: "", iconSize: [30, 24] }) }), f)
         .bindTooltip(tip(p.title + "\n" + m.centre + ", " + when(p.data_as_of) + (m.headline ? "\n" + m.headline : "")
-          + (m.origin_note ? "\n" + m.origin_note : "")))
+          + (m.origin_note ? "\n" + m.origin_note : "") + relLine(p)))
         .on("add", function (ev) { ev.target.getElement().textContent = "TSU"; })
         .addTo(layers.tsunami);
     });
@@ -336,7 +369,7 @@
       tag(L.marker([c[1], c[0]], { keyboard: false, title: p.title, zIndexOffset: 400,
         icon: L.divIcon({ className: "vo-icon a-" + (col || "none"), html: "", iconSize: [24, 24] }) }), f)
         .bindTooltip(tip(p.title + "\n" + (m.synopsis || "") + "\n" + (m.observatory || "USGS") + ", " + when(p.data_as_of)
-          + (m.nvews_threat ? "\nUSGS threat ranking: " + m.nvews_threat : "")))
+          + (m.nvews_threat ? "\nUSGS threat ranking: " + m.nvews_threat : "") + relLine(p)))
         .addTo(layers.volcano);
     });
     layers.volcano.addTo(map);
@@ -484,8 +517,8 @@
     }
     box.replaceChildren.apply(box, kids);
     var srcs = Object.keys(health || {}), up = srcs.filter(function (k) { var s = health[k] || {}; return s.last_ok && !(s.failures > 0); });
-    var tiles = [["Alerts above the bottom rung", num(hot.length)], ["Earthquakes M4.5+, past 7 days (USGS)", num(by.usgs.length)],
-      ["Fire detections, past 24 hours (FIRMS)", fires && fires.detections !== undefined ? num(fires.detections) : "\u2014"],
+    var tiles = [["Alerts above the bottom rung", num(hot.length)], ["Earthquakes of magnitude 4.5 or more, past 7 days (USGS)", num(by.usgs.length)],
+      ["Satellite fire detections, past 24 hours (NASA FIRMS)", fires && fires.detections !== undefined ? num(fires.detections) : "\u2014"],
       ["Sources reporting", num(up.length) + " of " + num(srcs.length)]];
     document.getElementById("tiles").replaceChildren.apply(document.getElementById("tiles"), tiles.map(function (t) {
       return h("div", { "class": "tile" }, [h("span", { "class": "k" }, [t[0]]), h("span", { "class": "v" }, [t[1]])]); }));
@@ -538,26 +571,27 @@
     var vo = by["usgs-volcano"].slice().sort(function (x, y) {
       return (RANK[(y.measures.aviation_color || "").toLowerCase()] || 0) - (RANK[(x.measures.aviation_color || "").toLowerCase()] || 0)
         || x.measures.name.localeCompare(y.measures.name); });
-    document.getElementById("volcanoes").replaceChildren(vo.length ? table(["Volcano", "Alert / aviation code", "Change", "Notice"],
+    document.getElementById("volcanoes").replaceChildren(vo.length ? table(["Volcano", "Alert / aviation code", "Change", "Notice", HOW],
       vo.map(function (p) {
         var m = p.measures, prevA = m.previous_alert_level;
         var was = !prevA || prevA === "UNASSIGNED" ? "previously unassigned"
           : m.change ? m.change + " from " + cap(prevA.toLowerCase()) + " / " + cap((m.previous_aviation_color || "").toLowerCase()) : "—";
         return mark([link(p.link, m.name), badge((m.aviation_color || "").toLowerCase(), cap(m.alert_level.toLowerCase()) + " / " + cap((m.aviation_color || "").toLowerCase())),
-          was, when(p.data_as_of)], p); }), { 3: 1 })
+          was, when(p.data_as_of), rel(p)], p); }), { 3: 1 })
       : empty("No US volcano is above Normal / Green."));
 
     var spc = by.spc.slice().sort(function (x, y) { return y.measures.level - x.measures.level; });
     document.getElementById("spc").replaceChildren(spc.length
-      ? "SPC Day 1 convective outlook: " + spc.map(function (p) { return p.measures.name + " (" + p.measures.level + " of 5)"; }).join(", ")
-        + ", valid until " + when(spc[0].measures.expires) + "."
-      : "SPC Day 1 convective outlook: no risk area today (general thunderstorms at most).");
+      ? h("span", { title: "SPC Day 1 convective outlook" }, ["Severe thunderstorm outlook for today (SPC): " + spc.map(function (p) {
+          return p.measures.name + " (" + p.measures.level + " of 5)"; }).join(", ")
+        + ", valid until " + when(spc[0].measures.expires) + ". ", rel(spc[0])])
+      : h("span", { title: "SPC Day 1 convective outlook" }, ["Severe thunderstorm outlook for today (SPC): no risk area (general thunderstorms at most)."]));
     var wx = by.nws.slice().sort(function (x, y) {
       return (x.measures.severity === "Extreme" ? 0 : 1) - (y.measures.severity === "Extreme" ? 0 : 1)
         || x.measures.event.localeCompare(y.measures.event) || (x.measures.ends || "").localeCompare(y.measures.ends || ""); });
-    document.getElementById("nws").replaceChildren(wx.length ? table(["Warning or watch", "Where", "Until", "Office"], wx.map(function (p) {
+    document.getElementById("nws").replaceChildren(wx.length ? table(["Warning or watch", "Where", "Until", "Office", HOW], wx.map(function (p) {
       var m = p.measures, where = m.areas.length > 3 ? m.areas.slice(0, 3).join("; ") + " and " + (m.areas.length - 3) + " more" : m.areas.join("; ");
-      return mark([m.severity === "Extreme" ? badge("red", m.event) : m.event, where, when(m.ends), (m.office || "").replace(/^NWS /, "")], p); }), { 2: 1 })
+      return mark([m.severity === "Extreme" ? badge("red", m.event) : m.event, where, when(m.ends), (m.office || "").replace(/^NWS /, ""), rel(p)], p); }), { 2: 1 })
       : empty("No Severe or Extreme NWS warning or watch is in force."));
 
     // Europe: orange and red warnings one by one, then every country with a warning in force.
@@ -572,10 +606,10 @@
     document.getElementById("eu-sum").replaceChildren(euCountry.length
       ? num(euN.warnings) + " warning" + (euN.warnings === 1 ? "" : "s") + " in force in " + euCountry.length + " of MeteoAlarm's 39 countries: " + parts.join(", ") + "."
       : "No yellow, orange or red warning is in force in MeteoAlarm's 39 countries, or MeteoAlarm could not be read (see Sources).");
-    document.getElementById("eu-warn").replaceChildren(euHot.length ? table(["Level", "Warning", "Where", "From", "Until"], euHot.map(function (p) {
+    document.getElementById("eu-warn").replaceChildren(euHot.length ? table(["Level", "Warning", "Where", "From", "Until", HOW], euHot.map(function (p) {
       var m = p.measures;
       return mark([badge(m.awareness_level, cap(m.awareness_level)), h("span", null, [link(p.link, cap(m.awareness_type)),
-        h("span", { "class": "sub" }, [(m.issuer || "") + (m.credit ? " · " + m.credit : "")])]), areaList(m.areas || []), when(m.onset), when(m.expires)], p); }), { 3: 1, 4: 1 })
+        h("span", { "class": "sub" }, [(m.issuer || "") + (m.credit ? " · " + m.credit : "")])]), areaList(m.areas || []), when(m.onset), when(m.expires), rel(p)], p); }), { 3: 1, 4: 1 })
       : empty("No orange or red warning is in force in Europe."));
     var euCc = document.getElementById("eu-cc");
     if (euCountry.length) {
@@ -587,10 +621,10 @@
     }
 
     var ts = by.tsunami.slice().sort(function (x, y) { return (y.data_as_of || "").localeCompare(x.data_as_of || ""); });
-    document.getElementById("tsunami").replaceChildren(ts.length ? table(["Message", "Earthquake", "Sent"], ts.map(function (p) {
+    document.getElementById("tsunami").replaceChildren(ts.length ? table(["Message", "Earthquake", "Sent", HOW], ts.map(function (p) {
       var m = p.measures;
       return mark([link(p.link, cap(TSU[m.level] || m.level) + " (" + m.centre.replace(" Tsunami Warning Center", "") + ")"),
-        (m.magnitude != null ? "M" + m.magnitude.toFixed(1) + " " : "") + (m.location || "—"), when(p.data_as_of)], p); }), { 2: 1 })
+        (m.magnitude != null ? "M" + m.magnitude.toFixed(1) + " " : "") + (m.location || "—"), when(p.data_as_of), rel(p)], p); }), { 2: 1 })
       : empty("No tsunami message from NOAA's two warning centres in the past 7 days."));
 
     var dm = by.usdm[0];
@@ -598,7 +632,7 @@
       var w = dm.measures, pw = w.previous_week;
       var md = w.map_date.split("-"), mon = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
       document.getElementById("drought-sum").replaceChildren("Week of " + Number(md[2]) + " " + mon[Number(md[1]) - 1] + " " + md[0]
-        + " (maps are valid on Tuesday and released on Thursday).");
+        + " (maps are valid on Tuesday and released on Thursday). ", rel(dm));
       document.getElementById("drought").replaceChildren(table(["Category", "Share of the US", "Change in a week"], [0, 1, 2, 3, 4].map(function (i) {
         var k = "d" + i, ch = pw ? w[k] - pw[k] : null;
         return [h("span", null, [h("span", { "class": "dmsw", style: "background:" + DM_COLORS[i] }), "D" + i + " " + DM_NAMES[i] + " or worse"]),
@@ -615,9 +649,10 @@
         h("span", null, [h("div", { "class": "bar", style: "width:" + Math.max(counts[i] ? 2 : 0, 100 * counts[i] / max) + "%" })]),
         h("span", { "class": "num" }, [counts[i]])]); }, [])));
     var big = by.usgs.slice().sort(function (x, y) { return y.measures.magnitude - x.measures.magnitude || (y.data_as_of || "").localeCompare(x.data_as_of || ""); }).slice(0, 10);
-    document.getElementById("quakes").replaceChildren(big.length ? table(["Mag.", "Where", "When", "PAGER"], big.map(function (p) {
+    document.getElementById("quakes").replaceChildren(big.length ? table([{ th: "Magnitude", title: "Earthquake magnitude: each whole step up releases about 32 times more energy" }, "Where", "When",
+      { th: "PAGER", title: "USGS PAGER: a model estimate of deaths and economic losses, issued within minutes and revised" }, HOW], big.map(function (p) {
       var m = p.measures;
-      return mark([m.magnitude.toFixed(1), link(p.link, m.place || "—"), when(p.data_as_of), m.pager ? badge(m.pager) : "—"], p); }), { 0: 1, 2: 1 })
+      return mark([m.magnitude.toFixed(1), link(p.link, m.place || "—"), when(p.data_as_of), m.pager ? badge(m.pager) : "—", rel(p)], p); }), { 0: 1, 2: 1 })
       : empty("No earthquakes of magnitude 4.5 or more in the past 7 days."));
     var both = by.usgs.filter(function (p) { return p.measures.emsc && p.measures.emsc.independent; }).length;
     var copy = by.usgs.filter(function (p) { return p.measures.emsc && !p.measures.emsc.independent; }).length;
@@ -628,30 +663,30 @@
       : "");
 
     var wf = by.nifc.slice().sort(function (x, y) { return y.measures.acres - x.measures.acres; });
-    document.getElementById("wildfires").replaceChildren(wf.length ? table(["Fire", "Where", "Acres", "Contained", "Updated"], wf.slice(0, 15).map(function (p) {
+    document.getElementById("wildfires").replaceChildren(wf.length ? table(["Fire", "Where", "Acres", "Contained", "Updated", HOW], wf.slice(0, 15).map(function (p) {
       var m = p.measures;
       return mark([m.name, [m.county ? m.county + " County" : null, m.state].filter(Boolean).join(", "),
-        Number(m.acres).toLocaleString("en-US"), m.percent_contained != null ? m.percent_contained + "%" : "—", when(p.data_as_of)], p); }), { 2: 1, 3: 1, 4: 1 })
+        Number(m.acres).toLocaleString("en-US"), m.percent_contained != null ? m.percent_contained + "%" : "—", when(p.data_as_of), rel(p)], p); }), { 2: 1, 3: 1, 4: 1 })
       : empty("No US wildfire of 100 acres or more is being fought."));
 
     var tcs = by.gdacs.filter(function (p) { return p.measures.hazard_code === "TC"; })
       .sort(function (x, y) { return (y.measures.to || "").localeCompare(x.measures.to || ""); });
     var rows = by.nhc.map(function (p) {
       var m = p.measures;
-      return mark([link(p.link, (NHC[m.classification] || "Storm") + " " + m.name), "NHC advisory", m.intensity_kt + " kt, " + m.pressure_mb + " mb", when(p.data_as_of)], p);
+      return mark([link(p.link, (NHC[m.classification] || "Storm") + " " + m.name), "NHC advisory", m.intensity_kt + " kt, " + m.pressure_mb + " mb", when(p.data_as_of), rel(p)], p);
     }).concat(tcs.map(function (p) {
       var m = p.measures, a = (p.response_stage || ":").split(":")[1];
       return mark([link(p.link, (m.name || "").replace(/^Tropical Cyclone /, "")),
         h("span", null, [badge(a), m.latest_alert && m.latest_alert !== a ? h("span", { "class": "small muted" }, [" (latest: " + m.latest_alert + ")"]) : null]),
-        (m.severity || "").replace(/^maximum wind /, ""), when(m.to)], p);
+        (m.severity || "").replace(/^maximum wind /, ""), when(m.to), rel(p)], p);
     }));
-    document.getElementById("cyclones").replaceChildren(rows.length ? table(["Storm", "Alert", "Maximum wind", "Last report"], rows, { 2: 1 })
+    document.getElementById("cyclones").replaceChildren(rows.length ? table(["Storm", "Alert", "Maximum wind", "Last report", HOW], rows, { 2: 1 })
       : empty("No current tropical cyclone from NHC or GDACS."));
 
     var cems = by.cems.slice().sort(function (x, y) { return (y.measures.activated || "").localeCompare(x.measures.activated || ""); });
-    document.getElementById("cems").replaceChildren(cems.length ? table(["Code", "Event", "Activated", "Maps", "Status"], cems.map(function (p) {
+    document.getElementById("cems").replaceChildren(cems.length ? table(["Code", "Event", "Activated", "Maps", "Status", HOW], cems.map(function (p) {
       var m = p.measures;
-      return mark([link(p.link, m.code), m.name || "—", when(m.activated), m.products != null ? m.products : "—", m.closed ? "closed" : "open"], p); }), { 2: 1, 3: 1 })
+      return mark([link(p.link, m.code), m.name || "—", when(m.activated), m.products != null ? m.products : "—", m.closed ? "closed" : "open", rel(p)], p); }), { 2: 1, 3: 1 })
       : empty("No Copernicus EMS activation is open or less than 60 days old."));
 
     var grid = {};
@@ -686,7 +721,7 @@
       if (title instanceof Node) title.title = name;  // beside the map a long name is cut to two lines
       return mark([badge(a), h("span", null, [title,
         h("span", { "class": "sub" }, [when(m.from) + " to " + when(m.to)
-          + (m.latest_alert && m.latest_alert !== a ? " · latest episode: " + m.latest_alert : "")])]), btn], p);
+          + (m.latest_alert && m.latest_alert !== a ? " · latest episode: " + m.latest_alert : "") + " · ", rel(p)])]), btn], p);
     });
     var gdList = gdRows.length ? table(["Alert", "Event", "Map"], gdRows) : empty("GDACS lists no current alerts.");
     if (gdRows.length) gdList.id = "gd-list-table";
@@ -703,7 +738,8 @@
       fsum.replaceChildren(num(fires.detections) + " detections in " + num(fires.cells.length) + " half-degree cells, "
         + when(fires.window[0]) + " to " + when(fires.window[1]) + "; newest " + when(fires.newest)
         + (pub ? " (FIRMS public files, about three hours behind)" : " (FIRMS API)") + "."
-        + (none.length ? " No detections from " + none.join(" or ") + " in this read." : ""));
+        + (none.length ? " No detections from " + none.join(" or ") + " in this read." : "") + " ",
+        laneRel("firms") ? h("span", { "class": "rel", title: laneRel("firms").why }, [laneRel("firms").text]) : "");
     } else {
       fsum.replaceChildren("No FIRMS data in this build.");
     }
