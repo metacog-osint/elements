@@ -2432,11 +2432,11 @@
    ]
   },
   {
-   "id": "KPDT.WS.A.0005.2026",
-   "event": "Winter Storm Watch",
+   "id": "KPDT.WS.W.0006.2026",
+   "event": "Winter Storm Warning",
    "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
+   "urgency": "Expected",
+   "certainty": "Likely",
    "sender": "NWS Pendleton OR",
    "areas": [
     "East Slopes of the Oregon Cascades"
@@ -2446,10 +2446,10 @@
     "41031",
     "41065"
    ],
-   "sent": "2026-12-09T04:23:00Z",
+   "sent": "2026-12-09T18:15:00Z",
    "onset": "2026-12-10T21:00:00Z",
    "ends": "2026-12-12T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5f9fb6b47d74f834ea443bc90a238bb53b488041.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e5ea0c1845b1455a196cb81a4603369504e808d9.001.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2468,6 +2468,64 @@
    ],
    "lon": -121.19,
    "lat": 44.575,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KSEW.WS.W.0006.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Seattle WA",
+   "areas": [
+    "Cascades of Whatcom and Skagit Counties",
+    "Cascades of Snohomish and Northern King Counties",
+    "Cascades of Pierce and Lewis Counties"
+   ],
+   "counties": [
+    "53033",
+    "53041",
+    "53053",
+    "53057",
+    "53061",
+    "53073"
+   ],
+   "sent": "2026-12-09T18:26:00Z",
+   "onset": "2026-12-10T21:00:00Z",
+   "ends": "2026-12-12T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.898c757e2e111003401c6fc7fe2464187e4b60dd.001.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -121.834,
+     47.4906
+    ],
+    [
+     -122.3774,
+     46.5801
+    ],
+    [
+     -122.1532,
+     47.0514
+    ],
+    [
+     -121.8158,
+     48.4933
+    ],
+    [
+     -121.765,
+     48.0549
+    ],
+    [
+     -121.8364,
+     48.8427
+    ]
+   ],
+   "lon": -121.964,
+   "lat": 47.752,
    "countries": [
     "US"
    ]
@@ -2509,65 +2567,6 @@
    ],
    "lon": -122.492,
    "lat": 42.794,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KSEW.WS.A.0007.2026",
-   "event": "Winter Storm Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Seattle WA",
-   "areas": [
-    "Cascades of Whatcom and Skagit Counties",
-    "Cascades of Snohomish and Northern King Counties",
-    "Cascades of Pierce and Lewis Counties",
-    "Cascades of Southern King County"
-   ],
-   "counties": [
-    "53033",
-    "53041",
-    "53053",
-    "53057",
-    "53061",
-    "53073"
-   ],
-   "sent": "2026-12-09T12:28:00Z",
-   "onset": "2026-12-10T21:00:00Z",
-   "ends": "2026-12-12T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.50acbd4eae80c05431739f125eaa6f062a44bd9f.001.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -121.834,
-     47.4906
-    ],
-    [
-     -122.3774,
-     46.5801
-    ],
-    [
-     -122.1532,
-     47.0514
-    ],
-    [
-     -121.8158,
-     48.4933
-    ],
-    [
-     -121.765,
-     48.0549
-    ],
-    [
-     -121.8364,
-     48.8427
-    ]
-   ],
-   "lon": -121.964,
-   "lat": 47.752,
    "countries": [
     "US"
    ]
