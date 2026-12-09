@@ -1376,8 +1376,6 @@
    "certainty": "Likely",
    "sender": "NWS Cheyenne WY",
    "areas": [
-    "Ferris/Seminoe/Shirley Mountains",
-    "Shirley Basin",
     "Central Laramie Range and Southwest Platte County",
     "South Laramie Range",
     "South Laramie Range Foothills",
@@ -1385,7 +1383,6 @@
     "Goshen County",
     "Laramie Valley",
     "Central Laramie County",
-    "East Laramie County",
     "North Snowy Range Foothills"
    ],
    "counties": [
@@ -1398,7 +1395,7 @@
    "sent": "2026-12-09T08:10:00Z",
    "onset": "2026-12-09T08:10:00Z",
    "ends": "2026-12-10T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c72df368bf19d40430ffac27f8058a7f1c929712.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c72df368bf19d40430ffac27f8058a7f1c929712.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -1525,48 +1522,6 @@
    ],
    "lon": 179.621,
    "lat": 51.949,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KRIW.HW.W.0018.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Riverton WY",
-   "areas": [
-    "Absaroka Mountains",
-    "Cody Foothills"
-   ],
-   "counties": [
-    "56013",
-    "56017",
-    "56029"
-   ],
-   "sent": "2026-12-09T13:24:00Z",
-   "onset": "2026-12-09T13:24:00Z",
-   "ends": "2026-12-09T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.87b8ec492c15385ea311301f09172049bee989d5.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -108.6089,
-     43.0548
-    ],
-    [
-     -108.4351,
-     43.7202
-    ],
-    [
-     -109.5936,
-     44.4924
-    ]
-   ],
-   "lon": -108.879,
-   "lat": 43.756,
    "countries": [
     "US"
    ]
@@ -2372,52 +2327,11 @@
    ]
   },
   {
-   "id": "KPDT.WS.A.0005.2026",
-   "event": "Winter Storm Watch",
+   "id": "KOTX.WS.W.0007.2026",
+   "event": "Winter Storm Warning",
    "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Pendleton OR",
-   "areas": [
-    "East Slopes of the Oregon Cascades"
-   ],
-   "counties": [
-    "41017",
-    "41031",
-    "41065"
-   ],
-   "sent": "2026-12-09T04:23:00Z",
-   "onset": "2026-12-10T21:00:00Z",
-   "ends": "2026-12-12T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5f9fb6b47d74f834ea443bc90a238bb53b488041.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -121.2256,
-     43.9151
-    ],
-    [
-     -121.1786,
-     44.6452
-    ],
-    [
-     -121.1651,
-     45.1645
-    ]
-   ],
-   "lon": -121.19,
-   "lat": 44.575,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KOTX.WS.A.0007.2026",
-   "event": "Winter Storm Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
+   "urgency": "Expected",
+   "certainty": "Likely",
    "sender": "NWS Spokane WA",
    "areas": [
     "Western Chelan County"
@@ -2425,10 +2339,10 @@
    "counties": [
     "53007"
    ],
-   "sent": "2026-12-09T06:57:00Z",
+   "sent": "2026-12-09T17:51:00Z",
    "onset": "2026-12-10T21:00:00Z",
    "ends": "2026-12-12T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.19ebdda752c48c3c3bf90f792cc98995575743b4.001.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d5d05c1e37e1188f53777626df9b73e0a7ed2375.001.3",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2444,11 +2358,11 @@
    ]
   },
   {
-   "id": "KPQR.WS.A.0005.2026",
-   "event": "Winter Storm Watch",
+   "id": "KPQR.WS.W.0005.2026",
+   "event": "Winter Storm Warning",
    "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
+   "urgency": "Expected",
+   "certainty": "Likely",
    "sender": "NWS Portland OR",
    "areas": [
     "North Oregon Cascades",
@@ -2467,10 +2381,10 @@
     "53015",
     "53059"
    ],
-   "sent": "2026-12-09T08:06:00Z",
+   "sent": "2026-12-09T17:57:00Z",
    "onset": "2026-12-10T21:00:00Z",
    "ends": "2026-12-12T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a7e86c44c47fb0bec4a57745ef3a08abb54bc0f6.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.77035a840ebe4ece6599687f439654f03b3c45e2.001.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2513,6 +2427,47 @@
    ],
    "lon": -122.377,
    "lat": 45.281,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPDT.WS.A.0005.2026",
+   "event": "Winter Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Pendleton OR",
+   "areas": [
+    "East Slopes of the Oregon Cascades"
+   ],
+   "counties": [
+    "41017",
+    "41031",
+    "41065"
+   ],
+   "sent": "2026-12-09T04:23:00Z",
+   "onset": "2026-12-10T21:00:00Z",
+   "ends": "2026-12-12T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5f9fb6b47d74f834ea443bc90a238bb53b488041.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -121.2256,
+     43.9151
+    ],
+    [
+     -121.1786,
+     44.6452
+    ],
+    [
+     -121.1651,
+     45.1645
+    ]
+   ],
+   "lon": -121.19,
+   "lat": 44.575,
    "countries": [
     "US"
    ]
