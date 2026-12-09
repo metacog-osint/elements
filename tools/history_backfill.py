@@ -138,6 +138,12 @@ Intelligence Company's historical dataset. Written by `elements/history.py` (for
   `changed` (tier or response stage moved) or `ended` (left the feed while its source was read successfully, or an
   NWS alert issued and ended between two runs). Each line carries the full contract-v2 item as it stood, with
   first_seen, last_seen, ended_at, end_reason, peak_tier and the number of updates. Times UTC.
+  From 9 Dec 2026 `end_reason` says why: `superseded by <id>` (an earthquake another item now stands for, also in
+  `superseded_by`), `aged out of the 7-day window` (earthquakes and tsunami messages; `ended_at` is then the item's
+  own time plus 7 days, not the run), `left the feed before the end of the 7-day window`, `reached its stated end`,
+  `left the feed before its stated end`, `GDACS reports the event ended`, `no GDACS report for 7 days`,
+  `fewer than 5 detections in the past 24 hours` (FIRMS), or `left the feed` when nothing more is known. Earlier
+  lines say `left the feed` for all of these.
 - `state.json`: the items open after the last run.
 - `meteoalarm/`: every yellow MeteoAlarm warning, one line when first seen and again when it changes (MeteoAlarm /
   EUMETNET, CC BY 4.0). Not rebuilt from git: `--force` carries it over.

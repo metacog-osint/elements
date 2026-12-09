@@ -21,7 +21,9 @@ def ended_collection(root, state, now, days: int = ENDED_DAYS) -> dict:
     coll["what"] = ("Elements items that ended in the last %d days: they left the feed while their source was read "
                     "successfully, or were NWS alerts issued and ended between two runs. Not active: not drawn on the "
                     "map and not in the feed. Each keeps its last version; `history` gives first_seen, last_seen, "
-                    "ended_at (the first run without it, or the alert's own end) and end_reason. The full record is "
+                    "ended_at (the first run without it, the item's own end, or the end of its lane's 7-day window) "
+                    "and end_reason (why: superseded by another item, aged out of the window, reached or left "
+                    "before its stated end, or left the feed). The full record is "
                     "history/log/ in the Elements repository." % days)
     return coll
 
@@ -77,3 +79,86 @@ def drop_window_edits(items_before: dict, lines: list) -> tuple[list, int]:
             continue
         kept.append(x)
     return kept, dropped
+
+
+# ---- why an item ended ---------------------------------------------------------------------------------------------
+LEFT = "left the feed"                                  # the kit's reason, kept when nothing more is known
+# Lanes whose items are a rolling window by the item's own time (data_as_of: an earthquake's origin, a tsunami
+# message's sent time): USGS's past-7-days list, the 7 days Elements asks EMSC for, and the 7 days of tsunami messages
+# Elements shows (tsunami.SHOW_DAYS).
+WINDOW_DAYS = {"usgs-earthquakes": 7, "emsc": 7, "noaa-tsunami": 7}
+USGS_ID, EMSC_ID = "elements:usgs:", "elements:emsc:"
+
+
+def _superseded_by(line: dict, feed: dict) -> str | None:
+    """The id of the earthquake in this run's feed that now stands for the ended one: the USGS item that carries an
+    ended EMSC item's id as its EMSC match, or the USGS item whose `ids` list an ended USGS item's id."""
+    names = {line.get("id"), line.get("subject_id")} - {None}
+    for f in feed.get("features") or []:
+        p = f.get("properties") or {}
+        m = p.get("measures") or {}
+        if not str(p.get("id") or "").startswith(USGS_ID) or p["id"] in names or p.get("subject_id") in names:
+            continue
+        emsc = m.get("emsc") if isinstance(m.get("emsc"), dict) else {}
+        if emsc.get("id") and EMSC_ID + str(emsc["id"]) in names:
+            return p["id"]
+        if any(USGS_ID + str(i) in names for i in m.get("ids") or []):
+            return p["id"]
+    return None
+
+
+def end_reasons(lines: list, feed: dict, now) -> dict:
+    """Say why each item ended, in the ended lines of this run (changed in place), and return {reason: count}.
+
+    The kit ends an item when it is missing from the feed while its lane was read, with the reason "left the feed"
+    and the run's time unless the item's own valid_until fell since its last sighting. Elements knows more:
+    - superseded by <id>: an EMSC-only earthquake that USGS now reports too (the USGS item names it as its EMSC
+      match), or a USGS earthquake whose id another USGS event took over. The line also carries `superseded_by`.
+    - aged out of the 7-day window: a windowed lane's item (WINDOW_DAYS) whose own time is that old. ended_at is
+      that time plus the window, never before its last sighting or after this run: a run after a gap no longer
+      dates the end to itself.
+    - left the feed before the end of the 7-day window: a windowed item that went early (deleted, revised below the
+      list's magnitude, or replaced by a later message).
+    - GDACS reports the event ended, or no GDACS report for 7 days (a current event Elements ended itself).
+    - fewer than N detections in the past 24 hours: a FIRMS country below the floor that keeps an open item.
+    - reached its stated end: valid_until fell between the last sighting and this run (the kit's ended_at).
+    - left the feed before its stated end: valid_until is still ahead (cancelled, replaced or withdrawn early).
+    Anything else keeps "left the feed". Lines with another reason (issued and ended between runs) are left alone."""
+    from datetime import timedelta
+    from .feed import FIRE_KEEP, GDACS_GRACE_DAYS
+    counts = {}
+    for x in lines:
+        if x.get("change") != "ended" or x.get("end_reason") != LEFT:
+            continue
+        p = (x.get("item") or {}).get("properties") or {}
+        lane_, reason = x.get("lane"), LEFT
+        days, own = WINDOW_DAYS.get(lane_), _t(p.get("data_as_of"))
+        until = _t(p.get("valid_until"))
+        by = _superseded_by(x, feed) if lane_ in ("usgs-earthquakes", "emsc") else None
+        if by:
+            reason = f"superseded by {by}"
+        elif days and own:
+            out, last = own + timedelta(days=days), _t(x.get("last_seen"))
+            if out <= now:
+                reason = f"aged out of the {days}-day window"
+                x["ended_at"] = _stamp(min(max(out, last) if last else out, now))
+            else:
+                reason = f"left the feed before the end of the {days}-day window"
+        elif lane_ == "gdacs" and (p.get("measures") or {}).get("current") is False:
+            # feed.gdacs_valid_until: GDACS's own `to` when GDACS marks the event ended, `to` plus the grace when
+            # Elements ended a current event that had no later report
+            own_end = until is not None and until == _t(str((p.get("measures") or {}).get("to") or ""))
+            reason = "GDACS reports the event ended" if own_end else f"no GDACS report for {GDACS_GRACE_DAYS} days"
+        elif lane_ == FIRMS_LANE:
+            reason = f"fewer than {FIRE_KEEP} detections in the past 24 hours"
+        elif until and x.get("ended_at") == _stamp(until):
+            reason = "reached its stated end"
+        elif until and until > now:
+            reason = "left the feed before its stated end"
+        x["end_reason"] = reason
+        if by:
+            item = x.pop("item")
+            x["superseded_by"] = by
+            x["item"] = item                             # the item stays the line's last member
+        counts[reason] = counts.get(reason, 0) + 1
+    return counts
