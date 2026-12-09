@@ -70,7 +70,8 @@ def parse_usgs(doc: dict) -> list[dict]:
         c = g.get("coordinates") or []
         if len(c) < 2 or p.get("mag") is None:
             continue
-        out.append({"id": f.get("id"), "mag": round(float(p["mag"]), 1), "place": p.get("place") or "",
+        ids = [i for i in str(p.get("ids") or "").split(",") if i]   # every id of the event; the order is not by age
+        out.append({"id": f.get("id"), "ids": ids, "mag": round(float(p["mag"]), 1), "place": p.get("place") or "",
                     "time": _iso_ms(p.get("time")), "updated": _iso_ms(p.get("updated")), "alert": p.get("alert"),
                     "tsunami": bool(p.get("tsunami")), "sig": p.get("sig"), "url": p.get("url"),
                     "depth_km": round(float(c[2]), 1) if len(c) > 2 and c[2] is not None else None,

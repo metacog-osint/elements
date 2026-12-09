@@ -155,11 +155,12 @@ def log_history(now: datetime | None = None) -> list:
     d = data()
     gone = []
     state = history.load_state(HIST)
-    fc = feed.build(d, now, ended=gone, open_ids=set(state.get("open") or {}))
+    fc = feed.build(d, now, ended=gone, open_ids=set(state.get("open") or {}), subjects=feed.usgs_subjects(state))
     keep_ended_version(state, gone)
     before = history.open_items(state)
     state, lines = history.update(state, fc, d["health"], now, caught_items(d, now), edits=True)   # edited lines: kit 0.6.20
     lines, _ = history.drop_window_edits(before, lines)       # FIRMS edits that only move the 24-hour window
+    history.end_reasons(lines, fc, now)                       # why each item ended, and when for the windowed lanes
     history.append_log(HIST, lines)
     history.close_days(HIST, now.strftime("%Y-%m-%d"))
     history.save_state(HIST, state)

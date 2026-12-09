@@ -741,14 +741,45 @@ def fire_rule(n: int, base: dict, seas: dict | None) -> tuple[bool, str | None]:
     return True, None
 
 
+USGS_PREFIX = "elements:usgs:"
+
+
+def usgs_subjects(state: dict | None) -> dict:
+    """{USGS event id: the history key its earthquake is kept under}, from the history state.
+
+    USGS changes an event's preferred id when another network's solution takes over (a regional network's id gives
+    way to NEIC's, or the other way round), and lists every id the event has had in `ids`. An earthquake stays one
+    subject through that: the key it is open under, found by its id then or by the id of the item stored now. Keys
+    that ended in the state's recent days follow the open ones, so an earthquake that left the list and came back
+    under another id reopens as the same subject."""
+    out = {}
+    open_ = (state or {}).get("open") or {}
+    for k, e in open_.items():
+        if k.startswith(USGS_PREFIX):
+            out[k[len(USGS_PREFIX):]] = k
+    for k, e in open_.items():
+        iid = (((e or {}).get("item") or {}).get("properties") or {}).get("id") or ""
+        if k.startswith(USGS_PREFIX) and iid.startswith(USGS_PREFIX):
+            out.setdefault(iid[len(USGS_PREFIX):], k)
+    for k in (state or {}).get("recently_ended") or {}:
+        if k.startswith(USGS_PREFIX):
+            out.setdefault(k[len(USGS_PREFIX):], k)
+    return out
+
+
 def build(d: dict, now: datetime | None = None, state: dict | None = None, since: str | None = None,
-          ended: list | None = None, open_ids: set | None = None) -> dict:
+          ended: list | None = None, open_ids: set | None = None, subjects: dict | None = None) -> dict:
     """d: {'usgs': {...records, fetched_at}, 'gdacs': ..., 'nhc': ..., 'cems': ...}. state and since: the history
     state after this run's history step and the log's first run, to fill last_change (contract revision 2.1).
     ended: a list to receive the GDACS events that have ended (gdacs_ended), built like feed items; they are not in
     the feed, and the history step keeps them as the last version of the items they end.
-    open_ids: the item keys open in the history state (default: state's), for the FIRMS floor's hysteresis."""
+    open_ids: the item keys open in the history state (default: state's), for the FIRMS floor's hysteresis.
+    subjects: usgs_subjects() of the history state (default: state's), so an earthquake whose USGS id changed keeps
+    its subject."""
     now = now or datetime.now(timezone.utc)
+    if subjects is None:
+        subjects = usgs_subjects(state)
+    taken = set()
     feats = []
     from .emsc import match
     f = d["usgs"].get("fetched_at") or now.strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -763,6 +794,13 @@ def build(d: dict, now: datetime | None = None, state: dict | None = None, since
              "requirement_ids": ["EL-PIR-1"], "sources": [{**SRC["usgs"], "url": q.get("url"), "accessed_at": f}],
              "link": q.get("url"), "measures": {"magnitude": q["mag"], "place": q["place"], "depth_km": q.get("depth_km"), "pager": alert,
                                                 "tsunami_flag": q.get("tsunami"), "significance": q.get("sig")}}
+        ids = [i for i in q.get("ids") or [] if i != q["id"]]
+        if ids:
+            p["measures"]["ids"] = [q["id"], *ids]       # every id USGS lists for the event, its preferred id first
+        subject = next((subjects[i] for i in [q["id"], *ids] if i in subjects and subjects[i] not in taken), p["id"])
+        taken.add(subject)
+        if subject != p["id"]:
+            p["subject_id"] = subject                    # the id it was first published under: the same earthquake
         if alert:
             p["response_stage"] = f"pager:{alert}"
         if not q["countries"]:

@@ -69,7 +69,9 @@ Elements keeps its own historical record, part of The Intelligence Company's his
 the feed with the items open after the last run and writes one line per change to `history/log/YYYY/MM/DD.jsonl`
 (closed days gzipped once): `new`, `changed` (the tier or alert level moved) and `ended` (left the feed while its
 source was read successfully, so a failed fetch never ends anything). Every line carries the full item as it stood,
-with first and last sighting, end time, end reason, peak tier and the number of updates. `history/state.json` holds
+with first and last sighting, end time, end reason (superseded, aged out of its 7-day window, reached or left
+before its stated end, or left the feed), peak tier and the number of updates. An earthquake keeps one history
+through a change of its USGS id. `history/state.json` holds
 the items open now. The format (`tic-history/1`) is written for the doctrine kit to adopt for every program. From 31
 Oct to 14 Nov 2026 the log was rebuilt from this repository's git history of `data/` (`tools/history_backfill.py`;
 limits in `history/README.md`).
