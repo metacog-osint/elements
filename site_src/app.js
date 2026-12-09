@@ -25,7 +25,9 @@
   function asOf(p) { return p.data_as_of_precision === "day" ? day(p.data_as_of) : when(p.data_as_of); }
   // Leaflet inserts a string tooltip as HTML; a text node keeps source text as text.
   function tip(text) { return h("div", { "class": "tip" }, [text]); }
-  function link(url, text) { return url ? h("a", { href: url, rel: "noopener" }, [text]) : text; }
+  // A source's own URL becomes a link only when it is an http(s) address: never javascript:, data: or a relative path.
+  function safeUrl(url) { return typeof url === "string" && /^https?:\/\//i.test(url.trim()) ? url.trim() : null; }
+  function link(url, text) { url = safeUrl(url); return url ? h("a", { href: url, rel: "noopener" }, [text]) : text; }
   // A row may carry r.cls ("outside": a place outside the viewer's area, dimmed).
   // A long table shows its first rows (10 on a phone, 15 wider; each table puts the strongest or newest rows first)
   // and "Show all N", with a find box at 25 rows or more: the hub's tic-fold.js, at every width, as on Cordon.

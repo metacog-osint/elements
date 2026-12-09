@@ -25,6 +25,7 @@ if [ "$group" != extra ]; then
   python tests/test_tic_archive.py
   python tests/test_archive_lanes.py
   python tests/test_no_names.py
+  python tests/test_site_links.py
 fi
 if [ "$group" != ci ]; then
   python tests/test_source_health.py

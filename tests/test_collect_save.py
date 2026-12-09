@@ -56,7 +56,7 @@ class CollectWritesEveryRecord(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         self.data = Path(self.tmp.name) / "data"
         self.patches = [mock.patch.object(common, "DATA", self.data),
-                        mock.patch.object(cli.weather, "collect_nws_since", lambda start: ([], None))]
+                        mock.patch.object(cli.weather, "collect_nws_since", lambda start, prior=None: ([], None))]
         for p in self.patches:
             p.start()
 
@@ -155,7 +155,7 @@ class CollectWritesEveryRecord(unittest.TestCase):
     def test_the_nws_catch_up_is_saved_with_its_records(self):
         alerts = [{"id": f"a{i}", "event": "Tornado Warning"} for i in range(3)]
         recs = lane_records(1)
-        with mock.patch.object(cli.weather, "collect_nws_since", lambda start: (alerts, None)):
+        with mock.patch.object(cli.weather, "collect_nws_since", lambda start, prior=None: (alerts, None)):
             self.run_collect(lambda prev: {k: (recs[k], None) for k in cli.LANES})
         rec = json.loads((self.data / "nws_recent.json").read_text(encoding="utf-8"))
         self.assertEqual(rec["records"], alerts)

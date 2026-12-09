@@ -53,15 +53,38 @@ def read_this_run(records, err, prev_records) -> bool:
     return not str(err).startswith("every ")
 
 
+def nws_first_sightings(records) -> dict:
+    """{alert id: {"onset", "sent"}} as the history log read each NWS alert on its first sighting, for the records
+    written before first_sent was kept (weather.with_first_sightings). Reads only those alerts' first days."""
+    want = {}
+    open_ = (history.load_state(HIST).get("open") or {}) if any(
+        isinstance(r, dict) and not r.get("first_sent") for r in records or []) else {}
+    for r in records or []:
+        e = open_.get(f"elements:nws:{r.get('id')}") if isinstance(r, dict) and not r.get("first_sent") else None
+        if e and e.get("first_seen"):
+            want[f"elements:nws:{r['id']}"] = e["first_seen"]
+    out = {}
+    for day in sorted({t[:10] for t in want.values()}):
+        for x in history.read_days(HIST, day, day):
+            if x.get("change") == "new" and want.get(x.get("id")) == x.get("at"):
+                p = (x.get("item") or {}).get("properties") or {}
+                out[x["id"].split(":", 2)[2]] = {"onset": (p.get("measures") or {}).get("onset"), "sent": p.get("data_as_of")}
+    return out
+
+
 def collect() -> dict:
     when = now_utc()
     prev = {k: (load(f"{k}.json", {}) or {}).get("records") for k in LANES}
+    try:   # a repair of older records: never a reason to stop a run
+        prev["nws"] = weather.with_first_sightings(prev["nws"], nws_first_sightings(prev["nws"]))
+    except (OSError, ValueError, KeyError, TypeError, AttributeError) as e:
+        print(f"::warning::NWS first sightings not read from the history log: {type(e).__name__}: {e}")
     nws_last_ok = ((load("health.json", {}) or {}).get(LANES["nws"]) or {}).get("last_ok")
     # The NWS catch-up: Severe and Extreme alerts issued since the last good read, active or not. The history step
     # logs the ones no longer active (issued and ended between runs). Read before the active list, so an alert issued
     # in between is in the active list rather than taken for ended. Its own file, not a health lane.
     start = weather.catchup_start(nws_last_ok, datetime.now(timezone.utc))
-    caught, caught_err = weather.collect_nws_since(start)
+    caught, caught_err = weather.collect_nws_since(start, prior=prev["nws"])
     caught_at = now_utc()
     got = sources.collect_all(prev, when)
     # active_error: health counts a lane as read when an error still left records read on this run (a partial read),
