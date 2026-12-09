@@ -116,9 +116,28 @@ def content_key(f: dict) -> str:
 class GhStore:
     """Release assets in a GitHub repo, through the gh CLI."""
 
-    def __init__(self, repo: str = REPO, runner=None):
+    READ_TRIES = 3
+    # What a GitHub read fails with for a moment (HTTP 502 and 504, "couldn't respond in time", a cancelled stream).
+    PASSING = ("http 5", "couldn't respond", "timeout", "timed out", "stream error", "cancel", "connection reset",
+               "unexpected eof", "tls handshake")
+
+    def __init__(self, repo: str = REPO, runner=None, sleep=time.sleep):
         self.repo = repo
         self.run = runner or self._run
+        self.sleep = sleep
+
+    def read(self, args: list[str]) -> str:
+        """A read through gh, tried up to READ_TRIES times when it fails the way GitHub does for a moment. A read
+        changes nothing, so trying again is safe; any other failure (not found, not allowed) is raised at once."""
+        for attempt in range(self.READ_TRIES):
+            try:
+                return self.run(args)
+            except ArchiveError as e:
+                text = str(e).lower()
+                if attempt == self.READ_TRIES - 1 or not any(s in text for s in self.PASSING):
+                    raise
+                self.sleep(5 * (attempt + 1))
+        raise ArchiveError("unreachable")
 
     @staticmethod
     def _run(args: list[str]) -> str:
@@ -129,12 +148,12 @@ class GhStore:
         return r.stdout
 
     def tags(self, prefix: str) -> list[str]:
-        out = self.run(["api", "--paginate", f"repos/{self.repo}/releases?per_page=100", "--jq", ".[].tag_name"])
+        out = self.read(["api", "--paginate", f"repos/{self.repo}/releases?per_page=100", "--jq", ".[].tag_name"])
         return sorted(t for t in out.split() if t.startswith(prefix))
 
     def assets(self, tag: str) -> dict[str, int]:
-        rid = self.run(["api", f"repos/{self.repo}/releases/tags/{tag}", "--jq", ".id"]).strip()
-        out = self.run(["api", "--paginate", f"repos/{self.repo}/releases/{rid}/assets?per_page=100",
+        rid = self.read(["api", f"repos/{self.repo}/releases/tags/{tag}", "--jq", ".id"]).strip()
+        out = self.read(["api", "--paginate", f"repos/{self.repo}/releases/{rid}/assets?per_page=100",
                         "--jq", '.[] | "\\(.size) \\(.name)"'])
         found = {}
         for line in out.splitlines():

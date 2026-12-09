@@ -114,5 +114,109 @@ class Feed(unittest.TestCase):
         self.assertTrue(long.endswith("more areas") and len(long) <= 90, long)
 
 
+def msg(aid, vtec, sent, onset, refs=(), event="High Wind Warning"):
+    """One NWS message with its own sent and onset times, replacing the messages in refs: (aid, sent)."""
+    f = alert(event, "Severe", "Laramie Valley", ["056001"], vtec, sent=sent, ends="2026-12-10T00:00:00Z", aid=aid)
+    f["properties"].update({"onset": onset, "references": [
+        {"@id": f"https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.{a}", "identifier": f"urn:oid:2.49.0.1.840.0.{a}",
+         "sender": "w-nws.webmaster@noaa.gov", "sent": t} for a, t in refs]})
+    return f
+
+
+def one(features, prior=None):
+    recs = weather.parse_nws({"features": features}, prior)
+    assert len(recs) == 1, [r["id"] for r in recs]
+    return recs[0]
+
+
+class EventStart(unittest.TestCase):
+    """An update to a warning in effect gives its own sent time as the onset; the record keeps the event's start."""
+    NEW = msg("n1", "/O.NEW.KCYS.HW.W.0046.261209T1200Z-261210T0000Z/", "2026-12-09T08:49:00Z", "2026-12-09T12:00:00Z")
+    CON = msg("c1", "/O.CON.KCYS.HW.W.0046.000000T0000Z-261210T0000Z/", "2026-12-09T13:00:00Z", "2026-12-09T13:00:00Z",
+              refs=[("n1", "2026-12-09T08:49:00Z")])
+
+    def test_a_continuation_keeps_the_start_and_the_latest_sent(self):
+        first = one([self.NEW])
+        self.assertEqual((first["onset"], first["sent"], first["first_sent"]),
+                         ("2026-12-09T12:00:00Z", "2026-12-09T08:49:00Z", "2026-12-09T08:49:00Z"))
+        later = one([self.CON], [first])
+        self.assertEqual(later["onset"], "2026-12-09T12:00:00Z")          # not the continuation's sent time
+        self.assertEqual(later["sent"], "2026-12-09T13:00:00Z")           # the feed's data_as_of
+        self.assertEqual(later["first_sent"], "2026-12-09T08:49:00Z")
+        third = one([msg("c2", "/O.CON.KCYS.HW.W.0046.000000T0000Z-261210T0000Z/", "2026-12-09T19:00:00Z",
+                         "2026-12-09T19:00:00Z", refs=[("c1", "2026-12-09T13:00:00Z")])], [later])
+        self.assertEqual(third["onset"], "2026-12-09T12:00:00Z")
+
+    def test_the_feed_item_starts_at_the_event_start(self):
+        rec = one([self.CON], [one([self.NEW])])
+        d = {"nws": {"records": [rec], "fetched_at": "2026-12-09T13:06:00Z"}}
+        f = feed._weather_items(d, datetime(2026, 12, 9, 13, 6, tzinfo=timezone.utc))[0]
+        feed.rev21.finish([f])
+        p = f["properties"]
+        self.assertEqual((p["event_start"], p["data_as_of"]), ("2026-12-09T12:00:00Z", "2026-12-09T13:00:00Z"))
+
+    def test_issued_and_continued_in_one_catch_up_read(self):
+        new = msg("n2", "/O.NEW.KOUN.TO.W.0090.261209T1005Z-261209T1045Z/", "2026-12-09T10:05:00Z", "2026-12-09T10:05:00Z")
+        con = msg("c3", "/O.CON.KOUN.TO.W.0090.000000T0000Z-261209T1045Z/", "2026-12-09T10:30:00Z", "2026-12-09T10:30:00Z",
+                  refs=[("n2", "2026-12-09T10:05:00Z")])
+        for order in ([con, new], [new, con]):                            # the API lists the newest first
+            self.assertEqual(one(order)["onset"], "2026-12-09T10:05:00Z")
+
+    def test_a_start_put_back_before_it_begins_is_followed(self):
+        ext = msg("e1", "/O.EXT.KCYS.HW.W.0046.261209T1500Z-261210T0000Z/", "2026-12-09T11:00:00Z", "2026-12-09T15:00:00Z",
+                  refs=[("n1", "2026-12-09T08:49:00Z")])
+        self.assertEqual(one([ext], [one([self.NEW])])["onset"], "2026-12-09T15:00:00Z")
+        # ...and once it has begun, the later start is the one kept
+        con = msg("c4", "/O.CON.KCYS.HW.W.0046.000000T0000Z-261210T0000Z/", "2026-12-09T16:00:00Z", "2026-12-09T16:00:00Z",
+                  refs=[("e1", "2026-12-09T11:00:00Z")])
+        self.assertEqual(one([con], [one([ext], [one([self.NEW])])])["onset"], "2026-12-09T15:00:00Z")
+
+    def test_two_segments_start_with_the_first(self):
+        a = msg("s1", "/O.NEW.KCYS.HW.W.0046.261209T1200Z-261210T0000Z/", "2026-12-09T08:49:00Z", "2026-12-09T12:00:00Z")
+        b = msg("s2", "/O.NEW.KCYS.HW.W.0046.261209T1800Z-261210T0000Z/", "2026-12-09T08:49:00Z", "2026-12-09T18:00:00Z")
+        self.assertEqual(one([b, a])["onset"], "2026-12-09T12:00:00Z")
+
+    def test_records_from_before_take_their_first_sighting(self):
+        old = [{"id": "KMLB.FL.W.0003.2026", "sent": "2026-12-09T14:02:00Z", "onset": "2026-12-09T14:02:00Z"},
+               {"id": "KBYZ.HW.A.0016.2026", "sent": "2026-12-09T17:20:00Z", "onset": "2026-12-11T12:00:00Z"},
+               {"id": "PHFO.FW.W.0001.2026", "sent": "2026-12-09T12:11:00Z", "onset": "2026-12-09T12:11:00Z"}]
+        firsts = {"KMLB.FL.W.0003.2026": {"onset": "2026-11-01T00:42:00Z", "sent": "2026-11-01T00:42:00Z"},
+                  "KBYZ.HW.A.0016.2026": {"onset": "2026-12-10T12:00:00Z", "sent": "2026-12-09T09:00:00Z"}}
+        got = {r["id"]: r for r in weather.with_first_sightings(old, firsts)}
+        self.assertEqual(got["KMLB.FL.W.0003.2026"]["onset"], "2026-11-01T00:42:00Z")
+        self.assertEqual(got["KMLB.FL.W.0003.2026"]["first_sent"], "2026-11-01T00:42:00Z")
+        self.assertEqual(got["KBYZ.HW.A.0016.2026"]["onset"], "2026-12-11T12:00:00Z")   # a start still ahead: kept
+        self.assertEqual(got["PHFO.FW.W.0001.2026"]["first_sent"], "2026-12-09T12:11:00Z")   # not in the log
+        self.assertEqual(old[0]["onset"], "2026-12-09T14:02:00Z")                           # the input is not changed
+        done = list(got.values())
+        self.assertIs(weather.with_first_sightings(done, firsts), done)                     # nothing left to do
+
+
+class NewYear(unittest.TestCase):
+    """Event numbers start again each year: the key's year is the year the event was first issued."""
+    CON = "/O.CON.KMLB.FL.W.0150.000000T0000Z-000000T0000Z/"
+
+    def test_a_warning_continued_after_new_year_keeps_its_key(self):
+        prior = [{"id": "KMLB.FL.W.0150.2026", "sent": "2026-12-31T20:00:00Z", "onset": "2026-12-31T18:00:00Z",
+                  "first_sent": "2026-12-31T18:00:00Z"}]
+        r = one([msg("y1", self.CON, "2027-01-01T00:20:00Z", "2027-01-01T00:20:00Z", event="Flood Warning")], prior)
+        self.assertEqual((r["id"], r["onset"]), ("KMLB.FL.W.0150.2026", "2026-12-31T18:00:00Z"))
+
+    def test_without_the_run_before_the_message_it_replaces_gives_the_year(self):
+        r = one([msg("y2", self.CON, "2027-01-01T00:20:00Z", "2027-01-01T00:20:00Z",
+                     refs=[("y0", "2026-12-31T18:00:00Z")], event="Flood Warning")])
+        self.assertEqual((r["id"], r["first_sent"]), ("KMLB.FL.W.0150.2026", "2026-12-31T18:00:00Z"))
+
+    def test_a_new_event_with_the_same_number_is_this_years(self):
+        prior = [{"id": "KMLB.FL.W.0150.2026", "sent": "2026-12-31T20:00:00Z", "onset": "2026-12-31T18:00:00Z"}]
+        new = msg("y3", "/O.NEW.KMLB.FL.W.0150.270615T1200Z-270616T0000Z/", "2027-06-15T11:00:00Z", "2027-06-15T12:00:00Z",
+                  event="Flood Warning")
+        self.assertEqual(one([new], prior)["id"], "KMLB.FL.W.0150.2027")
+        both = prior + [{"id": "KMLB.FL.W.0150.2027", "sent": "2027-06-15T11:00:00Z", "onset": "2027-06-15T12:00:00Z"}]
+        con = msg("y4", self.CON, "2027-06-15T13:00:00Z", "2027-06-15T13:00:00Z", refs=[("y3", "2027-06-15T11:00:00Z")],
+                  event="Flood Warning")
+        self.assertEqual(one([con], both)["id"], "KMLB.FL.W.0150.2027")
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=1)

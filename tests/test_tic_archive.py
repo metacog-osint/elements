@@ -500,5 +500,44 @@ class GhStoreTests(unittest.TestCase):
         self.assertIn("metacog-osint/tic-archive", calls[-1])
 
 
+class GhReads(unittest.TestCase):
+    """The release and asset lists are read again when GitHub fails for a moment; other failures are raised at once."""
+
+    def store(self, answers):
+        calls, waits = [], []
+
+        def run(args):
+            calls.append(args)
+            a = answers[min(len(calls), len(answers)) - 1]
+            if isinstance(a, Exception):
+                raise a
+            return a
+        return ta.GhStore("o/r", runner=run, sleep=waits.append), calls, waits
+
+    def test_a_passing_failure_is_read_again(self):
+        for err in ("gh api --paginate failed: HTTP 502", "gh api --paginate failed: stream error: stream ID 1; CANCEL; received from peer",
+                    "gh api --paginate failed: Sorry, we couldn't respond in time"):
+            st, calls, waits = self.store([ta.ArchiveError(err), ta.ArchiveError(err), "elements-site-2026-12\nother-x\n"])
+            self.assertEqual(st.tags("elements-site-"), ["elements-site-2026-12"])
+            self.assertEqual((len(calls), waits), (3, [5, 10]))
+
+    def test_the_asset_list_is_read_again_too(self):
+        st, calls, _ = self.store(["42\n", ta.ArchiveError("gh api --paginate failed: HTTP 504"), "10 a.tar.gz\n"])
+        self.assertEqual(st.assets("elements-site-2026-12"), {"a.tar.gz": 10})
+        self.assertEqual(len(calls), 3)
+
+    def test_it_gives_up_after_three_tries(self):
+        st, calls, _ = self.store([ta.ArchiveError("gh api --paginate failed: HTTP 502")])
+        with self.assertRaises(ta.ArchiveError):
+            st.tags("elements-")
+        self.assertEqual(len(calls), 3)
+
+    def test_not_found_is_not_tried_again(self):
+        st, calls, waits = self.store([ta.ArchiveError("gh api repos/o/r/releases/tags/x failed: HTTP 404: Not Found")])
+        with self.assertRaises(ta.ArchiveError):
+            st.assets("x")
+        self.assertEqual((len(calls), waits), (1, []))
+
+
 if __name__ == "__main__":
     unittest.main()

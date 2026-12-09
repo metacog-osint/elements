@@ -5,6 +5,9 @@ categorical convective outlook. Both US public domain.
   for one event (one VTEC office, phenomenon, significance and event number) are merged, so an event with several
   segments is one record. Storm-based warnings carry their own polygon; the rest name counties (SAME codes), which are
   placed at each county's Census internal point (catalog/us_counties.json, tools/build_counties.py).
+  An update to a warning already in effect gives its own sent time as the onset, so a record keeps the earliest onset
+  read for its event from one run to the next (first_onset), and the year in its key is the year the event was
+  first issued, not the year of the latest message (event_year).
 - SPC Day 1 categorical outlook: one record per risk area from Marginal (1 of 5) to High (5 of 5). General
   thunderstorm areas are not risk categories and are left out."""
 import json
@@ -28,7 +31,7 @@ KEEP = ("Severe", "Extreme")
 SPC_LEVELS = {"MRGL": 1, "SLGT": 2, "ENH": 3, "MDT": 4, "HIGH": 5}
 TERRITORY = {"72": "PR", "78": "VI", "66": "GU", "60": "AS", "69": "MP"}   # state FIPS -> ISO, otherwise US
 # /k.aaa.cccc.pp.s.####.  product class, action (NEW, CON, EXT...), office, phenomenon, significance, event number
-VTEC_RE = re.compile(r"/[OTEX]\.[A-Z]{3}\.([A-Z0-9]{4})\.([A-Z]{2})\.([A-Z])\.(\d{4})\.")
+VTEC_RE = re.compile(r"/[OTEX]\.([A-Z]{3})\.([A-Z0-9]{4})\.([A-Z]{2})\.([A-Z])\.(\d{4})\.")
 
 
 @lru_cache(maxsize=1)
@@ -76,24 +79,68 @@ def _oid_tail(ident) -> str:
     return s[len("2.49.0.1.840.0."):] if s.startswith("2.49.0.1.840.0.") else s
 
 
-def parse_nws(doc: dict) -> list[dict]:
-    events = {}
+def _ref_sents(p: dict) -> list[str]:
+    return [t for t in (_utc(r.get("sent")) for r in p.get("references") or [] if isinstance(r, dict) and r.get("sent")) if t]
+
+
+def event_year(stem: str, action: str, sent: str | None, ref_sents: list, prior: dict) -> str:
+    """The year in a VTEC event's key: the year the event was first issued. Event numbers start again each year, so
+    the key needs a year, but a warning issued on 31 Dec and continued on 1 Jan is still the same event. The year
+    is the earliest of this message and the messages it refers to; or last year's, when the message continues an
+    event (any action but NEW) that the run before held under last year's key and not under this year's."""
+    year = min([t[:4] for t in ref_sents if t] + [(sent or "")[:4]])
+    if action != "NEW" and year.isdigit() and f"{stem}.{int(year) - 1}" in prior and f"{stem}.{year}" not in prior:
+        return str(int(year) - 1)
+    return year
+
+
+def first_onset(msgs: list, carried: str | None) -> str | None:
+    """When an event starts, from this run's messages for it and the onset the run before published (carried).
+
+    msgs: (sent, onset, message id, ids of the messages it replaces). An update to a warning already in effect gives
+    its own sent time as the onset (measured 9 Dec 2026: every CON message with a blank VTEC begin time), so the
+    latest message alone would move the start forward on every update. The rule:
+    - the event has not begun (every current message's onset is after its sent time, and no earlier start has
+      passed): the earliest onset among the current messages, so a start that is put back is followed;
+    - it has begun: the earliest onset read for it, on this run or carried from the runs before."""
+    replaced = {r for m in msgs for r in m[3]}
+    current = [m for m in msgs if m[2] not in replaced] or msgs
+    stated = [m[1] for m in current if m[1]]
+    every = [m[1] for m in msgs if m[1]] + ([carried] if carried else [])
+    if not stated:
+        return min(every) if every else None
+    latest = max((m[0] for m in current if m[0]), default=None)
+    began = any(m[0] and m[1] and m[1] <= m[0] for m in current) or bool(carried and latest and carried <= latest)
+    return min(every) if began else min(stated)
+
+
+def parse_nws(doc: dict, prior: list | None = None) -> list[dict]:
+    """prior: the records of the run before, which carry each event's earliest onset and first sent time forward."""
+    was = {r.get("id"): r for r in prior or [] if isinstance(r, dict)}
+    events, msgs = {}, {}
     for f in doc.get("features", []):
         p = f.get("properties") or {}
         if p.get("severity") not in KEEP:
             continue
         vt = next((m for v in (p.get("parameters") or {}).get("VTEC") or [] for m in [VTEC_RE.search(v)] if m), None)
         sent = _utc(p.get("sent"))
-        key = (f"{vt.group(1)}.{vt.group(2)}.{vt.group(3)}.{vt.group(4)}.{(sent or '')[:4]}" if vt
-               else chain_key(p))
+        if vt:
+            stem = f"{vt.group(2)}.{vt.group(3)}.{vt.group(4)}.{vt.group(5)}"
+            key = f"{stem}.{event_year(stem, vt.group(1), sent, _ref_sents(p), was)}"
+        else:
+            key = chain_key(p)
         geoids = sorted({c[1:] for c in (p.get("geocode") or {}).get("SAME") or [] if len(c) == 6 and c.isdigit()})
+        refs = [_oid_tail(r.get("identifier") or r.get("@id")) for r in p.get("references") or [] if isinstance(r, dict)]
+        msgs.setdefault(key, []).append((sent, _utc(p.get("onset")), _oid_tail(p.get("id") or p.get("@id")), refs))
         e = events.get(key)
         if e is None:
             e = events[key] = {"id": key, "event": p.get("event"), "severity": p.get("severity"),
                                "urgency": p.get("urgency"), "certainty": p.get("certainty"),
                                "sender": p.get("senderName"), "areas": [], "counties": [], "sent": sent,
-                               "onset": _utc(p.get("onset")), "ends": _utc(p.get("ends") or p.get("expires")),
+                               "first_sent": (was.get(key) or {}).get("first_sent"),
+                               "onset": None, "ends": _utc(p.get("ends") or p.get("expires")),
                                "url": p.get("@id"), "geometry": None, "vtec": bool(vt)}
+        e["first_sent"] = min([t for t in [e["first_sent"], sent, *_ref_sents(p)] if t], default=None)
         e["areas"] += [a.strip() for a in (p.get("areaDesc") or "").split(";") if a.strip() and a.strip() not in e["areas"]]
         e["counties"] = sorted(set(e["counties"]) | set(geoids))
         e["sent"] = max(e["sent"] or "", sent or "") or None
@@ -104,6 +151,7 @@ def parse_nws(doc: dict) -> list[dict]:
     out = []
     table = counties()
     for e in events.values():
+        e["onset"] = first_onset(msgs[e["id"]], (was.get(e["id"]) or {}).get("onset"))
         pts = [[table[g][1], table[g][0]] for g in e["counties"] if g in table]
         e["points"] = pts
         e["lon"], e["lat"] = _centre(e["geometry"], pts)
@@ -142,7 +190,28 @@ def _collect(url, parse, old, fetch, timeout=60):
 
 
 def collect_nws(old, fetch=fetch_or_none):
-    return _collect(NWS_URL, parse_nws, old, fetch)
+    return _collect(NWS_URL, lambda doc: parse_nws(doc, old), old, fetch)
+
+
+def with_first_sightings(records: list | None, firsts: dict) -> list | None:
+    """The records of the run before, ready to carry forward. A record written before first_sent was kept holds the
+    onset of its latest message, which for a warning in effect was that message's sent time. firsts gives, for such
+    a record's id, what its first sighting in the history log read: {"onset", "sent"}. The record takes the earlier
+    onset, unless its own is still ahead of its latest message (a start not yet reached), and its first sent time.
+    Records that already carry first_sent are returned as they are, so this changes nothing after one run."""
+    if not records or all(isinstance(r, dict) and r.get("first_sent") for r in records):
+        return records
+    out = []
+    for r in records:
+        if isinstance(r, dict) and not r.get("first_sent"):
+            f = firsts.get(r.get("id")) or {}
+            r = dict(r)
+            began = bool(r.get("onset") and r.get("sent") and r["onset"] <= r["sent"])
+            if began and f.get("onset") and f["onset"] < r["onset"]:
+                r["onset"] = f["onset"]
+            r["first_sent"] = min([t for t in (f.get("sent"), r.get("sent")) if t], default=None)
+        out.append(r)
+    return out
 
 
 def catchup_start(last_ok: str | None, now: datetime) -> str:
@@ -162,9 +231,9 @@ def _parse(s):
         return None
 
 
-def collect_nws_since(start: str, fetch=fetch_or_none):
+def collect_nws_since(start: str, fetch=fetch_or_none, prior: list | None = None):
     """(records, error) for Severe and Extreme alerts issued since `start`, active or not, merged by event as
-    parse_nws does. Follows the API's pagination up to CATCHUP_PAGES pages. If the first page fails: ([], error). If a
+    parse_nws does (prior: the active records of the run before, as there). Follows the API's pagination up to CATCHUP_PAGES pages. If the first page fails: ([], error). If a
     later one fails: the records read so far and an error starting "partial:" (what was read is still good).
     Nothing else in the run depends on it."""
     url, feats, pages, partial = NWS_SINCE_URL.format(start=start), [], 0, None
@@ -185,7 +254,7 @@ def collect_nws_since(start: str, fetch=fetch_or_none):
         nxt = (doc.get("pagination") or {}).get("next")
         url = nxt if got and nxt and nxt != url else None
     try:
-        return parse_nws({"features": feats}), partial
+        return parse_nws({"features": feats}, prior), partial
     except PARSE_ERRORS as e:
         return [], f"parse: {type(e).__name__}: {e}"
 
