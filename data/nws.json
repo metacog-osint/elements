@@ -336,6 +336,71 @@
    ]
   },
   {
+   "id": "KPSR.FA.W.0052.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Phoenix AZ",
+   "areas": [
+    "Maricopa, AZ"
+   ],
+   "counties": [
+    "04013"
+   ],
+   "sent": "2026-12-07T16:41:00Z",
+   "onset": "2026-12-07T16:41:00Z",
+   "ends": "2026-12-10T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.64a21d6f71ef7d2529e514d91c545db592805560.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -111.67,
+       33.55
+      ],
+      [
+       -111.65,
+       33.55
+      ],
+      [
+       -111.67,
+       33.51
+      ],
+      [
+       -111.69,
+       33.51
+      ],
+      [
+       -111.69,
+       33.52
+      ],
+      [
+       -111.68,
+       33.53
+      ],
+      [
+       -111.67,
+       33.55
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -112.4989,
+     33.3452
+    ]
+   ],
+   "lon": -111.674,
+   "lat": 33.531,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KPSR.FA.W.0049.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -436,71 +501,6 @@
    ],
    "lon": -111.8,
    "lat": 33.477,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KPSR.FA.W.0052.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Phoenix AZ",
-   "areas": [
-    "Maricopa, AZ"
-   ],
-   "counties": [
-    "04013"
-   ],
-   "sent": "2026-12-07T16:41:00Z",
-   "onset": "2026-12-07T16:41:00Z",
-   "ends": "2026-12-10T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.64a21d6f71ef7d2529e514d91c545db592805560.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -111.67,
-       33.55
-      ],
-      [
-       -111.65,
-       33.55
-      ],
-      [
-       -111.67,
-       33.51
-      ],
-      [
-       -111.69,
-       33.51
-      ],
-      [
-       -111.69,
-       33.52
-      ],
-      [
-       -111.68,
-       33.53
-      ],
-      [
-       -111.67,
-       33.55
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -112.4989,
-     33.3452
-    ]
-   ],
-   "lon": -111.674,
-   "lat": 33.531,
    "countries": [
     "US"
    ]
@@ -1262,32 +1262,6 @@
    ]
   },
   {
-   "id": "PAFG.UP.W.9218.2026",
-   "event": "Heavy Freezing Spray Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Fairbanks AK",
-   "areas": [
-    "Cape Krusenstern to Cape Thompson out to 15 NM"
-   ],
-   "counties": [
-    "58810"
-   ],
-   "sent": "2026-12-08T12:46:00Z",
-   "onset": "2026-12-08T12:00:00Z",
-   "ends": "2026-12-09T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d552148b71629e17eb3f4aaf6132eee72e409af0.010.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFG.UP.W.9214.2026",
    "event": "Heavy Freezing Spray Warning",
    "severity": "Severe",
@@ -1304,6 +1278,32 @@
    "onset": "2026-12-08T12:00:00Z",
    "ends": "2026-12-09T14:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d552148b71629e17eb3f4aaf6132eee72e409af0.005.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFG.UP.W.9218.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Fairbanks AK",
+   "areas": [
+    "Cape Krusenstern to Cape Thompson out to 15 NM"
+   ],
+   "counties": [
+    "58810"
+   ],
+   "sent": "2026-12-08T12:46:00Z",
+   "onset": "2026-12-08T12:00:00Z",
+   "ends": "2026-12-09T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d552148b71629e17eb3f4aaf6132eee72e409af0.010.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -1883,14 +1883,14 @@
    "sender": "NWS Billings MT",
    "areas": [
     "Crazy Mountains",
+    "Livingston Area",
+    "Beartooth Foothills",
     "Northern Stillwater",
     "Golden Valley",
     "Judith Gap",
     "Northern Sweet Grass",
     "Melville Foothills",
-    "Southern Wheatland",
-    "Livingston Area",
-    "Beartooth Foothills"
+    "Southern Wheatland"
    ],
    "counties": [
     "30037",
@@ -2456,65 +2456,6 @@
    ]
   },
   {
-   "id": "KSEW.WS.A.0007.2026",
-   "event": "Winter Storm Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Seattle WA",
-   "areas": [
-    "Cascades of Whatcom and Skagit Counties",
-    "Cascades of Southern King County",
-    "Cascades of Snohomish and Northern King Counties",
-    "Cascades of Pierce and Lewis Counties"
-   ],
-   "counties": [
-    "53033",
-    "53041",
-    "53053",
-    "53057",
-    "53061",
-    "53073"
-   ],
-   "sent": "2026-12-08T19:08:00Z",
-   "onset": "2026-12-10T21:00:00Z",
-   "ends": "2026-12-12T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f8e7d7f36c98866168da6d03a6d2dcd9b6f1bc3d.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -121.834,
-     47.4906
-    ],
-    [
-     -122.3774,
-     46.5801
-    ],
-    [
-     -122.1532,
-     47.0514
-    ],
-    [
-     -121.8158,
-     48.4933
-    ],
-    [
-     -121.765,
-     48.0549
-    ],
-    [
-     -121.8364,
-     48.8427
-    ]
-   ],
-   "lon": -121.964,
-   "lat": 47.752,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KOTX.WS.A.0007.2026",
    "event": "Winter Storm Watch",
    "severity": "Severe",
@@ -2623,6 +2564,65 @@
    ],
    "lon": -121.19,
    "lat": 44.575,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KSEW.WS.A.0007.2026",
+   "event": "Winter Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Seattle WA",
+   "areas": [
+    "Cascades of Pierce and Lewis Counties",
+    "Cascades of Whatcom and Skagit Counties",
+    "Cascades of Snohomish and Northern King Counties",
+    "Cascades of Southern King County"
+   ],
+   "counties": [
+    "53033",
+    "53041",
+    "53053",
+    "53057",
+    "53061",
+    "53073"
+   ],
+   "sent": "2026-12-09T04:36:00Z",
+   "onset": "2026-12-10T21:00:00Z",
+   "ends": "2026-12-12T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e0bf63b185fd4f9d889736fb28005b7c64c73491.004.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -121.834,
+     47.4906
+    ],
+    [
+     -122.3774,
+     46.5801
+    ],
+    [
+     -122.1532,
+     47.0514
+    ],
+    [
+     -121.8158,
+     48.4933
+    ],
+    [
+     -121.765,
+     48.0549
+    ],
+    [
+     -121.8364,
+     48.8427
+    ]
+   ],
+   "lon": -121.964,
+   "lat": 47.752,
    "countries": [
     "US"
    ]
