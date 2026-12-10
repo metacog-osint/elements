@@ -1228,9 +1228,9 @@
    "certainty": "Likely",
    "sender": "NWS Cheyenne WY",
    "areas": [
+    "Central Laramie Range and Southwest Platte County",
     "South Laramie Range",
     "South Laramie Range Foothills",
-    "Central Laramie Range and Southwest Platte County",
     "North Snowy Range Foothills"
    ],
    "counties": [
@@ -1243,7 +1243,7 @@
    "first_sent": "2026-12-07T19:53:00Z",
    "onset": "2026-12-09T08:10:00Z",
    "ends": "2026-12-11T15:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c89e177926bf712de1738240b9cfca98756bdcdb.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c89e177926bf712de1738240b9cfca98756bdcdb.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2453,81 +2453,6 @@
    ]
   },
   {
-   "id": "KPQR.WS.W.0005.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Portland OR",
-   "areas": [
-    "North Oregon Cascades",
-    "Cascades of Marion and Linn Counties",
-    "Cascades of Lane County",
-    "South Washington Cascades"
-   ],
-   "counties": [
-    "41005",
-    "41027",
-    "41039",
-    "41043",
-    "41047",
-    "41051",
-    "53011",
-    "53015",
-    "53059"
-   ],
-   "sent": "2026-12-10T08:50:00Z",
-   "first_sent": "2026-12-09T17:57:00Z",
-   "onset": "2026-12-10T21:00:00Z",
-   "ends": "2026-12-12T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b8e44e5d92e152634ca56bdf0e84e27bbe940ba2.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -122.1951,
-     45.1605
-    ],
-    [
-     -121.656,
-     45.5118
-    ],
-    [
-     -122.8976,
-     43.9283
-    ],
-    [
-     -122.5372,
-     44.4889
-    ],
-    [
-     -122.5763,
-     44.9009
-    ],
-    [
-     -122.4174,
-     45.5477
-    ],
-    [
-     -122.486,
-     45.7717
-    ],
-    [
-     -122.6785,
-     46.1968
-    ],
-    [
-     -121.9532,
-     46.0248
-    ]
-   ],
-   "lon": -122.377,
-   "lat": 45.281,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KSEW.WS.W.0006.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -2535,9 +2460,9 @@
    "certainty": "Likely",
    "sender": "NWS Seattle WA",
    "areas": [
+    "Cascades of Pierce and Lewis Counties",
     "Cascades of Whatcom and Skagit Counties",
-    "Cascades of Snohomish and Northern King Counties",
-    "Cascades of Pierce and Lewis Counties"
+    "Cascades of Snohomish and Northern King Counties"
    ],
    "counties": [
     "53033",
@@ -2551,7 +2476,7 @@
    "first_sent": "2026-12-09T18:26:00Z",
    "onset": "2026-12-10T21:00:00Z",
    "ends": "2026-12-12T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.25b2c35bc44daec0eecacfdb49b0ce4d646b8a27.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.25b2c35bc44daec0eecacfdb49b0ce4d646b8a27.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2656,6 +2581,81 @@
    ],
    "lon": -121.19,
    "lat": 44.575,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPQR.WS.W.0005.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Portland OR",
+   "areas": [
+    "North Oregon Cascades",
+    "Cascades of Marion and Linn Counties",
+    "Cascades of Lane County",
+    "South Washington Cascades"
+   ],
+   "counties": [
+    "41005",
+    "41027",
+    "41039",
+    "41043",
+    "41047",
+    "41051",
+    "53011",
+    "53015",
+    "53059"
+   ],
+   "sent": "2026-12-10T19:46:00Z",
+   "first_sent": "2026-12-09T17:57:00Z",
+   "onset": "2026-12-10T21:00:00Z",
+   "ends": "2026-12-12T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.499a314607a4827fe15767818b56623672d6214f.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -122.1951,
+     45.1605
+    ],
+    [
+     -121.656,
+     45.5118
+    ],
+    [
+     -122.8976,
+     43.9283
+    ],
+    [
+     -122.5372,
+     44.4889
+    ],
+    [
+     -122.5763,
+     44.9009
+    ],
+    [
+     -122.4174,
+     45.5477
+    ],
+    [
+     -122.486,
+     45.7717
+    ],
+    [
+     -122.6785,
+     46.1968
+    ],
+    [
+     -121.9532,
+     46.0248
+    ]
+   ],
+   "lon": -122.377,
+   "lat": 45.281,
    "countries": [
     "US"
    ]
