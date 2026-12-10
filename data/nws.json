@@ -1,72 +1,6 @@
 {
  "records": [
   {
-   "id": "KSEW.FL.W.0041.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Seattle WA",
-   "areas": [
-    "Mason, WA"
-   ],
-   "counties": [
-    "53045"
-   ],
-   "sent": "2026-12-10T13:56:00Z",
-   "first_sent": "2026-12-09T19:23:00Z",
-   "onset": "2026-12-09T23:26:00Z",
-   "ends": "2026-12-11T23:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f9bb723ac7040225acd2cdd12afa7dbc01ce0802.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -123.1,
-       47.33
-      ],
-      [
-       -123.16,
-       47.28
-      ],
-      [
-       -123.33,
-       47.33
-      ],
-      [
-       -123.25,
-       47.34
-      ],
-      [
-       -123.19,
-       47.32
-      ],
-      [
-       -123.15,
-       47.35
-      ],
-      [
-       -123.1,
-       47.33
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -123.1731,
-     47.3508
-    ]
-   ],
-   "lon": -123.183,
-   "lat": 47.326,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KMLB.FL.W.0006.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -843,6 +777,72 @@
    ]
   },
   {
+   "id": "KSEW.FL.W.0041.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Seattle WA",
+   "areas": [
+    "Mason, WA"
+   ],
+   "counties": [
+    "53045"
+   ],
+   "sent": "2026-12-10T18:20:00Z",
+   "first_sent": "2026-12-09T19:23:00Z",
+   "onset": "2026-12-09T23:26:00Z",
+   "ends": "2026-12-12T09:46:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.151d0ca3222d550c55d41c7d28641fbc9b4f8482.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -123.1,
+       47.33
+      ],
+      [
+       -123.16,
+       47.28
+      ],
+      [
+       -123.33,
+       47.33
+      ],
+      [
+       -123.25,
+       47.34
+      ],
+      [
+       -123.19,
+       47.32
+      ],
+      [
+       -123.15,
+       47.35
+      ],
+      [
+       -123.1,
+       47.33
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -123.1731,
+     47.3508
+    ]
+   ],
+   "lon": -123.183,
+   "lat": 47.326,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "PAFG.UP.W.4716.2026",
    "event": "Heavy Freezing Spray Warning",
    "severity": "Severe",
@@ -1228,9 +1228,9 @@
    "certainty": "Likely",
    "sender": "NWS Cheyenne WY",
    "areas": [
+    "Central Laramie Range and Southwest Platte County",
     "South Laramie Range",
     "South Laramie Range Foothills",
-    "Central Laramie Range and Southwest Platte County",
     "North Snowy Range Foothills"
    ],
    "counties": [
@@ -1243,7 +1243,7 @@
    "first_sent": "2026-12-07T19:53:00Z",
    "onset": "2026-12-09T08:10:00Z",
    "ends": "2026-12-11T15:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c89e177926bf712de1738240b9cfca98756bdcdb.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c89e177926bf712de1738240b9cfca98756bdcdb.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -1355,11 +1355,11 @@
    "sender": "NWS Great Falls MT",
    "areas": [
     "Judith Basin County and Judith Gap",
+    "Upper Blackfoot and MacDonald Pass",
     "East Glacier Park Region",
     "Northern High Plains",
     "Southern Rocky Mountain Front",
     "Southern High Plains",
-    "Upper Blackfoot and MacDonald Pass",
     "Bears Paw Mountains and Southern Blaine",
     "Eastern Glacier, Western Toole, and Central Pondera"
    ],
@@ -1493,6 +1493,38 @@
    ],
    "lon": -111.593,
    "lat": 47.825,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KGGW.HW.W.0018.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Glasgow MT",
+   "areas": [
+    "Southwest Phillips"
+   ],
+   "counties": [
+    "30071"
+   ],
+   "sent": "2026-12-10T18:17:00Z",
+   "first_sent": "2026-12-10T18:17:00Z",
+   "onset": "2026-12-11T09:00:00Z",
+   "ends": "2026-12-12T01:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e064abf7680b75bc8fd4205631d7b0486bde5561.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -107.9289,
+     48.2501
+    ]
+   ],
+   "lon": -107.929,
+   "lat": 48.25,
    "countries": [
     "US"
    ]
@@ -2503,9 +2535,9 @@
    "certainty": "Likely",
    "sender": "NWS Seattle WA",
    "areas": [
+    "Cascades of Pierce and Lewis Counties",
     "Cascades of Whatcom and Skagit Counties",
-    "Cascades of Snohomish and Northern King Counties",
-    "Cascades of Pierce and Lewis Counties"
+    "Cascades of Snohomish and Northern King Counties"
    ],
    "counties": [
     "53033",
@@ -2519,7 +2551,7 @@
    "first_sent": "2026-12-09T18:26:00Z",
    "onset": "2026-12-10T21:00:00Z",
    "ends": "2026-12-12T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.25b2c35bc44daec0eecacfdb49b0ce4d646b8a27.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.25b2c35bc44daec0eecacfdb49b0ce4d646b8a27.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
