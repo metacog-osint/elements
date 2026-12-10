@@ -339,6 +339,72 @@
    ]
   },
   {
+   "id": "KPSR.FA.W.0052.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Phoenix AZ",
+   "areas": [
+    "Maricopa, AZ"
+   ],
+   "counties": [
+    "04013"
+   ],
+   "sent": "2026-12-07T16:41:00Z",
+   "first_sent": "2026-12-03T03:18:00Z",
+   "onset": "2026-12-03T03:18:00Z",
+   "ends": "2026-12-10T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.64a21d6f71ef7d2529e514d91c545db592805560.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -111.67,
+       33.55
+      ],
+      [
+       -111.65,
+       33.55
+      ],
+      [
+       -111.67,
+       33.51
+      ],
+      [
+       -111.69,
+       33.51
+      ],
+      [
+       -111.69,
+       33.52
+      ],
+      [
+       -111.68,
+       33.53
+      ],
+      [
+       -111.67,
+       33.55
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -112.4989,
+     33.3452
+    ]
+   ],
+   "lon": -111.674,
+   "lat": 33.531,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KPSR.FA.W.0049.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -440,72 +506,6 @@
    ],
    "lon": -111.8,
    "lat": 33.477,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KPSR.FA.W.0052.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Phoenix AZ",
-   "areas": [
-    "Maricopa, AZ"
-   ],
-   "counties": [
-    "04013"
-   ],
-   "sent": "2026-12-07T16:41:00Z",
-   "first_sent": "2026-12-03T03:18:00Z",
-   "onset": "2026-12-03T03:18:00Z",
-   "ends": "2026-12-10T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.64a21d6f71ef7d2529e514d91c545db592805560.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -111.67,
-       33.55
-      ],
-      [
-       -111.65,
-       33.55
-      ],
-      [
-       -111.67,
-       33.51
-      ],
-      [
-       -111.69,
-       33.51
-      ],
-      [
-       -111.69,
-       33.52
-      ],
-      [
-       -111.68,
-       33.53
-      ],
-      [
-       -111.67,
-       33.55
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -112.4989,
-     33.3452
-    ]
-   ],
-   "lon": -111.674,
-   "lat": 33.531,
    "countries": [
     "US"
    ]
@@ -947,6 +947,78 @@
    ]
   },
   {
+   "id": "KLZK.FL.W.0015.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Little Rock AR",
+   "areas": [
+    "Jackson, AR",
+    "Woodruff, AR"
+   ],
+   "counties": [
+    "05067",
+    "05147"
+   ],
+   "sent": "2026-12-10T16:23:00Z",
+   "first_sent": "2026-12-10T16:23:00Z",
+   "onset": "2026-12-11T15:00:00Z",
+   "ends": "2026-12-11T04:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e172f8e480638dbda2c06b0e2c50cd8f58c046ad.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -91.33,
+       35.1
+      ],
+      [
+       -91.28,
+       35.22
+      ],
+      [
+       -91.23,
+       35.39
+      ],
+      [
+       -91.13,
+       35.38
+      ],
+      [
+       -91.17,
+       35.21
+      ],
+      [
+       -91.22,
+       35.08
+      ],
+      [
+       -91.33,
+       35.1
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -91.2232,
+     35.5965
+    ],
+    [
+     -91.2445,
+     35.1928
+    ]
+   ],
+   "lon": -91.241,
+   "lat": 35.211,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "PAFG.UP.W.4716.2026",
    "event": "Heavy Freezing Spray Warning",
    "severity": "Severe",
@@ -1332,9 +1404,9 @@
    "certainty": "Likely",
    "sender": "NWS Cheyenne WY",
    "areas": [
+    "Central Laramie Range and Southwest Platte County",
     "South Laramie Range",
     "South Laramie Range Foothills",
-    "Central Laramie Range and Southwest Platte County",
     "North Snowy Range Foothills"
    ],
    "counties": [
@@ -1347,7 +1419,7 @@
    "first_sent": "2026-12-07T19:53:00Z",
    "onset": "2026-12-09T08:10:00Z",
    "ends": "2026-12-11T15:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c89e177926bf712de1738240b9cfca98756bdcdb.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c89e177926bf712de1738240b9cfca98756bdcdb.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -1414,11 +1486,11 @@
    "certainty": "Likely",
    "sender": "NWS Great Falls MT",
    "areas": [
-    "Eastern Glacier, Western Toole, and Central Pondera",
     "East Glacier Park Region",
     "Northern High Plains",
     "Southern Rocky Mountain Front",
     "Southern High Plains",
+    "Eastern Glacier, Western Toole, and Central Pondera",
     "Judith Basin County and Judith Gap"
    ],
    "counties": [
@@ -1434,7 +1506,7 @@
    "first_sent": "2026-12-09T16:44:00Z",
    "onset": "2026-12-10T00:00:00Z",
    "ends": "2026-12-11T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2339dd620328cb446d10c7b83a22c2013506225e.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2339dd620328cb446d10c7b83a22c2013506225e.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2591,9 +2663,9 @@
    "certainty": "Likely",
    "sender": "NWS Seattle WA",
    "areas": [
+    "Cascades of Pierce and Lewis Counties",
     "Cascades of Whatcom and Skagit Counties",
-    "Cascades of Snohomish and Northern King Counties",
-    "Cascades of Pierce and Lewis Counties"
+    "Cascades of Snohomish and Northern King Counties"
    ],
    "counties": [
     "53033",
@@ -2607,7 +2679,7 @@
    "first_sent": "2026-12-09T18:26:00Z",
    "onset": "2026-12-10T21:00:00Z",
    "ends": "2026-12-12T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.25b2c35bc44daec0eecacfdb49b0ce4d646b8a27.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.25b2c35bc44daec0eecacfdb49b0ce4d646b8a27.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
