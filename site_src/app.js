@@ -686,8 +686,16 @@
       if (title instanceof Node) title.title = name;  // beside the map a long name is cut to two lines
       return mark([badge(a), h("span", null, [title,
         h("span", { "class": "sub" }, [when(m.from) + " to " + when(m.to)
-          + (m.latest_alert && m.latest_alert !== a ? " · latest episode: " + m.latest_alert : "")])]), btn], p);
+          + (m.latest_alert && m.latest_alert !== a ? " · latest episode: " + m.latest_alert : "")]),
+        gdExposure(m.exposure)]), btn], p);
     });
+    // GDACS's model estimate of the people in a hazard band (measures.exposure), labelled as an estimate.
+    function gdExposure(x) {
+      if (!x || x.people == null) return null;
+      var t = "GDACS model estimate: " + num(x.people) + (x.people === 1 ? " person" : " people") + (x.band ? " in " + x.band : "")
+        + (x.tropical_storm_people != null ? "; " + num(x.tropical_storm_people) + " in tropical-storm wind" : "");
+      return h("span", { "class": "sub" }, [t]);
+    }
     var gdList = gdRows.length ? table(["Alert", "Event", "Map"], gdRows) : empty("GDACS lists no current alerts.");
     if (gdRows.length) gdList.id = "gd-list-table";
     document.getElementById("gd-count").textContent = gdRows.length ? " (" + gdRows.length + ")" : "";

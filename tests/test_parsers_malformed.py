@@ -98,7 +98,7 @@ class Gdacs(unittest.TestCase):
     def test_one_query_failing_keeps_the_other(self):
         ok = {"features": [{"geometry": point(86.0, 17.0), "properties": {"eventtype": "TC", "eventid": 1,
                                                                           "alertlevel": "Red"}}]}
-        answers = iter([(None, "HTTP 503"), (json.dumps(ok).encode(), None)])
+        answers = iter([(None, "HTTP 503"), (json.dumps(ok).encode(), None), (b"<rss><channel/></rss>", None)])
         got, err = sources.collect_gdacs(["old"], NOW, lambda *a, **k: next(answers))
         self.assertEqual([e["id"] for e in got], ["TC-1"])
         self.assertEqual(err, "HTTP 503")

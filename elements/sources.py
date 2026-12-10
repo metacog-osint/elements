@@ -10,6 +10,7 @@
 """
 import json
 import re
+import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
 from .common import country_at, fetch_or_none, iso, now_utc  # first: puts the doctrine kit on sys.path
@@ -165,6 +166,49 @@ def parse_gdacs(doc: dict) -> list[dict]:
     return out
 
 
+GDACS_RSS = "https://www.gdacs.org/xml/rss.xml"
+_GDACS_NS = "{http://www.gdacs.org}"
+# Hazards whose <gdacs:population> is GDACS's model estimate of the people in a hazard band. Floods carry reported
+# deaths and displaced people there instead (not a model figure); droughts and volcanoes carry none.
+GDACS_EXPOSED = ("EQ", "TC", "WF")
+
+
+def parse_gdacs_exposure(body: bytes) -> dict:
+    """GDACS's RSS feed gives each event's population estimate in <gdacs:population unit value>text</...>, which
+    the JSON event list does not. Returns {"TC-1001353": {"people", "band", "text"}, ...} for GDACS_EXPOSED only.
+
+    Earthquakes: people in the shaking band GDACS names (unit "in MMI>=III", "in MMI I"). Cyclones: people in
+    Category 1 (120 km/h) or stronger wind (unit "Pop74"), and in tropical-storm wind when the text gives it.
+    Wildfires: people in the burned area."""
+    root = ET.fromstring(body)
+    out = {}
+    for it in root.iter("item"):
+        t = (it.findtext(_GDACS_NS + "eventtype") or "").strip()
+        eid = (it.findtext(_GDACS_NS + "eventid") or "").strip()
+        pop = it.find(_GDACS_NS + "population")
+        if t not in GDACS_EXPOSED or not eid or pop is None:
+            continue
+        try:
+            people = int(float(pop.get("value")))
+        except (TypeError, ValueError):
+            continue
+        unit, text = (pop.get("unit") or "").strip(), " ".join((pop.text or "").split())
+        x = {"people": people, "text": text}
+        if t == "EQ":
+            x["band"] = re.sub(r"^in\s+", "", unit) or None
+            if not text or not x["band"] or x["band"].endswith("-"):
+                continue   # unit "MMI -" with no text: GDACS has no estimate for this one yet (EQ-1581813, 10 Dec 2026)
+        elif t == "TC":
+            x["band"] = "wind of Category 1 (120 km/h) or stronger"
+            m = re.search(r"\((\d+) in Tropical Storm\)", text)
+            if m:
+                x["tropical_storm_people"] = int(m.group(1))
+        else:
+            x["band"] = "burned area"
+        out[f"{t}-{eid}"] = x
+    return out
+
+
 def collect_gdacs(old, now: datetime | None = None, fetch=fetch_or_none):
     now = now or datetime.now(timezone.utc)
     events, errors, empty = {}, [], 0
@@ -188,6 +232,20 @@ def collect_gdacs(old, now: datetime | None = None, fetch=fetch_or_none):
         # Every query empty while the last copy held events is a broken answer, not an all clear: keep that copy
         # (it counts as not read) rather than ending every open event at once.
         return old, "every GDACS query answered empty; the last good copy is kept"
+    if events:
+        # Exposure estimates come from GDACS's RSS feed. Without it the events still stand, with no estimate; the
+        # error names it, and the lane still counts as read.
+        body, err = fetch(GDACS_RSS, 60)
+        try:
+            exp = parse_gdacs_exposure(body) if body is not None else None
+        except (ET.ParseError, *PARSE_ERRORS) as e:
+            exp, err = None, f"parse: {type(e).__name__}: {e}"
+        if exp is None:
+            errors.append(f"exposure (RSS): {err}")
+        else:
+            for k, e in events.items():
+                if k in exp:
+                    e["exposure"] = exp[k]
     return sorted(events.values(), key=lambda e: e["from"] or "", reverse=True), ("; ".join(errors) or None)
 
 

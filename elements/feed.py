@@ -868,6 +868,10 @@ def build(d: dict, now: datetime | None = None, state: dict | None = None, since
                                                    "severity": sev, "alert_score": e.get("score"),
                                                    "latest_alert": e.get("latest_alert"), "current": e.get("current"),
                                                    "from": e["from"], "to": e["to"]}}
+        if e.get("exposure"):
+            # GDACS's own model estimate of the people in a hazard band, from its RSS feed: not a count of the
+            # affected, and GDACS says not to decide on it without other sources.
+            p["measures"]["exposure"] = {**e["exposure"], "kind": "model estimate", "by": "GDACS"}
         if gdacs_valid_until(e):
             p["valid_until"] = gdacs_valid_until(e)
         if e["alert"] in ("green", "orange", "red"):

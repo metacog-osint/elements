@@ -75,6 +75,25 @@ CEMS = {"results": [
 ]}
 
 
+# GDACS's RSS feed, as read on 10 Dec 2026: the population line for a cyclone, an earthquake, a flood (reported
+# deaths, left out) and a wildfire.
+GDACS_RSS = b"""<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:gdacs="http://www.gdacs.org" version="2.0"><channel><title>GDACS</title>
+<item><gdacs:eventtype>TC</gdacs:eventtype><gdacs:eventid>1001</gdacs:eventid>
+<gdacs:population unit="Pop74" value="1200">Population affected by Category 1 (120 km/h) wind speeds or higher is 1200 (54531 in Tropical Storm)</gdacs:population></item>
+<item><gdacs:eventtype>EQ</gdacs:eventtype><gdacs:eventid>1581321</gdacs:eventid>
+<gdacs:population unit="in MMI&gt;=III" value="494">Few people affected in MMI&gt;=III</gdacs:population></item>
+<item><gdacs:eventtype>EQ</gdacs:eventtype><gdacs:eventid>1581813</gdacs:eventid>
+<gdacs:population unit="MMI -" value="0"></gdacs:population></item>
+<item><gdacs:eventtype>FL</gdacs:eventtype><gdacs:eventid>1003</gdacs:eventid>
+<gdacs:population unit="Population Affected" value="7">7 deaths and 1 displaced </gdacs:population></item>
+<item><gdacs:eventtype>WF</gdacs:eventtype><gdacs:eventid>1027999</gdacs:eventid>
+<gdacs:population unit="" value="2549">2549 people affected in the area</gdacs:population></item>
+<item><gdacs:eventtype>DR</gdacs:eventtype><gdacs:eventid>1002</gdacs:eventid></item>
+</channel></rss>"""
+RSS_OK = (GDACS_RSS, None)
+
+
 def fake_fetch(answers):
     """answers: list of (body or None, error) returned in order."""
     it = iter(answers)
@@ -83,7 +102,7 @@ def fake_fetch(answers):
 
 def dataset():
     gdacs, _ = sources.collect_gdacs([], NOW, fake_fetch([(json.dumps(GDACS_HIGH).encode(), None),
-                                                          (json.dumps(GDACS_GREEN).encode(), None)]))
+                                                          (json.dumps(GDACS_GREEN).encode(), None), RSS_OK]))
     return {"usgs": {"records": sources.parse_usgs(USGS), "fetched_at": FETCHED},
             "gdacs": {"records": gdacs, "fetched_at": FETCHED},
             "nhc": {"records": sources.parse_nhc(NHC), "fetched_at": FETCHED},
@@ -169,7 +188,7 @@ class Sources(unittest.TestCase):
 
     def test_gdacs_merge_and_empty(self):
         got, err = sources.collect_gdacs([], NOW, fake_fetch([(json.dumps(GDACS_HIGH).encode(), None),
-                                                              (json.dumps(GDACS_GREEN).encode(), None)]))
+                                                              (json.dumps(GDACS_GREEN).encode(), None), RSS_OK]))
         self.assertIsNone(err)
         self.assertEqual(sorted(x["id"] for x in got), ["DR-1002", "FL-1003", "TC-1001"])
         # an empty body means nothing matched: with no events kept from before, no events and no error
@@ -182,13 +201,48 @@ class Sources(unittest.TestCase):
         self.assertIs(got, old)
         self.assertTrue(err.startswith("every GDACS query answered empty"), err)
         # one query empty and the other with events is an ordinary read
-        got, err = sources.collect_gdacs(old, NOW, fake_fetch([(b"", None), (json.dumps(GDACS_GREEN).encode(), None)]))
+        got, err = sources.collect_gdacs(old, NOW, fake_fetch([(b"", None), (json.dumps(GDACS_GREEN).encode(), None), RSS_OK]))
         self.assertIsNone(err)
         self.assertEqual(sorted(x["id"] for x in got), sorted(x["id"] for x in sources.parse_gdacs(GDACS_GREEN)))
         # both queries failing keeps the last good data and reports why
         got, err = sources.collect_gdacs(["old"], NOW, fake_fetch([(None, "HTTP 503"), (None, "HTTP 503")]))
         self.assertEqual(got, ["old"])
         self.assertIn("HTTP 503", err)
+
+    def test_gdacs_exposure_from_the_rss_feed(self):
+        x = sources.parse_gdacs_exposure(GDACS_RSS)
+        self.assertEqual(sorted(x), ["EQ-1581321", "TC-1001", "WF-1027999"])   # the flood's deaths are not a model figure; EQ-1581813 has none yet
+        self.assertEqual(x["TC-1001"]["people"], 1200)
+        self.assertEqual(x["TC-1001"]["tropical_storm_people"], 54531)
+        self.assertEqual(x["EQ-1581321"], {"people": 494, "band": "MMI>=III", "text": "Few people affected in MMI>=III"})
+        self.assertEqual(x["WF-1027999"]["band"], "burned area")
+        # collected: the estimate rides on the event; the feed labels it a GDACS model estimate
+        got, err = sources.collect_gdacs([], NOW, fake_fetch([(json.dumps(GDACS_HIGH).encode(), None),
+                                                              (json.dumps(GDACS_GREEN).encode(), None), RSS_OK]))
+        self.assertIsNone(err)
+        e = {r["id"]: r for r in got}
+        self.assertEqual(e["TC-1001"]["exposure"]["people"], 1200)
+        self.assertNotIn("exposure", e["FL-1003"])
+        fc = feed.build({**dataset(), "gdacs": {"records": got, "fetched_at": FETCHED}}, NOW)
+        p = {f["properties"]["id"]: f["properties"] for f in fc["features"]}
+        ex = p["elements:gdacs:TC-1001"]["measures"]["exposure"]
+        self.assertEqual((ex["kind"], ex["by"], ex["people"]), ("model estimate", "GDACS", 1200))
+        self.assertNotIn("exposure", p["elements:gdacs:FL-1003"]["measures"])
+        self.assertEqual(p["elements:gdacs:TC-1001"]["tier"], "anomaly", "the estimate changes no tier")
+
+    def test_gdacs_events_stand_when_the_rss_feed_fails(self):
+        for rss in ((None, "HTTP 503"), (b"<rss><channel>", None)):
+            got, err = sources.collect_gdacs([], NOW, fake_fetch([(json.dumps(GDACS_HIGH).encode(), None),
+                                                                  (json.dumps(GDACS_GREEN).encode(), None), rss]))
+            self.assertEqual(sorted(x["id"] for x in got), ["DR-1002", "FL-1003", "TC-1001"])
+            self.assertTrue(all("exposure" not in x for x in got))
+            self.assertTrue(err.startswith("exposure (RSS): "), err)
+        # the lane still counts as read: an error that left records read on this run
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("elements_tool", ROOT / "tools" / "elements.py")
+        tool = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(tool)
+        self.assertTrue(tool.read_this_run(got, err, []))
 
     def test_gdacs_urls(self):
         u = sources.gdacs_urls(NOW)

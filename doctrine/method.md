@@ -11,6 +11,13 @@ authority's own alert ladder (`pager:*`, `gdacs:*`, `cems:*`). An alert above th
 GDACS alerts are model estimates published within minutes and revised; a revision replaces the earlier value and
 counts in warning problem EL-WP-1 as a possible artefact.
 
+GDACS earthquakes, cyclones and wildfires carry `measures.exposure` when GDACS's RSS feed gives a population figure:
+GDACS's own model estimate of the people in a hazard band (an earthquake's shaking-intensity band, cyclone wind of
+Category 1 or stronger and tropical-storm wind, a fire's burned area), marked `kind: "model estimate"`. It is not a count
+of people affected and changes no tier. Floods are left out: for floods GDACS puts reported deaths and displaced people
+in that field, not a model figure. GDACS advises against using its information for decisions without other sources.
+When the RSS feed cannot be read the events still stand without an estimate, and the lane's health line names it.
+
 ## Places
 Each event is drawn at the point its source gives; its country is the one that point falls in (offshore events have
 none). Cyclones, droughts and floods reach well beyond their point.
