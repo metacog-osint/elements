@@ -20,6 +20,9 @@
 <script src="tic-related.js"></script>
 <link rel="stylesheet" href="tic-shell.css">
 <link rel="alternate" type="application/geo+json" title="Elements feed (GeoJSON)" href="data/feed.geojson">
+<link rel="alternate" type="application/atom+xml" title="Elements: new items and level changes" href="feeds/feed.xml">
+<link rel="alternate" type="application/feed+json" title="Elements: new items and level changes" href="feeds/feed.json">
+<link rel="alternate" type="application/atom+xml" title="Elements: anomalies and warnings" href="feeds/anomalies.xml">
 <link rel="stylesheet" href="tic-nav.css">
 <script src="tic-nav.js" defer data-health="on"></script>
 <script src="vendor/leaflet/leaflet.js"></script>
@@ -283,6 +286,13 @@
   <nav class="tic-data" aria-label="Data and downloads"><span class="tic-data-k">Data and downloads</span>
     <a href="data/feed.geojson">Feed (GeoJSON)</a>
     <a href="https://github.com/metacog-osint/elements">Source code</a></nav>
+  <p class="subscribe">Subscribe: <a href="feeds/feed.xml">every new item and level change</a> (Atom;
+    <a href="feeds/feed.json">JSON Feed</a>), <a href="feeds/anomalies.xml">anomalies and warnings only</a>, or one
+    source: <a href="feeds/source/usgs.xml">USGS earthquakes</a>, <a href="feeds/source/nws.xml">NWS alerts</a>,
+    <a href="feeds/source/meteoalarm.xml">MeteoAlarm warnings</a>, <a href="feeds/source/gdacs.xml">GDACS alerts</a>,
+    <a href="feeds/source/tsunami.xml">tsunami messages</a>, <a href="feeds/source/usgs-volcano.xml">US volcanoes</a>,
+    <a href="feeds/source/firms.xml">fire detections</a>. Every file is listed in
+    <a href="feeds/index.json">feeds/index.json</a>.</p>
 </footer>
 <script src="app.js"></script>
 </body>
