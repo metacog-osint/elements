@@ -339,72 +339,6 @@
    ]
   },
   {
-   "id": "KPSR.FA.W.0052.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Phoenix AZ",
-   "areas": [
-    "Maricopa, AZ"
-   ],
-   "counties": [
-    "04013"
-   ],
-   "sent": "2026-12-07T16:41:00Z",
-   "first_sent": "2026-12-03T03:18:00Z",
-   "onset": "2026-12-03T03:18:00Z",
-   "ends": "2026-12-10T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.64a21d6f71ef7d2529e514d91c545db592805560.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -111.67,
-       33.55
-      ],
-      [
-       -111.65,
-       33.55
-      ],
-      [
-       -111.67,
-       33.51
-      ],
-      [
-       -111.69,
-       33.51
-      ],
-      [
-       -111.69,
-       33.52
-      ],
-      [
-       -111.68,
-       33.53
-      ],
-      [
-       -111.67,
-       33.55
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -112.4989,
-     33.3452
-    ]
-   ],
-   "lon": -111.674,
-   "lat": 33.531,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KPSR.FA.W.0049.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -506,6 +440,72 @@
    ],
    "lon": -111.8,
    "lat": 33.477,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPSR.FA.W.0052.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Phoenix AZ",
+   "areas": [
+    "Maricopa, AZ"
+   ],
+   "counties": [
+    "04013"
+   ],
+   "sent": "2026-12-07T16:41:00Z",
+   "first_sent": "2026-12-03T03:18:00Z",
+   "onset": "2026-12-03T03:18:00Z",
+   "ends": "2026-12-10T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.64a21d6f71ef7d2529e514d91c545db592805560.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -111.67,
+       33.55
+      ],
+      [
+       -111.65,
+       33.55
+      ],
+      [
+       -111.67,
+       33.51
+      ],
+      [
+       -111.69,
+       33.51
+      ],
+      [
+       -111.69,
+       33.52
+      ],
+      [
+       -111.68,
+       33.53
+      ],
+      [
+       -111.67,
+       33.55
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -112.4989,
+     33.3452
+    ]
+   ],
+   "lon": -111.674,
+   "lat": 33.531,
    "countries": [
     "US"
    ]
@@ -1532,38 +1532,6 @@
    ]
   },
   {
-   "id": "PAFC.HW.W.0020.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "Atka and Adak"
-   ],
-   "counties": [
-    "02016"
-   ],
-   "sent": "2026-12-09T22:19:00Z",
-   "first_sent": "2026-12-08T23:23:00Z",
-   "onset": "2026-12-10T00:00:00Z",
-   "ends": "2026-12-11T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.45b1170c121d39e03f12a0ef1c03546f8ef2f9e5.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     179.6212,
-     51.949
-    ]
-   ],
-   "lon": 179.621,
-   "lat": 51.949,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KTFX.HW.W.0040.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -1627,9 +1595,9 @@
    "certainty": "Likely",
    "sender": "NWS Cheyenne WY",
    "areas": [
-    "Central Laramie Range and Southwest Platte County",
     "South Laramie Range",
     "South Laramie Range Foothills",
+    "Central Laramie Range and Southwest Platte County",
     "North Snowy Range Foothills"
    ],
    "counties": [
@@ -1642,7 +1610,7 @@
    "first_sent": "2026-12-07T19:53:00Z",
    "onset": "2026-12-09T08:10:00Z",
    "ends": "2026-12-11T15:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c89e177926bf712de1738240b9cfca98756bdcdb.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c89e177926bf712de1738240b9cfca98756bdcdb.003.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -1670,6 +1638,38 @@
    ]
   },
   {
+   "id": "PAFC.HW.W.0020.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Atka and Adak"
+   ],
+   "counties": [
+    "02016"
+   ],
+   "sent": "2026-12-10T13:10:00Z",
+   "first_sent": "2026-12-08T23:23:00Z",
+   "onset": "2026-12-10T00:00:00Z",
+   "ends": "2026-12-11T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4754a4c837a4d1ad2cf8b36828322fc78b29150e.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     179.6212,
+     51.949
+    ]
+   ],
+   "lon": 179.621,
+   "lat": 51.949,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KTFX.HW.A.0037.2026",
    "event": "High Wind Watch",
    "severity": "Severe",
@@ -1677,11 +1677,11 @@
    "certainty": "Possible",
    "sender": "NWS Great Falls MT",
    "areas": [
+    "Judith Basin County and Judith Gap",
     "East Glacier Park Region",
     "Northern High Plains",
     "Southern Rocky Mountain Front",
     "Southern High Plains",
-    "Judith Basin County and Judith Gap",
     "Eastern Glacier, Western Toole, and Central Pondera"
    ],
    "counties": [
@@ -1697,7 +1697,7 @@
    "first_sent": "2026-12-09T16:44:00Z",
    "onset": "2026-12-11T07:00:00Z",
    "ends": "2026-12-12T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cbe1a834fc63cb4d579f3e9138bf9ac0567a124d.002.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cbe1a834fc63cb4d579f3e9138bf9ac0567a124d.004.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2862,6 +2862,249 @@
    ]
   },
   {
+   "id": "PAFC.SR.W.9836.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Bering Sea Offshore 171W to 180 and North of 56N"
+   ],
+   "counties": [
+    "58412"
+   ],
+   "sent": "2026-12-10T13:33:00Z",
+   "first_sent": "2026-12-10T13:33:00Z",
+   "onset": "2026-12-10T13:00:00Z",
+   "ends": "2026-12-11T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.01e24ca83e2188c5d2603b173e025ec9f7e61569.003.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.9835.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Bering Sea Offshore  West of 180 and East of the International Date Line"
+   ],
+   "counties": [
+    "58411"
+   ],
+   "sent": "2026-12-10T13:33:00Z",
+   "first_sent": "2026-12-10T13:33:00Z",
+   "onset": "2026-12-10T13:00:00Z",
+   "ends": "2026-12-11T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.01e24ca83e2188c5d2603b173e025ec9f7e61569.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.9837.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Bering Sea Offshore 171W to 180 and South of 56N"
+   ],
+   "counties": [
+    "58413"
+   ],
+   "sent": "2026-12-10T13:33:00Z",
+   "first_sent": "2026-12-10T13:33:00Z",
+   "onset": "2026-12-10T13:00:00Z",
+   "ends": "2026-12-11T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.01e24ca83e2188c5d2603b173e025ec9f7e61569.004.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.8189.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Seguam to Adak Pacific Side out to 15 NM"
+   ],
+   "counties": [
+    "58782"
+   ],
+   "sent": "2026-12-10T13:33:00Z",
+   "first_sent": "2026-12-10T13:33:00Z",
+   "onset": "2026-12-10T14:00:00Z",
+   "ends": "2026-12-11T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1730f2b2d940361ede3012142b3d2640ba19f652.024.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.8188.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Seguam to Adak Bering Side from 15 to 85 NM"
+   ],
+   "counties": [
+    "58781"
+   ],
+   "sent": "2026-12-10T13:33:00Z",
+   "first_sent": "2026-12-10T13:33:00Z",
+   "onset": "2026-12-10T13:00:00Z",
+   "ends": "2026-12-11T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1730f2b2d940361ede3012142b3d2640ba19f652.023.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.8192.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Adak to Kiska Pacific Side"
+   ],
+   "counties": [
+    "58785"
+   ],
+   "sent": "2026-12-10T13:33:00Z",
+   "first_sent": "2026-12-10T13:33:00Z",
+   "onset": "2026-12-10T14:00:00Z",
+   "ends": "2026-12-11T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1730f2b2d940361ede3012142b3d2640ba19f652.027.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.8191.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Adak to Kiska Bering Side"
+   ],
+   "counties": [
+    "58784"
+   ],
+   "sent": "2026-12-10T13:33:00Z",
+   "first_sent": "2026-12-10T13:33:00Z",
+   "onset": "2026-12-10T14:00:00Z",
+   "ends": "2026-12-11T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1730f2b2d940361ede3012142b3d2640ba19f652.026.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.8190.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Seguam to Adak Pacific Side from 15 to 75 NM"
+   ],
+   "counties": [
+    "58783"
+   ],
+   "sent": "2026-12-10T13:33:00Z",
+   "first_sent": "2026-12-10T13:33:00Z",
+   "onset": "2026-12-10T14:00:00Z",
+   "ends": "2026-12-11T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1730f2b2d940361ede3012142b3d2640ba19f652.025.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.8187.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Seguam to Adak Bering Side out to 15 NM"
+   ],
+   "counties": [
+    "58780"
+   ],
+   "sent": "2026-12-10T13:33:00Z",
+   "first_sent": "2026-12-10T13:33:00Z",
+   "onset": "2026-12-10T14:00:00Z",
+   "ends": "2026-12-11T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1730f2b2d940361ede3012142b3d2640ba19f652.022.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KPDT.WS.W.0006.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -3018,9 +3261,9 @@
    "certainty": "Likely",
    "sender": "NWS Seattle WA",
    "areas": [
-    "Cascades of Pierce and Lewis Counties",
     "Cascades of Whatcom and Skagit Counties",
-    "Cascades of Snohomish and Northern King Counties"
+    "Cascades of Snohomish and Northern King Counties",
+    "Cascades of Pierce and Lewis Counties"
    ],
    "counties": [
     "53033",
@@ -3034,7 +3277,7 @@
    "first_sent": "2026-12-09T18:26:00Z",
    "onset": "2026-12-10T21:00:00Z",
    "ends": "2026-12-12T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.25b2c35bc44daec0eecacfdb49b0ce4d646b8a27.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.25b2c35bc44daec0eecacfdb49b0ce4d646b8a27.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
