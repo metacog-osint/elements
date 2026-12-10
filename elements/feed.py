@@ -815,6 +815,8 @@ def build(d: dict, now: datetime | None = None, state: dict | None = None, since
             independent = (e.get("authority") or "").upper() != NEIC
             p["measures"]["emsc"] = {"magnitude": e["mag"], "magnitude_type": e.get("magtype"), "authority": e.get("authority"),
                                      "independent": independent, "id": e["id"]}
+            if e.get("felt") is not None:
+                p["measures"]["felt_reports"] = e["felt"]   # EMSC testimonies: people who reported feeling it
             if independent:   # a second, independent catalogue reports the same earthquake
                 p["sources"].append({**SRC["emsc"], "url": e["url"], "accessed_at": fe})
                 c = rev21.corroboration(q, e)
@@ -833,6 +835,8 @@ def build(d: dict, now: datetime | None = None, state: dict | None = None, since
              "sources": [{**SRC["emsc"], "url": e["url"], "accessed_at": fe}], "link": e["url"],
              "measures": {"magnitude": e["mag"], "magnitude_type": e.get("magtype"), "place": e["region"],
                           "depth_km": e.get("depth_km"), "authority": e.get("authority"), "usgs_match": False}}
+        if e.get("felt") is not None:
+            p["measures"]["felt_reports"] = e["felt"]
         feats.append({"type": "Feature", "geometry": _pt(e["lon"], e["lat"]), "properties": p})
 
     f = d["gdacs"].get("fetched_at") or now.strftime("%Y-%m-%dT%H:%M:%SZ")

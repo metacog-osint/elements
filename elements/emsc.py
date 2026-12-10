@@ -5,6 +5,7 @@ EMSC is a second catalogue, independent of USGS. Each USGS earthquake that EMSC 
 150 km) is marked corroborated and gains EMSC as a second source; an EMSC earthquake with no USGS match becomes its own
 item. A missing match is not an error by either agency: their magnitudes differ, so an event can sit just above 4.5
 in one catalogue and just below it in the other."""
+import json
 import math
 from datetime import datetime, timedelta, timezone
 
@@ -12,12 +13,43 @@ from .common import country_at, fetch_or_none, to_utc
 from .sources import PARSE_ERRORS, json_doc
 
 URL = "https://www.seismicportal.eu/fdsnws/event/1/query?format=json&minmag=4.5&starttime={start}&limit=1000"
+FELT_URL = "https://www.seismicportal.eu/testimonies-ws/api/search?format=json&minmag=4.5&starttime={start}&limit=1000"
 EVENT_PAGE = "https://www.seismicportal.eu/eventdetails.html?unid={unid}"
 MATCH_SECONDS, MATCH_KM = 90, 150
 
 
 def url(now: datetime) -> str:
     return URL.format(start=(now - timedelta(days=7)).strftime("%Y-%m-%dT%H:%M:%S"))
+
+
+def felt_url(now: datetime) -> str:
+    return FELT_URL.format(start=(now - timedelta(days=7)).strftime("%Y-%m-%dT%H:%M:%S"))
+
+
+def parse_felt(doc) -> dict:
+    """{EMSC unid: number of felt reports} from the testimonies service (CC BY 4.0). It lists only events that have
+    testimonies, so an event missing from the list has none yet; EMSC says the service is not real time."""
+    out = {}
+    for r in doc if isinstance(doc, list) else []:
+        try:
+            out[str(r["ev_unid"])] = int(r["ev_nbtestimonies"])
+        except (KeyError, TypeError, ValueError):
+            continue
+    return out
+
+
+def add_felt(records: list[dict], now: datetime, fetch=fetch_or_none) -> list[dict]:
+    """Add "felt" (the report count) to each record the testimonies service lists. A failed or unreadable read leaves
+    the records as they were: felt reports are extra, never a reason to fail the earthquake lane."""
+    body, err = fetch(felt_url(now), 60)
+    if body is None or not body.strip():
+        return records
+    try:
+        felt = parse_felt(json.loads(body))
+    except (ValueError, TypeError):
+        return records
+    return [{**r, "felt": felt[r["id"]]} if r.get("id") in felt else {k: v for k, v in r.items() if k != "felt"}
+            for r in records]
 
 
 def parse(doc: dict) -> list[dict]:
@@ -46,7 +78,7 @@ def collect(old, now: datetime | None = None, fetch=fetch_or_none):
     if not body.strip():
         return [], None   # FDSN services answer an empty body (HTTP 204) when nothing matches
     try:
-        return parse(json_doc(body, "features")), None
+        return add_felt(parse(json_doc(body, "features")), now, fetch), None
     except PARSE_ERRORS as e:
         return old or [], f"parse: {type(e).__name__}: {e}"
 

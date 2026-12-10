@@ -81,6 +81,28 @@ class Emsc(unittest.TestCase):
         self.assertEqual(emsc.collect(["old"], NOW, lambda url, timeout=40: (None, "HTTP 503")), (["old"], "HTTP 503"))
         self.assertIn("starttime=2026-10-28T22:00:00", emsc.url(NOW))
 
+    def test_felt(self):
+        felt = [{"ev_unid": "e1", "ev_nbtestimonies": 12}, {"ev_unid": "e3", "ev_nbtestimonies": 3}, {"bad": 1}]
+
+        def both(url, timeout=40):
+            return (json.dumps(felt if "testimonies" in url else EMSC).encode(), None)
+        recs, err = emsc.collect([], NOW, both)
+        self.assertIsNone(err)
+        self.assertEqual({r["id"]: r.get("felt") for r in recs}, {"e1": 12, "e2": None, "e3": 3, "e4": None, "e5": None})
+        self.assertIn("testimonies-ws/api/search?format=json&minmag=4.5&starttime=2026-10-28T22:00:00", emsc.felt_url(NOW))
+        # the felt read failing, or answering something else, leaves the earthquake lane as it was
+        down = lambda url, timeout=40: ((None, "HTTP 503") if "testimonies" in url else (json.dumps(EMSC).encode(), None))  # noqa: E731
+        self.assertEqual((len(emsc.collect([], NOW, down)[0]), emsc.collect([], NOW, down)[1]), (5, None))
+        junk = lambda url, timeout=40: ((b"<html>", None) if "testimonies" in url else (json.dumps(EMSC).encode(), None))  # noqa: E731
+        self.assertTrue(all("felt" not in r for r in emsc.collect([], NOW, junk)[0]))
+        d = base_data()
+        d["usgs"] = {"records": USGS, "fetched_at": FETCHED}
+        d["emsc"] = {"records": recs, "fetched_at": FETCHED}
+        by = {f["properties"]["id"]: f["properties"] for f in feed.build(d, NOW)["features"]}
+        self.assertEqual(by["elements:usgs:u1"]["measures"]["felt_reports"], 12)
+        self.assertEqual(by["elements:emsc:e3"]["measures"]["felt_reports"], 3)
+        self.assertNotIn("felt_reports", by["elements:usgs:u2"]["measures"])
+
     def test_match(self):
         m = emsc.match(USGS, emsc.parse(EMSC))
         self.assertEqual({k: v["id"] for k, v in m.items()}, {"u1": "e1", "u2": "e2"})
