@@ -38,7 +38,14 @@ class Policy(unittest.TestCase):
             m = re.search(r'<meta http-equiv="Content-Security-Policy" content="([^"]+)">', html)
             self.assertIsNotNone(m, name)
             self.assertIn("script-src 'self'", m.group(1))
-            self.assertNotIn("unsafe", m.group(1))
+            pol = dict((d.split()[0], d.split()[1:]) for d in m.group(1).split("; "))
+            self.assertEqual(pol["default-src"], ["'none'"], name)
+            self.assertEqual(pol["script-src"], ["'self'"], name)
+            self.assertNotIn("unsafe-eval", m.group(1))
+            self.assertNotIn("'unsafe-inline'", " ".join(pol["script-src"]))
+            self.assertEqual(pol["connect-src"], ["'self'", "https://cop.theintelligence.company"], name)
+            self.assertEqual(pol["base-uri"], ["'none'"], name)
+            self.assertEqual(pol["form-action"], ["'none'"], name)
             self.assertLess(html.index(m.group(0)), html.index("<script"), f"{name}: the policy comes before any script")
 
     def test_no_page_needs_more_than_the_policy_allows(self):
