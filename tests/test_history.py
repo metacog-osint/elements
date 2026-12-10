@@ -113,7 +113,12 @@ class FailedSource(unittest.TestCase):
         self.assertIn("elements:firms:US", s["open"])
 
     def test_missing_items_of_a_lane_read_well_end(self):
-        s, lines = history.update(self.state, {"features": []}, self.h["ok"], t("2026-11-12T18:00:00Z"))
+        # The feed keeps an item of another lane: since kit 0.6.36 a feed with no items at all ends nothing.
+        quake = {"type": "Feature", "geometry": {"type": "Point", "coordinates": [-150.0, 61.0]},
+                 "properties": {"id": "elements:usgs:ak0001", "program": "elements", "tier": "routine",
+                                "sources": [{"id": "usgs-earthquakes"}]}}
+        s, lines = history.update(self.state, {"features": [quake]}, self.h["ok"], t("2026-11-12T18:00:00Z"))
+        lines = [x for x in lines if x["id"] == "elements:firms:US"]
         self.assertEqual([x["change"] for x in lines], ["ended"])
         self.assertNotIn("elements:firms:US", s["open"])
 

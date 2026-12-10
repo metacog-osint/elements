@@ -33,5 +33,6 @@ if [ "$group" != ci ]; then
   python tests/test_collect_save.py
   python tests/test_committed_data.py
   python tests/test_site_build.py
+  python tests/test_feeds.py
   python tests/test_parsers_malformed.py
 fi

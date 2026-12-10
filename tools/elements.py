@@ -229,7 +229,19 @@ def build() -> dict:
                                              encoding="utf-8", newline="\n")
     (OUT / "data" / "meteoalarm.json").write_text(json.dumps(warnings_map(d["meteoalarm"]), ensure_ascii=False,
                                                              separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
+    # Subscribable feeds (kit 0.6.36): Atom and JSON Feed of every item, one pair for the anomalies and warnings,
+    # and one per source (the second part of the item id), under site/feeds/.
+    from tic_doctrine import feeds as tic_feeds
+    tic_feeds.build(fc, OUT / "feeds", site=SITE, title="Elements", by=[("source", "id:2")],
+                    views=[("anomalies", "tier", ["anomaly", "warning"])], known={"source": list(FEED_SOURCES)})
     return fc
+
+
+SITE = "https://elements.theintelligence.company"
+# The sources (the second part of an item id) that get a feed of their own even when none is in the feed this run,
+# so a subscription never breaks.
+FEED_SOURCES = ("usgs", "emsc", "tsunami", "usgs-volcano", "nws", "spc", "nhc", "meteoalarm", "gdacs", "cems", "firms",
+                "nifc", "usdm", "nrc-event", "nrc-reactor")
 
 
 def warnings_map(src: dict, now: datetime | None = None) -> dict:
