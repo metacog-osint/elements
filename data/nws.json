@@ -339,72 +339,6 @@
    ]
   },
   {
-   "id": "KPSR.FA.W.0052.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Phoenix AZ",
-   "areas": [
-    "Maricopa, AZ"
-   ],
-   "counties": [
-    "04013"
-   ],
-   "sent": "2026-12-07T16:41:00Z",
-   "first_sent": "2026-12-03T03:18:00Z",
-   "onset": "2026-12-03T03:18:00Z",
-   "ends": "2026-12-10T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.64a21d6f71ef7d2529e514d91c545db592805560.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -111.67,
-       33.55
-      ],
-      [
-       -111.65,
-       33.55
-      ],
-      [
-       -111.67,
-       33.51
-      ],
-      [
-       -111.69,
-       33.51
-      ],
-      [
-       -111.69,
-       33.52
-      ],
-      [
-       -111.68,
-       33.53
-      ],
-      [
-       -111.67,
-       33.55
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -112.4989,
-     33.3452
-    ]
-   ],
-   "lon": -111.674,
-   "lat": 33.531,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KPSR.FA.W.0049.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -506,6 +440,72 @@
    ],
    "lon": -111.8,
    "lat": 33.477,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPSR.FA.W.0052.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Phoenix AZ",
+   "areas": [
+    "Maricopa, AZ"
+   ],
+   "counties": [
+    "04013"
+   ],
+   "sent": "2026-12-07T16:41:00Z",
+   "first_sent": "2026-12-03T03:18:00Z",
+   "onset": "2026-12-03T03:18:00Z",
+   "ends": "2026-12-10T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.64a21d6f71ef7d2529e514d91c545db592805560.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -111.67,
+       33.55
+      ],
+      [
+       -111.65,
+       33.55
+      ],
+      [
+       -111.67,
+       33.51
+      ],
+      [
+       -111.69,
+       33.51
+      ],
+      [
+       -111.69,
+       33.52
+      ],
+      [
+       -111.68,
+       33.53
+      ],
+      [
+       -111.67,
+       33.55
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -112.4989,
+     33.3452
+    ]
+   ],
+   "lon": -111.674,
+   "lat": 33.531,
    "countries": [
     "US"
    ]
@@ -808,78 +808,6 @@
    ],
    "lon": -81.536,
    "lat": 29.186,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KMEG.FL.W.0019.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Memphis TN",
-   "areas": [
-    "Lowndes, MS",
-    "Monroe, MS"
-   ],
-   "counties": [
-    "28087",
-    "28095"
-   ],
-   "sent": "2026-12-10T01:30:00Z",
-   "first_sent": "2026-12-06T22:13:00Z",
-   "onset": "2026-12-07T19:12:00Z",
-   "ends": "2026-12-10T18:40:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c3fee55299df39d63e308ac38113e259a1c9ae0d.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -88.29,
-       34.09
-      ],
-      [
-       -88.21,
-       34.09
-      ],
-      [
-       -88.26,
-       33.73
-      ],
-      [
-       -88.43,
-       33.65
-      ],
-      [
-       -88.44,
-       33.7
-      ],
-      [
-       -88.39,
-       33.75
-      ],
-      [
-       -88.29,
-       34.09
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -88.4397,
-     33.4714
-    ],
-    [
-     -88.485,
-     33.89
-    ]
-   ],
-   "lon": -88.33,
-   "lat": 33.871,
    "countries": [
     "US"
    ]
@@ -1537,9 +1465,9 @@
    "certainty": "Likely",
    "sender": "NWS Cheyenne WY",
    "areas": [
-    "Central Laramie Range and Southwest Platte County",
     "South Laramie Range",
     "South Laramie Range Foothills",
+    "Central Laramie Range and Southwest Platte County",
     "North Snowy Range Foothills"
    ],
    "counties": [
@@ -1552,7 +1480,7 @@
    "first_sent": "2026-12-07T19:53:00Z",
    "onset": "2026-12-09T08:10:00Z",
    "ends": "2026-12-11T15:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c89e177926bf712de1738240b9cfca98756bdcdb.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c89e177926bf712de1738240b9cfca98756bdcdb.003.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -1587,11 +1515,11 @@
    "certainty": "Possible",
    "sender": "NWS Great Falls MT",
    "areas": [
+    "Judith Basin County and Judith Gap",
     "East Glacier Park Region",
     "Northern High Plains",
     "Southern Rocky Mountain Front",
     "Southern High Plains",
-    "Judith Basin County and Judith Gap",
     "Eastern Glacier, Western Toole, and Central Pondera"
    ],
    "counties": [
@@ -1607,7 +1535,7 @@
    "first_sent": "2026-12-09T16:44:00Z",
    "onset": "2026-12-11T07:00:00Z",
    "ends": "2026-12-12T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cbe1a834fc63cb4d579f3e9138bf9ac0567a124d.002.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cbe1a834fc63cb4d579f3e9138bf9ac0567a124d.004.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -1664,11 +1592,11 @@
     "30097",
     "30107"
    ],
-   "sent": "2026-12-10T06:54:00Z",
+   "sent": "2026-12-10T12:11:00Z",
    "first_sent": "2026-12-09T17:20:00Z",
    "onset": "2026-12-11T12:00:00Z",
    "ends": "2026-12-12T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ef6c41a7189933be132d5cb295e08fa3221efa16.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.375d60c500c2b822bc098a8534b77b579de8dbea.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2928,9 +2856,9 @@
    "certainty": "Likely",
    "sender": "NWS Seattle WA",
    "areas": [
-    "Cascades of Pierce and Lewis Counties",
     "Cascades of Whatcom and Skagit Counties",
-    "Cascades of Snohomish and Northern King Counties"
+    "Cascades of Snohomish and Northern King Counties",
+    "Cascades of Pierce and Lewis Counties"
    ],
    "counties": [
     "53033",
@@ -2944,7 +2872,7 @@
    "first_sent": "2026-12-09T18:26:00Z",
    "onset": "2026-12-10T21:00:00Z",
    "ends": "2026-12-12T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.25b2c35bc44daec0eecacfdb49b0ce4d646b8a27.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.25b2c35bc44daec0eecacfdb49b0ce4d646b8a27.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -3038,11 +2966,11 @@
     "02158",
     "02290"
    ],
-   "sent": "2026-12-09T21:57:00Z",
+   "sent": "2026-12-10T12:23:00Z",
    "first_sent": "2026-12-09T21:57:00Z",
    "onset": "2026-12-11T09:00:00Z",
-   "ends": "2026-12-12T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5ae2381318da17ef2814272f9d26ffe0000cd41a.002.1",
+   "ends": "2026-12-13T07:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bc302e225a55170ae87aa7720c10e7b9ea49d8b1.003.1",
    "geometry": null,
    "vtec": true,
    "points": [
