@@ -1,4 +1,4 @@
-/*! tic-tabs.js v1.0 · The Intelligence Company: one section at a time on phones, a section row everywhere ·
+/*! tic-tabs.js v1.0.1 · The Intelligence Company: one section at a time on phones, a section row everywhere ·
  *  canonical copy: the hub's site/shared/tic-tabs.js (copy into each site with
  *  tic-tabs.css; keep the version line).
  *  SPDX-License-Identifier: MIT. Copyright (c) 2026 The Intelligence Company. MIT in every repository it is
@@ -72,7 +72,8 @@
       if (focusEl) focusEl.scrollIntoView({ block: "start" });
     }
     function fromHash() {
-      var id = decodeURIComponent((location.hash || "").slice(1));
+      var id;
+      try { id = decodeURIComponent((location.hash || "").slice(1)); } catch (e) { return false; } // v1.0.1: "#%E0%A4%A"
       if (!id) return false;
       var el = document.getElementById(id);
       var g = el && groupOf(box, el);
@@ -114,6 +115,6 @@
     for (var i = 0; i < boxes.length; i++) setup(boxes[i]);
   }
 
-  window.TicTabs = { version: "1.0", setup: setup };
+  window.TicTabs = { version: "1.0.1", setup: setup };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", setupAll); else setupAll();
 })();
