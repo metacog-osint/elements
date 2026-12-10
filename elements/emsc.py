@@ -13,7 +13,7 @@ from .common import country_at, fetch_or_none, to_utc
 from .sources import PARSE_ERRORS, json_doc
 
 URL = "https://www.seismicportal.eu/fdsnws/event/1/query?format=json&minmag=4.5&starttime={start}&limit=1000"
-FELT_URL = "https://www.seismicportal.eu/testimonies-ws/api/search?minmag=4.5&starttime={start}&limit=1000"
+FELT_URL = "https://www.seismicportal.eu/testimonies-ws/api/search?format=json&minmag=4.5&starttime={start}&limit=1000"
 EVENT_PAGE = "https://www.seismicportal.eu/eventdetails.html?unid={unid}"
 MATCH_SECONDS, MATCH_KM = 90, 150
 

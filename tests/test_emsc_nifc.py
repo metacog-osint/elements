@@ -89,7 +89,7 @@ class Emsc(unittest.TestCase):
         recs, err = emsc.collect([], NOW, both)
         self.assertIsNone(err)
         self.assertEqual({r["id"]: r.get("felt") for r in recs}, {"e1": 12, "e2": None, "e3": 3, "e4": None, "e5": None})
-        self.assertIn("testimonies-ws/api/search?minmag=4.5&starttime=2026-10-28T22:00:00", emsc.felt_url(NOW))
+        self.assertIn("testimonies-ws/api/search?format=json&minmag=4.5&starttime=2026-10-28T22:00:00", emsc.felt_url(NOW))
         # the felt read failing, or answering something else, leaves the earthquake lane as it was
         down = lambda url, timeout=40: ((None, "HTTP 503") if "testimonies" in url else (json.dumps(EMSC).encode(), None))  # noqa: E731
         self.assertEqual((len(emsc.collect([], NOW, down)[0]), emsc.collect([], NOW, down)[1]), (5, None))
