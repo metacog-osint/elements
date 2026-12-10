@@ -488,6 +488,8 @@ class GhStoreTests(unittest.TestCase):
                 return "12 a.tar.gz\n3 b.files.json\n"
             if args[0] == "api" and args[1].endswith("/releases/tags/t"):
                 return "99\n"
+            if args[:2] == ["api", "repos/metacog-osint/tic-archive"]:
+                return "private\n"
             if args[0] == "api":
                 return "orbit-raw-2026-11\nrelief-raw-2026-11\n"
             return ""
