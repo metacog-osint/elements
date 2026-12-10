@@ -48,7 +48,8 @@ LANES = {"history": "history", "data": "data", "firms-cells": ".firms-cells", "s
 RUN1 = datetime(2026, 11, 5, 19, 0, tzinfo=timezone.utc)
 RUN2 = RUN1 + timedelta(days=1, minutes=30)
 STAMP = {RUN1: "20261105T191000Z", RUN2: "20261106T194000Z"}
-NOT_RUN_OUTPUTS = {"__pycache__/", "*.pyc", ".claude/", "reviews/"}   # .gitignore lines that are not run outputs
+NOT_RUN_OUTPUTS = {"__pycache__/", "*.pyc", ".claude/", "reviews/",
+                  "/CLAUDE.md", "/HANDOFF.md", "/GEMINI.md"}   # .gitignore lines that are not run outputs
 
 
 def steps() -> dict[str, str]:
