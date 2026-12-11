@@ -25,6 +25,7 @@ Elements collects natural-hazard alerts every hour, straight from the authoritie
 | US Nuclear Regulatory Commission, Event Notification Reports (newest 5 business days) | Power reactor and fuel cycle facility events reported to the NRC, with the emergency class declared (Unusual Event to General Emergency) | US Government work, not subject to copyright |
 | US Nuclear Regulatory Commission, Power Reactor Status Report (daily year file) | Each US reactor unit's power, percent of full, as the licensee reported it that morning | US Government work, not subject to copyright |
 | FEMA Nuclear Plant Power Reactor Status service (read once, into `catalog/us_reactors.json`) | Where each reactor unit is | No licence stated (not verified); credited |
+| Noisefloor's space weather file (`https://noisefloor.theintelligence.company/data/swx/current.json`, contract `nf-swx/1`): NOAA Space Weather Prediction Center products, collected once by Noisefloor | Geomagnetic storms, solar radiation storms and radio blackouts on NOAA's G, S and R scales, as events with a start, a peak and an end; NOAA's forecasts beside them. On the page only, not yet in the feed | NOAA content US public domain; Elements reads Noisefloor's file and no space weather source itself |
 
 ## How it reads the sources
 
@@ -57,6 +58,9 @@ Elements collects natural-hazard alerts every hour, straight from the authoritie
   is an anomaly for 72 hours from its notification, unless retracted; Non Emergency reports are routine. A reactor
   reported at 0% after 20% or more the day before is a shutdown, an anomaly while it holds within 72 hours on a unit
   that rarely does it (its own last 30 days). Elements gives the NRC's numbers and never a cause.
+- Space weather storms come from one file that Noisefloor publishes for every program; a level is NOAA's own, and
+  Elements computes none. A file more than 3 hours old is no reading, never a quiet one. Each storm is drawn only
+  as far as NOAA's words place it (`doctrine/method.md`, Space weather storms).
 - The feed and the map show what is active now. Nothing is thrown away: every item is kept after it leaves the feed
   (history, below), and `data/ended.geojson` lists the items that ended in the last 7 days, for readers that ask what
   happened in a window. NWS's active list drops a warning the moment it runs out, so each run also asks NWS for every

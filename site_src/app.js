@@ -1,6 +1,6 @@
 /* Elements map page. Reads data/feed.geojson (the program's tic-feed/2 feed, built by tools/elements.py),
- * data/fires.json (FIRMS detections in half-degree cells), data/health.json and geo/world.json (Natural Earth
- * outlines). Text is inserted as text, never HTML. Times go
+ * data/fires.json (FIRMS detections in half-degree cells), data/health.json, data/swx.json (space weather storms
+ * on NOAA's scales, from Noisefloor's file) and geo/world.json (Natural Earth outlines). Text is inserted as text, never HTML. Times go
  * through the shared TicTime module. */
 (function () {
   "use strict";
@@ -102,7 +102,7 @@
   function dim(feats) {
     var all = !A || A.get().kind === "all";
     Object.keys(layers).forEach(function (k) {
-      if (k === "drought") return;  // national weekly categories, not a place-bound notice
+      if (k === "drought" || k === "swx") return;  // national weekly categories; storms no place bounds
       leaves(layers[k], function (l) {
         var ok = all || inArea(itemOf(l));
         if (l.setStyle) {
@@ -414,6 +414,12 @@
     map.on("zoomend", spreadNrc);
     layers.nrc.addTo(map);
 
+    // Space weather storms: their own pane just above the drought areas, under every other layer, and never a
+    // target for the pointer (the shapes span half the world); the labels carry the tooltips.
+    map.createPane("swx").style.zIndex = 365;
+    layers.swx = L.layerGroup().addTo(map);
+    swxMap();
+
     document.querySelectorAll(".layers input").forEach(function (box) {
       var l0 = layers[box.getAttribute("data-layer")];
       if (l0 && !box.checked && map.hasLayer(l0)) map.removeLayer(l0);
@@ -445,7 +451,11 @@
       sw("dt", "background:" + css("--nrc") + ";box-shadow:none", "100%"),
       sw("dt", "background:color-mix(in srgb, " + css("--nrc") + " 35%, transparent);box-shadow:inset 0 0 0 1.6px " + css("--nrc"), "below 100%"),
       sw("dt", "background:transparent;box-shadow:inset 0 0 0 1.6px " + css("--nrc"), "0%"),
-      h("span", null, [h("span", { "class": "nrc-icon a-none lg-nrc" }, ["NRC"]), "NRC event (yellow to red: emergency class declared)"])]));
+      h("span", null, [h("span", { "class": "nrc-icon a-none lg-nrc" }, ["NRC"]), "NRC event (yellow to red: emergency class declared)"]),
+      h("span", { "class": "lg-h" }, ["Space weather storm (NOAA scale):"]),
+      h("span", null, [h("span", { "class": "swx-line" }), "geomagnetic latitude NOAA names for the level"]),
+      h("span", null, [h("span", { "class": "swx-day" }), "sunlit side at a flare’s peak"]),
+      h("span", null, [h("span", { "class": "swx-label lg-swx" }, ["S1"]), "polar regions, no boundary given"])]));
   }
 
   // Today's reading and tiles (tic-shell): counts from this build, worldwide (the Area menu dims rows, never these
@@ -763,6 +773,171 @@
     T.renderAll(document);
   }
 
+
+  // ---- Space weather storms -----------------------------------------------------------------------------------
+  // data/swx.json is built by elements/swx.py from Noisefloor's published file (contract nf-swx/1); this page reads
+  // no space weather source. Levels are NOAA's scales and the effect text is NOAA's wording for the level. Each
+  // event's shape and the sentence that says what the shape is come ready-made in `drawn` (elements/swx_draw.py).
+  var SWX = { G: "geomagnetic storm", S: "solar radiation storm", R: "radio blackout" };
+  var swxData = null, swxShown = {};
+  // The contract's rule, judged when the page is opened: a file older than the time it says it stands for, or one
+  // whose NOAA source it marks stale, is no reading.
+  function swxHours(s) { return swxTrim(((s && s.valid_for_s) || 10800) / 3600); }
+  function swxCurrent(s) {
+    var g = s && s.generated ? Date.parse(s.generated) : NaN;
+    return !isNaN(g) && !s.noaa_stale && Date.now() - g <= (s.valid_for_s || 10800) * 1000;
+  }
+  function swxTrim(v) { return String(Math.round(Number(v) * 100) / 100); }
+  function swxValue(scale, v) {
+    if (v == null || v === "") return "";
+    return scale === "G" ? "Kp " + swxTrim(v) : scale === "S" ? num(swxTrim(v)) + " pfu" : v + " flare";
+  }
+  function swxName(e) {
+    return cap(SWX[e.scale]) + ", " + e.scale + e.level_max + (e.noaa && e.noaa.descriptor ? " (" + e.noaa.descriptor + ")" : "");
+  }
+  function swxWhen(e, live) {
+    if (e.open) return live ? "in progress" : "in progress at the last reading";
+    return e.end ? "ended " + when(e.end) : "ended, time not given";
+  }
+  // A label is a short pill; its full sentence is in the tooltip and under the map. `east` starts the pill at the
+  // point and runs it east (over open ocean for the latitude lines), instead of centring it on the point.
+  function swxLabel(ll, text, tipText, east) {
+    var w = Math.round(text.length * 6.6) + 14;
+    return L.marker(ll, { keyboard: false, title: text, zIndexOffset: 300,
+      icon: L.divIcon({ className: "swx-label", html: "", iconSize: [w, 20], iconAnchor: east ? [0, 10] : [w / 2, 10] }) })
+      .bindTooltip(tip(tipText), { direction: "top" })
+      .on("add", function (ev) { ev.target.getElement().textContent = text; });
+  }
+  function swxNear(line, lon) {
+    return line.reduce(function (best, p) { return Math.abs(p[0] - lon) < Math.abs(best[0] - lon) ? p : best; }, line[0]);
+  }
+  function swxShape(e, live, poles) {
+    var col = css("--swx"), g = L.layerGroup(), d = e.drawn || {}, lvl = e.scale + e.level_max;
+    var head = swxName(e) + ", " + swxWhen(e, live) + (e.peak ? "\nPeak " + when(e.peak) : "") + "\n" + (d.says || "");
+    if (d.kind === "geomagnetic-latitude") {
+      // The pills sit over the North Atlantic south of Greenland and the Southern Ocean south of Africa.
+      [["north", 90, -48], ["south", -90, 5]].forEach(function (side) {
+        var line = (d[side[0]] || []).map(function (p) { return [p[1], p[0]]; });
+        if (!line.length) return;
+        L.polygon(line.concat([[side[1], 180], [side[1], -180]]), { pane: "swx", interactive: false, stroke: false,
+          fillColor: col, fillOpacity: 0.07 }).addTo(g);
+        L.polyline(line, { pane: "swx", interactive: false, color: col, weight: 1.6, dashArray: "7 5", opacity: 0.95 }).addTo(g);
+        var at = swxNear(d[side[0]], side[2]);
+        swxLabel([at[1], at[0]], lvl + " · " + d.latitude + "°", head + (d.quote ? "\nNOAA: “" + d.quote + "”" : ""), true).addTo(g);
+      });
+    } else if (d.kind === "sunlit-side") {
+      L.polygon((d.ring || []).map(function (p) { return [p[1], p[0]]; }), { pane: "swx", interactive: false, color: col,
+        weight: 1.2, dashArray: "2 6", opacity: 0.9, fillColor: col, fillOpacity: 0.07 }).addTo(g);
+      if (d.subsolar) swxLabel([d.subsolar[1], d.subsolar[0]], lvl + " · Sun overhead", head).addTo(g);
+    } else if (d.kind === "poles" && poles) {
+      [poles.north, poles.south].forEach(function (p) {
+        if (p) swxLabel([p[1], p[0]], lvl + " · polar", head).addTo(g);
+      });
+    }
+    return g;
+  }
+  function swxDrawn(s) { return ((s && s.events) || []).filter(function (e) { return e.open || swxShown[e.id]; }); }
+  function swxMap() {
+    var s = swxData, live = swxCurrent(s), note = document.getElementById("swx-map-note");
+    if (!layers.swx) return;
+    layers.swx.clearLayers();
+    var drawn = swxDrawn(s);
+    drawn.forEach(function (e) { swxShape(e, live, s.poles).addTo(layers.swx); });
+    note.replaceChildren.apply(note, drawn.length ? [h("b", null, ["Space weather on the map: "])].concat(drawn.map(function (e, i) {
+      return (i ? " " : "") + swxName(e) + ", " + swxWhen(e, live) + ". " + ((e.drawn || {}).says || ""); })) : []);
+  }
+  function swxLists() {
+    var s = swxData || {}, live = swxCurrent(s), now = s.now || {}, words = s.level_text || {};
+    var sum = document.getElementById("swx-sum");
+    if (!s.generated) {
+      sum.replaceChildren("No space weather file has been read yet" + (s.error ? " (" + s.error + ")" : "") + ". This is no reading, not a quiet Sun.");
+    } else if (!live) {
+      sum.replaceChildren(h("b", null, ["No current reading. "]), "Noisefloor’s newest file is from " + when(s.generated)
+        + (s.noaa_stale ? ", and it marks its NOAA data as out of date" : ", more than " + swxHours(s) + " hours ago")
+        + ", so the levels are not shown. This is not a reading of quiet conditions.");
+    } else {
+      sum.replaceChildren("Noisefloor’s file of " + when(s.generated)
+        + (s.noaa_updated ? ", with NOAA’s scales as of " + when(s.noaa_updated) : "") + "."
+        + ((s.stale_sources || []).length ? " It marks these sources as out of date: " + s.stale_sources.join(", ") + "." : ""));
+    }
+    function lv(scale, n) { return n == null ? "no level given" : n === 0 ? "below " + scale + "1" : scale + n + (words[scale + n] ? " (" + words[scale + n].descriptor + ")" : ""); }
+    function said(scale, n) {
+      var w = n ? words[scale + n] : null;
+      if (!w || !(w.effects || []).length) return n ? "—" : "";
+      return h("span", null, w.effects.map(function (p) { return h("span", { "class": "sub swx-q" }, [(p.label ? p.label + " " : "") + p.text]); }));
+    }
+    var meas = { G: function (x) { return x.kp != null ? "Kp " + swxTrim(x.kp) + (x.kp_kind ? " (" + x.kp_kind + ")" : "") + (x.kp_window_end ? ", 3 hours to " + when(x.kp_window_end) : "") : "—"; },
+      S: function (x) { return x.pfu_10mev != null ? num(swxTrim(x.pfu_10mev)) + " pfu" + (x.pfu_time ? " at " + when(x.pfu_time) : "") : "—"; },
+      R: function (x) {
+        var big = x.flare_max_24h;
+        return !x.flare && !big ? "—" : h("span", null, [x.flare ? "X-ray flux at class " + x.flare + (x.flare_time ? " at " + when(x.flare_time) : "") : "—",
+          big ? h("span", { "class": "sub" }, ["largest flare in 24 hours: " + big["class"] + (big.time ? ", peak " + when(big.time) : "")]) : null]); } };
+    document.getElementById("swx-now").replaceChildren(table(["NOAA scale", "Level now", "Measured", "Highest in 24 hours", "NOAA’s words for the level now"],
+      ["G", "S", "R"].map(function (k) {
+        var x = now[k] || {};
+        return [cap(SWX[k]) + " (" + k + ")", live ? lv(k, x.level) : "no current reading", live ? meas[k](x) : "—",
+          live ? lv(k, x.max_24h) : "—", live ? said(k, x.level) : ""]; })));
+    // Forecasts: NOAA's, by UTC day, and its watches and warnings. Always labelled forecast.
+    var days = {};
+    ["G", "S", "R"].forEach(function (k) { ((now[k] || {}).forecast || []).forEach(function (f) {
+      var d = f && (f.day || f.date);
+      if (d) { days[d] = days[d] || {}; days[d][k] = f; } }); });
+    function pct(v) { return v == null ? "—" : v + "%"; }
+    var fdays = Object.keys(days).sort();
+    var fc = [];
+    if (fdays.length) {
+      fc.push(table(["UTC day", "Geomagnetic storm, highest level forecast", "Radio blackout R1 or R2, chance", "R3 or above, chance", "Radiation storm S1 or above, chance"],
+        fdays.map(function (d) {
+          var x = days[d], g = x.G || {};
+          return [day(d), g.max == null ? "—" : (g.max === 0 ? "below G1" : "G" + g.max) + (g.kp_max != null ? " (Kp " + swxTrim(g.kp_max) + ")" : ""),
+            pct((x.R || {}).p_r1_r2), pct((x.R || {}).p_r3_plus), pct((x.S || {}).p_s1_plus)]; }), { 2: 1, 3: 1, 4: 1 }));
+    } else {
+      fc.push(empty("No NOAA forecast in the file."));
+    }
+    var nts = (s.notices || []).slice(0, 8);
+    if (nts.length) {
+      fc.push(table(["Forecast notice (NOAA)", "Issued"], nts.map(function (a) {
+        return [h("span", null, [link(a.source_url, a.headline || a.code || cap(a.kind)),
+          h("span", { "class": "sub" }, [cap(a.kind) + ": NOAA’s forecast notice, not an observation" + (a.valid_to ? " · valid to " + when(a.valid_to) : "")])]), when(a.issued)]; }), { 1: 1 }));
+    }
+    document.getElementById("swx-forecast").replaceChildren.apply(document.getElementById("swx-forecast"), fc);
+    var evs = (s.events || []).slice();
+    var readTimes = s.episodes_from !== "file" || evs.some(function (e) { return e.times === "read"; });
+    // The list can only speak for the time Elements has been reading the file.
+    var since = s.since && Date.parse(s.since) > Date.now() - (s.show_days || 7) * 864e5 ? s.since : null;
+    document.getElementById("swx-ev-note").replaceChildren(readTimes
+      ? "Start, peak and end are the times of the readings that first showed them, not the storm’s own, where marked; a storm that began and ended between two readings is not listed."
+      : "Start, peak and end are those of NOAA’s own measurements crossing its level-1 threshold, as Noisefloor records them.");
+    document.getElementById("swx-events").replaceChildren(evs.length ? table(["Storm", "Start", "Peak", "End", "Map"], evs.map(function (e) {
+      var val = swxValue(e.scale, e.value_max);
+      var notes = [val ? "highest " + val : null, e.estimated ? "from estimated Kp, not yet final" : null,
+        e.times === "read" ? "times are those of the readings" : null].filter(Boolean).join(" · ");
+      var det = e.noaa && (e.noaa.effects || []).length ? h("details", { "class": "swx-words" }, [h("summary", null, ["NOAA’s words for " + e.scale + e.level_max]),
+        h("span", null, e.noaa.effects.map(function (p) { return h("span", { "class": "sub swx-q" }, [(p.label ? p.label + " " : "") + p.text]); }))]) : null;
+      var can = e.drawn && e.drawn.kind && e.drawn.kind !== "none";
+      var btn = can ? h("button", { type: "button", "class": "gd-show", "aria-pressed": e.open || swxShown[e.id] ? "true" : "false",
+        "aria-label": (e.open || swxShown[e.id] ? "Hide " : "Show ") + swxName(e) + " on the map" }, [e.open ? "On map" : swxShown[e.id] ? "Hide" : "Map"]) : "—";
+      if (can && !e.open) btn.addEventListener("click", function () {
+        swxShown[e.id] = !swxShown[e.id];
+        var box = document.querySelector('.layers input[data-layer="swx"]');
+        if (swxShown[e.id] && box && !box.checked) { box.checked = true; box.dispatchEvent(new Event("change")); }
+        swxMap(); swxLists();
+        if (swxShown[e.id]) document.getElementById("map").scrollIntoView({ block: "nearest" });
+      });
+      if (can && e.open) btn.disabled = true;
+      return [h("span", null, [swxName(e), notes ? h("span", { "class": "sub" }, [notes]) : null, det]), when(e.start), e.peak ? when(e.peak) : "—",
+        e.open ? (live ? "in progress" : "in progress at the last reading") : e.end ? when(e.end) : "not given", btn]; }), { 1: 1, 2: 1, 3: 1 })
+      : empty(s.generated ? "No geomagnetic storm, solar radiation storm or radio blackout at NOAA level 1 or above "
+        + (s.episodes_from === "file" ? "was recorded" : "showed in a reading")
+        + (since ? " since Elements began reading the file, " + when(since) + "." : " in the past " + (s.show_days || 7) + " days.")
+        : "No space weather file has been read yet."));
+    // One more row in the Sources table: this lane's own read (it is not in data/health.json).
+    var tb = document.querySelector("#health tbody");
+    if (tb) tb.append(h("tr", null, [h("td", null, ["Space weather: NOAA scales, from Noisefloor’s file"]), h("td", { "class": "num" }, [when(s.generated)]),
+      h("td", null, [h("span", { "class": s.error || !live ? "bad" : "ok" }, [s.error ? s.error : !s.generated ? "no data" : live ? "read " + when(s.read_at) : s.noaa_stale ? "the file marks its NOAA data as out of date" : "file more than " + swxHours(s) + " hours old"])])]));
+    T.renderAll(document);
+  }
+
   T.mountSettings(document.getElementById("time-settings"));
   function get(u) {
     return fetch(u, { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error(u + " " + r.status); return r.json(); });
@@ -773,7 +948,9 @@
     get("data/meteoalarm.json").catch(function () { return null; }),
     get("data/wildfires.json").catch(function () { return null; }),
     get("geo/states.json").catch(function () { return null; }),
-    get("data/reactors.json").catch(function () { return null; })]).then(function (x) {
+    get("data/reactors.json").catch(function () { return null; }),
+    get("data/swx.json").catch(function () { return null; })]).then(function (x) {
+    swxData = x[9];
     if (A && x[7]) {
       A.mountSettings(document.getElementById("area-settings"), x[7].states, { note: "Hazards tied to a place outside " +
         "your area are dimmed on the map and in the tables, not hidden. Summaries by country are never dimmed. Saved in " +
@@ -783,9 +960,10 @@
     }
     draw(x[0], x[1].features, x[3], x[4], x[5], x[6] && x[6].fires, x[8]);
     lists(x[1].features, x[2], x[1].generated_at, x[3]);
+    swxLists();
     dim(x[1].features);
-    T.onChange(function () { lists(x[1].features, x[2], x[1].generated_at, x[3]); });
-    if (A) A.onChange(function () { lists(x[1].features, x[2], x[1].generated_at, x[3]); dim(x[1].features); });
+    T.onChange(function () { lists(x[1].features, x[2], x[1].generated_at, x[3]); swxLists(); swxMap(); });
+    if (A) A.onChange(function () { lists(x[1].features, x[2], x[1].generated_at, x[3]); swxLists(); dim(x[1].features); });
   }).catch(function (e) {
     document.getElementById("map").replaceChildren(h("p", { "class": "empty", style: "padding:16px" }, ["The data could not be loaded (" + e.message + ")."]));
   });
