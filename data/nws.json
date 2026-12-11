@@ -335,72 +335,6 @@
    ]
   },
   {
-   "id": "KSEW.FL.W.0041.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Seattle WA",
-   "areas": [
-    "Mason, WA"
-   ],
-   "counties": [
-    "53045"
-   ],
-   "sent": "2026-12-10T23:00:00Z",
-   "first_sent": "2026-12-09T19:23:00Z",
-   "onset": "2026-12-09T23:26:00Z",
-   "ends": "2026-12-12T07:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6927f24438782e04a935ccdb40d86346c8bec738.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -123.1,
-       47.33
-      ],
-      [
-       -123.16,
-       47.28
-      ],
-      [
-       -123.33,
-       47.33
-      ],
-      [
-       -123.25,
-       47.34
-      ],
-      [
-       -123.19,
-       47.32
-      ],
-      [
-       -123.15,
-       47.35
-      ],
-      [
-       -123.1,
-       47.33
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -123.1731,
-     47.3508
-    ]
-   ],
-   "lon": -123.183,
-   "lat": 47.326,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KJAN.FL.W.0030.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -838,6 +772,72 @@
    ],
    "lon": -81.536,
    "lat": 29.186,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KSEW.FL.W.0041.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Seattle WA",
+   "areas": [
+    "Mason, WA"
+   ],
+   "counties": [
+    "53045"
+   ],
+   "sent": "2026-12-11T07:25:00Z",
+   "first_sent": "2026-12-09T19:23:00Z",
+   "onset": "2026-12-09T23:26:00Z",
+   "ends": "2026-12-12T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2ddff54e69af7bb8f10e457d58c9dd89c6df3b7f.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -123.1,
+       47.33
+      ],
+      [
+       -123.16,
+       47.28
+      ],
+      [
+       -123.33,
+       47.33
+      ],
+      [
+       -123.25,
+       47.34
+      ],
+      [
+       -123.19,
+       47.32
+      ],
+      [
+       -123.15,
+       47.35
+      ],
+      [
+       -123.1,
+       47.33
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -123.1731,
+     47.3508
+    ]
+   ],
+   "lon": -123.183,
+   "lat": 47.326,
    "countries": [
     "US"
    ]
@@ -2116,81 +2116,6 @@
    ]
   },
   {
-   "id": "KPQR.WS.W.0005.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Portland OR",
-   "areas": [
-    "North Oregon Cascades",
-    "Cascades of Marion and Linn Counties",
-    "Cascades of Lane County",
-    "South Washington Cascades"
-   ],
-   "counties": [
-    "41005",
-    "41027",
-    "41039",
-    "41043",
-    "41047",
-    "41051",
-    "53011",
-    "53015",
-    "53059"
-   ],
-   "sent": "2026-12-10T19:46:00Z",
-   "first_sent": "2026-12-09T17:57:00Z",
-   "onset": "2026-12-10T21:00:00Z",
-   "ends": "2026-12-12T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.499a314607a4827fe15767818b56623672d6214f.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -122.1951,
-     45.1605
-    ],
-    [
-     -121.656,
-     45.5118
-    ],
-    [
-     -122.8976,
-     43.9283
-    ],
-    [
-     -122.5372,
-     44.4889
-    ],
-    [
-     -122.5763,
-     44.9009
-    ],
-    [
-     -122.4174,
-     45.5477
-    ],
-    [
-     -122.486,
-     45.7717
-    ],
-    [
-     -122.6785,
-     46.1968
-    ],
-    [
-     -121.9532,
-     46.0248
-    ]
-   ],
-   "lon": -122.377,
-   "lat": 45.281,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFG.WS.W.0031.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -2391,6 +2316,81 @@
    ],
    "lon": -121.19,
    "lat": 44.575,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPQR.WS.W.0005.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Portland OR",
+   "areas": [
+    "North Oregon Cascades",
+    "Cascades of Marion and Linn Counties",
+    "Cascades of Lane County",
+    "South Washington Cascades"
+   ],
+   "counties": [
+    "41005",
+    "41027",
+    "41039",
+    "41043",
+    "41047",
+    "41051",
+    "53011",
+    "53015",
+    "53059"
+   ],
+   "sent": "2026-12-11T07:22:00Z",
+   "first_sent": "2026-12-09T17:57:00Z",
+   "onset": "2026-12-10T21:00:00Z",
+   "ends": "2026-12-12T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2193306ddb47e8dfdfa7150464a55bbc7fdbd04a.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -122.1951,
+     45.1605
+    ],
+    [
+     -121.656,
+     45.5118
+    ],
+    [
+     -122.8976,
+     43.9283
+    ],
+    [
+     -122.5372,
+     44.4889
+    ],
+    [
+     -122.5763,
+     44.9009
+    ],
+    [
+     -122.4174,
+     45.5477
+    ],
+    [
+     -122.486,
+     45.7717
+    ],
+    [
+     -122.6785,
+     46.1968
+    ],
+    [
+     -121.9532,
+     46.0248
+    ]
+   ],
+   "lon": -122.377,
+   "lat": 45.281,
    "countries": [
     "US"
    ]
