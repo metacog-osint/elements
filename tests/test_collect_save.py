@@ -56,7 +56,9 @@ class CollectWritesEveryRecord(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         self.data = Path(self.tmp.name) / "data"
         self.patches = [mock.patch.object(common, "DATA", self.data),
-                        mock.patch.object(cli.weather, "collect_nws_since", lambda start, prior=None: ([], None))]
+                        mock.patch.object(cli.weather, "collect_nws_since", lambda start, prior=None: ([], None)),
+                        # the space weather file is read outside the lanes (tests/test_swx.py): never fetched here
+                        mock.patch.object(cli.swx, "collect", lambda old, now=None: (old or {}, "not read in this test"))]
         for p in self.patches:
             p.start()
 
@@ -137,7 +139,8 @@ class CollectWritesEveryRecord(unittest.TestCase):
         summary = self.run_collect(lambda prev: {k: (recs[k], None) for k in cli.LANES})
         h = json.loads((self.data / "health.json").read_text(encoding="utf-8"))
         self.assertEqual(set(h), set(cli.LANES.values()))
-        self.assertEqual(set(summary), set(cli.LANES) | {"nws catch-up"})
+        # the space weather file has a summary line and no health entry: it is not a lane of the feed
+        self.assertEqual(set(summary), set(cli.LANES) | {"nws catch-up", "space weather (Noisefloor's file)"})
         self.assertEqual(summary["usgs"], "2 records")
         for src, e in h.items():
             self.assertEqual(e["failures"], 0, src)

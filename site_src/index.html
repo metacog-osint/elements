@@ -49,8 +49,8 @@
     <p class="lede">USGS earthquakes with their PAGER impact alert, checked against EMSC's catalogue, USGS volcano alerts,
       GDACS multi-hazard alerts, NOAA hurricane, weather-warning, severe-storm and tsunami products, European national
       weather services' warnings through MeteoAlarm, the US Drought Monitor, US wildfire incidents from NIFC, Copernicus
-      EMS rapid-mapping activations, NASA FIRMS satellite fire detections, and the US Nuclear Regulatory Commission's
-      event notifications and daily reactor status, collected every hour.</p>
+      EMS rapid-mapping activations, NASA FIRMS satellite fire detections, the US Nuclear Regulatory Commission's
+      event notifications and daily reactor status, and space weather storms on NOAA's scales, collected every hour.</p>
     <p class="small muted caveat">Every alert is the issuing authority's own, on its own scale; Elements does not rate
       hazards, and PAGER and GDACS levels are early model estimates that change. <a href="https://github.com/metacog-osint/elements/blob/main/doctrine/method.md">How Elements reads them</a>.</p>
     <details class="terms" id="terms">
@@ -81,6 +81,17 @@
         <dt>Emergency class</dt><dd>The NRC's scale for an emergency at a nuclear facility, lowest first: Unusual Event
           (Notification of Unusual Event), Alert, Site Area Emergency, General Emergency. Most event reports are Non
           Emergency.</dd>
+        <dt>G, S and R scales</dt><dd>NOAA's space weather scales, each from 1 (minor) to 5 (extreme): G for geomagnetic
+          storms, S for solar radiation storms, R for radio blackouts.</dd>
+        <dt>Kp</dt><dd>The planetary K index: how disturbed Earth's magnetic field was over three hours, from 0 to 9.
+          NOAA's G scale starts at Kp 5.</dd>
+        <dt>pfu</dt><dd>Proton flux unit: protons of 10 MeV or more crossing a square centimetre each second, per unit of
+          solid angle. NOAA's S scale starts at 10 pfu.</dd>
+        <dt>M5.2, X1</dt><dd>A solar flare's class by its peak X-ray brightness: each letter (A, B, C, M, X) is ten times
+          the one before. NOAA's R scale starts at M1.</dd>
+        <dt>Geomagnetic latitude</dt><dd>Latitude measured from Earth's magnetic axis, not its spin axis. The magnetic
+          pole in the north leans toward Canada, so a line of geomagnetic latitude runs further south over North America
+          than over Siberia.</dd>
         <dt>Scram</dt><dd>A rapid shutdown of a reactor, automatic or manual. An event's unit table gives a scram code;
           N means none.</dd>
       </dl>
@@ -102,6 +113,7 @@
         <label><input type="checkbox" data-layer="nhc" checked> Hurricane center storms</label>
         <label><input type="checkbox" data-layer="cems" checked> Copernicus EMS activations</label>
         <label><input type="checkbox" data-layer="nrc" checked> US nuclear reactors (NRC)</label>
+        <label><input type="checkbox" data-layer="swx" checked> Space weather storms (NOAA scales)</label>
       </fieldset>
       <div class="legend" id="legend"></div>
     </div>
@@ -118,6 +130,7 @@
       </aside>
     </div>
     <p id="area-note" class="muted small" aria-live="polite"></p>
+    <p id="swx-map-note" class="muted small" aria-live="polite"></p>
   </section>
 
   <!-- Sections: one group at a time on phones, a section row everywhere (tic-tabs.js from the hub) -->
@@ -230,6 +243,37 @@
         </section>
       </div>
     </div>
+    <div id="sec-space" data-tab-label="Space">
+      <section class="card" aria-labelledby="swx-h">
+        <h2 id="swx-h">Space weather now, on NOAA's scales</h2>
+        <p class="muted small" id="swx-sum"></p>
+        <p class="muted small">NOAA's Space Weather Prediction Center rates three hazards from 1 (minor) to 5 (extreme).
+          A geomagnetic storm (G) is a disturbance of Earth's magnetic field, rated by the planetary K index (Kp). A
+          solar radiation storm (S) is a rise in fast protons from the Sun, counted by NOAA's GOES satellites. A radio
+          blackout (R) follows a burst of X-rays from a solar flare. Each level is NOAA's classification, and the words
+          beside it are NOAA's description of what that level can do, not a report that it happened. Elements reads
+          the levels from <a href="https://noisefloor.theintelligence.company/" rel="noopener">Noisefloor</a>, which
+          collects NOAA's products once for all of The Intelligence Company's programs.</p>
+        <div id="swx-now"></div>
+        <h3 class="swx-h3">Forecast (NOAA)</h3>
+        <p class="muted small">What NOAA expects, by UTC day, and its watches and warnings. Forecasts, not
+          observations; none of them is an event in the list below.</p>
+        <div id="swx-forecast"></div>
+      </section>
+      <section class="card" aria-labelledby="swx-ev-h">
+        <h2 id="swx-ev-h">Space weather storms, past 7 days</h2>
+        <p class="muted small">One event for each spell at level 1 or above on one of NOAA's scales, with its highest
+          level. <span id="swx-ev-note"></span></p>
+        <div id="swx-events"></div>
+        <p class="muted small">None of these is a point on a map, and NOAA's scales place each only in words, so each
+          is drawn only as far as those words go. A geomagnetic storm: dashed lines at the geomagnetic latitude NOAA
+          names for its level, as where aurora has typically been seen (no line for G1, where NOAA names none). A
+          radio blackout: the sunlit side of Earth at the flare's peak. A solar radiation storm: a mark at each
+          geomagnetic pole, since NOAA says "polar regions" and gives no boundary. None of these shapes is a forecast
+          or a measured edge.
+          <a href="https://github.com/metacog-osint/elements/blob/main/doctrine/method.md#space-weather-storms">How they are drawn and what they cannot show</a>.</p>
+      </section>
+    </div>
     <div id="sec-nuclear" data-tab-label="Nuclear">
       <section class="card" aria-labelledby="nrc-ev-h">
         <h2 id="nrc-ev-h">NRC event notifications, past 7 days</h2>
@@ -270,6 +314,11 @@
           weather services, licensed <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>.
           Region points are derived from MeteoAlarm's geocodes file. A warning that carries its own credit shows it in its
           tooltip (Deutscher Wetterdienst's areas: © GeoBasis-DE / BKG).</p>
+        <p class="small muted">Space weather: NOAA Space Weather Prediction Center (US public domain), collected by
+          <a href="https://noisefloor.theintelligence.company/" rel="noopener">Noisefloor</a> and read from its
+          published file; Elements fetches no space weather source itself. The scale wording is NOAA's
+          (<a href="https://www.spaceweather.gov/noaa-scales-explanation" rel="noopener">NOAA Space Weather Scales</a>).
+          Geomagnetic pole positions: IGRF-14 for 2025, as tabulated by the World Data Center for Geomagnetism, Kyoto.</p>
         <p class="small muted">Not yet covered: weather warnings outside the US and Europe, volcanoes outside the US beyond
           GDACS's alerts, and radiation dose-rate monitoring (EPA RadNet publishes only whole-year files per city; EURDEP's
           European readings need each provider's written agreement).

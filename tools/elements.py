@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from elements import feed, firms, firms_store, history, meteoalarm, meteoalarm_log, nrc, sources, weather, wider  # noqa: E402
+from elements import feed, firms, firms_store, history, meteoalarm, meteoalarm_log, nrc, sources, swx, weather, wider  # noqa: E402
 from elements.common import country_name, health, load, now_utc, save  # noqa: E402
 from tic_doctrine import contract, geo, registers  # noqa: E402
 from tic_doctrine.history import first_run  # noqa: E402
@@ -105,6 +105,7 @@ def collect() -> dict:
         health(src, read_this_run(records, err, prev[k]), detail, when)
         summary[k] = detail
     summary["nws catch-up"] = caught_err or f"{len(caught)} alerts issued since {start}"
+    summary["space weather (Noisefloor's file)"] = collect_swx(when)
     fp = got["firms"][0]
     if fp is not prev["firms"] and fp.get("daily"):
         old = load("firms_daily.json", {})
@@ -112,6 +113,22 @@ def collect() -> dict:
         if new != old:
             save("firms_daily.json", new)  # committed: the baseline for fire anomalies (data/firms.json is not)
     return summary
+
+
+def collect_swx(when: str) -> str:
+    """Read Noisefloor's space weather file into data/swx.json (elements/swx.py). Its own files, not a health lane:
+    the feed and data/health.json are untouched. data/swx.json changes only when the file's content does;
+    this run's read (time, error) goes to data/swx_read.json, which is not committed. A failure here never stops
+    a run: the last record stays whole."""
+    old = (load("swx.json", {}) or {}).get("records")
+    try:
+        rec, err = swx.collect(old, datetime.now(timezone.utc))
+    except Exception as e:  # noqa: BLE001  a new reader must not cost the hour's other sources
+        rec, err = old or {}, f"{type(e).__name__}: {e}"
+    if rec is not old and rec != old:
+        save("swx.json", {"records": rec})
+    save("swx_read.json", {"read_at": when, "error": err})
+    return f"{swx.summary(rec)} ({err})" if err and rec else err or swx.summary(rec)
 
 
 def data() -> dict:
@@ -225,6 +242,9 @@ def build() -> dict:
     (OUT / "data" / "reactors.json").write_text(json.dumps(nrc.reactors_map(d["nrc_status"]["records"] or []),
                                                            ensure_ascii=False, separators=(",", ":")) + "\n",
                                                 encoding="utf-8", newline="\n")
+    sw = swx.site_file((load("swx.json", {}) or {}).get("records") or {}, load("swx_read.json", {}), now)
+    (OUT / "data" / "swx.json").write_text(json.dumps(sw, ensure_ascii=False, separators=(",", ":")) + "\n",
+                                           encoding="utf-8", newline="\n")
     (OUT / "data" / "fires.json").write_text(json.dumps(fires, ensure_ascii=False, separators=(",", ":")) + "\n",
                                              encoding="utf-8", newline="\n")
     (OUT / "data" / "meteoalarm.json").write_text(json.dumps(warnings_map(d["meteoalarm"]), ensure_ascii=False,

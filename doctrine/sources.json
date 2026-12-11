@@ -143,6 +143,39 @@
    "read": "2026-11-25"
   },
   {
+   "id": "noisefloor-swx",
+   "name": "Noisefloor's space weather file (contract nf-swx/1): NOAA Space Weather Prediction Center scales, indices, forecasts, watches and warnings, collected once by Noisefloor for every program of The Intelligence Company",
+   "licence": "NOAA content: \"The information on National Weather Service (NWS) Web pages are in the public domain, unless specifically noted otherwise, and may be used without charge for any lawful purpose so long as you do not: 1) claim it is your own (e.g., by claiming copyright for NWS information -- see below), 2) use it in a manner that implies an endorsement or affiliation with NOAA/NWS, or 3) modify its content and then present it as official government material.\" (weather.gov/disclaimer, the disclaimer NOAA's space weather pages link to, read 11 Dec 2026). The file names each source's own licence and credit under `sources`; Noisefloor's source register holds the terms of each product it reads.",
+   "use": "page only (events, levels and forecasts on the Space section and the map); not a feed lane. Elements reads this file and no space weather source itself",
+   "url": "https://noisefloor.theintelligence.company/data/swx/current.json",
+   "format": "JSON (scales G, S and R with level now, the value measured, the highest level in 24 hours and NOAA's forecast; episodes; alerts; NOAA's wording per level; sources)",
+   "updates": "at least hourly; a `generated` more than 3 hours old is treated as no reading",
+   "automated": "yes: a file published for the suite's other programs to read",
+   "read": "2026-12-11"
+  },
+  {
+   "id": "noaa-space-weather-scales",
+   "name": "NOAA Space Weather Scales (the G, S and R tables: descriptor, effects, physical measure and average frequency per level)",
+   "licence": "US public domain, on the terms quoted for noisefloor-swx (weather.gov/disclaimer, read 11 Dec 2026)",
+   "use": "quoted word for word beside each level: the copy in Noisefloor's file when it carries one, otherwise catalog/noaa_scales.json, the three tables as read from NOAA's page on 11 Dec 2026. Not fetched by Elements at run time",
+   "url": "https://www.spaceweather.gov/noaa-scales-explanation",
+   "format": "HTML tables",
+   "updates": "rarely",
+   "automated": "not read by Elements at run time",
+   "read": "2026-12-11"
+  },
+  {
+   "id": "wdc-kyoto-geomagnetic-poles",
+   "name": "World Data Center for Geomagnetism, Kyoto: geomagnetic (dipole) pole positions from IGRF-14",
+   "licence": "No licence stated on the page (not verified). Two pole positions for 2025 are used as reference values, credited; IGRF is the International Association of Geomagnetism and Aeronomy's public reference model",
+   "use": "reference values in elements/swx_draw.py (80.8N 72.8W and 80.8S 107.2E), for the line of geomagnetic latitude NOAA's scale names; read once, not fetched",
+   "url": "https://wdc.kugi.kyoto-u.ac.jp/poles/polesexp.html",
+   "format": "HTML table",
+   "updates": "with each IGRF generation (every 5 years)",
+   "automated": "not read at run time",
+   "read": "2026-12-11"
+  },
+  {
    "id": "iaea-pris",
    "name": "IAEA PRIS (Power Reactor Information System)",
    "licence": "IAEA site terms: reuse with acknowledgement and no implied endorsement, but databases are \"provided free of charge for educational and informational use\" and specific conditions may apply (iaea.org/about/disclaimer, undated, read 25 Nov 2026)",

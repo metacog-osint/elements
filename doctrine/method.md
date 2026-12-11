@@ -254,6 +254,61 @@ level, and a shutdown's reason, when an event notification gives it, is in that 
   does a failed status file. The map's reactor layer and the Nuclear tab show what was last read, with the lane's
   state.
 
+## Space weather storms
+Geomagnetic storms, solar radiation storms and radio blackouts are natural hazards with a start, a peak and an end,
+and NOAA's Space Weather Prediction Center rates each on its own scale from 1 to 5 (G, S and R). Elements treats
+them as events beside the others. On the page only, for now: they are not yet items in the feed or lines in the
+history log.
+
+**One reader, one file.** Elements fetches no space weather source. Noisefloor collects NOAA's products once for
+every program and publishes them as `data/swx/current.json` (contract `nf-swx/1`); `elements/swx.py` reads that file
+each run. A scale level is NOAA's classification and is shown as that. Elements computes no level and holds no
+threshold, and the effect text beside a level is NOAA's own wording for it, never Elements': the file's copy when
+it carries one, otherwise `catalog/noaa_scales.json`, NOAA's three scale tables word for word as read from NOAA's
+page on 11 Dec 2026. That text says what a level can do; it is not a report that it happened.
+
+**An event** is one spell at level 1 or above on one scale, with its highest level.
+- When the file lists `episodes`, those are the events: start, peak and end come from NOAA's own series crossing its
+  level-1 threshold, at the cadence NOAA measures them (a geomagnetic storm's are the bounds of 3-hour Kp windows).
+- When it does not, Elements opens an event at the first reading that shows a scale at level 1 or above, raises its
+  peak when a later reading is higher, and ends it at the first reading that shows level 0. Those times are the
+  readings', not the storm's, and the event says so. The file is not rebuilt on a fixed clock, so readings can be
+  hours apart. A flare that rises and falls between two readings is then not seen; the file's highest level and
+  largest flare of the past 24 hours are shown beside the level now, and are never turned into an event.
+
+**No reading is not quiet.** A file older than the time it says it stands for (`valid_for_s`, three hours), a file
+that marks its NOAA data stale, a failed read or a scale with no level opens nothing and ends nothing: the events
+stay as they were and the page says "no current reading". The page applies the same rule again when it is opened.
+
+**Forecasts stay forecasts.** NOAA's 3-day forecast and its watches and warnings are shown under "Forecast (NOAA)",
+each labelled a forecast. None opens an event. What an authority issued is Cordon's subject; the storm is Elements'.
+
+**How each is drawn, and what the shape cannot show.** None of these hazards is a point, and NOAA's scales place
+each one only in words. The shapes go as far as the words and no further (`elements/swx_draw.py`).
+- *Geomagnetic storm.* For G2 to G5 NOAA's scale gives a geomagnetic latitude as where aurora "has been seen as low
+  as", for example "(typically 55° geomagnetic lat.)" for G2. Elements reads the number out of NOAA's sentence for
+  the event's highest level and draws that latitude, north and south, as a dashed line with a faint tint toward the
+  pole. The line is computed on a centred dipole from the geomagnetic poles of IGRF-14 for 2025 (80.8°N 72.8°W and
+  80.8°S 107.2°E, as tabulated by the World Data Center for Geomagnetism, Kyoto). NOAA does not say which
+  geomagnetic coordinate system it means, and systems differ by a few degrees; "typically" is NOAA's word. The line
+  is not an aurora forecast and not the limit of the storm's effects on power grids, satellites or radio, which
+  NOAA's scale does not place on a map. For G1 NOAA names no latitude ("high latitudes"), so no line is drawn: a
+  mark sits on each geomagnetic pole.
+- *Radio blackout.* NOAA's scale places the effect "on sunlit side" of Earth and names no smaller area. Elements
+  shades the sunlit half of Earth at the flare's peak (where the times are the readings', at the reading that
+  showed the highest level, and the shape says so) and marks the point where the Sun was overhead (the
+  Astronomical Almanac's low-precision formulas, good to about 0.01 degrees). The edge is the day-night line at
+  that minute, not a measured limit: NOAA's scale does not say how the effect falls off toward the edge, and neither
+  does the shape. Without a peak time nothing is drawn.
+- *Solar radiation storm.* NOAA's scale places the effects in "the polar regions" and gives no boundary, so none
+  is drawn: a mark sits on each geomagnetic pole.
+The shapes take no pointer and are never used to place an event in a country or a state; the Area menu does not dim
+them.
+
+**Kept.** `data/swx.json` holds the levels of the last file read, the time of the first reading kept (`since`) and
+every event for 30 days after it ends; the page lists the last 7 days, and an empty list speaks only for the
+readings from `since` on. This run's read (time, error) is in `data/swx_read.json`, which is not committed.
+
 ## Not yet covered
 Weather warnings outside the US and Europe, volcanoes outside the US beyond GDACS's alerts, and radiation dose-rate
 monitoring. EPA RadNet still offers only whole-year CSV files per city (about 750 KB each, some 140 cities; re-checked

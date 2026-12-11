@@ -1,0 +1,771 @@
+{
+ "contract": "nf-swx/1",
+ "generated": "2026-12-10T18:05:00Z",
+ "valid_for_s": 10800,
+ "about": "https://noisefloor.theintelligence.company/methods.html",
+ "scale_reference": "https://www.swpc.noaa.gov/noaa-scales-explanation",
+ "scales": {
+  "G": {
+   "now": 2,
+   "text": "G2 (moderate)",
+   "kp": 6.0,
+   "kp_kind": "estimated",
+   "kp_window_end": "2026-12-10T21:00:00Z",
+   "kp_estimated_now": {
+    "kp": 6.0,
+    "time": "2026-12-10T18:01:00Z"
+   },
+   "max_24h": 2,
+   "kp_max_24h": 6.33,
+   "forecast": [
+    {
+     "day": "2026-12-11",
+     "max": 2,
+     "kp_max": 6.0
+    },
+    {
+     "day": "2026-12-12",
+     "max": 1,
+     "kp_max": 5.0
+    },
+    {
+     "day": "2026-12-13",
+     "max": 0,
+     "kp_max": 3.67
+    }
+   ],
+   "forecast_issued": "2026-12-10T12:30:00Z"
+  },
+  "R": {
+   "now": 0,
+   "text": "below R1",
+   "flare": "C1.1",
+   "flare_time": "2026-12-10T18:01:00Z",
+   "flare_peak": {
+    "class": "M5.2",
+    "time": "2026-12-10T09:42:00Z"
+   },
+   "max_24h": 2,
+   "forecast": [
+    {
+     "day": "2026-12-11",
+     "p_r1_r2": 55,
+     "p_r3_plus": 10
+    },
+    {
+     "day": "2026-12-12",
+     "p_r1_r2": 55,
+     "p_r3_plus": 10
+    },
+    {
+     "day": "2026-12-13",
+     "p_r1_r2": 50,
+     "p_r3_plus": 10
+    }
+   ]
+  },
+  "S": {
+   "now": 1,
+   "text": "S1 (minor)",
+   "pfu_10mev": 23.4,
+   "pfu_time": "2026-12-10T17:55:00Z",
+   "max_24h": 1,
+   "pfu_max_24h": 41.2,
+   "forecast": [
+    {
+     "day": "2026-12-11",
+     "p_s1_plus": 30
+    },
+    {
+     "day": "2026-12-12",
+     "p_s1_plus": 15
+    },
+    {
+     "day": "2026-12-13",
+     "p_s1_plus": 5
+    }
+   ]
+  },
+  "noaa_updated": "2026-12-10T18:00:00Z"
+ },
+ "indices": {
+  "kp_3h": [
+   {
+    "start": "2026-12-10T03:00:00Z",
+    "kp": 2.33,
+    "kind": "observed"
+   },
+   {
+    "start": "2026-12-10T06:00:00Z",
+    "kp": 2.0,
+    "kind": "observed"
+   },
+   {
+    "start": "2026-12-10T09:00:00Z",
+    "kp": 1.0,
+    "kind": "observed"
+   },
+   {
+    "start": "2026-12-10T12:00:00Z",
+    "kp": 1.0,
+    "kind": "observed"
+   },
+   {
+    "start": "2026-12-10T15:00:00Z",
+    "kp": 2.0,
+    "kind": "observed"
+   },
+   {
+    "start": "2026-12-10T18:00:00Z",
+    "kp": 1.33,
+    "kind": "observed"
+   },
+   {
+    "start": "2026-12-10T21:00:00Z",
+    "kp": 1.67,
+    "kind": "observed"
+   },
+   {
+    "start": "2026-12-11T00:00:00Z",
+    "kp": 1.67,
+    "kind": "estimated"
+   }
+  ],
+  "kp_forecast": [
+   {
+    "start": "2026-12-11T00:00:00Z",
+    "kp": 1.67
+   },
+   {
+    "start": "2026-12-11T03:00:00Z",
+    "kp": 1.33
+   },
+   {
+    "start": "2026-12-11T06:00:00Z",
+    "kp": 1.33
+   },
+   {
+    "start": "2026-12-11T09:00:00Z",
+    "kp": 1.33
+   },
+   {
+    "start": "2026-12-11T12:00:00Z",
+    "kp": 1.33
+   },
+   {
+    "start": "2026-12-11T15:00:00Z",
+    "kp": 1.33
+   },
+   {
+    "start": "2026-12-11T18:00:00Z",
+    "kp": 1.67
+   },
+   {
+    "start": "2026-12-11T21:00:00Z",
+    "kp": 1.67
+   }
+  ],
+  "kp_forecast_issued": "2026-12-11T00:30:00Z",
+  "f107": {
+   "sfu": 119.0,
+   "time": "2026-12-10T20:00:00Z",
+   "daily": [
+    {
+     "day": "2026-11-11",
+     "sfu": 132.0
+    },
+    {
+     "day": "2026-11-12",
+     "sfu": 116.0
+    },
+    {
+     "day": "2026-11-13",
+     "sfu": 119.0
+    },
+    {
+     "day": "2026-11-14",
+     "sfu": 124.0
+    },
+    {
+     "day": "2026-11-15",
+     "sfu": 122.0
+    },
+    {
+     "day": "2026-11-16",
+     "sfu": 123.0
+    },
+    {
+     "day": "2026-11-17",
+     "sfu": 121.0
+    },
+    {
+     "day": "2026-11-18",
+     "sfu": 118.0
+    },
+    {
+     "day": "2026-11-19",
+     "sfu": 107.0
+    },
+    {
+     "day": "2026-11-20",
+     "sfu": 103.0
+    },
+    {
+     "day": "2026-11-21",
+     "sfu": 99.0
+    },
+    {
+     "day": "2026-11-22",
+     "sfu": 94.0
+    },
+    {
+     "day": "2026-11-23",
+     "sfu": 90.0
+    },
+    {
+     "day": "2026-11-24",
+     "sfu": 88.0
+    },
+    {
+     "day": "2026-11-25",
+     "sfu": 87.0
+    },
+    {
+     "day": "2026-11-26",
+     "sfu": 87.0
+    },
+    {
+     "day": "2026-11-27",
+     "sfu": 91.0
+    },
+    {
+     "day": "2026-11-28",
+     "sfu": 101.0
+    },
+    {
+     "day": "2026-11-29",
+     "sfu": 102.0
+    },
+    {
+     "day": "2026-11-30",
+     "sfu": 102.0
+    },
+    {
+     "day": "2026-12-01",
+     "sfu": 108.0
+    },
+    {
+     "day": "2026-12-02",
+     "sfu": 114.0
+    },
+    {
+     "day": "2026-12-03",
+     "sfu": 127.0
+    },
+    {
+     "day": "2026-12-04",
+     "sfu": 122.0
+    },
+    {
+     "day": "2026-12-05",
+     "sfu": 137.0
+    },
+    {
+     "day": "2026-12-06",
+     "sfu": 136.0
+    },
+    {
+     "day": "2026-12-07",
+     "sfu": 125.0
+    },
+    {
+     "day": "2026-12-08",
+     "sfu": 121.0
+    },
+    {
+     "day": "2026-12-09",
+     "sfu": 119.0
+    },
+    {
+     "day": "2026-12-10",
+     "sfu": 119.0
+    }
+   ]
+  },
+  "ap": {
+   "observed": {
+    "day": "2026-12-09",
+    "ap": 7
+   },
+   "estimated": {
+    "day": "2026-12-10",
+    "ap": 6
+   },
+   "forecast": [
+    {
+     "day": "2026-12-11",
+     "ap": 5
+    },
+    {
+     "day": "2026-12-12",
+     "ap": 5
+    },
+    {
+     "day": "2026-12-13",
+     "ap": 12
+    }
+   ]
+  },
+  "outlook_27d": {
+   "issued": "2026-12-07T03:44:00Z",
+   "days": [
+    {
+     "day": "2026-12-07",
+     "f107": 135,
+     "ap": 8,
+     "kp_max": 3
+    },
+    {
+     "day": "2026-12-08",
+     "f107": 135,
+     "ap": 8,
+     "kp_max": 3
+    },
+    {
+     "day": "2026-12-09",
+     "f107": 130,
+     "ap": 12,
+     "kp_max": 4
+    },
+    {
+     "day": "2026-12-10",
+     "f107": 130,
+     "ap": 8,
+     "kp_max": 3
+    },
+    {
+     "day": "2026-12-11",
+     "f107": 125,
+     "ap": 5,
+     "kp_max": 2
+    },
+    {
+     "day": "2026-12-12",
+     "f107": 125,
+     "ap": 5,
+     "kp_max": 2
+    },
+    {
+     "day": "2026-12-13",
+     "f107": 120,
+     "ap": 12,
+     "kp_max": 4
+    },
+    {
+     "day": "2026-12-14",
+     "f107": 115,
+     "ap": 10,
+     "kp_max": 3
+    },
+    {
+     "day": "2026-12-15",
+     "f107": 110,
+     "ap": 10,
+     "kp_max": 3
+    },
+    {
+     "day": "2026-12-16",
+     "f107": 115,
+     "ap": 5,
+     "kp_max": 2
+    },
+    {
+     "day": "2026-12-17",
+     "f107": 120,
+     "ap": 5,
+     "kp_max": 2
+    },
+    {
+     "day": "2026-12-18",
+     "f107": 120,
+     "ap": 5,
+     "kp_max": 2
+    },
+    {
+     "day": "2026-12-19",
+     "f107": 125,
+     "ap": 5,
+     "kp_max": 2
+    },
+    {
+     "day": "2026-12-20",
+     "f107": 125,
+     "ap": 5,
+     "kp_max": 2
+    },
+    {
+     "day": "2026-12-21",
+     "f107": 125,
+     "ap": 5,
+     "kp_max": 2
+    },
+    {
+     "day": "2026-12-22",
+     "f107": 130,
+     "ap": 5,
+     "kp_max": 2
+    },
+    {
+     "day": "2026-12-23",
+     "f107": 130,
+     "ap": 5,
+     "kp_max": 2
+    },
+    {
+     "day": "2026-12-24",
+     "f107": 120,
+     "ap": 5,
+     "kp_max": 2
+    },
+    {
+     "day": "2026-12-25",
+     "f107": 125,
+     "ap": 20,
+     "kp_max": 5
+    },
+    {
+     "day": "2026-12-26",
+     "f107": 130,
+     "ap": 15,
+     "kp_max": 4
+    },
+    {
+     "day": "2026-12-27",
+     "f107": 130,
+     "ap": 8,
+     "kp_max": 3
+    },
+    {
+     "day": "2026-12-28",
+     "f107": 130,
+     "ap": 5,
+     "kp_max": 2
+    },
+    {
+     "day": "2026-12-29",
+     "f107": 125,
+     "ap": 5,
+     "kp_max": 2
+    },
+    {
+     "day": "2026-12-30",
+     "f107": 120,
+     "ap": 5,
+     "kp_max": 2
+    },
+    {
+     "day": "2026-12-31",
+     "f107": 120,
+     "ap": 10,
+     "kp_max": 3
+    },
+    {
+     "day": "2027-01-01",
+     "f107": 115,
+     "ap": 8,
+     "kp_max": 3
+    },
+    {
+     "day": "2027-01-02",
+     "f107": 115,
+     "ap": 8,
+     "kp_max": 3
+    }
+   ]
+  }
+ },
+ "solar_wind": {
+  "speed_km_s": 390.0,
+  "density_cm3": 2.22,
+  "bt_nt": 4.23,
+  "bz_nt": -2.49,
+  "time": "2026-12-11T01:59:00Z",
+  "bz_time": "2026-12-11T02:00:00Z",
+  "spacecraft": "SOLAR1"
+ },
+ "particles": {
+  "protons_10mev_pfu": 0.242,
+  "protons_time": "2026-12-11T01:55:00Z",
+  "electrons_2mev_pfu": 525.1,
+  "electrons_time": "2026-12-11T01:55:00Z",
+  "electrons_alert_pfu": 1000,
+  "satellite": "GOES-18"
+ },
+ "alerts": [
+  {
+   "id": "WARK06-612",
+   "kind": "warning",
+   "code": "WARK06",
+   "issued": "2026-12-10T16:40:00Z",
+   "headline": "WARNING: Geomagnetic K-index of 6 expected",
+   "source_url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings"
+  },
+  {
+   "id": "ALTK06-702",
+   "kind": "alert",
+   "code": "ALTK06",
+   "issued": "2026-12-10T15:12:00Z",
+   "headline": "ALERT: Geomagnetic K-index of 6",
+   "source_url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings"
+  },
+  {
+   "id": "WATA30-455",
+   "kind": "watch",
+   "code": "WATA30",
+   "issued": "2026-12-09T20:05:00Z",
+   "headline": "WATCH: Geomagnetic Storm Category G2 Predicted",
+   "source_url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings"
+  },
+  {
+   "id": "WARPX1-310",
+   "kind": "extended warning",
+   "code": "WARPX1",
+   "issued": "2026-12-10T12:02:00Z",
+   "headline": "EXTENDED WARNING: Proton 10MeV Integral Flux above 10pfu expected",
+   "source_url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings"
+  },
+  {
+   "id": "SUMX01-140",
+   "kind": "summary",
+   "code": "SUMX01",
+   "issued": "2026-12-10T10:05:00Z",
+   "headline": "SUMMARY: X-ray Event exceeded M5",
+   "source_url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings"
+  },
+  {
+   "id": "ALTEF3-3788",
+   "kind": "continued alert",
+   "code": "ALTEF3",
+   "issued": "2026-12-10T08:34:00Z",
+   "headline": "CONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu",
+   "source_url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings"
+  }
+ ],
+ "advisories": [],
+ "advisories_state": "not collected yet",
+ "scintillation": {
+  "s4_nowcast": {
+   "label": "Modelled S4 nowcast (ESA Space Weather Service, ISM model): a model output, not a measurement",
+   "credit": "Data provided by the European Space Agency (ESA) as part of its Space Safety Programme (S2P). (c) ESA",
+   "valid": "2026-12-11T00:00:00Z",
+   "captured": "2026-12-11T01:56:00Z",
+   "global_max": 0.207,
+   "cells_050": 0,
+   "cells_080": 0,
+   "max_24h": 0.505,
+   "hours_24h": 18,
+   "thresholds_note": "0.5 and 0.8 are ICAO's moderate and severe thresholds for amplitude scintillation; counts of model cells at or above them, not a measured effect",
+   "sectors": [
+    {
+     "sector": "Americas, high north latitudes",
+     "lat": [
+      60,
+      90
+     ],
+     "lon": [
+      -130,
+      -30
+     ],
+     "max_s4": 0.045,
+     "at": [
+      60.0,
+      -45.0
+     ],
+     "cells_050": 0,
+     "cells_080": 0
+    },
+    {
+     "sector": "Europe and Africa, high north latitudes",
+     "lat": [
+      60,
+      90
+     ],
+     "lon": [
+      -30,
+      60
+     ],
+     "max_s4": 0.043,
+     "at": [
+      60.0,
+      -30.0
+     ],
+     "cells_050": 0,
+     "cells_080": 0
+    }
+   ],
+   "stale": false,
+   "hourly": [
+    {
+     "valid": "2026-12-08T06:00:00Z",
+     "global_max": 0.118
+    },
+    {
+     "valid": "2026-12-08T07:00:00Z",
+     "global_max": 0.084
+    }
+   ]
+  },
+  "limb_s4": {
+   "day": "2026-12-09",
+   "label": "Limb S4 measured along radio-occultation paths, which reads higher than a ground receiver's S4",
+   "note": "The ray crosses the ionosphere edge-on over thousands of kilometres, so this is not a ground receiver's S4 and is never compared with the alert levels used for ground S4.",
+   "file": "https://github.com/metacog-osint/noise-floor/releases/download/swx-data-2026-12/2026-12-09.cosmic2-limb-s4.json",
+   "map": "https://noisefloor.theintelligence.company/data/limbs4/2026-12-09.json"
+  },
+  "roti": {
+   "day": "2026-12-09",
+   "label": "ROTI, a measured TEC fluctuation index at fixed stations",
+   "note": "A proxy for ionospheric irregularities from TEC fluctuations. It is not an S4 value and is never read against S4 alert levels.",
+   "file": "https://github.com/metacog-osint/noise-floor/releases/download/swx-data-2026-12/2026-12-09.ground-roti.json",
+   "map": "https://noisefloor.theintelligence.company/data/roti/2026-12-09.json"
+  }
+ },
+ "effects": {
+  "gnss": {
+   "text": "NOAA's scales are below the levels at which NOAA names satellite navigation effects (G3, S2 or R4).",
+   "level": "none",
+   "rules": []
+  },
+  "hf": {
+   "text": "NOAA's scales are below the levels at which NOAA names HF radio effects (R1, S1 or G2).",
+   "level": "none",
+   "rules": []
+  },
+  "satcom": {
+   "text": "NOAA's scales name satellite links only at G5 (uplink and downlink problems), and the level is below it.",
+   "level": "none",
+   "rules": []
+  },
+  "spacecraft": {
+   "text": "NOAA's scales are below the levels at which NOAA names effects on satellite operations (G1 or S2), and electron flux is under NOAA's alert level.",
+   "level": "none",
+   "rules": []
+  },
+  "stale": false,
+  "method": "https://noisefloor.theintelligence.company/methods.html",
+  "reference": "https://www.swpc.noaa.gov/noaa-scales-explanation"
+ },
+ "sources": [
+  {
+   "id": "noaa-swpc",
+   "publisher": "NOAA Space Weather Prediction Center",
+   "licence": "US Government work, public domain",
+   "credit": "NOAA Space Weather Prediction Center",
+   "url": "https://www.swpc.noaa.gov/",
+   "fetched": "2026-12-10T18:05:00Z",
+   "stale": false,
+   "feeds": [
+    {
+     "name": "scales",
+     "url": "https://services.swpc.noaa.gov/products/noaa-scales.json",
+     "stale": false,
+     "error": null
+    },
+    {
+     "name": "kp",
+     "url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index.json",
+     "stale": false,
+     "error": null
+    },
+    {
+     "name": "kp_forecast",
+     "url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index-forecast.json",
+     "stale": false,
+     "error": null
+    },
+    {
+     "name": "kp_1m",
+     "url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json",
+     "stale": false,
+     "error": null
+    },
+    {
+     "name": "forecast_3day",
+     "url": "https://services.swpc.noaa.gov/text/3-day-forecast.txt",
+     "stale": false,
+     "error": null
+    },
+    {
+     "name": "geomag",
+     "url": "https://services.swpc.noaa.gov/text/3-day-geomag-forecast.txt",
+     "stale": false,
+     "error": null
+    },
+    {
+     "name": "alerts",
+     "url": "https://services.swpc.noaa.gov/products/alerts.json",
+     "stale": false,
+     "error": null
+    },
+    {
+     "name": "flares",
+     "url": "https://services.swpc.noaa.gov/json/goes/primary/xray-flares-7-day.json",
+     "stale": false,
+     "error": null
+    },
+    {
+     "name": "flare_latest",
+     "url": "https://services.swpc.noaa.gov/json/goes/primary/xray-flares-latest.json",
+     "stale": false,
+     "error": null
+    },
+    {
+     "name": "protons",
+     "url": "https://services.swpc.noaa.gov/json/goes/primary/integral-protons-7-day.json",
+     "stale": false,
+     "error": null
+    },
+    {
+     "name": "electrons",
+     "url": "https://services.swpc.noaa.gov/json/goes/primary/integral-electrons-7-day.json",
+     "stale": false,
+     "error": null
+    },
+    {
+     "name": "wind",
+     "url": "https://services.swpc.noaa.gov/json/rtsw/rtsw_wind_1m.json",
+     "stale": false,
+     "error": null
+    },
+    {
+     "name": "mag",
+     "url": "https://services.swpc.noaa.gov/json/rtsw/rtsw_mag_1m.json",
+     "stale": false,
+     "error": null
+    },
+    {
+     "name": "f107",
+     "url": "https://services.swpc.noaa.gov/json/f107_cm_flux.json",
+     "stale": false,
+     "error": null
+    },
+    {
+     "name": "outlook_27d",
+     "url": "https://services.swpc.noaa.gov/text/27-day-outlook.txt",
+     "stale": false,
+     "error": null
+    }
+   ]
+  },
+  {
+   "id": "esa-swe-scint",
+   "publisher": "European Space Agency, Space Weather Service (ISM nowcast)",
+   "licence": "ESA S2P Space Weather Data Terms: derived products allowed with credit; raw grids not passed on",
+   "credit": "Data provided by the European Space Agency (ESA) as part of its Space Safety Programme (S2P). (c) ESA",
+   "url": "https://swe.ssa.esa.int/",
+   "fetched": "2026-12-10T18:05:00Z",
+   "stale": false,
+   "error": null
+  }
+ ]
+}

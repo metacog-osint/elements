@@ -242,7 +242,7 @@ class TestWorkflowLanes(unittest.TestCase):
                  if x.strip() and not x.startswith("#")]
         outputs = [x for x in lines if x not in NOT_RUN_OUTPUTS]
         self.assertEqual(sorted(outputs), sorted(["site/", "data/firms.json", ".firms-cells/", "data/meteoalarm.json",
-                                                  "data/nws_recent.json"]))
+                                                  "data/nws_recent.json", "data/swx_read.json"]))
         for x in outputs:
             self.assertTrue(any(x == f or x.startswith(f) for f in folders), x)
 

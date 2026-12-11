@@ -9,7 +9,7 @@
   --f1: #f06fa0; --f2: #d6338a; --f3: #a3136f; --f4: #5f0a4a;
   --wildfire: #9a3412;
   --cems: #0b7285; --nhc: #14181f; --mark-edge: rgba(20, 24, 31, .55); --bar: #3b5b85;
-  --nrc: #5f3dc4;
+  --nrc: #5f3dc4; --swx: #1864ab;
   --radius: 10px; --gap: 16px;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color-scheme: light;
 }
@@ -20,7 +20,7 @@
     --on-green: #0f1318; --on-orange: #0f1318; --on-red: #0f1318;
     --f1: #a33a78; --f2: #cf4596; --f3: #f06cb4; --f4: #ffb3dd;
     --wildfire: #fdba74;
-    --cems: #3bc9db; --nhc: #f3f4f6; --mark-edge: rgba(0, 0, 0, .6); --bar: #7fa6d9; --nrc: #b197fc; color-scheme: dark; }
+    --cems: #3bc9db; --nhc: #f3f4f6; --mark-edge: rgba(0, 0, 0, .6); --bar: #7fa6d9; --nrc: #b197fc; --swx: #74c0fc; color-scheme: dark; }
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--ink); font-size: 16px; line-height: 1.5; }
@@ -113,6 +113,19 @@ a { color: var(--link); }
 .leaflet-marker-icon.ts-icon { line-height: 24px; }
 .leaflet-marker-icon.ts-icon::before { left: 0; right: 0; top: 3px; bottom: 3px; border-radius: 9px;
   box-shadow: 0 0 0 1.5px var(--panel); }
+/* Space weather storms: one blue, apart from every alert colour. Labels are 20 px high pills; the shapes take no pointer. */
+.swx-label { border-radius: 10px; font-size: 11px; font-weight: 600; line-height: 20px; text-align: center; white-space: nowrap;
+  background: var(--panel); color: var(--swx); box-shadow: 0 0 0 1.5px var(--swx); }
+.legend .lg-swx { display: inline-block; width: 26px; line-height: 16px; margin-right: 6px; }
+.legend .swx-line { display: inline-block; width: 22px; height: 0; border-top: 2px dashed var(--swx); margin-right: 5px; vertical-align: 4px; }
+.legend .swx-day { display: inline-block; width: 14px; height: 10px; margin-right: 5px; vertical-align: -1px; border: 1.2px dotted var(--swx);
+  background: color-mix(in srgb, var(--swx) 12%, transparent); }
+.swx-h3 { font-size: 15px; margin: 14px 0 4px; }
+.swx-q { margin-top: 2px; }
+.swx-words summary { cursor: pointer; font-size: 13px; color: var(--muted); min-height: 24px; padding-top: 3px; }
+#swx-map-note { margin: 0; padding: 0 14px 10px; }
+#swx-map-note:empty { display: none; }
+#swx-forecast table + table { margin-top: 12px; }
 .dmsw { display: inline-block; width: 11px; height: 11px; margin-right: 6px; vertical-align: -1px; border: 1px solid var(--mark-edge); }
 .nhc-icon { border-radius: 50%; background: var(--nhc); color: var(--panel); font-size: 10px; font-weight: 700;
   line-height: 26px; text-align: center; box-shadow: 0 0 0 2px var(--panel); }
