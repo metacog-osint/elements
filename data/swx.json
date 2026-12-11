@@ -1,13 +1,13 @@
 {
  "records": {
   "contract": "nf-swx/1",
-  "generated": "2026-12-11T03:01:23Z",
+  "generated": "2026-12-11T03:27:04Z",
   "current": true,
   "since": "2026-12-11T02:03:00Z",
   "valid_for_s": 10800,
   "noaa_stale": false,
   "stale_sources": [],
-  "noaa_updated": "2026-12-11T03:00:00Z",
+  "noaa_updated": "2026-12-11T03:24:00Z",
   "episodes_from": "file",
   "now": {
    "G": {
@@ -16,7 +16,7 @@
     "kp": 1.33,
     "kp_kind": "estimated",
     "kp_window_end": "2026-12-11T06:00:00Z",
-    "kp_max_24h": 2.33,
+    "kp_max_24h": 3.0,
     "forecast_issued": "2026-12-11T00:30:00Z",
     "forecast": [
      {
@@ -39,8 +39,8 @@
    "S": {
     "level": 0,
     "max_24h": 0,
-    "pfu_10mev": 0.23,
-    "pfu_time": "2026-12-11T02:50:00Z",
+    "pfu_10mev": 0.218,
+    "pfu_time": "2026-12-11T03:15:00Z",
     "pfu_max_24h": 0.362,
     "forecast": [
      {
@@ -60,8 +60,8 @@
    "R": {
     "level": 0,
     "max_24h": 0,
-    "flare": "B5.6",
-    "flare_time": "2026-12-11T02:58:00Z",
+    "flare": "B5.3",
+    "flare_time": "2026-12-11T03:24:00Z",
     "flare_max_24h": {
      "class": "C2.0",
      "time": "2026-12-10T18:39:00Z"
@@ -88,17 +88,17 @@
   "notices": [],
   "effects": {
    "gnss": {
-    "text": "NOAA's scales are below the levels at which NOAA names satellite navigation effects (G3, S2 or R4).",
+    "text": "NOAA's scales are below the levels at which NOAA names satellite navigation effects (G3, S2 or R4). No ICAO space weather centre has a GNSS advisory in force.",
     "level": "none",
     "rules": []
    },
    "hf": {
-    "text": "NOAA's scales are below the levels at which NOAA names HF radio effects (R1, S1 or G2).",
+    "text": "NOAA's scales are below the levels at which NOAA names HF radio effects (R1, S1 or G2). No ICAO space weather centre has an HF radio advisory in force.",
     "level": "none",
     "rules": []
    },
    "satcom": {
-    "text": "NOAA's scales name satellite links only at G5 (uplink and downlink problems), and the level is below it.",
+    "text": "NOAA's scales name satellite links only at G5 (uplink and downlink problems), and the level is below it. No ICAO space weather centre has a SATCOM advisory in force.",
     "level": "none",
     "rules": []
    },
@@ -118,7 +118,7 @@
     "licence": "US Government work, public domain",
     "credit": "NOAA Space Weather Prediction Center",
     "url": "https://www.swpc.noaa.gov/",
-    "fetched": "2026-12-11T03:01:23Z",
+    "fetched": "2026-12-11T03:27:04Z",
     "stale": false,
     "feeds": [
      {
@@ -242,6 +242,16 @@
     "credit": "Matzka, J., Stolle, C., Yamazaki, Y., Bronkalla, O. and Morschhauser, A., 2021. The geomagnetic Kp index and derived indices of geomagnetic activity. Space Weather, https://doi.org/10.1029/2020SW002641. F10.7: Dominion Radio Astrophysical Observatory and Natural Resources Canada, as distributed in GFZ's file.",
     "url": "https://kp.gfz.de/en/data",
     "fetched": "2026-12-11T03:01:23Z",
+    "stale": false,
+    "error": null
+   },
+   {
+    "id": "icao-swx-advisories",
+    "publisher": "ICAO space weather centres (SWPC, PECASUS, ACFJ, CRC), through NOAA's National Weather Service bulletin server",
+    "licence": "SWPC: US Government work, public domain. PECASUS, ACFJ and CRC: no terms stated for the advisories; facts credited to the issuing centre",
+    "credit": "NOAA Space Weather Prediction Center (SWPC), ICAO space weather centre; PECASUS consortium, led by the Finnish Meteorological Institute, ICAO space weather centre; ACFJ consortium (Australia, Canada, France and Japan), ICAO space weather centre; CRC consortium (China and Russia), ICAO space weather centre",
+    "url": "https://tgftp.nws.noaa.gov/data/raw/fn/",
+    "fetched": "2026-12-11T03:27:04Z",
     "stale": false,
     "error": null
    }
