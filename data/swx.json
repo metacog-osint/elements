@@ -1,13 +1,15 @@
 {
  "records": {
   "contract": "nf-swx/1",
-  "generated": "2026-12-11T04:24:26Z",
+  "generated": "2026-12-11T04:54:51Z",
   "current": true,
   "since": "2026-12-11T02:03:00Z",
   "valid_for_s": 10800,
   "noaa_stale": false,
-  "stale_sources": [],
-  "noaa_updated": "2026-12-11T04:21:00Z",
+  "stale_sources": [
+   "nairas-iswa"
+  ],
+  "noaa_updated": "2026-12-11T04:52:00Z",
   "episodes_from": "file",
   "now": {
    "G": {
@@ -39,8 +41,8 @@
    "S": {
     "level": 0,
     "max_24h": 0,
-    "pfu_10mev": 0.255,
-    "pfu_time": "2026-12-11T04:15:00Z",
+    "pfu_10mev": 0.202,
+    "pfu_time": "2026-12-11T04:45:00Z",
     "pfu_max_24h": 0.362,
     "forecast": [
      {
@@ -60,8 +62,8 @@
    "R": {
     "level": 0,
     "max_24h": 0,
-    "flare": "B8.5",
-    "flare_time": "2026-12-11T04:20:00Z",
+    "flare": "B7.2",
+    "flare_time": "2026-12-11T04:51:00Z",
     "flare_max_24h": {
      "class": "C2.0",
      "time": "2026-12-10T18:39:00Z"
@@ -118,7 +120,7 @@
     "licence": "US Government work, public domain",
     "credit": "NOAA Space Weather Prediction Center",
     "url": "https://www.swpc.noaa.gov/",
-    "fetched": "2026-12-11T04:24:26Z",
+    "fetched": "2026-12-11T04:54:51Z",
     "stale": false,
     "feeds": [
      {
@@ -222,6 +224,60 @@
       "url": "https://services.swpc.noaa.gov/text/daily-geomagnetic-indices.txt",
       "stale": false,
       "error": null
+     },
+     {
+      "name": "geo_mag_primary",
+      "url": "https://services.swpc.noaa.gov/json/goes/primary/magnetometers-7-day.json",
+      "stale": false,
+      "error": null
+     },
+     {
+      "name": "geo_mag_secondary",
+      "url": "https://services.swpc.noaa.gov/json/goes/secondary/magnetometers-7-day.json",
+      "stale": false,
+      "error": null
+     },
+     {
+      "name": "geo_electrons_secondary",
+      "url": "https://services.swpc.noaa.gov/json/goes/secondary/integral-electrons-7-day.json",
+      "stale": false,
+      "error": null
+     },
+     {
+      "name": "geo_fluence_primary",
+      "url": "https://services.swpc.noaa.gov/json/goes/primary/integral-electron-fluence-7-day.json",
+      "stale": false,
+      "error": null
+     },
+     {
+      "name": "geo_fluence_secondary",
+      "url": "https://services.swpc.noaa.gov/json/goes/secondary/integral-electron-flueuce-7-day.json",
+      "stale": false,
+      "error": null
+     },
+     {
+      "name": "geo_differential",
+      "url": "https://services.swpc.noaa.gov/json/goes/primary/differential-electrons-1-day.json",
+      "stale": false,
+      "error": null
+     },
+     {
+      "name": "geo_longitudes",
+      "url": "https://services.swpc.noaa.gov/json/goes/satellite-longitudes.json",
+      "stale": false,
+      "error": null
+     },
+     {
+      "name": "geo_refm",
+      "url": "https://services.swpc.noaa.gov/text/relativistic-electron-fluence-tabular.txt",
+      "stale": false,
+      "error": null
+     },
+     {
+      "name": "geo_refm_stats",
+      "url": "https://services.swpc.noaa.gov/text/relativistic-electron-fluence-statistics.txt",
+      "stale": false,
+      "error": null
      }
     ]
    },
@@ -251,9 +307,29 @@
     "licence": "SWPC: US Government work, public domain. PECASUS, ACFJ and CRC: no terms stated for the advisories; facts credited to the issuing centre",
     "credit": "NOAA Space Weather Prediction Center (SWPC), ICAO space weather centre; PECASUS consortium, led by the Finnish Meteorological Institute, ICAO space weather centre; ACFJ consortium (Australia, Canada, France and Japan), ICAO space weather centre; CRC consortium (China and Russia), ICAO space weather centre",
     "url": "https://tgftp.nws.noaa.gov/data/raw/fn/",
-    "fetched": "2026-12-11T04:24:26Z",
+    "fetched": "2026-12-11T04:54:51Z",
     "stale": false,
     "error": null
+   },
+   {
+    "id": "oulu-nm",
+    "publisher": "Sodankyla Geophysical Observatory, University of Oulu (Oulu Cosmic Ray Station)",
+    "licence": "Research, educational and public non-commercial services, with acknowledgement (cosmicrays.oulu.fi/readme.html)",
+    "credit": "Oulu neutron monitor data: cosmicrays.oulu.fi and the Sodankyla Geophysical Observatory, University of Oulu, Finland. Dome C neutron monitor data: cosmicrays.oulu.fi and the Sodankyla Geophysical Observatory, University of Oulu; obtained due to support of the French-Italian Concordia Station (IPEV program n903 and PNRA Project LTCPAA PNRA14_00091)",
+    "url": "https://cosmicrays.oulu.fi/",
+    "fetched": "2026-12-11T04:54:51Z",
+    "stale": false,
+    "error": null
+   },
+   {
+    "id": "nairas-iswa",
+    "publisher": "NASA Langley Research Center (NAIRAS model), run and served by NASA's CCMC (iSWA)",
+    "licence": "NASA model output, free to use with the credit CCMC asks for; research quality",
+    "credit": "Simulation results have been provided by the Community Coordinated Modeling Center (CCMC) at Goddard Space Flight Center through their publicly available simulation services (https://ccmc.gsfc.nasa.gov). The NAIRAS Model was developed by the NAIRAS team at NASA Langley Research Center.",
+    "url": "https://ccmc.gsfc.nasa.gov/tools/ISWA/",
+    "fetched": null,
+    "stale": true,
+    "error": "HTTP Error 403: Forbidden"
    },
    {
     "id": "drao-f107",
@@ -261,7 +337,7 @@
     "licence": "Government of Canada terms: reproduction for non-commercial purposes with title, author and source",
     "credit": "10.7 cm solar radio flux (daily flux values), Solar Radio Monitoring Program, National Research Council Canada and Natural Resources Canada; a copy of the version available at https://www.spaceweather.gc.ca/solar_flux_data/daily_flux_values/fluxtable.txt",
     "url": "https://www.spaceweather.gc.ca/forecast-prevision/solar-solaire/solarflux/sx-5-en.php",
-    "fetched": "2026-12-11T04:24:26Z",
+    "fetched": "2026-12-11T04:54:51Z",
     "stale": false,
     "error": null
    },
@@ -271,7 +347,7 @@
     "licence": "CC BY 4.0",
     "credit": "The results presented in this document rely on data collected by the Solar Radio Monitoring Program (https://www.spaceweather.gc.ca/forecast-prevision/solar-solaire/solarflux/sx-en.php) with additional processing described in Kuester et al. 2026 (https://doi.org/10.1029/2025EA004854).",
     "url": "https://lasp.colorado.edu/lisird/data/lasp_filtered_drao_f107",
-    "fetched": "2026-12-11T04:24:26Z",
+    "fetched": "2026-12-11T04:54:51Z",
     "stale": false,
     "error": null
    },
@@ -281,7 +357,7 @@
     "licence": "US Government work, public domain",
     "credit": "NOAA Space Weather Prediction Center",
     "url": "https://services.swpc.noaa.gov/text/45-day-forecast.txt",
-    "fetched": "2026-12-11T04:24:26Z",
+    "fetched": "2026-12-11T04:54:51Z",
     "stale": false,
     "error": null
    },
@@ -292,7 +368,7 @@
     "credit": "NOAA Space Weather Prediction Center",
     "url": "https://www.swpc.noaa.gov/products/d-region-absorption-predictions-d-rap",
     "kind": "model",
-    "fetched": "2026-12-11T04:24:26Z",
+    "fetched": "2026-12-11T04:54:51Z",
     "stale": false,
     "error": null
    },
@@ -303,7 +379,153 @@
     "credit": "WSPR spots reported to WSPRnet.org by their operators, queried through wspr.live",
     "url": "https://wspr.live/",
     "kind": "measurement",
-    "fetched": "2026-12-11T04:24:26Z",
+    "fetched": "2026-12-11T04:54:51Z",
+    "stale": false,
+    "error": null
+   },
+   {
+    "id": "ccmc-iswa-swmf",
+    "publisher": "NASA Community Coordinated Modeling Center (CCMC), iSWA: Space Weather Modeling Framework real-time run (model by the University of Michigan)",
+    "licence": "No licence stated. CCMC asks for acknowledgement and says real-time outputs are of prototyping quality, for research context",
+    "credit": "We acknowledge the Community Coordinated Modeling Center (CCMC) at Goddard Space Flight Center for the use of ISWA, https://ccmc.gsfc.nasa.gov/tools/ISWA/. Model: Space Weather Modeling Framework (SWMF), University of Michigan, real-time run SWMF2023.",
+    "url": "https://ccmc.gsfc.nasa.gov/tools/ISWA/",
+    "fetched": "2026-12-11T04:54:51Z",
+    "stale": false,
+    "error": null
+   },
+   {
+    "id": "swpc-ovation",
+    "publisher": "NOAA Space Weather Prediction Center (OVATION Prime aurora model)",
+    "kind": "model",
+    "licence": "US Government work, public domain",
+    "credit": "NOAA Space Weather Prediction Center",
+    "url": "https://www.swpc.noaa.gov/products/aurora-30-minute-forecast",
+    "fetched": "2026-12-11T04:54:51Z",
+    "stale": false,
+    "error": null
+   },
+   {
+    "id": "swpc-geoelectric",
+    "publisher": "NOAA Space Weather Prediction Center with Natural Resources Canada, USGS and NASA CCMC (geoelectric field models)",
+    "kind": "model",
+    "licence": "US Government work, public domain; inputs credited as NOAA credits them",
+    "credit": "NOAA Space Weather Prediction Center, with Natural Resources Canada, the U.S. Geological Survey and NASA CCMC. Magnetic observatories: U.S. Geological Survey and Natural Resources Canada. 1-D conductivity models for the United States: Electric Power Research Institute (EPRI Product ID 3002019425). Interpolation method (Spherical Elementary Current Systems): Finnish Meteorological Institute",
+    "url": "https://www.swpc.noaa.gov/products/geoelectric-field-models-1-minute",
+    "fetched": "2026-12-11T04:54:51Z",
+    "stale": false,
+    "error": null
+   },
+   {
+    "id": "gfz-hpo",
+    "publisher": "GFZ Helmholtz Centre for Geosciences, Geomagnetic Observatory Niemegk",
+    "licence": "CC BY 4.0",
+    "credit": "GFZ German Research Centre for Geosciences, Hpo index: Yamazaki, Y., Matzka, J., da Silva, M.V., Kervalishvili, G., Korte, M., Rauberg, J., 2024. Assessment of geomagnetic activity for the Kp=9 \"Gannon Storm\" in May 2024 based on version 3.0 Hpo Indices. ESS Open Archive, https://doi.org/10.22541/essoar.171838396.68563140/v1. Data: Matzka, J., Bronkalla, O., da Silva, M.V., Kervalishvili, G., Rauberg, J., Korte, M. and Yamazaki, Y., 2024. Geomagnetic Hpo index. V. 3.0. GFZ Data Services, https://doi.org/10.5880/Hpo.0003",
+    "url": "https://kp.gfz.de/en/hp30-hp60",
+    "members": [
+     "hp30",
+     "hp60"
+    ],
+    "fetched": "2026-12-11T04:54:51Z",
+    "stale": false,
+    "error": null
+   },
+   {
+    "id": "usgs-dst",
+    "publisher": "U.S. Geological Survey, Geomagnetism Program",
+    "licence": "US Government work, public domain",
+    "credit": "Credit: U.S. Geological Survey",
+    "url": "https://geomag.usgs.gov/ws/docs",
+    "members": [
+     "dst_usgs"
+    ],
+    "fetched": "2026-12-11T04:54:51Z",
+    "stale": false,
+    "error": null
+   },
+   {
+    "id": "usgs-obs",
+    "publisher": "U.S. Geological Survey, Geomagnetism Program",
+    "licence": "US Government work, public domain",
+    "credit": "Credit: U.S. Geological Survey",
+    "url": "https://geomag.usgs.gov/ws/observatories/",
+    "members": [
+     "usgs_observatories"
+    ],
+    "fetched": "2026-12-11T04:54:51Z",
+    "stale": false,
+    "error": null
+   },
+   {
+    "id": "nrcan-zones",
+    "publisher": "Natural Resources Canada (NRCan), Canadian Space Weather Forecast Centre",
+    "licence": "Government of Canada terms: reproduction for non-commercial purposes with the title, the author and a link to the original",
+    "credit": "Magnetic Activity Review and Forecast, Natural Resources Canada (NRCan). This is a copy of the version available at https://www.spaceweather.gc.ca/forecast-prevision/short-court/zone-en.php",
+    "url": "https://www.spaceweather.gc.ca/forecast-prevision/short-court/zone-en.php",
+    "members": [
+     "zones_canada"
+    ],
+    "fetched": "2026-12-11T04:54:51Z",
+    "stale": false,
+    "error": null
+   },
+   {
+    "id": "fmi-r-index",
+    "publisher": "Finnish Meteorological Institute (FMI)",
+    "licence": "CC BY 4.0",
+    "credit": "Copyright Finnish Meteorological Institute. Licensed under Creative Commons BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+    "url": "https://space.fmi.fi/MIRACLE/RWC/",
+    "members": [
+     "fmi_r"
+    ],
+    "fetched": "2026-12-11T04:54:51Z",
+    "stale": false,
+    "error": null
+   },
+   {
+    "id": "fmi-iuil",
+    "publisher": "Finnish Meteorological Institute (FMI), IMAGE magnetometer network",
+    "licence": "CC BY 4.0",
+    "credit": "IMAGE electrojet indicators, based on FMI magnetometer data, Finnish Meteorological Institute, CC BY 4.0",
+    "url": "https://space.fmi.fi/image/realtime/UT/",
+    "members": [
+     "image_iu_il"
+    ],
+    "fetched": "2026-12-11T04:54:51Z",
+    "stale": false,
+    "error": null
+   },
+   {
+    "id": "dtu-pc",
+    "publisher": "DTU Space, Technical University of Denmark",
+    "licence": "CC BY 4.0",
+    "credit": "Polar Cap North (PCN) index, quick-look values from the Qaanaaq (THL) observatory, DTU Space, CC BY 4.0",
+    "url": "https://ftp.space.dtu.dk/WDC/indices/pcn/PCN_quicklook/",
+    "members": [
+     "pcn"
+    ],
+    "fetched": "2026-12-11T04:54:51Z",
+    "stale": false,
+    "error": null
+   },
+   {
+    "id": "nrcan-swx-atom",
+    "publisher": "Space Weather Canada, Natural Resources Canada (Canadian Space Weather Forecast Centre)",
+    "licence": "Canada.ca terms and conditions: reproduction in whole or in part for non-commercial purposes, with the title, the author and a statement that it is a copy of the version at its address",
+    "credit": "\"Space Weather Alerts\", Space Weather Canada, Natural Resources Canada. This is a copy of the version available at https://www.spaceweather.gc.ca/atom/feed-en.xml",
+    "url": "https://www.spaceweather.gc.ca/atom/feed-en.xml",
+    "terms": "https://www.canada.ca/en/transparency/terms.html",
+    "fetched": "2026-12-11T04:54:51Z",
+    "stale": false,
+    "error": null
+   },
+   {
+    "id": "sidc-rwc-products",
+    "publisher": "Solar Influences Data analysis Center (SIDC), Royal Observatory of Belgium, RWC Belgium",
+    "licence": "Royal Observatory of Belgium data policy: private, educational or scientific purposes, with the source address and the name of the project; commercial use only with written consent",
+    "credit": "Source: SIDC, Royal Observatory of Belgium (RWC Belgium), https://www.sidc.be/ (each notice gives its own address)",
+    "url": "https://www.sidc.be/",
+    "terms": "https://www.astro.oma.be/en/information/data-policy/",
+    "fetched": "2026-12-11T04:54:51Z",
     "stale": false,
     "error": null
    }
