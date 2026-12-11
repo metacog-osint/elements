@@ -1075,29 +1075,28 @@
    ]
   },
   {
-   "id": "KEKA.FZ.A.0002.2026",
-   "event": "Freeze Watch",
+   "id": "KEKA.FZ.W.0013.2026",
+   "event": "Freeze Warning",
    "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
+   "urgency": "Expected",
+   "certainty": "Likely",
    "sender": "NWS Eureka CA",
    "areas": [
+    "Interior Del Norte",
     "Northern Coastal Humboldt",
     "Southwestern Humboldt",
     "Northeastern Interior Humboldt",
-    "Southeastern Interior Humboldt",
-    "Coastal Del Norte",
-    "Interior Del Norte"
+    "Southeastern Interior Humboldt"
    ],
    "counties": [
     "06015",
     "06023"
    ],
-   "sent": "2026-12-10T23:02:00Z",
-   "first_sent": "2026-12-10T21:38:00Z",
+   "sent": "2026-12-11T19:59:00Z",
+   "first_sent": "2026-12-11T19:59:00Z",
    "onset": "2026-12-12T05:00:00Z",
    "ends": "2026-12-12T17:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d2db6041bc72f0863d75216bdd9d3700c2166749.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4fd1b843c4616d8b956430aae8385f38f1ecca86.002.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -1363,33 +1362,6 @@
    ]
   },
   {
-   "id": "PAFG.UP.W.1637.2026",
-   "event": "Heavy Freezing Spray Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Fairbanks AK",
-   "areas": [
-    "Sledge Island to Wales greater than 15 NM"
-   ],
-   "counties": [
-    "58854"
-   ],
-   "sent": "2026-12-11T12:46:00Z",
-   "first_sent": "2026-12-11T12:46:00Z",
-   "onset": "2026-12-11T12:00:00Z",
-   "ends": "2026-12-12T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.691cb56499f205c435f0351d25de3139f3839013.017.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFG.UP.W.1625.2026",
    "event": "Heavy Freezing Spray Warning",
    "severity": "Severe",
@@ -1407,6 +1379,33 @@
    "onset": "2026-12-11T12:00:00Z",
    "ends": "2026-12-12T14:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.691cb56499f205c435f0351d25de3139f3839013.007.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFG.UP.W.1637.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Fairbanks AK",
+   "areas": [
+    "Sledge Island to Wales greater than 15 NM"
+   ],
+   "counties": [
+    "58854"
+   ],
+   "sent": "2026-12-11T12:46:00Z",
+   "first_sent": "2026-12-11T12:46:00Z",
+   "onset": "2026-12-11T12:00:00Z",
+   "ends": "2026-12-12T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.691cb56499f205c435f0351d25de3139f3839013.017.2",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -2191,81 +2190,6 @@
    ]
   },
   {
-   "id": "KPQR.WS.W.0005.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Portland OR",
-   "areas": [
-    "North Oregon Cascades",
-    "Cascades of Marion and Linn Counties",
-    "Cascades of Lane County",
-    "South Washington Cascades"
-   ],
-   "counties": [
-    "41005",
-    "41027",
-    "41039",
-    "41043",
-    "41047",
-    "41051",
-    "53011",
-    "53015",
-    "53059"
-   ],
-   "sent": "2026-12-11T07:22:00Z",
-   "first_sent": "2026-12-09T17:57:00Z",
-   "onset": "2026-12-10T21:00:00Z",
-   "ends": "2026-12-12T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2193306ddb47e8dfdfa7150464a55bbc7fdbd04a.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -122.1951,
-     45.1605
-    ],
-    [
-     -121.656,
-     45.5118
-    ],
-    [
-     -122.8976,
-     43.9283
-    ],
-    [
-     -122.5372,
-     44.4889
-    ],
-    [
-     -122.5763,
-     44.9009
-    ],
-    [
-     -122.4174,
-     45.5477
-    ],
-    [
-     -122.486,
-     45.7717
-    ],
-    [
-     -122.6785,
-     46.1968
-    ],
-    [
-     -121.9532,
-     46.0248
-    ]
-   ],
-   "lon": -122.377,
-   "lat": 45.281,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFG.WS.W.0031.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -2438,6 +2362,81 @@
    ],
    "lon": -122.032,
    "lat": 47.294,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPQR.WS.W.0005.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Portland OR",
+   "areas": [
+    "North Oregon Cascades",
+    "Cascades of Marion and Linn Counties",
+    "Cascades of Lane County",
+    "South Washington Cascades"
+   ],
+   "counties": [
+    "41005",
+    "41027",
+    "41039",
+    "41043",
+    "41047",
+    "41051",
+    "53011",
+    "53015",
+    "53059"
+   ],
+   "sent": "2026-12-11T19:45:00Z",
+   "first_sent": "2026-12-09T17:57:00Z",
+   "onset": "2026-12-10T21:00:00Z",
+   "ends": "2026-12-12T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ea1b3f1663de4bc0e97360231c85e4feefcecb76.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -122.1951,
+     45.1605
+    ],
+    [
+     -121.656,
+     45.5118
+    ],
+    [
+     -122.8976,
+     43.9283
+    ],
+    [
+     -122.5372,
+     44.4889
+    ],
+    [
+     -122.5763,
+     44.9009
+    ],
+    [
+     -122.4174,
+     45.5477
+    ],
+    [
+     -122.486,
+     45.7717
+    ],
+    [
+     -122.6785,
+     46.1968
+    ],
+    [
+     -121.9532,
+     46.0248
+    ]
+   ],
+   "lon": -122.377,
+   "lat": 45.281,
    "countries": [
     "US"
    ]
