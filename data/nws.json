@@ -1,78 +1,6 @@
 {
  "records": [
   {
-   "id": "KLZK.FL.W.0015.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Little Rock AR",
-   "areas": [
-    "Jackson, AR",
-    "Woodruff, AR"
-   ],
-   "counties": [
-    "05067",
-    "05147"
-   ],
-   "sent": "2026-12-12T00:31:00Z",
-   "first_sent": "2026-12-11T16:29:00Z",
-   "onset": "2026-12-11T16:29:00Z",
-   "ends": "2026-12-13T00:45:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.89519078c432f2a3458e178c4e1c953bd1b06f3e.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -91.33,
-       35.1
-      ],
-      [
-       -91.28,
-       35.22
-      ],
-      [
-       -91.23,
-       35.39
-      ],
-      [
-       -91.13,
-       35.38
-      ],
-      [
-       -91.17,
-       35.21
-      ],
-      [
-       -91.22,
-       35.08
-      ],
-      [
-       -91.33,
-       35.1
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -91.2232,
-     35.5965
-    ],
-    [
-     -91.2445,
-     35.1928
-    ]
-   ],
-   "lon": -91.241,
-   "lat": 35.211,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KMLB.FL.W.0006.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -709,6 +637,78 @@
    ]
   },
   {
+   "id": "KLZK.FL.W.0015.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Little Rock AR",
+   "areas": [
+    "Jackson, AR",
+    "Woodruff, AR"
+   ],
+   "counties": [
+    "05067",
+    "05147"
+   ],
+   "sent": "2026-12-12T16:27:00Z",
+   "first_sent": "2026-12-11T16:29:00Z",
+   "onset": "2026-12-11T16:29:00Z",
+   "ends": "2026-12-13T16:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.649d7257612d9ab6e51bca3772f553ca5f5e798b.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -91.33,
+       35.1
+      ],
+      [
+       -91.28,
+       35.22
+      ],
+      [
+       -91.23,
+       35.39
+      ],
+      [
+       -91.13,
+       35.38
+      ],
+      [
+       -91.17,
+       35.21
+      ],
+      [
+       -91.22,
+       35.08
+      ],
+      [
+       -91.33,
+       35.1
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -91.2232,
+     35.5965
+    ],
+    [
+     -91.2445,
+     35.1928
+    ]
+   ],
+   "lon": -91.241,
+   "lat": 35.211,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KSEW.FA.A.0015.2026",
    "event": "Flood Watch",
    "severity": "Severe",
@@ -837,11 +837,11 @@
    "certainty": "Possible",
    "sender": "NWS Phoenix AZ",
    "areas": [
-    "Aguila Valley",
     "Tonto Basin",
     "Pinal/Superstition Mountains",
     "San Carlos",
     "Dripping Springs",
+    "Aguila Valley",
     "Northwest Pinal County"
    ],
    "counties": [
@@ -853,7 +853,7 @@
    "first_sent": "2026-12-11T07:39:00Z",
    "onset": "2026-12-14T09:00:00Z",
    "ends": "2026-12-14T16:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.65e240684e69420575c42e68d51a71ca95072919.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.65e240684e69420575c42e68d51a71ca95072919.004.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -1246,33 +1246,6 @@
    ]
   },
   {
-   "id": "PAFG.UP.W.3813.2026",
-   "event": "Heavy Freezing Spray Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Fairbanks AK",
-   "areas": [
-    "South Side of Saint Lawrence Island out to 15 NM"
-   ],
-   "counties": [
-    "58816"
-   ],
-   "sent": "2026-12-12T12:46:00Z",
-   "first_sent": "2026-12-12T12:46:00Z",
-   "onset": "2026-12-12T12:00:00Z",
-   "ends": "2026-12-13T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7eb062a923d0e037007a480284c4b83398ad7c4c.011.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFG.UP.W.3814.2026",
    "event": "Heavy Freezing Spray Warning",
    "severity": "Severe",
@@ -1290,6 +1263,33 @@
    "onset": "2026-12-12T12:00:00Z",
    "ends": "2026-12-13T14:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7eb062a923d0e037007a480284c4b83398ad7c4c.012.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFG.UP.W.3813.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Fairbanks AK",
+   "areas": [
+    "South Side of Saint Lawrence Island out to 15 NM"
+   ],
+   "counties": [
+    "58816"
+   ],
+   "sent": "2026-12-12T12:46:00Z",
+   "first_sent": "2026-12-12T12:46:00Z",
+   "onset": "2026-12-12T12:00:00Z",
+   "ends": "2026-12-13T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7eb062a923d0e037007a480284c4b83398ad7c4c.011.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -1522,11 +1522,11 @@
    ]
   },
   {
-   "id": "KBYZ.HW.A.0017.2026",
-   "event": "High Wind Watch",
+   "id": "KBYZ.HW.W.0021.2026",
+   "event": "High Wind Warning",
    "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
+   "urgency": "Expected",
+   "certainty": "Likely",
    "sender": "NWS Billings MT",
    "areas": [
     "Judith Gap",
@@ -1539,11 +1539,11 @@
     "30097",
     "30107"
    ],
-   "sent": "2026-12-12T06:07:00Z",
-   "first_sent": "2026-12-12T06:07:00Z",
-   "onset": "2026-12-13T09:00:00Z",
-   "ends": "2026-12-14T03:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5279550abb814fd79963286090451802a0e90876.001.1",
+   "sent": "2026-12-12T16:18:00Z",
+   "first_sent": "2026-12-12T16:18:00Z",
+   "onset": "2026-12-13T10:00:00Z",
+   "ends": "2026-12-14T04:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.383df4747a93200013aecf55c18a7729bf6f2784.001.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -1617,96 +1617,116 @@
    ]
   },
   {
-   "id": "KHGX.MA.W.0098.2026",
+   "id": "KLCH.MA.W.0094.2026",
    "event": "Special Marine Warning",
    "severity": "Severe",
    "urgency": "Immediate",
    "certainty": "Likely",
-   "sender": "NWS Houston/Galveston TX",
+   "sender": "NWS Lake Charles LA",
    "areas": [
-    "Galveston Bay",
-    "Coastal waters from High Island to Freeport TX out 20 NM"
+    "Sabine Lake",
+    "Coastal waters from Cameron LA to High Island TX out 20 NM"
    ],
    "counties": [
-    "77335",
-    "77355"
+    "77430",
+    "77450"
    ],
-   "sent": "2026-12-12T15:56:00Z",
-   "first_sent": "2026-12-12T15:56:00Z",
-   "onset": "2026-12-12T15:56:00Z",
-   "ends": "2026-12-12T16:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.760d6a7efd33fdf9ad4c1acc78f1366303149e45.001.1",
+   "sent": "2026-12-12T16:30:00Z",
+   "first_sent": "2026-12-12T16:30:00Z",
+   "onset": "2026-12-12T16:30:00Z",
+   "ends": "2026-12-12T17:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.66496e95845abfbc208ac2db15db33b188b8913b.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -94.71,
-       29.37
-      ],
-      [
-       -94.79,
-       29.59
-      ],
-      [
-       -94.69,
-       29.61
-      ],
-      [
-       -94.71,
-       29.57
-      ],
-      [
-       -94.57,
-       29.6
-      ],
-      [
-       -94.52,
-       29.57
-      ],
-      [
-       -94.48,
-       29.59
-      ],
-      [
-       -94.45,
-       29.58
-      ],
-      [
-       -94.44,
+       -94.35,
        29.56
       ],
       [
-       -94.41,
-       29.58
+       -94.35,
+       29.59
+      ],
+      [
+       -94.06,
+       29.7
+      ],
+      [
+       -93.91,
+       29.7
+      ],
+      [
+       -93.97,
+       29.75
+      ],
+      [
+       -93.97,
+       29.76
+      ],
+      [
+       -93.99,
+       29.82
+      ],
+      [
+       -93.99,
+       29.83
+      ],
+      [
+       -93.98,
+       29.84
+      ],
+      [
+       -93.96,
+       29.85
+      ],
+      [
+       -93.96,
+       29.86
+      ],
+      [
+       -93.9,
+       29.89
+      ],
+      [
+       -93.83,
+       29.79
+      ],
+      [
+       -93.86,
+       29.78
+      ],
+      [
+       -93.83,
+       29.72
+      ],
+      [
+       -93.8,
+       29.74
+      ],
+      [
+       -93.75,
+       29.67
+      ],
+      [
+       -94.34,
+       29.45
       ],
       [
        -94.38,
-       29.57
-      ],
-      [
-       -94.37,
-       29.56
-      ],
-      [
-       -94.39,
        29.55
       ],
       [
-       -94.33,
-       29.4
-      ],
-      [
-       -94.71,
-       29.37
+       -94.35,
+       29.56
       ]
      ]
     ]
    },
    "vtec": true,
    "points": [],
-   "lon": -94.53,
-   "lat": 29.538,
+   "lon": -94.026,
+   "lat": 29.72,
    "countries": [
     "US"
    ]
@@ -2531,10 +2551,10 @@
    "areas": [
     "Clarence Strait",
     "Cape Spencer to Cape Fairweather out to 15 NM",
+    "Icy Cape to Cape Suckling out to 15 NM",
     "Cape Spencer to Cape Fairweather from 15 to 85 NM",
     "Cape Fairweather to Icy Cape from 15 to 80 NM",
-    "Icy Cape to Cape Suckling from 15 to 80 NM",
-    "Icy Cape to Cape Suckling out to 15 NM"
+    "Icy Cape to Cape Suckling from 15 to 80 NM"
    ],
    "counties": [
     "58036",
@@ -2574,13 +2594,13 @@
     "Vineyard Sound",
     "Buzzards Bay",
     "Massachusetts Bay and Ipswich Bay",
-    "Coastal waters east of Ipswich Bay and the Stellwagen Bank National Marine Sanctuary",
     "Rhode Island Sound",
     "Block Island Sound",
     "Ocean Waters from the Merrimack River to Plymouth from 40 to 60 NM",
     "Ocean Waters from Provincetown to Nantucket from 20 to 60 NM",
     "Ocean Waters from Marthas Vineyard to Nantucket from 25 to 60 NM",
-    "Ocean Waters from Montauk NY to Marthas Vineyard from 25 to 60 NM"
+    "Ocean Waters from Montauk NY to Marthas Vineyard from 25 to 60 NM",
+    "Coastal waters east of Ipswich Bay and the Stellwagen Bank National Marine Sanctuary"
    ],
    "counties": [
     "73231",
@@ -2675,11 +2695,11 @@
     "73483",
     "73485"
    ],
-   "sent": "2026-12-12T12:51:00Z",
+   "sent": "2026-12-12T16:18:00Z",
    "first_sent": "2026-12-12T06:49:00Z",
    "onset": "2026-12-14T18:00:00Z",
    "ends": "2026-12-15T08:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f39d3112f0f6da43a5f52e68679f252b212df4d0.004.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5293b1864014c29cfd3be4cc7f29ca5575aa4397.004.1",
    "geometry": null,
    "vtec": true,
    "points": [],
