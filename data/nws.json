@@ -1369,11 +1369,11 @@
    "certainty": "Possible",
    "sender": "NWS Phoenix AZ",
    "areas": [
-    "Aguila Valley",
     "Tonto Basin",
     "Pinal/Superstition Mountains",
     "San Carlos",
     "Dripping Springs",
+    "Aguila Valley",
     "Northwest Pinal County"
    ],
    "counties": [
@@ -1385,7 +1385,7 @@
    "first_sent": "2026-12-11T07:39:00Z",
    "onset": "2026-12-14T09:00:00Z",
    "ends": "2026-12-14T16:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.65e240684e69420575c42e68d51a71ca95072919.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.65e240684e69420575c42e68d51a71ca95072919.004.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -1956,44 +1956,6 @@
    ]
   },
   {
-   "id": "KLOX.HW.W.0012.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Los Angeles/Oxnard CA",
-   "areas": [
-    "Santa Ynez Mountains Eastern Range",
-    "Santa Barbara County Interior Mountains"
-   ],
-   "counties": [
-    "06083",
-    "06111"
-   ],
-   "sent": "2026-12-12T11:16:00Z",
-   "first_sent": "2026-12-11T20:15:00Z",
-   "onset": "2026-12-11T20:15:00Z",
-   "ends": "2026-12-12T16:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9b2464269f69965eb3577e528ef5c3f0eea614f3.004.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -120.0384,
-     34.5367
-    ],
-    [
-     -119.1331,
-     34.3587
-    ]
-   ],
-   "lon": -119.586,
-   "lat": 34.448,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KLOX.HW.W.0013.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -2030,6 +1992,44 @@
    ],
    "lon": -118.697,
    "lat": 34.278,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLOX.HW.W.0012.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Los Angeles/Oxnard CA",
+   "areas": [
+    "Santa Ynez Mountains Eastern Range",
+    "Santa Barbara County Interior Mountains"
+   ],
+   "counties": [
+    "06083",
+    "06111"
+   ],
+   "sent": "2026-12-12T11:16:00Z",
+   "first_sent": "2026-12-11T20:15:00Z",
+   "onset": "2026-12-11T20:15:00Z",
+   "ends": "2026-12-12T16:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9b2464269f69965eb3577e528ef5c3f0eea614f3.004.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -120.0384,
+     34.5367
+    ],
+    [
+     -119.1331,
+     34.3587
+    ]
+   ],
+   "lon": -119.586,
+   "lat": 34.448,
    "countries": [
     "US"
    ]
@@ -2429,23 +2429,23 @@
    ]
   },
   {
-   "id": "PAJK.SR.W.6382.2026",
+   "id": "PAJK.SR.W.6391.2026",
    "event": "Storm Warning",
    "severity": "Severe",
    "urgency": "Immediate",
    "certainty": "Observed",
    "sender": "NWS Juneau AK",
    "areas": [
-    "Cape Decision to Cape Edgecumbe out to 15 NM"
+    "Icy Cape to Cape Suckling from 15 to 80 NM"
    ],
    "counties": [
-    "58642"
+    "58672"
    ],
    "sent": "2026-12-11T12:30:00Z",
    "first_sent": "2026-12-11T12:30:00Z",
-   "onset": "2026-12-12T14:00:00Z",
+   "onset": "2026-12-12T02:00:00Z",
    "ends": "2026-12-13T02:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.168048f59e47acbc97d6fe220010c99718c2de42.004.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.168048f59e47acbc97d6fe220010c99718c2de42.013.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -2483,23 +2483,23 @@
    ]
   },
   {
-   "id": "PAJK.SR.W.6391.2026",
+   "id": "PAJK.SR.W.6382.2026",
    "event": "Storm Warning",
    "severity": "Severe",
    "urgency": "Immediate",
    "certainty": "Observed",
    "sender": "NWS Juneau AK",
    "areas": [
-    "Icy Cape to Cape Suckling from 15 to 80 NM"
+    "Cape Decision to Cape Edgecumbe out to 15 NM"
    ],
    "counties": [
-    "58672"
+    "58642"
    ],
    "sent": "2026-12-11T12:30:00Z",
    "first_sent": "2026-12-11T12:30:00Z",
-   "onset": "2026-12-12T02:00:00Z",
+   "onset": "2026-12-12T14:00:00Z",
    "ends": "2026-12-13T02:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.168048f59e47acbc97d6fe220010c99718c2de42.013.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.168048f59e47acbc97d6fe220010c99718c2de42.004.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -2976,12 +2976,12 @@
    "certainty": "Observed",
    "sender": "NWS Juneau AK",
    "areas": [
-    "Icy Cape to Cape Suckling out to 15 NM",
-    "Icy Cape to Cape Suckling from 15 to 80 NM",
     "Cape Spencer to Cape Fairweather out to 15 NM",
     "Clarence Strait",
+    "Icy Cape to Cape Suckling out to 15 NM",
     "Cape Spencer to Cape Fairweather from 15 to 85 NM",
-    "Cape Fairweather to Icy Cape from 15 to 80 NM"
+    "Cape Fairweather to Icy Cape from 15 to 80 NM",
+    "Icy Cape to Cape Suckling from 15 to 80 NM"
    ],
    "counties": [
     "58036",
@@ -2991,11 +2991,11 @@
     "58671",
     "58672"
    ],
-   "sent": "2026-12-12T08:42:00Z",
+   "sent": "2026-12-12T11:55:00Z",
    "first_sent": "2026-12-11T12:36:00Z",
    "onset": "2026-12-12T06:00:00Z",
    "ends": "2026-12-13T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d6df68e454e2046111b28fbeed12b1b6af0ca690.001.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e47edee6410e096d0af2365f7add8fdb10c958b5.001.2",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -3021,13 +3021,13 @@
     "Vineyard Sound",
     "Buzzards Bay",
     "Massachusetts Bay and Ipswich Bay",
-    "Coastal waters east of Ipswich Bay and the Stellwagen Bank National Marine Sanctuary",
     "Rhode Island Sound",
     "Block Island Sound",
     "Ocean Waters from the Merrimack River to Plymouth from 40 to 60 NM",
     "Ocean Waters from Provincetown to Nantucket from 20 to 60 NM",
     "Ocean Waters from Marthas Vineyard to Nantucket from 25 to 60 NM",
-    "Ocean Waters from Montauk NY to Marthas Vineyard from 25 to 60 NM"
+    "Ocean Waters from Montauk NY to Marthas Vineyard from 25 to 60 NM",
+    "Coastal waters east of Ipswich Bay and the Stellwagen Bank National Marine Sanctuary"
    ],
    "counties": [
     "73231",
@@ -3221,13 +3221,13 @@
    "areas": [
     "Lower Yukon and Innoko Valleys",
     "Upper Kuskokwim Valley",
+    "St Lawrence Island",
     "South Slopes of the Western Brooks Range",
     "Noatak Valley",
     "Lower Kobuk Valley",
     "Upper Kobuk Valleys",
     "Lower Koyukuk Valley",
     "Middle Yukon Valley",
-    "St Lawrence Island",
     "Shishmaref",
     "Bering Strait Coast"
    ],
@@ -3351,8 +3351,8 @@
    "certainty": "Possible",
    "sender": "NWS Seattle WA",
    "areas": [
-    "Cascades of Snohomish and Northern King Counties",
-    "Cascades of Whatcom and Skagit Counties"
+    "Cascades of Whatcom and Skagit Counties",
+    "Cascades of Snohomish and Northern King Counties"
    ],
    "counties": [
     "53033",
@@ -3364,7 +3364,7 @@
    "first_sent": "2026-12-11T20:24:00Z",
    "onset": "2026-12-13T06:00:00Z",
    "ends": "2026-12-14T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5ca276f38b7a90d1fb0f2855b27f1671d8eba7b0.001.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5ca276f38b7a90d1fb0f2855b27f1671d8eba7b0.004.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -3404,11 +3404,11 @@
    "counties": [
     "53007"
    ],
-   "sent": "2026-12-12T07:55:00Z",
+   "sent": "2026-12-12T11:46:00Z",
    "first_sent": "2026-12-11T20:49:00Z",
    "onset": "2026-12-13T06:00:00Z",
    "ends": "2026-12-14T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.710504fab99db70f58b43ccdb8d955899266e8c2.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.13cdcf1419d8157534fb366e2da7e38b3dd61b72.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
