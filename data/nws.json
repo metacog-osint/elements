@@ -789,53 +789,6 @@
    ]
   },
   {
-   "id": "KPSR.FZ.A.0004.2026",
-   "event": "Freeze Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Phoenix AZ",
-   "areas": [
-    "Aguila Valley",
-    "Tonto Basin",
-    "Pinal/Superstition Mountains",
-    "San Carlos",
-    "Dripping Springs",
-    "Northwest Pinal County"
-   ],
-   "counties": [
-    "04007",
-    "04013",
-    "04021"
-   ],
-   "sent": "2026-12-12T07:10:00Z",
-   "first_sent": "2026-12-11T07:39:00Z",
-   "onset": "2026-12-14T09:00:00Z",
-   "ends": "2026-12-14T16:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.65e240684e69420575c42e68d51a71ca95072919.003.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -110.8119,
-     33.7896
-    ],
-    [
-     -112.4989,
-     33.3452
-    ],
-    [
-     -111.3663,
-     32.9185
-    ]
-   ],
-   "lon": -111.559,
-   "lat": 33.351,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KVEF.FZ.A.0003.2026",
    "event": "Freeze Watch",
    "severity": "Severe",
@@ -903,6 +856,53 @@
    ],
    "lon": -111.575,
    "lat": 32.523,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPSR.FZ.A.0004.2026",
+   "event": "Freeze Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Phoenix AZ",
+   "areas": [
+    "Aguila Valley",
+    "Northwest Pinal County",
+    "Tonto Basin",
+    "Pinal/Superstition Mountains",
+    "San Carlos",
+    "Dripping Springs"
+   ],
+   "counties": [
+    "04007",
+    "04013",
+    "04021"
+   ],
+   "sent": "2026-12-12T18:33:00Z",
+   "first_sent": "2026-12-11T07:39:00Z",
+   "onset": "2026-12-14T09:00:00Z",
+   "ends": "2026-12-14T16:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0b4225767645f865dfae34e92bd4beee4f710cba.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -110.8119,
+     33.7896
+    ],
+    [
+     -112.4989,
+     33.3452
+    ],
+    [
+     -111.3663,
+     32.9185
+    ]
+   ],
+   "lon": -111.559,
+   "lat": 33.351,
    "countries": [
     "US"
    ]
@@ -1205,33 +1205,6 @@
    ]
   },
   {
-   "id": "PAFG.UP.W.3813.2026",
-   "event": "Heavy Freezing Spray Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Fairbanks AK",
-   "areas": [
-    "South Side of Saint Lawrence Island out to 15 NM"
-   ],
-   "counties": [
-    "58816"
-   ],
-   "sent": "2026-12-12T12:46:00Z",
-   "first_sent": "2026-12-12T12:46:00Z",
-   "onset": "2026-12-12T12:00:00Z",
-   "ends": "2026-12-13T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7eb062a923d0e037007a480284c4b83398ad7c4c.011.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFG.UP.W.3814.2026",
    "event": "Heavy Freezing Spray Warning",
    "severity": "Severe",
@@ -1249,6 +1222,33 @@
    "onset": "2026-12-12T12:00:00Z",
    "ends": "2026-12-13T14:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7eb062a923d0e037007a480284c4b83398ad7c4c.012.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFG.UP.W.3813.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Fairbanks AK",
+   "areas": [
+    "South Side of Saint Lawrence Island out to 15 NM"
+   ],
+   "counties": [
+    "58816"
+   ],
+   "sent": "2026-12-12T12:46:00Z",
+   "first_sent": "2026-12-12T12:46:00Z",
+   "onset": "2026-12-12T12:00:00Z",
+   "ends": "2026-12-13T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7eb062a923d0e037007a480284c4b83398ad7c4c.011.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -1576,10 +1576,10 @@
    "certainty": "Likely",
    "sender": "NWS Cheyenne WY",
    "areas": [
+    "North Snowy Range Foothills",
     "Central Laramie Range and Southwest Platte County",
     "South Laramie Range",
-    "South Laramie Range Foothills",
-    "North Snowy Range Foothills"
+    "South Laramie Range Foothills"
    ],
    "counties": [
     "56001",
@@ -1591,7 +1591,7 @@
    "first_sent": "2026-12-12T18:02:00Z",
    "onset": "2026-12-13T12:00:00Z",
    "ends": "2026-12-14T09:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.167b89c2fb23546c96556910aa385be1b23af262.001.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.167b89c2fb23546c96556910aa385be1b23af262.002.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2666,61 +2666,6 @@
    ]
   },
   {
-   "id": "KBOX.SR.A.0006.2026",
-   "event": "Storm Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Boston/Norton MA",
-   "areas": [
-    "Coastal waters from Provincetown MA to Chatham MA to Nantucket MA out 20 NM",
-    "Coastal Waters extending out to 25 NM South of Marthas Vineyard and Nantucket",
-    "Coastal Waters from Montauk NY to Marthas Vineyard extending out to 20 NM South of Block Island",
-    "Cape Cod Bay",
-    "Nantucket Sound",
-    "Vineyard Sound",
-    "Buzzards Bay",
-    "Massachusetts Bay and Ipswich Bay",
-    "Coastal waters east of Ipswich Bay and the Stellwagen Bank National Marine Sanctuary",
-    "Rhode Island Sound",
-    "Block Island Sound",
-    "Ocean Waters from the Merrimack River to Plymouth from 40 to 60 NM",
-    "Ocean Waters from Provincetown to Nantucket from 20 to 60 NM",
-    "Ocean Waters from Marthas Vineyard to Nantucket from 25 to 60 NM",
-    "Ocean Waters from Montauk NY to Marthas Vineyard from 25 to 60 NM"
-   ],
-   "counties": [
-    "73231",
-    "73232",
-    "73233",
-    "73234",
-    "73235",
-    "73237",
-    "73250",
-    "73251",
-    "73254",
-    "73255",
-    "73256",
-    "73280",
-    "73281",
-    "73282",
-    "73283"
-   ],
-   "sent": "2026-12-12T05:52:00Z",
-   "first_sent": "2026-12-12T05:52:00Z",
-   "onset": "2026-12-14T21:00:00Z",
-   "ends": "2026-12-15T15:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.21d6c260aa21b5c8c70a6500d91cba252f8a3991.001.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KOKX.SR.A.0004.2026",
    "event": "Storm Watch",
    "severity": "Severe",
@@ -2787,6 +2732,90 @@
    "onset": "2026-12-14T18:00:00Z",
    "ends": "2026-12-15T08:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5293b1864014c29cfd3be4cc7f29ca5575aa4397.004.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KCAR.SR.A.0003.2026",
+   "event": "Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Caribou ME",
+   "areas": [
+    "Waters from Eastport ME to Schoodic Point ME from 25 to 60 NM or the Hague Line",
+    "Waters from Schoodic Point ME to Stonington ME from 25 to 60 NM"
+   ],
+   "counties": [
+    "73080",
+    "73081"
+   ],
+   "sent": "2026-12-12T18:27:00Z",
+   "first_sent": "2026-12-12T18:27:00Z",
+   "onset": "2026-12-15T04:00:00Z",
+   "ends": "2026-12-15T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c8eef609db0d714c1de52378b12185c56d167747.003.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KBOX.SR.A.0006.2026",
+   "event": "Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Boston/Norton MA",
+   "areas": [
+    "Cape Cod Bay",
+    "Nantucket Sound",
+    "Vineyard Sound",
+    "Buzzards Bay",
+    "Massachusetts Bay and Ipswich Bay",
+    "Coastal waters from Provincetown MA to Chatham MA to Nantucket MA out 20 NM",
+    "Coastal Waters extending out to 25 NM South of Marthas Vineyard and Nantucket",
+    "Coastal Waters from Montauk NY to Marthas Vineyard extending out to 20 NM South of Block Island",
+    "Coastal waters east of Ipswich Bay and the Stellwagen Bank National Marine Sanctuary",
+    "Rhode Island Sound",
+    "Block Island Sound",
+    "Ocean Waters from the Merrimack River to Plymouth from 40 to 60 NM",
+    "Ocean Waters from Provincetown to Nantucket from 20 to 60 NM",
+    "Ocean Waters from Marthas Vineyard to Nantucket from 25 to 60 NM",
+    "Ocean Waters from Montauk NY to Marthas Vineyard from 25 to 60 NM"
+   ],
+   "counties": [
+    "73231",
+    "73232",
+    "73233",
+    "73234",
+    "73235",
+    "73237",
+    "73250",
+    "73251",
+    "73254",
+    "73255",
+    "73256",
+    "73280",
+    "73281",
+    "73282",
+    "73283"
+   ],
+   "sent": "2026-12-12T18:31:00Z",
+   "first_sent": "2026-12-12T05:52:00Z",
+   "onset": "2026-12-14T21:00:00Z",
+   "ends": "2026-12-15T15:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ecfbbf9bdabe040d067e6c26353d7c9b93004f42.002.2",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -2876,40 +2905,6 @@
    ]
   },
   {
-   "id": "PAFG.WS.W.0032.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Fairbanks AK",
-   "areas": [
-    "Western Arctic Coast",
-    "Northwest Arctic Coast",
-    "Northern Arctic Coast"
-   ],
-   "counties": [
-    "02185"
-   ],
-   "sent": "2026-12-12T14:19:00Z",
-   "first_sent": "2026-12-11T20:42:00Z",
-   "onset": "2026-12-13T00:00:00Z",
-   "ends": "2026-12-14T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9c3da4af59e613c4ff794df8bcaa909339dab18d.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -153.4728,
-     69.4493
-    ]
-   ],
-   "lon": -153.473,
-   "lat": 69.449,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFC.WS.W.0012.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -2989,6 +2984,93 @@
    ],
    "lon": -158.596,
    "lat": 65.721,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPDT.WS.W.0007.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Pendleton OR",
+   "areas": [
+    "Northern Blue Mountains of Oregon",
+    "Northwest Blue Mountains"
+   ],
+   "counties": [
+    "41059",
+    "41061",
+    "41063",
+    "53013",
+    "53071"
+   ],
+   "sent": "2026-12-12T18:18:00Z",
+   "first_sent": "2026-12-12T18:18:00Z",
+   "onset": "2026-12-13T12:00:00Z",
+   "ends": "2026-12-14T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a28ddd1d467c3c6ff47acbcef76cf28656fc7dd4.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -118.7339,
+     45.5912
+    ],
+    [
+     -117.9991,
+     45.3041
+    ],
+    [
+     -117.1856,
+     45.5938
+    ],
+    [
+     -117.9116,
+     46.2929
+    ],
+    [
+     -118.4804,
+     46.2546
+    ]
+   ],
+   "lon": -118.062,
+   "lat": 45.807,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFG.WS.W.0032.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Fairbanks AK",
+   "areas": [
+    "Western Arctic Coast",
+    "Northwest Arctic Coast",
+    "Northern Arctic Coast"
+   ],
+   "counties": [
+    "02185"
+   ],
+   "sent": "2026-12-12T18:21:00Z",
+   "first_sent": "2026-12-11T20:42:00Z",
+   "onset": "2026-12-12T18:21:00Z",
+   "ends": "2026-12-14T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bdc368507d878653786388f7fdd5db6ff60c3439.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -153.4728,
+     69.4493
+    ]
+   ],
+   "lon": -153.473,
+   "lat": 69.449,
    "countries": [
     "US"
    ]
