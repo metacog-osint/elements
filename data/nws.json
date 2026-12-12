@@ -741,34 +741,72 @@
    ]
   },
   {
-   "id": "KVEF.FZ.A.0003.2026",
-   "event": "Freeze Watch",
+   "id": "KVEF.FZ.W.0004.2026",
+   "event": "Freeze Warning",
    "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
+   "urgency": "Expected",
+   "certainty": "Likely",
    "sender": "NWS Las Vegas NV",
    "areas": [
+    "Morongo Basin",
     "Northeast Clark County",
     "Las Vegas Valley"
    ],
    "counties": [
+    "06071",
     "32003"
    ],
-   "sent": "2026-12-12T08:13:00Z",
-   "first_sent": "2026-12-12T08:13:00Z",
+   "sent": "2026-12-12T19:35:00Z",
+   "first_sent": "2026-12-12T19:35:00Z",
    "onset": "2026-12-13T06:00:00Z",
    "ends": "2026-12-13T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d796fabf4683047ddb840345ffddaeec63668f55.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d5c75be4b24a0a8433fb651ab74aec16258249b4.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
+    [
+     -116.1816,
+     34.8567
+    ],
     [
      -115.0144,
      36.2141
     ]
    ],
-   "lon": -115.014,
-   "lat": 36.214,
+   "lon": -115.598,
+   "lat": 35.535,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLOX.FZ.W.0009.2026",
+   "event": "Freeze Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Los Angeles/Oxnard CA",
+   "areas": [
+    "Ojai Valley"
+   ],
+   "counties": [
+    "06111"
+   ],
+   "sent": "2026-12-12T19:50:00Z",
+   "first_sent": "2026-12-12T19:50:00Z",
+   "onset": "2026-12-13T11:00:00Z",
+   "ends": "2026-12-13T16:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d8e6ec5ba2d6db8ae0da92fbfada2e7553c3cc60.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -119.1331,
+     34.3587
+    ]
+   ],
+   "lon": -119.133,
+   "lat": 34.359,
    "countries": [
     "US"
    ]
@@ -1313,47 +1351,6 @@
    ]
   },
   {
-   "id": "KLOX.HW.W.0013.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Los Angeles/Oxnard CA",
-   "areas": [
-    "Western Santa Monica Mountains Recreational Area",
-    "Eastern Santa Monica Mountains Recreational Area",
-    "Santa Susana Mountains",
-    "Western San Gabriel Mountains and Highway 14 Corridor",
-    "Eastern San Gabriel Mountains"
-   ],
-   "counties": [
-    "06037",
-    "06111"
-   ],
-   "sent": "2026-12-12T15:37:00Z",
-   "first_sent": "2026-12-12T11:16:00Z",
-   "onset": "2026-12-13T04:00:00Z",
-   "ends": "2026-12-13T22:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1128ea266df5321c3366989d57bd7be765f439a7.003.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -118.2619,
-     34.1964
-    ],
-    [
-     -119.1331,
-     34.3587
-    ]
-   ],
-   "lon": -118.697,
-   "lat": 34.278,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KBYZ.HW.W.0021.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -1587,6 +1584,47 @@
    ]
   },
   {
+   "id": "KLOX.HW.W.0013.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Los Angeles/Oxnard CA",
+   "areas": [
+    "Western Santa Monica Mountains Recreational Area",
+    "Eastern Santa Monica Mountains Recreational Area",
+    "Santa Susana Mountains",
+    "Western San Gabriel Mountains and Highway 14 Corridor",
+    "Eastern San Gabriel Mountains"
+   ],
+   "counties": [
+    "06037",
+    "06111"
+   ],
+   "sent": "2026-12-12T19:50:00Z",
+   "first_sent": "2026-12-12T11:16:00Z",
+   "onset": "2026-12-13T02:00:00Z",
+   "ends": "2026-12-13T22:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d8e6ec5ba2d6db8ae0da92fbfada2e7553c3cc60.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -118.2619,
+     34.1964
+    ],
+    [
+     -119.1331,
+     34.3587
+    ]
+   ],
+   "lon": -118.697,
+   "lat": 34.278,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KBOX.HW.A.0004.2026",
    "event": "High Wind Watch",
    "severity": "Severe",
@@ -1680,86 +1718,247 @@
    ]
   },
   {
-   "id": "KLCH.MA.W.0097.2026",
+   "id": "KLCH.SV.W.0127.2026",
+   "event": "Severe Thunderstorm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Lake Charles LA",
+   "areas": [
+    "Cameron, LA",
+    "Vermilion, LA"
+   ],
+   "counties": [
+    "22023",
+    "22113"
+   ],
+   "sent": "2026-12-12T20:04:00Z",
+   "first_sent": "2026-12-12T20:04:00Z",
+   "onset": "2026-12-12T20:04:00Z",
+   "ends": "2026-12-12T20:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ee560582dfeb4cbabc06fa58f8a58082966339ab.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -92.67,
+       29.61
+      ],
+      [
+       -92.66,
+       29.85
+      ],
+      [
+       -92.2,
+       30.05
+      ],
+      [
+       -92.17,
+       29.74
+      ],
+      [
+       -92.17,
+       29.73
+      ],
+      [
+       -92.19,
+       29.73
+      ],
+      [
+       -92.17,
+       29.72
+      ],
+      [
+       -92.16,
+       29.72
+      ],
+      [
+       -92.15,
+       29.57
+      ],
+      [
+       -92.17,
+       29.57
+      ],
+      [
+       -92.28,
+       29.53
+      ],
+      [
+       -92.67,
+       29.61
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -93.1649,
+     29.8718
+    ],
+    [
+     -92.3214,
+     29.8066
+    ]
+   ],
+   "lon": -92.305,
+   "lat": 29.703,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLCH.MA.W.0098.2026",
    "event": "Special Marine Warning",
    "severity": "Severe",
    "urgency": "Immediate",
    "certainty": "Likely",
    "sender": "NWS Lake Charles LA",
    "areas": [
-    "Coastal waters from Intracoastal City to Cameron LA out 20 NM"
+    "Coastal waters from Cameron LA to High Island TX out 20 NM"
    ],
    "counties": [
-    "77452"
+    "77450"
    ],
-   "sent": "2026-12-12T18:58:00Z",
-   "first_sent": "2026-12-12T18:58:00Z",
-   "onset": "2026-12-12T18:58:00Z",
-   "ends": "2026-12-12T20:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0866dccd8c75b6344f534a0fc8c98d47739e4e18.001.1",
+   "sent": "2026-12-12T20:06:00Z",
+   "first_sent": "2026-12-12T20:06:00Z",
+   "onset": "2026-12-12T20:06:00Z",
+   "ends": "2026-12-12T20:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f7b6db195ea44cfd16e264a3a2636e3566357d50.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -93.22,
+       -93.69,
+       29.71
+      ],
+      [
+       -93.88,
        29.55
       ],
       [
-       -93.18,
-       29.79
+       -93.98,
+       29.68
       ],
       [
-       -93.08,
-       29.79
+       -93.91,
+       29.7
       ],
       [
-       -93.06,
-       29.8
+       -93.87,
+       29.7
       ],
       [
-       -93.04,
-       29.8
+       -93.86,
+       29.71
       ],
       [
-       -93,
-       29.79
+       -93.84,
+       29.69
       ],
       [
-       -92.97,
-       29.77
+       -93.84,
+       29.7
       ],
       [
-       -92.96,
-       29.76
+       -93.85,
+       29.71
       ],
       [
-       -92.96,
-       29.74
+       -93.78,
+       29.75
       ],
       [
-       -92.62,
-       29.61
-      ],
-      [
-       -92.53,
-       29.59
-      ],
-      [
-       -92.53,
-       29.43
-      ],
-      [
-       -93.22,
-       29.55
+       -93.69,
+       29.71
       ]
      ]
     ]
    },
    "vtec": true,
    "points": [],
-   "lon": -92.952,
-   "lat": 29.69,
+   "lon": -93.835,
+   "lat": 29.692,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLCH.MA.W.0099.2026",
+   "event": "Special Marine Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS Lake Charles LA",
+   "areas": [
+    "Waters from Intracoastal City to Cameron LA from 20 to 60 NM"
+   ],
+   "counties": [
+    "77472"
+   ],
+   "sent": "2026-12-12T20:07:00Z",
+   "first_sent": "2026-12-12T20:07:00Z",
+   "onset": "2026-12-12T20:07:00Z",
+   "ends": "2026-12-12T21:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b382be88f4d33e9de0e9d577d4a5e91601fa06e5.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -93.34,
+       28.89
+      ],
+      [
+       -92.99,
+       29.12
+      ],
+      [
+       -92.73,
+       28.6
+      ],
+      [
+       -92.96,
+       28.62
+      ],
+      [
+       -93.11,
+       28.67
+      ],
+      [
+       -93.18,
+       28.7
+      ],
+      [
+       -93.22,
+       28.72
+      ],
+      [
+       -93.27,
+       28.75
+      ],
+      [
+       -93.32,
+       28.76
+      ],
+      [
+       -93.34,
+       28.76
+      ],
+      [
+       -93.34,
+       28.89
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [],
+   "lon": -93.164,
+   "lat": 28.771,
    "countries": [
     "US"
    ]
@@ -2842,53 +3041,6 @@
    ]
   },
   {
-   "id": "KTFX.WS.W.0011.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Great Falls MT",
-   "areas": [
-    "Big Belt, Bridger and Castle Mountains"
-   ],
-   "counties": [
-    "30007",
-    "30031",
-    "30049",
-    "30059"
-   ],
-   "sent": "2026-12-12T13:37:00Z",
-   "first_sent": "2026-12-12T13:37:00Z",
-   "onset": "2026-12-12T13:37:00Z",
-   "ends": "2026-12-12T22:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.20a25c5740204c2caebecc1deba94934d9fdcaed.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -111.4979,
-     46.3298
-    ],
-    [
-     -111.1639,
-     45.5181
-    ],
-    [
-     -112.3829,
-     47.1221
-    ],
-    [
-     -110.9217,
-     46.5857
-    ]
-   ],
-   "lon": -111.492,
-   "lat": 46.389,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFG.WS.W.0033.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -3092,6 +3244,53 @@
    ]
   },
   {
+   "id": "KTFX.WS.W.0011.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Great Falls MT",
+   "areas": [
+    "Big Belt, Bridger and Castle Mountains"
+   ],
+   "counties": [
+    "30007",
+    "30031",
+    "30049",
+    "30059"
+   ],
+   "sent": "2026-12-12T19:24:00Z",
+   "first_sent": "2026-12-12T13:37:00Z",
+   "onset": "2026-12-12T13:37:00Z",
+   "ends": "2026-12-12T22:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.362c3381f882daef6b1d7306080e5674d7ae30cf.001.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -111.4979,
+     46.3298
+    ],
+    [
+     -111.1639,
+     45.5181
+    ],
+    [
+     -112.3829,
+     47.1221
+    ],
+    [
+     -110.9217,
+     46.5857
+    ]
+   ],
+   "lon": -111.492,
+   "lat": 46.389,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "PAFC.WS.A.0017.2026",
    "event": "Winter Storm Watch",
    "severity": "Severe",
@@ -3213,6 +3412,65 @@
    ],
    "lon": -121.813,
    "lat": 48.22,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KTFX.WS.A.0010.2026",
+   "event": "Winter Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Great Falls MT",
+   "areas": [
+    "Big Belt, Bridger and Castle Mountains",
+    "Gallatin and Madison County Mountains and Centennial Mountains",
+    "Northwest Beaverhead County"
+   ],
+   "counties": [
+    "30001",
+    "30007",
+    "30031",
+    "30049",
+    "30057",
+    "30059"
+   ],
+   "sent": "2026-12-12T19:24:00Z",
+   "first_sent": "2026-12-12T19:24:00Z",
+   "onset": "2026-12-13T18:00:00Z",
+   "ends": "2026-12-14T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.362c3381f882daef6b1d7306080e5674d7ae30cf.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -112.8929,
+     45.1339
+    ],
+    [
+     -111.4979,
+     46.3298
+    ],
+    [
+     -111.1639,
+     45.5181
+    ],
+    [
+     -112.3829,
+     47.1221
+    ],
+    [
+     -111.9138,
+     45.3253
+    ],
+    [
+     -110.9217,
+     46.5857
+    ]
+   ],
+   "lon": -111.796,
+   "lat": 46.002,
    "countries": [
     "US"
    ]
