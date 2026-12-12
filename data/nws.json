@@ -1337,11 +1337,11 @@
    "certainty": "Possible",
    "sender": "NWS Phoenix AZ",
    "areas": [
+    "Aguila Valley",
     "Tonto Basin",
     "Pinal/Superstition Mountains",
     "San Carlos",
     "Dripping Springs",
-    "Aguila Valley",
     "Northwest Pinal County"
    ],
    "counties": [
@@ -1353,7 +1353,7 @@
    "first_sent": "2026-12-11T07:39:00Z",
    "onset": "2026-12-14T09:00:00Z",
    "ends": "2026-12-14T16:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.65e240684e69420575c42e68d51a71ca95072919.004.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.65e240684e69420575c42e68d51a71ca95072919.003.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -1372,6 +1372,39 @@
    ],
    "lon": -111.559,
    "lat": 33.351,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KVEF.FZ.A.0003.2026",
+   "event": "Freeze Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Las Vegas NV",
+   "areas": [
+    "Northeast Clark County",
+    "Las Vegas Valley"
+   ],
+   "counties": [
+    "32003"
+   ],
+   "sent": "2026-12-12T08:13:00Z",
+   "first_sent": "2026-12-12T08:13:00Z",
+   "onset": "2026-12-13T06:00:00Z",
+   "ends": "2026-12-13T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d796fabf4683047ddb840345ffddaeec63668f55.003.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -115.0144,
+     36.2141
+    ]
+   ],
+   "lon": -115.014,
+   "lat": 36.214,
    "countries": [
     "US"
    ]
@@ -2022,11 +2055,11 @@
    "certainty": "Possible",
    "sender": "NWS Great Falls MT",
    "areas": [
-    "Eastern Glacier, Western Toole, and Central Pondera",
     "East Glacier Park Region",
     "Northern High Plains",
     "Southern Rocky Mountain Front",
-    "Southern High Plains"
+    "Southern High Plains",
+    "Eastern Glacier, Western Toole, and Central Pondera"
    ],
    "counties": [
     "30035",
@@ -2039,7 +2072,7 @@
    "first_sent": "2026-12-11T17:40:00Z",
    "onset": "2026-12-13T07:00:00Z",
    "ends": "2026-12-14T01:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5131b583a7ba72e10bf3230ef55c0b39264709e4.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5131b583a7ba72e10bf3230ef55c0b39264709e4.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2314,6 +2347,33 @@
    ]
   },
   {
+   "id": "PAJK.SR.W.6391.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Juneau AK",
+   "areas": [
+    "Icy Cape to Cape Suckling from 15 to 80 NM"
+   ],
+   "counties": [
+    "58672"
+   ],
+   "sent": "2026-12-11T12:30:00Z",
+   "first_sent": "2026-12-11T12:30:00Z",
+   "onset": "2026-12-12T02:00:00Z",
+   "ends": "2026-12-13T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.168048f59e47acbc97d6fe220010c99718c2de42.013.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "PAJK.SR.W.6382.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -2358,33 +2418,6 @@
    "onset": "2026-12-11T12:00:00Z",
    "ends": "2026-12-13T02:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.168048f59e47acbc97d6fe220010c99718c2de42.009.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "PAJK.SR.W.6391.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Juneau AK",
-   "areas": [
-    "Icy Cape to Cape Suckling from 15 to 80 NM"
-   ],
-   "counties": [
-    "58672"
-   ],
-   "sent": "2026-12-11T12:30:00Z",
-   "first_sent": "2026-12-11T12:30:00Z",
-   "onset": "2026-12-12T02:00:00Z",
-   "ends": "2026-12-13T02:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.168048f59e47acbc97d6fe220010c99718c2de42.013.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -2753,9 +2786,9 @@
    "certainty": "Observed",
    "sender": "NWS Juneau AK",
    "areas": [
-    "Cape Spencer to Cape Fairweather out to 15 NM",
     "Cape Spencer to Cape Fairweather from 15 to 85 NM",
     "Cape Fairweather to Icy Cape from 15 to 80 NM",
+    "Cape Spencer to Cape Fairweather out to 15 NM",
     "Icy Cape to Cape Suckling from 15 to 80 NM",
     "Clarence Strait",
     "Icy Cape to Cape Suckling out to 15 NM"
@@ -2772,7 +2805,7 @@
    "first_sent": "2026-12-11T12:36:00Z",
    "onset": "2026-12-12T06:00:00Z",
    "ends": "2026-12-13T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.dea2b87f28e3cf359cab9518347a38d27481fb82.001.3",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.dea2b87f28e3cf359cab9518347a38d27481fb82.004.2",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -2906,13 +2939,13 @@
     "Vineyard Sound",
     "Buzzards Bay",
     "Massachusetts Bay and Ipswich Bay",
+    "Coastal waters east of Ipswich Bay and the Stellwagen Bank National Marine Sanctuary",
     "Rhode Island Sound",
     "Block Island Sound",
     "Ocean Waters from the Merrimack River to Plymouth from 40 to 60 NM",
     "Ocean Waters from Provincetown to Nantucket from 20 to 60 NM",
     "Ocean Waters from Marthas Vineyard to Nantucket from 25 to 60 NM",
-    "Ocean Waters from Montauk NY to Marthas Vineyard from 25 to 60 NM",
-    "Coastal waters east of Ipswich Bay and the Stellwagen Bank National Marine Sanctuary"
+    "Ocean Waters from Montauk NY to Marthas Vineyard from 25 to 60 NM"
    ],
    "counties": [
     "73231",
@@ -3190,10 +3223,10 @@
    "certainty": "Observed",
    "sender": "NWS Anchorage AK",
    "areas": [
-    "NW Kenai Peninsula",
-    "Skilak Lake",
     "Anchorage",
     "Anchorage Hillside / Eagle River",
+    "NW Kenai Peninsula",
+    "Skilak Lake",
     "Lower Matanuska Valley"
    ],
    "counties": [
@@ -3205,7 +3238,7 @@
    "first_sent": "2026-12-10T23:02:00Z",
    "onset": "2026-12-12T17:00:00Z",
    "ends": "2026-12-14T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2cf27864ff669c259e18390d0cc7f9a40e865796.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2cf27864ff669c259e18390d0cc7f9a40e865796.003.1",
    "geometry": null,
    "vtec": true,
    "points": [
