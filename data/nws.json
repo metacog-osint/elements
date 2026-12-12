@@ -796,11 +796,11 @@
    "certainty": "Possible",
    "sender": "NWS Phoenix AZ",
    "areas": [
+    "Aguila Valley",
     "Tonto Basin",
     "Pinal/Superstition Mountains",
     "San Carlos",
     "Dripping Springs",
-    "Aguila Valley",
     "Northwest Pinal County"
    ],
    "counties": [
@@ -812,7 +812,7 @@
    "first_sent": "2026-12-11T07:39:00Z",
    "onset": "2026-12-14T09:00:00Z",
    "ends": "2026-12-14T16:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.65e240684e69420575c42e68d51a71ca95072919.004.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.65e240684e69420575c42e68d51a71ca95072919.003.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -1205,33 +1205,6 @@
    ]
   },
   {
-   "id": "PAFG.UP.W.3814.2026",
-   "event": "Heavy Freezing Spray Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Fairbanks AK",
-   "areas": [
-    "North Side of Saint Lawrence Island out to 15 NM"
-   ],
-   "counties": [
-    "58817"
-   ],
-   "sent": "2026-12-12T12:46:00Z",
-   "first_sent": "2026-12-12T12:46:00Z",
-   "onset": "2026-12-12T12:00:00Z",
-   "ends": "2026-12-13T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7eb062a923d0e037007a480284c4b83398ad7c4c.012.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFG.UP.W.3813.2026",
    "event": "Heavy Freezing Spray Warning",
    "severity": "Severe",
@@ -1249,6 +1222,33 @@
    "onset": "2026-12-12T12:00:00Z",
    "ends": "2026-12-13T14:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7eb062a923d0e037007a480284c4b83398ad7c4c.011.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFG.UP.W.3814.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Fairbanks AK",
+   "areas": [
+    "North Side of Saint Lawrence Island out to 15 NM"
+   ],
+   "counties": [
+    "58817"
+   ],
+   "sent": "2026-12-12T12:46:00Z",
+   "first_sent": "2026-12-12T12:46:00Z",
+   "onset": "2026-12-12T12:00:00Z",
+   "ends": "2026-12-13T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7eb062a923d0e037007a480284c4b83398ad7c4c.012.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -1569,16 +1569,16 @@
    ]
   },
   {
-   "id": "KCYS.HW.A.0051.2026",
-   "event": "High Wind Watch",
+   "id": "KCYS.HW.W.0048.2026",
+   "event": "High Wind Warning",
    "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
+   "urgency": "Expected",
+   "certainty": "Likely",
    "sender": "NWS Cheyenne WY",
    "areas": [
+    "Central Laramie Range and Southwest Platte County",
     "South Laramie Range",
     "South Laramie Range Foothills",
-    "Central Laramie Range and Southwest Platte County",
     "North Snowy Range Foothills"
    ],
    "counties": [
@@ -1587,11 +1587,11 @@
     "56021",
     "56031"
    ],
-   "sent": "2026-12-12T13:31:00Z",
-   "first_sent": "2026-12-12T08:44:00Z",
+   "sent": "2026-12-12T18:02:00Z",
+   "first_sent": "2026-12-12T18:02:00Z",
    "onset": "2026-12-13T12:00:00Z",
    "ends": "2026-12-14T09:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.59eb6a4aea3cffc9e8f752467b3a5c778ab1d127.001.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.167b89c2fb23546c96556910aa385be1b23af262.001.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -1712,96 +1712,110 @@
    ]
   },
   {
-   "id": "KLCH.MA.W.0095.2026",
+   "id": "KLCH.MA.W.0096.2026",
    "event": "Special Marine Warning",
    "severity": "Severe",
    "urgency": "Immediate",
    "certainty": "Likely",
    "sender": "NWS Lake Charles LA",
    "areas": [
-    "Sabine Lake",
-    "Coastal waters from Cameron LA to High Island TX out 20 NM"
+    "Calcasieu Lake",
+    "Coastal waters from Cameron LA to High Island TX out 20 NM",
+    "Coastal waters from Intracoastal City to Cameron LA out 20 NM"
    ],
    "counties": [
-    "77430",
-    "77450"
+    "77432",
+    "77450",
+    "77452"
    ],
-   "sent": "2026-12-12T17:13:00Z",
-   "first_sent": "2026-12-12T17:13:00Z",
-   "onset": "2026-12-12T17:13:00Z",
-   "ends": "2026-12-12T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a97d0366a9f03b09777baa2b04e1486a84ebc3da.001.1",
+   "sent": "2026-12-12T17:58:00Z",
+   "first_sent": "2026-12-12T17:58:00Z",
+   "onset": "2026-12-12T17:58:00Z",
+   "ends": "2026-12-12T19:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2638bec08d82732081d89f1900b0a652ff7ca6d4.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -93.95,
-       29.56
+       -93.76,
+       29.54
       ],
       [
-       -94.03,
-       29.7
+       -93.78,
+       29.71
       ],
       [
-       -93.91,
-       29.7
+       -93.65,
+       29.77
       ],
       [
-       -93.97,
-       29.76
+       -93.37,
+       29.79
       ],
       [
-       -93.99,
-       29.82
+       -93.38,
+       29.8
       ],
       [
-       -93.98,
+       -93.46,
        29.84
       ],
       [
-       -93.75,
-       29.99
+       -93.46,
+       29.85
       ],
       [
-       -93.73,
-       29.96
+       -93.47,
+       29.86
       ],
       [
-       -93.77,
-       29.83
+       -93.24,
+       29.97
       ],
       [
-       -93.86,
+       -93.22,
+       29.86
+      ],
+      [
+       -93.3,
+       29.82
+      ],
+      [
+       -93.31,
+       29.8
+      ],
+      [
+       -93.08,
+       29.79
+      ],
+      [
+       -93.04,
+       29.8
+      ],
+      [
+       -92.98,
        29.78
       ],
       [
-       -93.83,
+       -92.96,
+       29.74
+      ],
+      [
+       -92.92,
        29.72
       ],
       [
        -93.76,
-       29.76
-      ],
-      [
-       -93.43,
-       29.79
-      ],
-      [
-       -93.41,
-       29.76
-      ],
-      [
-       -93.95,
-       29.56
+       29.54
       ]
      ]
     ]
    },
    "vtec": true,
    "points": [],
-   "lon": -93.821,
-   "lat": 29.769,
+   "lon": -93.341,
+   "lat": 29.777,
    "countries": [
     "US"
    ]
@@ -2625,25 +2639,23 @@
    "sender": "NWS Juneau AK",
    "areas": [
     "Clarence Strait",
-    "Cape Spencer to Cape Fairweather out to 15 NM",
-    "Icy Cape to Cape Suckling out to 15 NM",
     "Cape Spencer to Cape Fairweather from 15 to 85 NM",
     "Cape Fairweather to Icy Cape from 15 to 80 NM",
-    "Icy Cape to Cape Suckling from 15 to 80 NM"
+    "Icy Cape to Cape Suckling from 15 to 80 NM",
+    "Icy Cape to Cape Suckling out to 15 NM"
    ],
    "counties": [
     "58036",
-    "58644",
     "58652",
     "58664",
     "58671",
     "58672"
    ],
-   "sent": "2026-12-12T14:44:00Z",
+   "sent": "2026-12-12T17:45:00Z",
    "first_sent": "2026-12-11T12:36:00Z",
    "onset": "2026-12-12T06:00:00Z",
    "ends": "2026-12-13T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6c78530510cb69e9f5a582ceb3ce2ccc10e4e60b.001.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aa65a51c95c8f986e24f03f536ccc31412f4dba6.008.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -2669,13 +2681,13 @@
     "Vineyard Sound",
     "Buzzards Bay",
     "Massachusetts Bay and Ipswich Bay",
+    "Coastal waters east of Ipswich Bay and the Stellwagen Bank National Marine Sanctuary",
     "Rhode Island Sound",
     "Block Island Sound",
     "Ocean Waters from the Merrimack River to Plymouth from 40 to 60 NM",
     "Ocean Waters from Provincetown to Nantucket from 20 to 60 NM",
     "Ocean Waters from Marthas Vineyard to Nantucket from 25 to 60 NM",
-    "Ocean Waters from Montauk NY to Marthas Vineyard from 25 to 60 NM",
-    "Coastal waters east of Ipswich Bay and the Stellwagen Bank National Marine Sanctuary"
+    "Ocean Waters from Montauk NY to Marthas Vineyard from 25 to 60 NM"
    ],
    "counties": [
     "73231",
@@ -3076,11 +3088,11 @@
     "53061",
     "53073"
    ],
-   "sent": "2026-12-12T13:25:00Z",
+   "sent": "2026-12-12T17:59:00Z",
    "first_sent": "2026-12-11T20:24:00Z",
    "onset": "2026-12-13T06:00:00Z",
    "ends": "2026-12-14T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c939db195182de4a3c294f69b8c244d05cfa7a47.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eafc2871afdc83711aaaaaefb8fff6313e4bc043.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
