@@ -637,78 +637,6 @@
    ]
   },
   {
-   "id": "KLZK.FL.W.0015.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Little Rock AR",
-   "areas": [
-    "Jackson, AR",
-    "Woodruff, AR"
-   ],
-   "counties": [
-    "05067",
-    "05147"
-   ],
-   "sent": "2026-12-11T16:29:00Z",
-   "first_sent": "2026-12-11T16:29:00Z",
-   "onset": "2026-12-11T16:29:00Z",
-   "ends": "2026-12-12T04:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.94a1942e0e9e02812ff0285c216a5764558a36ba.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -91.33,
-       35.1
-      ],
-      [
-       -91.28,
-       35.22
-      ],
-      [
-       -91.23,
-       35.39
-      ],
-      [
-       -91.13,
-       35.38
-      ],
-      [
-       -91.17,
-       35.21
-      ],
-      [
-       -91.22,
-       35.08
-      ],
-      [
-       -91.33,
-       35.1
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -91.2232,
-     35.5965
-    ],
-    [
-     -91.2445,
-     35.1928
-    ]
-   ],
-   "lon": -91.241,
-   "lat": 35.211,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KSEW.FL.W.0041.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -770,6 +698,78 @@
    ],
    "lon": -123.183,
    "lat": 47.326,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLZK.FL.W.0015.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Little Rock AR",
+   "areas": [
+    "Jackson, AR",
+    "Woodruff, AR"
+   ],
+   "counties": [
+    "05067",
+    "05147"
+   ],
+   "sent": "2026-12-12T00:31:00Z",
+   "first_sent": "2026-12-11T16:29:00Z",
+   "onset": "2026-12-11T16:29:00Z",
+   "ends": "2026-12-13T00:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.89519078c432f2a3458e178c4e1c953bd1b06f3e.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -91.33,
+       35.1
+      ],
+      [
+       -91.28,
+       35.22
+      ],
+      [
+       -91.23,
+       35.39
+      ],
+      [
+       -91.13,
+       35.38
+      ],
+      [
+       -91.17,
+       35.21
+      ],
+      [
+       -91.22,
+       35.08
+      ],
+      [
+       -91.33,
+       35.1
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -91.2232,
+     35.5965
+    ],
+    [
+     -91.2445,
+     35.1928
+    ]
+   ],
+   "lon": -91.241,
+   "lat": 35.211,
    "countries": [
     "US"
    ]
@@ -1362,33 +1362,6 @@
    ]
   },
   {
-   "id": "PAFG.UP.W.1637.2026",
-   "event": "Heavy Freezing Spray Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Fairbanks AK",
-   "areas": [
-    "Sledge Island to Wales greater than 15 NM"
-   ],
-   "counties": [
-    "58854"
-   ],
-   "sent": "2026-12-11T12:46:00Z",
-   "first_sent": "2026-12-11T12:46:00Z",
-   "onset": "2026-12-11T12:00:00Z",
-   "ends": "2026-12-12T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.691cb56499f205c435f0351d25de3139f3839013.017.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFG.UP.W.1625.2026",
    "event": "Heavy Freezing Spray Warning",
    "severity": "Severe",
@@ -1406,6 +1379,33 @@
    "onset": "2026-12-11T12:00:00Z",
    "ends": "2026-12-12T14:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.691cb56499f205c435f0351d25de3139f3839013.007.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFG.UP.W.1637.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Fairbanks AK",
+   "areas": [
+    "Sledge Island to Wales greater than 15 NM"
+   ],
+   "counties": [
+    "58854"
+   ],
+   "sent": "2026-12-11T12:46:00Z",
+   "first_sent": "2026-12-11T12:46:00Z",
+   "onset": "2026-12-11T12:00:00Z",
+   "ends": "2026-12-12T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.691cb56499f205c435f0351d25de3139f3839013.017.2",
    "geometry": null,
    "vtec": true,
    "points": [],
