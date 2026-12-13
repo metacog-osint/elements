@@ -2447,6 +2447,12 @@
    "certainty": "Likely",
    "sender": "NWS Boston/Norton MA",
    "areas": [
+    "Southeast Middlesex",
+    "Suffolk",
+    "Eastern Norfolk",
+    "Northern Bristol",
+    "Western Plymouth",
+    "Southeast Providence",
     "Eastern Essex",
     "Eastern Plymouth",
     "Southern Bristol",
@@ -2458,13 +2464,7 @@
     "Bristol",
     "Washington",
     "Newport",
-    "Block Island",
-    "Southeast Middlesex",
-    "Suffolk",
-    "Eastern Norfolk",
-    "Northern Bristol",
-    "Western Plymouth",
-    "Southeast Providence"
+    "Block Island"
    ],
    "counties": [
     "25001",
@@ -2486,7 +2486,7 @@
    "first_sent": "2026-12-13T17:06:00Z",
    "onset": "2026-12-15T00:00:00Z",
    "ends": "2026-12-15T13:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.869072deb6137f06a11b5a0c335df4b442bbdb3f.001.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.869072deb6137f06a11b5a0c335df4b442bbdb3f.002.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2851,52 +2851,106 @@
    ]
   },
   {
-   "id": "KHGX.SV.W.0115.2026",
+   "id": "KHGX.SV.W.0116.2026",
    "event": "Severe Thunderstorm Warning",
    "severity": "Severe",
    "urgency": "Immediate",
    "certainty": "Observed",
    "sender": "NWS Houston/Galveston TX",
    "areas": [
-    "Brazoria, TX",
-    "Fort Bend, TX",
-    "Matagorda, TX",
-    "Wharton, TX"
+    "Brazoria, TX"
    ],
    "counties": [
-    "48039",
-    "48157",
-    "48321",
-    "48481"
+    "48039"
    ],
-   "sent": "2026-12-13T19:55:00Z",
-   "first_sent": "2026-12-13T19:27:00Z",
-   "onset": "2026-12-13T19:27:00Z",
-   "ends": "2026-12-13T20:15:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.07268028e0b2eb3e9a502ca9031ba2280f7a7318.001.1",
+   "sent": "2026-12-13T20:28:00Z",
+   "first_sent": "2026-12-13T20:06:00Z",
+   "onset": "2026-12-13T20:28:00Z",
+   "ends": "2026-12-13T20:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cb153eb977ce2b52a59e368e473b4714f85eaf37.002.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -96.08,
-       28.93
+       -95.78,
+       29.01
       ],
       [
-       -96.07,
-       29.22
+       -95.78,
+       29.04
       ],
       [
-       -95.72,
-       29.48
+       -95.77,
+       29.06
+      ],
+      [
+       -95.78,
+       29.07
+      ],
+      [
+       -95.79,
+       29.26
+      ],
+      [
+       -95.69,
+       29.3
+      ],
+      [
+       -95.63,
+       29.29
+      ],
+      [
+       -95.62,
+       29.3
+      ],
+      [
+       -95.62,
+       29.31
+      ],
+      [
+       -95.63,
+       29.31
+      ],
+      [
+       -95.61,
+       29.33
+      ],
+      [
+       -95.59,
+       29.33
       ],
       [
        -95.58,
-       29.11
+       29.34
       ],
       [
-       -96.08,
-       28.93
+       -95.58,
+       29.35
+      ],
+      [
+       -95.45,
+       29.4
+      ],
+      [
+       -95.32,
+       29.04
+      ],
+      [
+       -95.77,
+       28.99
+      ],
+      [
+       -95.78,
+       29
+      ],
+      [
+       -95.77,
+       29.01
+      ],
+      [
+       -95.78,
+       29.01
       ]
      ]
     ]
@@ -2906,22 +2960,10 @@
     [
      -95.4346,
      29.1678
-    ],
-    [
-     -95.771,
-     29.5266
-    ],
-    [
-     -96.0015,
-     28.7748
-    ],
-    [
-     -96.2297,
-     29.2785
     ]
    ],
-   "lon": -95.906,
-   "lat": 29.134,
+   "lon": -95.666,
+   "lat": 29.188,
    "countries": [
     "US"
    ]
@@ -3201,103 +3243,6 @@
    ]
   },
   {
-   "id": "KLCH.MA.W.0112.2026",
-   "event": "Special Marine Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Likely",
-   "sender": "NWS Lake Charles LA",
-   "areas": [
-    "Waters from Intracoastal City to Cameron LA from 20 to 60 NM"
-   ],
-   "counties": [
-    "77472"
-   ],
-   "sent": "2026-12-13T20:05:00Z",
-   "first_sent": "2026-12-13T19:27:00Z",
-   "onset": "2026-12-13T19:27:00Z",
-   "ends": "2026-12-13T20:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.468337ab6288086d2c18297d6d446968f934edab.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -92.8,
-       29.07
-      ],
-      [
-       -92.65,
-       29.17
-      ],
-      [
-       -92.23,
-       28.8
-      ],
-      [
-       -92.16,
-       28.61
-      ],
-      [
-       -92.16,
-       28.52
-      ],
-      [
-       -92.17,
-       28.44
-      ],
-      [
-       -92.19,
-       28.45
-      ],
-      [
-       -92.22,
-       28.46
-      ],
-      [
-       -92.29,
-       28.48
-      ],
-      [
-       -92.36,
-       28.51
-      ],
-      [
-       -92.38,
-       28.52
-      ],
-      [
-       -92.42,
-       28.53
-      ],
-      [
-       -92.55,
-       28.55
-      ],
-      [
-       -92.64,
-       28.57
-      ],
-      [
-       -92.84,
-       28.6
-      ],
-      [
-       -92.8,
-       29.07
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [],
-   "lon": -92.429,
-   "lat": 28.647,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFC.SR.W.1735.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -3352,33 +3297,6 @@
    ]
   },
   {
-   "id": "PAFC.SR.W.3605.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "Cape Suckling to Cape Cleare from 15 to 75 NM"
-   ],
-   "counties": [
-    "58712"
-   ],
-   "sent": "2026-12-13T10:45:00Z",
-   "first_sent": "2026-12-13T10:45:00Z",
-   "onset": "2026-12-14T14:00:00Z",
-   "ends": "2026-12-15T02:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b7a05e37fb9b21b478e3a163790c7a72ef3cf4e6.004.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFC.SR.W.3607.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -3396,6 +3314,33 @@
    "onset": "2026-12-14T14:00:00Z",
    "ends": "2026-12-15T02:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b7a05e37fb9b21b478e3a163790c7a72ef3cf4e6.006.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.3605.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Cape Suckling to Cape Cleare from 15 to 75 NM"
+   ],
+   "counties": [
+    "58712"
+   ],
+   "sent": "2026-12-13T10:45:00Z",
+   "first_sent": "2026-12-13T10:45:00Z",
+   "onset": "2026-12-14T14:00:00Z",
+   "ends": "2026-12-15T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b7a05e37fb9b21b478e3a163790c7a72ef3cf4e6.004.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -4043,81 +3988,6 @@
    ]
   },
   {
-   "id": "KTFX.WS.W.0012.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Great Falls MT",
-   "areas": [
-    "Big Belt, Bridger and Castle Mountains",
-    "Northwest Beaverhead County",
-    "Gallatin and Madison County Mountains and Centennial Mountains",
-    "Little Belt and Highwood Mountains"
-   ],
-   "counties": [
-    "30001",
-    "30007",
-    "30013",
-    "30015",
-    "30031",
-    "30045",
-    "30049",
-    "30057",
-    "30059"
-   ],
-   "sent": "2026-12-13T19:06:00Z",
-   "first_sent": "2026-12-13T06:31:00Z",
-   "onset": "2026-12-13T12:00:00Z",
-   "ends": "2026-12-14T19:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e0bb78edf72da8f7cc5c7f5e47d0b2d8f93f68a4.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -112.8929,
-     45.1339
-    ],
-    [
-     -111.4979,
-     46.3298
-    ],
-    [
-     -111.3503,
-     47.3166
-    ],
-    [
-     -110.4362,
-     47.8868
-    ],
-    [
-     -111.1639,
-     45.5181
-    ],
-    [
-     -110.3053,
-     47.0326
-    ],
-    [
-     -112.3829,
-     47.1221
-    ],
-    [
-     -111.9138,
-     45.3253
-    ],
-    [
-     -110.9217,
-     46.5857
-    ]
-   ],
-   "lon": -111.429,
-   "lat": 46.472,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAJK.WS.W.0020.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -4183,6 +4053,87 @@
    ],
    "lon": -143.219,
    "lat": 63.865,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KTFX.WS.W.0012.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Great Falls MT",
+   "areas": [
+    "Northwest Beaverhead County",
+    "Little Belt and Highwood Mountains",
+    "Big Belt, Bridger and Castle Mountains",
+    "Gallatin and Madison County Mountains and Centennial Mountains",
+    "Elkhorn and Boulder Mountains"
+   ],
+   "counties": [
+    "30001",
+    "30007",
+    "30013",
+    "30015",
+    "30031",
+    "30043",
+    "30045",
+    "30049",
+    "30057",
+    "30059"
+   ],
+   "sent": "2026-12-13T20:13:00Z",
+   "first_sent": "2026-12-13T06:31:00Z",
+   "onset": "2026-12-13T12:00:00Z",
+   "ends": "2026-12-14T19:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.74f01e54f81a76bcb770a5b9963a1efbc200a271.004.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -112.8929,
+     45.1339
+    ],
+    [
+     -111.4979,
+     46.3298
+    ],
+    [
+     -111.3503,
+     47.3166
+    ],
+    [
+     -110.4362,
+     47.8868
+    ],
+    [
+     -111.1639,
+     45.5181
+    ],
+    [
+     -112.0594,
+     46.1242
+    ],
+    [
+     -110.3053,
+     47.0326
+    ],
+    [
+     -112.3829,
+     47.1221
+    ],
+    [
+     -111.9138,
+     45.3253
+    ],
+    [
+     -110.9217,
+     46.5857
+    ]
+   ],
+   "lon": -111.492,
+   "lat": 46.438,
    "countries": [
     "US"
    ]
