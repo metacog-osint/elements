@@ -2186,62 +2186,6 @@
    ]
   },
   {
-   "id": "KTFX.HW.W.0042.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Great Falls MT",
-   "areas": [
-    "East Glacier Park Region",
-    "Northern High Plains",
-    "Southern Rocky Mountain Front",
-    "Southern High Plains",
-    "Eastern Glacier, Western Toole, and Central Pondera"
-   ],
-   "counties": [
-    "30035",
-    "30049",
-    "30073",
-    "30099",
-    "30101"
-   ],
-   "sent": "2026-12-13T06:38:00Z",
-   "first_sent": "2026-12-12T15:46:00Z",
-   "onset": "2026-12-13T07:00:00Z",
-   "ends": "2026-12-13T20:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5e810cd962e13708a21569273897f79f1210424c.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -112.9905,
-     48.7057
-    ],
-    [
-     -112.3829,
-     47.1221
-    ],
-    [
-     -112.2208,
-     48.2286
-    ],
-    [
-     -112.2817,
-     47.819
-    ],
-    [
-     -111.7335,
-     48.6451
-    ]
-   ],
-   "lon": -112.322,
-   "lat": 48.104,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KRIW.HW.W.0019.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -2330,6 +2274,63 @@
    ],
    "lon": -105.567,
    "lat": 41.698,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KTFX.HW.W.0042.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Great Falls MT",
+   "areas": [
+    "Upper Blackfoot and MacDonald Pass",
+    "East Glacier Park Region",
+    "Northern High Plains",
+    "Southern Rocky Mountain Front",
+    "Southern High Plains",
+    "Eastern Glacier, Western Toole, and Central Pondera"
+   ],
+   "counties": [
+    "30035",
+    "30049",
+    "30073",
+    "30099",
+    "30101"
+   ],
+   "sent": "2026-12-13T10:00:00Z",
+   "first_sent": "2026-12-12T15:46:00Z",
+   "onset": "2026-12-13T07:00:00Z",
+   "ends": "2026-12-13T20:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e57879dd05d499a35b93fb8fd33af450053e2d8f.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -112.9905,
+     48.7057
+    ],
+    [
+     -112.3829,
+     47.1221
+    ],
+    [
+     -112.2208,
+     48.2286
+    ],
+    [
+     -112.2817,
+     47.819
+    ],
+    [
+     -111.7335,
+     48.6451
+    ]
+   ],
+   "lon": -112.322,
+   "lat": 48.104,
    "countries": [
     "US"
    ]
@@ -2428,62 +2429,158 @@
    ]
   },
   {
-   "id": "KLIX.MA.W.0383.2026",
+   "id": "KSHV.SV.W.0338.2026",
+   "event": "Severe Thunderstorm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Shreveport LA",
+   "areas": [
+    "Bienville, LA",
+    "Natchitoches, LA",
+    "Red River, LA",
+    "Winn, LA"
+   ],
+   "counties": [
+    "22013",
+    "22069",
+    "22081",
+    "22127"
+   ],
+   "sent": "2026-12-13T09:59:00Z",
+   "first_sent": "2026-12-13T09:59:00Z",
+   "onset": "2026-12-13T09:59:00Z",
+   "ends": "2026-12-13T10:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9aa7dcaf409f994020901d48931b6caee8d3a9a7.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -93.15,
+       31.83
+      ],
+      [
+       -93.3,
+       31.95
+      ],
+      [
+       -93.12,
+       32.29
+      ],
+      [
+       -92.67,
+       32.05
+      ],
+      [
+       -93.15,
+       31.83
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -93.0412,
+     32.341
+    ],
+    [
+     -93.0825,
+     31.7325
+    ],
+    [
+     -93.3491,
+     32.1012
+    ],
+    [
+     -92.6413,
+     31.9412
+    ]
+   ],
+   "lon": -93.078,
+   "lat": 31.99,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLIX.MA.W.0384.2026",
    "event": "Special Marine Warning",
    "severity": "Severe",
    "urgency": "Immediate",
    "certainty": "Likely",
    "sender": "NWS New Orleans LA",
    "areas": [
-    "Coastal Waters from Boothville LA to Southwest Pass of the Mississippi River out 20 nm",
+    "Coastal waters from Southwest Pass of the Mississippi River to Port Fourchon Louisiana from 20 to 60 NM",
     "Coastal Waters from Stake Island LA to Southwest Pass of the Mississippi River from 20 to 60 nm",
     "Coastal waters from Pascagoula Mississippi to Stake Island Louisiana out 20 to 60 NM"
    ],
    "counties": [
-    "77554",
+    "77572",
     "77575",
     "77577"
    ],
-   "sent": "2026-12-13T09:28:00Z",
-   "first_sent": "2026-12-13T08:25:00Z",
-   "onset": "2026-12-13T08:25:00Z",
-   "ends": "2026-12-13T10:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.97b54e1ed53bd158b93c38bc937685a0d80988f2.001.1",
+   "sent": "2026-12-13T09:52:00Z",
+   "first_sent": "2026-12-13T09:52:00Z",
+   "onset": "2026-12-13T09:52:00Z",
+   "ends": "2026-12-13T11:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fa1cc3082e966d168c8e0ac0c21d816c048aa43c.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -88.95,
-       28.71
+       -89.36,
+       28.45
       ],
       [
-       -88.66,
-       29.09
+       -88.91,
+       28.7
       ],
       [
-       -88.26,
+       -88.39,
        29.08
       ],
       [
-       -88.06,
-       28.91
+       -87.95,
+       29.1
       ],
       [
-       -88.25,
-       28.51
+       -87.99,
+       28.86
       ],
       [
-       -88.95,
-       28.71
+       -88.17,
+       28.46
+      ],
+      [
+       -88.37,
+       28.24
+      ],
+      [
+       -88.63,
+       28.08
+      ],
+      [
+       -88.67,
+       28.06
+      ],
+      [
+       -89.28,
+       28.34
+      ],
+      [
+       -89.36,
+       28.45
       ]
      ]
     ]
    },
    "vtec": true,
    "points": [],
-   "lon": -88.522,
-   "lat": 28.835,
+   "lon": -88.644,
+   "lat": 28.529,
    "countries": [
     "US"
    ]
@@ -2790,43 +2887,6 @@
    ]
   },
   {
-   "id": "KOTX.WS.W.0008.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Spokane WA",
-   "areas": [
-    "Northeast Blue Mountains"
-   ],
-   "counties": [
-    "53003",
-    "53023"
-   ],
-   "sent": "2026-12-12T20:08:00Z",
-   "first_sent": "2026-12-12T20:08:00Z",
-   "onset": "2026-12-13T12:00:00Z",
-   "ends": "2026-12-14T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.de7179d0971037397009343974d8c547d3839d5a.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -117.2278,
-     46.1819
-    ],
-    [
-     -117.5367,
-     46.4293
-    ]
-   ],
-   "lon": -117.382,
-   "lat": 46.306,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFG.WS.W.0033.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -3085,6 +3145,43 @@
    ],
    "lon": -105.244,
    "lat": 35.628,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KOTX.WS.W.0008.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Spokane WA",
+   "areas": [
+    "Northeast Blue Mountains"
+   ],
+   "counties": [
+    "53003",
+    "53023"
+   ],
+   "sent": "2026-12-13T09:37:00Z",
+   "first_sent": "2026-12-12T20:08:00Z",
+   "onset": "2026-12-13T12:00:00Z",
+   "ends": "2026-12-14T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.82a2c6a8cc86df608cf97a754b532df6ae0b0b25.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -117.2278,
+     46.1819
+    ],
+    [
+     -117.5367,
+     46.4293
+    ]
+   ],
+   "lon": -117.382,
+   "lat": 46.306,
    "countries": [
     "US"
    ]
