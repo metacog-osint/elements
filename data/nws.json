@@ -1040,6 +1040,69 @@
    ]
   },
   {
+   "id": "KMLB.FA.A.0006.2026",
+   "event": "Flood Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Melbourne FL",
+   "areas": [
+    "Inland Volusia",
+    "Northern Lake County",
+    "Orange",
+    "Seminole",
+    "Coastal Volusia",
+    "Southern Lake County",
+    "Inland Northern Brevard",
+    "Mainland Northern Brevard",
+    "Northern Brevard Barrier Islands",
+    "Inland Southern Brevard",
+    "Mainland Southern Brevard",
+    "Southern Brevard Barrier Islands"
+   ],
+   "counties": [
+    "12009",
+    "12069",
+    "12095",
+    "12117",
+    "12127"
+   ],
+   "sent": "2026-12-13T04:46:00Z",
+   "first_sent": "2026-12-13T04:46:00Z",
+   "onset": "2026-12-13T23:00:00Z",
+   "ends": "2026-12-15T11:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.299e0cb5322fbbb1c5bfbbdb03ef2734ec4aa36e.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -80.7003,
+     28.2983
+    ],
+    [
+     -81.7123,
+     28.7641
+    ],
+    [
+     -81.3233,
+     28.5144
+    ],
+    [
+     -81.132,
+     28.6901
+    ],
+    [
+     -81.1618,
+     29.0578
+    ]
+   ],
+   "lon": -81.206,
+   "lat": 28.665,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KLOX.FZ.W.0009.2026",
    "event": "Freeze Warning",
    "severity": "Severe",
@@ -2090,189 +2153,145 @@
    ]
   },
   {
-   "id": "KLIX.MA.W.0375.2026",
+   "id": "KLIX.MA.W.0377.2026",
    "event": "Special Marine Warning",
    "severity": "Severe",
    "urgency": "Immediate",
    "certainty": "Likely",
    "sender": "NWS New Orleans LA",
    "areas": [
-    "Terrebonne Bay",
     "Barataria Bay",
-    "Coastal Waters from Port Fourchon LA to Lower Atchafalaya River LA out 20 nm",
-    "Coastal waters from the Southwest Pass of the Mississippi River to Port Fourchon Louisiana out 20 NM"
+    "Coastal waters from the Southwest Pass of the Mississippi River to Port Fourchon Louisiana out 20 NM",
+    "Coastal waters from Southwest Pass of the Mississippi River to Port Fourchon Louisiana from 20 to 60 NM"
    ],
    "counties": [
-    "77541",
     "77543",
-    "77551",
-    "77553"
+    "77553",
+    "77572"
    ],
-   "sent": "2026-12-13T04:00:00Z",
-   "first_sent": "2026-12-13T04:00:00Z",
-   "onset": "2026-12-13T04:00:00Z",
-   "ends": "2026-12-13T05:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f95fb5e3acd9423c8e67d477e0780a14dcd537d8.001.1",
+   "sent": "2026-12-13T05:03:00Z",
+   "first_sent": "2026-12-13T05:03:00Z",
+   "onset": "2026-12-13T05:03:00Z",
+   "ends": "2026-12-13T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fe799b719b7d30cbc1bf41c7128baca6facf1255.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -90.9,
-       29.14
+       -90.13,
+       28.75
       ],
       [
-       -90.26,
-       29.29
+       -90.06,
+       28.99
       ],
       [
-       -90.21,
+       -89.93,
+       29.23
+      ],
+      [
+       -89.64,
+       29.41
+      ],
+      [
+       -89.43,
        29.24
       ],
       [
-       -90.23,
-       29.19
+       -89.45,
+       29.24
       ],
       [
-       -90.19,
-       29.14
-      ],
-      [
-       -90.14,
-       29.25
-      ],
-      [
-       -90.17,
-       29.31
-      ],
-      [
-       -89.62,
-       29.4
-      ],
-      [
-       -89.35,
-       29.3
-      ],
-      [
-       -89.34,
+       -89.45,
        29.22
       ],
       [
-       -89.25,
-       29.14
+       -89.43,
+       29.22
       ],
       [
-       -89.49,
-       28.89
+       -89.42,
+       29.23
+      ],
+      [
+       -89.37,
+       29.19
+      ],
+      [
+       -89.64,
+       28.73
       ],
       [
        -89.8,
-       28.85
+       28.5
       ],
       [
-       -89.82,
-       28.92
-      ],
-      [
-       -89.96,
-       28.83
-      ],
-      [
-       -90.79,
-       28.72
-      ],
-      [
-       -91.26,
-       28.84
-      ],
-      [
-       -91.26,
-       28.98
-      ],
-      [
-       -90.9,
-       29.14
+       -90.13,
+       28.75
       ]
      ]
     ]
    },
    "vtec": true,
    "points": [],
-   "lon": -90.155,
-   "lat": 29.094,
+   "lon": -89.683,
+   "lat": 29.054,
    "countries": [
     "US"
    ]
   },
   {
-   "id": "KLIX.MA.W.0376.2026",
+   "id": "KLIX.MA.W.0378.2026",
    "event": "Special Marine Warning",
    "severity": "Severe",
    "urgency": "Immediate",
    "certainty": "Likely",
    "sender": "NWS New Orleans LA",
    "areas": [
-    "Coastal waters from Pascagoula Mississippi to Stake Island Louisiana out 20 to 60 NM"
+    "Coastal Waters from Port Fourchon LA to Lower Atchafalaya River LA out 20 nm",
+    "Coastal waters from Port Fourchon Louisiana to Lower Atchafalaya River LA from 20 to 60 NM"
    ],
    "counties": [
-    "77577"
+    "77551",
+    "77570"
    ],
-   "sent": "2026-12-13T04:30:00Z",
-   "first_sent": "2026-12-13T04:30:00Z",
-   "onset": "2026-12-13T04:30:00Z",
-   "ends": "2026-12-13T05:15:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.970818c0e8952b31f9351f086aeb303a74066d39.001.1",
+   "sent": "2026-12-13T05:04:00Z",
+   "first_sent": "2026-12-13T05:04:00Z",
+   "onset": "2026-12-13T05:04:00Z",
+   "ends": "2026-12-13T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8df62f58e0e10aff87f1fd16db8d5e9fb8b1cea7.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -88.39,
-       29.06
+       -90.77,
+       28.68
       ],
       [
-       -88.35,
-       29.23
+       -90.67,
+       28.83
       ],
       [
-       -87.95,
-       29.16
+       -90.42,
+       28.77
       ],
       [
-       -87.94,
-       29.15
+       -90.54,
+       28.55
       ],
       [
-       -87.95,
-       29.15
-      ],
-      [
-       -87.95,
-       29.01
-      ],
-      [
-       -87.96,
-       28.99
-      ],
-      [
-       -87.96,
-       28.97
-      ],
-      [
-       -87.97,
-       28.91
-      ],
-      [
-       -88.39,
-       29.06
+       -90.77,
+       28.68
       ]
      ]
     ]
    },
    "vtec": true,
    "points": [],
-   "lon": -88.081,
-   "lat": 29.069,
+   "lon": -90.634,
+   "lat": 28.702,
    "countries": [
     "US"
    ]
