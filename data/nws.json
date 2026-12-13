@@ -2117,62 +2117,56 @@
    ]
   },
   {
-   "id": "KLIX.MA.W.0370.2026",
+   "id": "KLCH.MA.W.0107.2026",
    "event": "Special Marine Warning",
    "severity": "Severe",
    "urgency": "Immediate",
    "certainty": "Likely",
-   "sender": "NWS New Orleans LA",
+   "sender": "NWS Lake Charles LA",
    "areas": [
-    "Coastal Waters from Port Fourchon LA to Lower Atchafalaya River LA out 20 nm"
+    "Coastal waters from Lower Atchafalaya River to Intracoastal City LA out 20 NM",
+    "Waters from Lower Atchafalaya River to Intracoastal City LA from 20 to 60 NM"
    ],
    "counties": [
-    "77551"
+    "77455",
+    "77475"
    ],
-   "sent": "2026-12-13T02:28:00Z",
-   "first_sent": "2026-12-13T01:58:00Z",
-   "onset": "2026-12-13T01:58:00Z",
-   "ends": "2026-12-13T02:45:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8ac260a12cf035fd71d0707fd2d069ae9c8acc9c.002.1",
+   "sent": "2026-12-13T03:04:00Z",
+   "first_sent": "2026-12-13T03:04:00Z",
+   "onset": "2026-12-13T03:04:00Z",
+   "ends": "2026-12-13T03:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bb55754636f0e2b82c0cf77c8021abfdba261cf1.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -91.14,
-       28.76
+       -91.46,
+       28.77
       ],
       [
-       -91.09,
-       28.98
+       -91.51,
+       28.92
       ],
       [
-       -90.81,
+       -91.26,
        29.02
       ],
       [
-       -90.76,
-       28.72
+       -91.26,
+       28.8
       ],
       [
-       -91.02,
-       28.72
-      ],
-      [
-       -91.1,
-       28.74
-      ],
-      [
-       -91.14,
-       28.76
+       -91.46,
+       28.77
       ]
      ]
     ]
    },
    "vtec": true,
    "points": [],
-   "lon": -91.009,
-   "lat": 28.814,
+   "lon": -91.39,
+   "lat": 28.856,
    "countries": [
     "US"
    ]
@@ -2534,40 +2528,6 @@
    ]
   },
   {
-   "id": "PAFC.WS.W.0012.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "Southern Kachemak Bay",
-    "SW Kenai Peninsula",
-    "Turnagain Pass"
-   ],
-   "counties": [
-    "02122"
-   ],
-   "sent": "2026-12-12T22:21:00Z",
-   "first_sent": "2026-12-10T14:31:00Z",
-   "onset": "2026-12-12T00:00:00Z",
-   "ends": "2026-12-13T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.78f407b13a7a9b140f92f61fbbf8a8fe64517d32.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -152.3223,
-     60.3667
-    ]
-   ],
-   "lon": -152.322,
-   "lat": 60.367,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFG.WS.W.0033.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -2644,6 +2604,38 @@
    ],
    "lon": -158.596,
    "lat": 65.721,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.WS.W.0012.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Turnagain Pass"
+   ],
+   "counties": [
+    "02122"
+   ],
+   "sent": "2026-12-13T03:01:00Z",
+   "first_sent": "2026-12-10T14:31:00Z",
+   "onset": "2026-12-12T00:00:00Z",
+   "ends": "2026-12-13T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9078c224aaae0ca5b83eeda7a2f5f4d8714c3aec.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -152.3223,
+     60.3667
+    ]
+   ],
+   "lon": -152.322,
+   "lat": 60.367,
    "countries": [
     "US"
    ]
