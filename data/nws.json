@@ -1847,6 +1847,62 @@
    ]
   },
   {
+   "id": "KEWX.FZ.W.0005.2026",
+   "event": "Freeze Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Austin/San Antonio TX",
+   "areas": [
+    "Val Verde",
+    "Hays",
+    "Kinney",
+    "Bexar",
+    "Comal"
+   ],
+   "counties": [
+    "48029",
+    "48091",
+    "48209",
+    "48271",
+    "48465"
+   ],
+   "sent": "2026-12-13T19:23:00Z",
+   "first_sent": "2026-12-13T19:23:00Z",
+   "onset": "2026-12-14T10:00:00Z",
+   "ends": "2026-12-14T15:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.005a4084eee9fa34f988f6b69337b1e60686be19.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -98.5201,
+     29.4487
+    ],
+    [
+     -98.2581,
+     29.8124
+    ],
+    [
+     -98.0293,
+     30.0612
+    ],
+    [
+     -100.4177,
+     29.3471
+    ],
+    [
+     -101.1433,
+     29.8753
+    ]
+   ],
+   "lon": -99.274,
+   "lat": 29.709,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KHGX.FZ.A.0003.2026",
    "event": "Freeze Watch",
    "severity": "Severe",
@@ -2391,12 +2447,6 @@
    "certainty": "Likely",
    "sender": "NWS Boston/Norton MA",
    "areas": [
-    "Southeast Middlesex",
-    "Suffolk",
-    "Eastern Norfolk",
-    "Northern Bristol",
-    "Western Plymouth",
-    "Southeast Providence",
     "Eastern Essex",
     "Eastern Plymouth",
     "Southern Bristol",
@@ -2408,7 +2458,13 @@
     "Bristol",
     "Washington",
     "Newport",
-    "Block Island"
+    "Block Island",
+    "Southeast Middlesex",
+    "Suffolk",
+    "Eastern Norfolk",
+    "Northern Bristol",
+    "Western Plymouth",
+    "Southeast Providence"
    ],
    "counties": [
     "25001",
@@ -2430,7 +2486,7 @@
    "first_sent": "2026-12-13T17:06:00Z",
    "onset": "2026-12-15T00:00:00Z",
    "ends": "2026-12-15T13:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.869072deb6137f06a11b5a0c335df4b442bbdb3f.002.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.869072deb6137f06a11b5a0c335df4b442bbdb3f.001.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2722,7 +2778,83 @@
    ]
   },
   {
-   "id": "KLCH.SV.W.0129.2026",
+   "id": "KHGX.SV.W.0115.2026",
+   "event": "Severe Thunderstorm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Houston/Galveston TX",
+   "areas": [
+    "Brazoria, TX",
+    "Fort Bend, TX",
+    "Matagorda, TX",
+    "Wharton, TX"
+   ],
+   "counties": [
+    "48039",
+    "48157",
+    "48321",
+    "48481"
+   ],
+   "sent": "2026-12-13T19:27:00Z",
+   "first_sent": "2026-12-13T19:27:00Z",
+   "onset": "2026-12-13T19:27:00Z",
+   "ends": "2026-12-13T20:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8dbfa6614fb9a2c63f728c83920359e1bf568e49.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -96.3,
+       28.85
+      ],
+      [
+       -96.07,
+       29.32
+      ],
+      [
+       -95.72,
+       29.48
+      ],
+      [
+       -95.58,
+       29.11
+      ],
+      [
+       -96.3,
+       28.85
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -95.4346,
+     29.1678
+    ],
+    [
+     -95.771,
+     29.5266
+    ],
+    [
+     -96.0015,
+     28.7748
+    ],
+    [
+     -96.2297,
+     29.2785
+    ]
+   ],
+   "lon": -95.994,
+   "lat": 29.122,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLCH.SV.W.0130.2026",
    "event": "Severe Thunderstorm Warning",
    "severity": "Severe",
    "urgency": "Immediate",
@@ -2730,62 +2862,52 @@
    "sender": "NWS Lake Charles LA",
    "areas": [
     "Jasper, TX",
-    "Newton, TX",
-    "Tyler, TX"
+    "Newton, TX"
    ],
    "counties": [
     "48241",
-    "48351",
-    "48457"
+    "48351"
    ],
-   "sent": "2026-12-13T18:55:00Z",
-   "first_sent": "2026-12-13T18:34:00Z",
-   "onset": "2026-12-13T18:34:00Z",
-   "ends": "2026-12-13T19:15:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b663c0ec61b07e695c44d4a5a368ec13b5f01413.002.1",
+   "sent": "2026-12-13T19:31:00Z",
+   "first_sent": "2026-12-13T19:05:00Z",
+   "onset": "2026-12-13T19:31:00Z",
+   "ends": "2026-12-13T19:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.419145244aea9a67c947e8c647435e87b970be1d.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -94.22,
-       30.62
+       -93.99,
+       31.14
       ],
       [
-       -93.96,
-       30.94
+       -93.98,
+       31.14
       ],
       [
-       -93.73,
-       30.87
+       -93.93,
+       31.15
       ],
       [
-       -93.59,
-       30.76
+       -93.82,
+       31.12
       ],
       [
-       -93.61,
-       30.76
+       -93.77,
+       31.06
       ],
       [
-       -93.61,
-       30.75
+       -93.91,
+       30.86
       ],
       [
-       -93.62,
-       30.74
+       -94.08,
+       30.95
       ],
       [
-       -93.61,
-       30.73
-      ],
-      [
-       -94.01,
-       30.52
-      ],
-      [
-       -94.22,
-       30.62
+       -93.99,
+       31.14
       ]
      ]
     ]
@@ -2799,60 +2921,90 @@
     [
      -93.7392,
      30.7867
-    ],
-    [
-     -94.3757,
-     30.7693
     ]
    ],
-   "lon": -93.818,
-   "lat": 30.731,
+   "lon": -93.934,
+   "lat": 31.07,
    "countries": [
     "US"
    ]
   },
   {
-   "id": "KLCH.MA.W.0111.2026",
+   "id": "KLCH.MA.W.0112.2026",
    "event": "Special Marine Warning",
    "severity": "Severe",
    "urgency": "Immediate",
    "certainty": "Likely",
    "sender": "NWS Lake Charles LA",
    "areas": [
-    "Waters from Cameron LA to High Island TX from 20 to 60 NM",
     "Waters from Intracoastal City to Cameron LA from 20 to 60 NM"
    ],
    "counties": [
-    "77470",
     "77472"
    ],
-   "sent": "2026-12-13T18:25:00Z",
-   "first_sent": "2026-12-13T18:25:00Z",
-   "onset": "2026-12-13T18:25:00Z",
-   "ends": "2026-12-13T19:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a8256064e0036bc316c41051bfd0aaad5d04bcc4.001.1",
+   "sent": "2026-12-13T19:27:00Z",
+   "first_sent": "2026-12-13T19:27:00Z",
+   "onset": "2026-12-13T19:27:00Z",
+   "ends": "2026-12-13T20:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a59066f954c92396b15773702d276e2c830a07bb.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -93.91,
-       28.6
-      ],
-      [
-       -93.92,
-       28.61
+       -93.25,
+       28.74
       ],
       [
        -93.31,
-       29.39
+       28.81
       ],
       [
-       -92.68,
-       28.7
+       -92.73,
+       29.24
       ],
       [
-       -92.91,
+       -92.16,
+       28.73
+      ],
+      [
+       -92.17,
+       28.44
+      ],
+      [
+       -92.22,
+       28.46
+      ],
+      [
+       -92.29,
+       28.48
+      ],
+      [
+       -92.36,
+       28.51
+      ],
+      [
+       -92.42,
+       28.53
+      ],
+      [
+       -92.53,
+       28.55
+      ],
+      [
+       -92.6,
+       28.56
+      ],
+      [
+       -92.64,
+       28.57
+      ],
+      [
+       -92.7,
+       28.58
+      ],
+      [
+       -92.92,
        28.61
       ],
       [
@@ -2864,60 +3016,24 @@
        28.66
       ],
       [
-       -93.18,
-       28.7
+       -93.16,
+       28.69
       ],
       [
-       -93.22,
+       -93.21,
        28.72
       ],
       [
-       -93.27,
-       28.75
-      ],
-      [
-       -93.32,
-       28.76
-      ],
-      [
-       -93.38,
-       28.76
-      ],
-      [
-       -93.43,
+       -93.25,
        28.74
-      ],
-      [
-       -93.49,
-       28.72
-      ],
-      [
-       -93.67,
-       28.68
-      ],
-      [
-       -93.74,
-       28.68
-      ],
-      [
-       -93.8,
-       28.67
-      ],
-      [
-       -93.85,
-       28.65
-      ],
-      [
-       -93.91,
-       28.6
       ]
      ]
     ]
    },
    "vtec": true,
    "points": [],
-   "lon": -93.424,
-   "lat": 28.717,
+   "lon": -92.736,
+   "lat": 28.645,
    "countries": [
     "US"
    ]
@@ -3472,81 +3588,6 @@
    ]
   },
   {
-   "id": "KTFX.WS.W.0012.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Great Falls MT",
-   "areas": [
-    "Gallatin and Madison County Mountains and Centennial Mountains",
-    "Northwest Beaverhead County",
-    "Little Belt and Highwood Mountains",
-    "Big Belt, Bridger and Castle Mountains"
-   ],
-   "counties": [
-    "30001",
-    "30007",
-    "30013",
-    "30015",
-    "30031",
-    "30045",
-    "30049",
-    "30057",
-    "30059"
-   ],
-   "sent": "2026-12-13T14:23:00Z",
-   "first_sent": "2026-12-13T06:31:00Z",
-   "onset": "2026-12-13T12:00:00Z",
-   "ends": "2026-12-14T19:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fba2f580f8449fe1bb46d78c6c73c691ca37802f.004.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -112.8929,
-     45.1339
-    ],
-    [
-     -111.4979,
-     46.3298
-    ],
-    [
-     -111.3503,
-     47.3166
-    ],
-    [
-     -110.4362,
-     47.8868
-    ],
-    [
-     -111.1639,
-     45.5181
-    ],
-    [
-     -110.3053,
-     47.0326
-    ],
-    [
-     -112.3829,
-     47.1221
-    ],
-    [
-     -111.9138,
-     45.3253
-    ],
-    [
-     -110.9217,
-     46.5857
-    ]
-   ],
-   "lon": -111.429,
-   "lat": 46.472,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KPDT.WS.W.0007.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -3770,6 +3811,119 @@
    ],
    "lon": -105.244,
    "lat": 35.628,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KTFX.WS.W.0012.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Great Falls MT",
+   "areas": [
+    "Big Belt, Bridger and Castle Mountains",
+    "Northwest Beaverhead County",
+    "Gallatin and Madison County Mountains and Centennial Mountains",
+    "Little Belt and Highwood Mountains"
+   ],
+   "counties": [
+    "30001",
+    "30007",
+    "30013",
+    "30015",
+    "30031",
+    "30045",
+    "30049",
+    "30057",
+    "30059"
+   ],
+   "sent": "2026-12-13T19:06:00Z",
+   "first_sent": "2026-12-13T06:31:00Z",
+   "onset": "2026-12-13T12:00:00Z",
+   "ends": "2026-12-14T19:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e0bb78edf72da8f7cc5c7f5e47d0b2d8f93f68a4.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -112.8929,
+     45.1339
+    ],
+    [
+     -111.4979,
+     46.3298
+    ],
+    [
+     -111.3503,
+     47.3166
+    ],
+    [
+     -110.4362,
+     47.8868
+    ],
+    [
+     -111.1639,
+     45.5181
+    ],
+    [
+     -110.3053,
+     47.0326
+    ],
+    [
+     -112.3829,
+     47.1221
+    ],
+    [
+     -111.9138,
+     45.3253
+    ],
+    [
+     -110.9217,
+     46.5857
+    ]
+   ],
+   "lon": -111.429,
+   "lat": 46.472,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAJK.WS.W.0020.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Juneau AK",
+   "areas": [
+    "Municipality of Skagway",
+    "Haines Borough and Klukwan"
+   ],
+   "counties": [
+    "02100",
+    "02230"
+   ],
+   "sent": "2026-12-13T19:07:00Z",
+   "first_sent": "2026-12-13T19:07:00Z",
+   "onset": "2026-12-14T06:00:00Z",
+   "ends": "2026-12-15T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f5d83d5fc9db3442a83832a956d62a4751cb7344.001.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -135.5758,
+     59.0984
+    ],
+    [
+     -135.3383,
+     59.5604
+    ]
+   ],
+   "lon": -135.457,
+   "lat": 59.329,
    "countries": [
     "US"
    ]
