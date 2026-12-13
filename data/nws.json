@@ -1713,45 +1713,6 @@
    ]
   },
   {
-   "id": "KTWC.FZ.W.0004.2026",
-   "event": "Freeze Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Tucson AZ",
-   "areas": [
-    "Tucson Metro Area including Tucson/Green Valley/Marana/Vail",
-    "South Central Pinal County including Eloy/Picacho Peak State Park",
-    "Southeast Pinal County including Kearny/Mammoth/Oracle"
-   ],
-   "counties": [
-    "04019",
-    "04021"
-   ],
-   "sent": "2026-12-13T07:17:00Z",
-   "first_sent": "2026-12-13T07:17:00Z",
-   "onset": "2026-12-14T09:00:00Z",
-   "ends": "2026-12-14T16:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0bfb9cd81c2c76ac7d98fcdc0d00b6937fe25f41.001.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -111.7837,
-     32.128
-    ],
-    [
-     -111.3663,
-     32.9185
-    ]
-   ],
-   "lon": -111.575,
-   "lat": 32.523,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KPSR.FZ.W.0007.2026",
    "event": "Freeze Warning",
    "severity": "Severe",
@@ -1898,6 +1859,45 @@
    ],
    "lon": -104.058,
    "lat": 30.472,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KTWC.FZ.W.0004.2026",
+   "event": "Freeze Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Tucson AZ",
+   "areas": [
+    "Tucson Metro Area including Tucson/Green Valley/Marana/Vail",
+    "South Central Pinal County including Eloy/Picacho Peak State Park",
+    "Southeast Pinal County including Kearny/Mammoth/Oracle"
+   ],
+   "counties": [
+    "04019",
+    "04021"
+   ],
+   "sent": "2026-12-13T21:06:00Z",
+   "first_sent": "2026-12-13T07:17:00Z",
+   "onset": "2026-12-14T09:00:00Z",
+   "ends": "2026-12-14T16:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.757adeeafe32b7dd4c1958cdd9d02f913b3f8698.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -111.7837,
+     32.128
+    ],
+    [
+     -111.3663,
+     32.9185
+    ]
+   ],
+   "lon": -111.575,
+   "lat": 32.523,
    "countries": [
     "US"
    ]
@@ -2690,6 +2690,66 @@
    ]
   },
   {
+   "id": "PAJK.HW.W.0018.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Juneau AK",
+   "areas": [
+    "City and Borough of Sitka",
+    "Western Kupreanof and Kuiu Island",
+    "Eastern Chichagof Island",
+    "Prince of Wales Island",
+    "Ketchikan Gateway Borough",
+    "Annette Island",
+    "Cape Fairweather to Lisianski Strait",
+    "Glacier Bay",
+    "City and Borough of Juneau"
+   ],
+   "counties": [
+    "02105",
+    "02110",
+    "02130",
+    "02198",
+    "02220"
+   ],
+   "sent": "2026-12-13T21:26:00Z",
+   "first_sent": "2026-12-13T21:26:00Z",
+   "onset": "2026-12-14T00:00:00Z",
+   "ends": "2026-12-15T03:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5685cd1b3ec1bb3c4c4eeeeb52e3e9a3eca89c4f.003.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -135.8849,
+     58.4033
+    ],
+    [
+     -134.1784,
+     58.3729
+    ],
+    [
+     -131.1067,
+     55.4499
+    ],
+    [
+     -133.1624,
+     55.6828
+    ],
+    [
+     -135.3674,
+     57.1932
+    ]
+   ],
+   "lon": -133.94,
+   "lat": 57.02,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KCAR.HW.A.0001.2026",
    "event": "High Wind Watch",
    "severity": "Severe",
@@ -2851,54 +2911,78 @@
    ]
   },
   {
-   "id": "KHGX.SV.W.0118.2026",
+   "id": "KHGX.SV.W.0119.2026",
    "event": "Severe Thunderstorm Warning",
    "severity": "Severe",
    "urgency": "Immediate",
    "certainty": "Observed",
    "sender": "NWS Houston/Galveston TX",
    "areas": [
+    "Austin, TX",
     "Fort Bend, TX",
-    "Harris, TX"
+    "Harris, TX",
+    "Waller, TX"
    ],
    "counties": [
+    "48015",
     "48157",
-    "48201"
+    "48201",
+    "48473"
    ],
-   "sent": "2026-12-13T20:48:00Z",
-   "first_sent": "2026-12-13T20:48:00Z",
-   "onset": "2026-12-13T20:48:00Z",
-   "ends": "2026-12-13T21:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e453b6dbabe50a9e7bf144fde3ee3137c6b6de3e.001.1",
+   "sent": "2026-12-13T21:24:00Z",
+   "first_sent": "2026-12-13T21:24:00Z",
+   "onset": "2026-12-13T21:24:00Z",
+   "ends": "2026-12-13T22:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c1c594238919e092a802f0a1d4e16ee6c955d31b.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -95.82,
-       29.51
+       -96.02,
+       29.64
       ],
       [
-       -95.92,
-       29.6
+       -96.13,
+       30.15
       ],
       [
-       -95.64,
-       29.96
+       -95.8,
+       30.12
       ],
       [
-       -95.37,
-       29.74
+       -95.8,
+       30.09
       ],
       [
-       -95.82,
-       29.51
+       -95.76,
+       30.09
+      ],
+      [
+       -95.68,
+       30.11
+      ],
+      [
+       -95.52,
+       30.09
+      ],
+      [
+       -95.69,
+       29.63
+      ],
+      [
+       -96.02,
+       29.64
       ]
      ]
     ]
    },
    "vtec": true,
    "points": [
+    [
+     -96.2702,
+     29.8919
+    ],
     [
      -95.771,
      29.5266
@@ -2906,74 +2990,14 @@
     [
      -95.393,
      29.8573
-    ]
-   ],
-   "lon": -95.714,
-   "lat": 29.664,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KHGX.SV.W.0117.2026",
-   "event": "Severe Thunderstorm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Houston/Galveston TX",
-   "areas": [
-    "Brazoria, TX",
-    "Galveston, TX"
-   ],
-   "counties": [
-    "48039",
-    "48167"
-   ],
-   "sent": "2026-12-13T21:05:00Z",
-   "first_sent": "2026-12-13T20:43:00Z",
-   "onset": "2026-12-13T21:05:00Z",
-   "ends": "2026-12-13T21:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.25a394ee84448ba467381cdd68d2951efd6da5ec.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -95.46,
-       29.02
-      ],
-      [
-       -95.46,
-       29.31
-      ],
-      [
-       -95.04,
-       29.39
-      ],
-      [
-       -94.96,
-       29.05
-      ],
-      [
-       -95.46,
-       29.02
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -95.4346,
-     29.1678
     ],
     [
-     -94.8882,
-     29.2339
+     -95.9821,
+     30.0136
     ]
    ],
-   "lon": -95.276,
-   "lat": 29.158,
+   "lon": -95.824,
+   "lat": 29.951,
    "countries": [
     "US"
    ]
@@ -3248,6 +3272,186 @@
    ],
    "lon": -94.209,
    "lat": 31.326,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KHGX.MA.W.0101.2026",
+   "event": "Special Marine Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS Houston/Galveston TX",
+   "areas": [
+    "Galveston Bay",
+    "Coastal waters from High Island to Freeport TX out 20 NM"
+   ],
+   "counties": [
+    "77335",
+    "77355"
+   ],
+   "sent": "2026-12-13T21:31:00Z",
+   "first_sent": "2026-12-13T21:31:00Z",
+   "onset": "2026-12-13T21:31:00Z",
+   "ends": "2026-12-13T23:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2f360e0e3f9128eceab1e0fd25ec2946be323a2a.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -95.2,
+       28.82
+      ],
+      [
+       -95.28,
+       29.01
+      ],
+      [
+       -95.18,
+       29.16
+      ],
+      [
+       -95.23,
+       29.22
+      ],
+      [
+       -95.09,
+       29.22
+      ],
+      [
+       -94.92,
+       29.34
+      ],
+      [
+       -94.91,
+       29.39
+      ],
+      [
+       -94.97,
+       29.49
+      ],
+      [
+       -95.04,
+       29.53
+      ],
+      [
+       -95.03,
+       29.67
+      ],
+      [
+       -95.13,
+       29.76
+      ],
+      [
+       -95.1,
+       29.84
+      ],
+      [
+       -94.89,
+       29.71
+      ],
+      [
+       -94.83,
+       29.79
+      ],
+      [
+       -94.72,
+       29.81
+      ],
+      [
+       -94.67,
+       29.76
+      ],
+      [
+       -94.71,
+       29.57
+      ],
+      [
+       -94.57,
+       29.6
+      ],
+      [
+       -94.37,
+       29.57
+      ],
+      [
+       -94.3,
+       29.32
+      ],
+      [
+       -95.2,
+       28.82
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [],
+   "lon": -94.921,
+   "lat": 29.448,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KMFL.MA.W.0426.2026",
+   "event": "Special Marine Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS Miami FL",
+   "areas": [
+    "Coastal waters from Jupiter Inlet to Deerfield Beach FL out 20 NM"
+   ],
+   "counties": [
+    "75650"
+   ],
+   "sent": "2026-12-13T21:35:00Z",
+   "first_sent": "2026-12-13T21:21:00Z",
+   "onset": "2026-12-13T21:35:00Z",
+   "ends": "2026-12-13T21:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.12f8059695383f7aa5ceca264760ba33ea233a52.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -80.08,
+       26.81
+      ],
+      [
+       -80.06,
+       26.87
+      ],
+      [
+       -79.99,
+       26.79
+      ],
+      [
+       -80.02,
+       26.74
+      ],
+      [
+       -80.07,
+       26.77
+      ],
+      [
+       -80.07,
+       26.78
+      ],
+      [
+       -80.08,
+       26.81
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [],
+   "lon": -80.053,
+   "lat": 26.796,
    "countries": [
     "US"
    ]
