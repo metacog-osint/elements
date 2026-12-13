@@ -2404,12 +2404,6 @@
    "certainty": "Likely",
    "sender": "NWS Boston/Norton MA",
    "areas": [
-    "Southeast Middlesex",
-    "Suffolk",
-    "Eastern Norfolk",
-    "Northern Bristol",
-    "Western Plymouth",
-    "Southeast Providence",
     "Eastern Essex",
     "Eastern Plymouth",
     "Southern Bristol",
@@ -2421,7 +2415,13 @@
     "Bristol",
     "Washington",
     "Newport",
-    "Block Island"
+    "Block Island",
+    "Southeast Middlesex",
+    "Suffolk",
+    "Eastern Norfolk",
+    "Northern Bristol",
+    "Western Plymouth",
+    "Southeast Providence"
    ],
    "counties": [
     "25001",
@@ -2443,7 +2443,7 @@
    "first_sent": "2026-12-13T17:06:00Z",
    "onset": "2026-12-15T00:00:00Z",
    "ends": "2026-12-15T13:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.869072deb6137f06a11b5a0c335df4b442bbdb3f.002.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.869072deb6137f06a11b5a0c335df4b442bbdb3f.001.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2606,47 +2606,6 @@
    ]
   },
   {
-   "id": "KLOX.HW.W.0013.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Los Angeles/Oxnard CA",
-   "areas": [
-    "Western Santa Monica Mountains Recreational Area",
-    "Eastern Santa Monica Mountains Recreational Area",
-    "Santa Susana Mountains",
-    "Western San Gabriel Mountains and Highway 14 Corridor",
-    "Eastern San Gabriel Mountains"
-   ],
-   "counties": [
-    "06037",
-    "06111"
-   ],
-   "sent": "2026-12-13T20:56:00Z",
-   "first_sent": "2026-12-12T11:16:00Z",
-   "onset": "2026-12-13T02:00:00Z",
-   "ends": "2026-12-13T22:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7ce2bec4b0f4d448234c35352c43adf080fb6f83.001.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -118.2619,
-     34.1964
-    ],
-    [
-     -119.1331,
-     34.3587
-    ]
-   ],
-   "lon": -118.697,
-   "lat": 34.278,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KRIW.HW.W.0019.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -2697,15 +2656,15 @@
    "certainty": "Likely",
    "sender": "NWS Juneau AK",
    "areas": [
-    "City and Borough of Sitka",
-    "Western Kupreanof and Kuiu Island",
+    "Glacier Bay",
     "Eastern Chichagof Island",
+    "Cape Fairweather to Lisianski Strait",
+    "City and Borough of Juneau",
     "Prince of Wales Island",
     "Ketchikan Gateway Borough",
     "Annette Island",
-    "Cape Fairweather to Lisianski Strait",
-    "Glacier Bay",
-    "City and Borough of Juneau"
+    "City and Borough of Sitka",
+    "Western Kupreanof and Kuiu Island"
    ],
    "counties": [
     "02105",
@@ -2714,11 +2673,11 @@
     "02198",
     "02220"
    ],
-   "sent": "2026-12-13T21:26:00Z",
+   "sent": "2026-12-13T21:45:00Z",
    "first_sent": "2026-12-13T21:26:00Z",
    "onset": "2026-12-14T00:00:00Z",
    "ends": "2026-12-15T03:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5685cd1b3ec1bb3c4c4eeeeb52e3e9a3eca89c4f.003.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c11324dbf2f72ed45a9dc5d4e1d67b8d05e11891.003.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2918,33 +2877,25 @@
    "certainty": "Observed",
    "sender": "NWS Houston/Galveston TX",
    "areas": [
-    "Austin, TX",
-    "Fort Bend, TX",
     "Harris, TX",
     "Waller, TX"
    ],
    "counties": [
-    "48015",
-    "48157",
     "48201",
     "48473"
    ],
-   "sent": "2026-12-13T21:24:00Z",
+   "sent": "2026-12-13T21:58:00Z",
    "first_sent": "2026-12-13T21:24:00Z",
    "onset": "2026-12-13T21:24:00Z",
    "ends": "2026-12-13T22:15:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c1c594238919e092a802f0a1d4e16ee6c955d31b.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.030dd886802093c117e48f75066425455eacb787.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -96.02,
-       29.64
-      ],
-      [
-       -96.13,
-       30.15
+       -95.99,
+       30.13
       ],
       [
        -95.8,
@@ -2955,38 +2906,62 @@
        30.09
       ],
       [
-       -95.76,
+       -95.73,
        30.09
+      ],
+      [
+       -95.7,
+       30.1
       ],
       [
        -95.68,
        30.11
       ],
       [
-       -95.52,
+       -95.68,
+       30.1
+      ],
+      [
+       -95.67,
+       30.1
+      ],
+      [
+       -95.67,
+       30.11
+      ],
+      [
+       -95.66,
+       30.11
+      ],
+      [
+       -95.53,
        30.09
       ],
       [
-       -95.69,
-       29.63
+       -95.64,
+       29.89
       ],
       [
-       -96.02,
-       29.64
+       -95.77,
+       29.9
+      ],
+      [
+       -95.9,
+       29.9
+      ],
+      [
+       -95.93,
+       29.97
+      ],
+      [
+       -95.99,
+       30.13
       ]
      ]
     ]
    },
    "vtec": true,
    "points": [
-    [
-     -96.2702,
-     29.8919
-    ],
-    [
-     -95.771,
-     29.5266
-    ],
     [
      -95.393,
      29.8573
@@ -2996,8 +2971,78 @@
      30.0136
     ]
    ],
-   "lon": -95.824,
-   "lat": 29.951,
+   "lon": -95.759,
+   "lat": 30.059,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KHGX.SV.W.0120.2026",
+   "event": "Severe Thunderstorm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Houston/Galveston TX",
+   "areas": [
+    "Harris, TX",
+    "Montgomery, TX",
+    "Waller, TX"
+   ],
+   "counties": [
+    "48201",
+    "48339",
+    "48473"
+   ],
+   "sent": "2026-12-13T22:02:00Z",
+   "first_sent": "2026-12-13T22:02:00Z",
+   "onset": "2026-12-13T22:02:00Z",
+   "ends": "2026-12-13T22:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9dcb27b5348ea20bb271d311b6ca05e96873fd12.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -95.88,
+       29.93
+      ],
+      [
+       -95.73,
+       30.5
+      ],
+      [
+       -95.32,
+       30.4
+      ],
+      [
+       -95.63,
+       29.9
+      ],
+      [
+       -95.88,
+       29.93
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -95.393,
+     29.8573
+    ],
+    [
+     -95.5029,
+     30.2988
+    ],
+    [
+     -95.9821,
+     30.0136
+    ]
+   ],
+   "lon": -95.688,
+   "lat": 30.132,
    "countries": [
     "US"
    ]
@@ -3396,62 +3441,84 @@
    ]
   },
   {
-   "id": "KMFL.MA.W.0426.2026",
+   "id": "KTBW.MA.W.0243.2026",
    "event": "Special Marine Warning",
    "severity": "Severe",
    "urgency": "Immediate",
    "certainty": "Likely",
-   "sender": "NWS Miami FL",
+   "sender": "NWS Tampa Bay Ruskin FL",
    "areas": [
-    "Coastal waters from Jupiter Inlet to Deerfield Beach FL out 20 NM"
+    "Coastal waters from Tarpon Springs to Suwannee River FL out 20 NM",
+    "Coastal waters from Englewood to Tarpon Springs FL out 20 NM",
+    "Coastal waters from Bonita Beach to Englewood FL out 20 NM",
+    "Waters from Tarpon Springs to Suwannee River FL out 20 to 60 NM",
+    "Waters from Englewood to Tarpon Springs FL out 20 to 60 NM",
+    "Waters from Bonita Beach to Englewood FL out 20 to 60 NM"
    ],
    "counties": [
-    "75650"
+    "77850",
+    "77853",
+    "77856",
+    "77870",
+    "77873",
+    "77876"
    ],
-   "sent": "2026-12-13T21:35:00Z",
-   "first_sent": "2026-12-13T21:21:00Z",
-   "onset": "2026-12-13T21:35:00Z",
-   "ends": "2026-12-13T21:45:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.12f8059695383f7aa5ceca264760ba33ea233a52.001.1",
+   "sent": "2026-12-13T21:59:00Z",
+   "first_sent": "2026-12-13T21:59:00Z",
+   "onset": "2026-12-13T21:59:00Z",
+   "ends": "2026-12-13T23:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ff761805695de902138dbd8df157d2fdbca6d028.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -80.08,
-       26.81
+       -83.8,
+       28.5
       ],
       [
-       -80.06,
-       26.87
+       -84.05,
+       28.85
       ],
       [
-       -79.99,
-       26.79
+       -83.54,
+       29.16
       ],
       [
-       -80.02,
-       26.74
+       -83.25,
+       29.27
       ],
       [
-       -80.07,
-       26.77
+       -82.83,
+       27.52
       ],
       [
-       -80.07,
-       26.78
+       -82.15,
+       26.23
       ],
       [
-       -80.08,
-       26.81
+       -82.92,
+       25.97
+      ],
+      [
+       -83.52,
+       27.09
+      ],
+      [
+       -83.77,
+       27.84
+      ],
+      [
+       -83.8,
+       28.5
       ]
      ]
     ]
    },
    "vtec": true,
    "points": [],
-   "lon": -80.053,
-   "lat": 26.796,
+   "lon": -83.363,
+   "lat": 27.893,
    "countries": [
     "US"
    ]
@@ -3511,33 +3578,6 @@
    ]
   },
   {
-   "id": "PAFC.SR.W.3607.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "Cape Cleare to Gore Point from 15 to 75 NM"
-   ],
-   "counties": [
-    "58716"
-   ],
-   "sent": "2026-12-13T10:45:00Z",
-   "first_sent": "2026-12-13T10:45:00Z",
-   "onset": "2026-12-14T14:00:00Z",
-   "ends": "2026-12-15T02:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b7a05e37fb9b21b478e3a163790c7a72ef3cf4e6.006.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFC.SR.W.3605.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -3555,6 +3595,33 @@
    "onset": "2026-12-14T14:00:00Z",
    "ends": "2026-12-15T02:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b7a05e37fb9b21b478e3a163790c7a72ef3cf4e6.004.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.3607.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Cape Cleare to Gore Point from 15 to 75 NM"
+   ],
+   "counties": [
+    "58716"
+   ],
+   "sent": "2026-12-13T10:45:00Z",
+   "first_sent": "2026-12-13T10:45:00Z",
+   "onset": "2026-12-14T14:00:00Z",
+   "ends": "2026-12-15T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b7a05e37fb9b21b478e3a163790c7a72ef3cf4e6.006.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -3891,96 +3958,6 @@
    "points": [],
    "lon": null,
    "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KOTX.WS.W.0008.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Spokane WA",
-   "areas": [
-    "Northeast Blue Mountains"
-   ],
-   "counties": [
-    "53003",
-    "53023"
-   ],
-   "sent": "2026-12-13T09:37:00Z",
-   "first_sent": "2026-12-12T20:08:00Z",
-   "onset": "2026-12-13T12:00:00Z",
-   "ends": "2026-12-14T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.82a2c6a8cc86df608cf97a754b532df6ae0b0b25.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -117.2278,
-     46.1819
-    ],
-    [
-     -117.5367,
-     46.4293
-    ]
-   ],
-   "lon": -117.382,
-   "lat": 46.306,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KPDT.WS.W.0007.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Pendleton OR",
-   "areas": [
-    "Northern Blue Mountains of Oregon",
-    "Northwest Blue Mountains"
-   ],
-   "counties": [
-    "41059",
-    "41061",
-    "41063",
-    "53013",
-    "53071"
-   ],
-   "sent": "2026-12-13T14:39:00Z",
-   "first_sent": "2026-12-12T18:18:00Z",
-   "onset": "2026-12-13T12:00:00Z",
-   "ends": "2026-12-14T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.82bf3ce36d1d98e60b7b8f18fd6bfe6877e91a22.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -118.7339,
-     45.5912
-    ],
-    [
-     -117.9991,
-     45.3041
-    ],
-    [
-     -117.1856,
-     45.5938
-    ],
-    [
-     -117.9116,
-     46.2929
-    ],
-    [
-     -118.4804,
-     46.2546
-    ]
-   ],
-   "lon": -118.062,
-   "lat": 45.807,
    "countries": [
     "US"
    ]
@@ -4340,6 +4317,96 @@
    ],
    "lon": -164.189,
    "lat": 64.784,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KOTX.WS.W.0008.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Spokane WA",
+   "areas": [
+    "Northeast Blue Mountains"
+   ],
+   "counties": [
+    "53003",
+    "53023"
+   ],
+   "sent": "2026-12-13T21:43:00Z",
+   "first_sent": "2026-12-12T20:08:00Z",
+   "onset": "2026-12-13T12:00:00Z",
+   "ends": "2026-12-14T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eb4a4445043bfe34f35984f38c2c14935774e7de.003.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -117.2278,
+     46.1819
+    ],
+    [
+     -117.5367,
+     46.4293
+    ]
+   ],
+   "lon": -117.382,
+   "lat": 46.306,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPDT.WS.W.0007.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Pendleton OR",
+   "areas": [
+    "Northern Blue Mountains of Oregon",
+    "Northwest Blue Mountains"
+   ],
+   "counties": [
+    "41059",
+    "41061",
+    "41063",
+    "53013",
+    "53071"
+   ],
+   "sent": "2026-12-13T21:56:00Z",
+   "first_sent": "2026-12-12T18:18:00Z",
+   "onset": "2026-12-13T12:00:00Z",
+   "ends": "2026-12-14T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fa3d6c8f5cecd820b9f042ceb5feaeb7ff690de2.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -118.7339,
+     45.5912
+    ],
+    [
+     -117.9991,
+     45.3041
+    ],
+    [
+     -117.1856,
+     45.5938
+    ],
+    [
+     -117.9116,
+     46.2929
+    ],
+    [
+     -118.4804,
+     46.2546
+    ]
+   ],
+   "lon": -118.062,
+   "lat": 45.807,
    "countries": [
     "US"
    ]
