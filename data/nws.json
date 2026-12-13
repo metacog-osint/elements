@@ -1524,11 +1524,11 @@
    "certainty": "Likely",
    "sender": "NWS Phoenix AZ",
    "areas": [
-    "Aguila Valley",
     "Tonto Basin",
     "Pinal/Superstition Mountains",
     "San Carlos",
     "Dripping Springs",
+    "Aguila Valley",
     "Northwest Pinal County"
    ],
    "counties": [
@@ -1536,11 +1536,11 @@
     "04013",
     "04021"
    ],
-   "sent": "2026-12-13T07:18:00Z",
+   "sent": "2026-12-13T17:11:00Z",
    "first_sent": "2026-12-13T07:18:00Z",
    "onset": "2026-12-14T09:00:00Z",
    "ends": "2026-12-14T16:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ae85175ff0a14b41997c86d38fbb9e4724dc9e6a.001.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f9cc050e5096f5c5f000db3e9f52b3c573494f38.003.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2220,47 +2220,6 @@
    ]
   },
   {
-   "id": "KLOX.HW.W.0013.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Los Angeles/Oxnard CA",
-   "areas": [
-    "Western Santa Monica Mountains Recreational Area",
-    "Eastern Santa Monica Mountains Recreational Area",
-    "Santa Susana Mountains",
-    "Western San Gabriel Mountains and Highway 14 Corridor",
-    "Eastern San Gabriel Mountains"
-   ],
-   "counties": [
-    "06037",
-    "06111"
-   ],
-   "sent": "2026-12-13T11:35:00Z",
-   "first_sent": "2026-12-12T11:16:00Z",
-   "onset": "2026-12-13T02:00:00Z",
-   "ends": "2026-12-13T22:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.53f74a85867ee2cf40aaea9430137b7de720c696.003.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -118.2619,
-     34.1964
-    ],
-    [
-     -119.1331,
-     34.3587
-    ]
-   ],
-   "lon": -118.697,
-   "lat": 34.278,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KTFX.HW.W.0042.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -2309,11 +2268,11 @@
    ]
   },
   {
-   "id": "KBOX.HW.A.0004.2026",
-   "event": "High Wind Watch",
+   "id": "KBOX.HW.W.0007.2026",
+   "event": "High Wind Warning",
    "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
+   "urgency": "Expected",
+   "certainty": "Likely",
    "sender": "NWS Boston/Norton MA",
    "areas": [
     "Eastern Essex",
@@ -2351,11 +2310,11 @@
     "44007",
     "44009"
    ],
-   "sent": "2026-12-13T13:47:00Z",
-   "first_sent": "2026-12-12T17:09:00Z",
-   "onset": "2026-12-14T21:00:00Z",
-   "ends": "2026-12-15T15:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.316b46d08af9ac56da338bd0b9d558f2d13e867c.002.1",
+   "sent": "2026-12-13T17:06:00Z",
+   "first_sent": "2026-12-13T17:06:00Z",
+   "onset": "2026-12-15T00:00:00Z",
+   "ends": "2026-12-15T13:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.869072deb6137f06a11b5a0c335df4b442bbdb3f.001.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2423,56 +2382,42 @@
    ]
   },
   {
-   "id": "KLCH.MA.W.0108.2026",
-   "event": "Special Marine Warning",
+   "id": "KLOX.HW.W.0013.2026",
+   "event": "High Wind Warning",
    "severity": "Severe",
-   "urgency": "Immediate",
+   "urgency": "Expected",
    "certainty": "Likely",
-   "sender": "NWS Lake Charles LA",
+   "sender": "NWS Los Angeles/Oxnard CA",
    "areas": [
-    "Coastal waters from Cameron LA to High Island TX out 20 NM",
-    "Waters from Cameron LA to High Island TX from 20 to 60 NM"
+    "Western Santa Monica Mountains Recreational Area",
+    "Eastern Santa Monica Mountains Recreational Area",
+    "Santa Susana Mountains",
+    "Western San Gabriel Mountains and Highway 14 Corridor",
+    "Eastern San Gabriel Mountains"
    ],
    "counties": [
-    "77450",
-    "77470"
+    "06037",
+    "06111"
    ],
-   "sent": "2026-12-13T16:04:00Z",
-   "first_sent": "2026-12-13T16:04:00Z",
-   "onset": "2026-12-13T16:04:00Z",
-   "ends": "2026-12-13T17:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7b9e1578db17258893aa5f254762cca200ea93a4.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -94.38,
-       29.54
-      ],
-      [
-       -93.71,
-       29.72
-      ],
-      [
-       -93.36,
-       28.78
-      ],
-      [
-       -94.05,
-       28.66
-      ],
-      [
-       -94.38,
-       29.54
-      ]
-     ]
-    ]
-   },
+   "sent": "2026-12-13T17:14:00Z",
+   "first_sent": "2026-12-12T11:16:00Z",
+   "onset": "2026-12-13T02:00:00Z",
+   "ends": "2026-12-13T22:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4f1b2ee4fc224f50e906443919865d2cb0ea146a.002.1",
+   "geometry": null,
    "vtec": true,
-   "points": [],
-   "lon": -93.976,
-   "lat": 29.248,
+   "points": [
+    [
+     -118.2619,
+     34.1964
+    ],
+    [
+     -119.1331,
+     34.3587
+    ]
+   ],
+   "lon": -118.697,
+   "lat": 34.278,
    "countries": [
     "US"
    ]
@@ -2592,6 +2537,113 @@
    "points": [],
    "lon": -94.916,
    "lat": 29.523,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLCH.MA.W.0109.2026",
+   "event": "Special Marine Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS Lake Charles LA",
+   "areas": [
+    "Coastal waters from Cameron LA to High Island TX out 20 NM",
+    "Coastal waters from Intracoastal City to Cameron LA out 20 NM",
+    "Waters from Cameron LA to High Island TX from 20 to 60 NM",
+    "Waters from Intracoastal City to Cameron LA from 20 to 60 NM"
+   ],
+   "counties": [
+    "77450",
+    "77452",
+    "77470",
+    "77472"
+   ],
+   "sent": "2026-12-13T17:28:00Z",
+   "first_sent": "2026-12-13T17:28:00Z",
+   "onset": "2026-12-13T17:28:00Z",
+   "ends": "2026-12-13T18:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f96e973596264a1771c961ce0f69848113f9c3b8.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -94.02,
+       29.62
+      ],
+      [
+       -93.84,
+       29.69
+      ],
+      [
+       -93.83,
+       29.69
+      ],
+      [
+       -93.84,
+       29.7
+      ],
+      [
+       -93.65,
+       29.77
+      ],
+      [
+       -93.35,
+       29.77
+      ],
+      [
+       -93.34,
+       29.76
+      ],
+      [
+       -93.34,
+       29.77
+      ],
+      [
+       -93.22,
+       29.77
+      ],
+      [
+       -92.28,
+       29.42
+      ],
+      [
+       -92.93,
+       28.62
+      ],
+      [
+       -93,
+       28.63
+      ],
+      [
+       -93.15,
+       28.69
+      ],
+      [
+       -93.27,
+       28.75
+      ],
+      [
+       -93.32,
+       28.76
+      ],
+      [
+       -93.35,
+       28.76
+      ],
+      [
+       -94.02,
+       29.62
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [],
+   "lon": -93.397,
+   "lat": 29.341,
    "countries": [
     "US"
    ]
@@ -2942,41 +2994,6 @@
    "onset": "2026-12-14T21:00:00Z",
    "ends": "2026-12-15T11:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a8186e161bef1138210d34398688f90bbdb4cb2d.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KPHI.SR.A.0006.2026",
-   "event": "Storm Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Mount Holly NJ",
-   "areas": [
-    "Waters from Sandy Hook NJ to Manasquan Inlet NJ from 20 to 40 NM",
-    "Waters from Manasquan Inlet NJ to Little Egg Inlet NJ from 20 to 60 NM",
-    "Waters from Little Egg Inlet NJ to Great Egg Inlet NJ from 20 to 60 NM",
-    "Waters from Great Egg Inlet NJ to Cape May NJ from 20 to 60 NM",
-    "Waters from Cape May NJ to Fenwick Island DE from 20 to 60 NM"
-   ],
-   "counties": [
-    "73480",
-    "73481",
-    "73482",
-    "73483",
-    "73485"
-   ],
-   "sent": "2026-12-13T06:46:00Z",
-   "first_sent": "2026-12-12T06:49:00Z",
-   "onset": "2026-12-14T18:00:00Z",
-   "ends": "2026-12-15T10:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.400e935b498f26ef08f85f444d935046af3eb142.004.1",
    "geometry": null,
    "vtec": true,
    "points": [],
