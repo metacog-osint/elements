@@ -1669,11 +1669,11 @@
     "48455",
     "48471"
    ],
-   "sent": "2026-12-13T09:27:00Z",
+   "sent": "2026-12-13T14:15:00Z",
    "first_sent": "2026-12-13T04:13:00Z",
    "onset": "2026-12-15T06:00:00Z",
    "ends": "2026-12-15T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b4a4076965d1b2bc4c4affbbe008bd4196ed1fd2.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.af78454f115a196acfe06f68edb74df920eab4d1.003.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2157,10 +2157,10 @@
    "certainty": "Likely",
    "sender": "NWS Cheyenne WY",
    "areas": [
-    "North Snowy Range Foothills",
     "Central Laramie Range and Southwest Platte County",
     "South Laramie Range",
-    "South Laramie Range Foothills"
+    "South Laramie Range Foothills",
+    "North Snowy Range Foothills"
    ],
    "counties": [
     "56001",
@@ -2172,7 +2172,7 @@
    "first_sent": "2026-12-12T18:02:00Z",
    "onset": "2026-12-13T12:00:00Z",
    "ends": "2026-12-14T09:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f2d428ab4ae6b2c0cb720d35045d310307a811dd.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f2d428ab4ae6b2c0cb720d35045d310307a811dd.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2195,63 +2195,6 @@
    ],
    "lon": -105.567,
    "lat": 41.698,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KTFX.HW.W.0042.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Great Falls MT",
-   "areas": [
-    "Upper Blackfoot and MacDonald Pass",
-    "East Glacier Park Region",
-    "Northern High Plains",
-    "Southern Rocky Mountain Front",
-    "Southern High Plains",
-    "Eastern Glacier, Western Toole, and Central Pondera"
-   ],
-   "counties": [
-    "30035",
-    "30049",
-    "30073",
-    "30099",
-    "30101"
-   ],
-   "sent": "2026-12-13T10:00:00Z",
-   "first_sent": "2026-12-12T15:46:00Z",
-   "onset": "2026-12-13T07:00:00Z",
-   "ends": "2026-12-13T20:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e57879dd05d499a35b93fb8fd33af450053e2d8f.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -112.9905,
-     48.7057
-    ],
-    [
-     -112.3829,
-     47.1221
-    ],
-    [
-     -112.2208,
-     48.2286
-    ],
-    [
-     -112.2817,
-     47.819
-    ],
-    [
-     -111.7335,
-     48.6451
-    ]
-   ],
-   "lon": -112.322,
-   "lat": 48.104,
    "countries": [
     "US"
    ]
@@ -2338,6 +2281,63 @@
    ],
    "lon": -118.697,
    "lat": 34.278,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KTFX.HW.W.0042.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Great Falls MT",
+   "areas": [
+    "East Glacier Park Region",
+    "Northern High Plains",
+    "Southern Rocky Mountain Front",
+    "Southern High Plains",
+    "Eastern Glacier, Western Toole, and Central Pondera",
+    "Upper Blackfoot and MacDonald Pass"
+   ],
+   "counties": [
+    "30035",
+    "30049",
+    "30073",
+    "30099",
+    "30101"
+   ],
+   "sent": "2026-12-13T14:20:00Z",
+   "first_sent": "2026-12-12T15:46:00Z",
+   "onset": "2026-12-13T07:00:00Z",
+   "ends": "2026-12-13T20:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.719ba2cbb6cdf4a3558b4ea5274f87221226594c.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -112.9905,
+     48.7057
+    ],
+    [
+     -112.3829,
+     47.1221
+    ],
+    [
+     -112.2208,
+     48.2286
+    ],
+    [
+     -112.2817,
+     47.819
+    ],
+    [
+     -111.7335,
+     48.6451
+    ]
+   ],
+   "lon": -112.322,
+   "lat": 48.104,
    "countries": [
     "US"
    ]
@@ -2609,33 +2609,6 @@
    ]
   },
   {
-   "id": "PAFC.SR.W.3605.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "Cape Suckling to Cape Cleare from 15 to 75 NM"
-   ],
-   "counties": [
-    "58712"
-   ],
-   "sent": "2026-12-13T10:45:00Z",
-   "first_sent": "2026-12-13T10:45:00Z",
-   "onset": "2026-12-14T14:00:00Z",
-   "ends": "2026-12-15T02:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b7a05e37fb9b21b478e3a163790c7a72ef3cf4e6.004.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFC.SR.W.3607.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -2653,6 +2626,33 @@
    "onset": "2026-12-14T14:00:00Z",
    "ends": "2026-12-15T02:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b7a05e37fb9b21b478e3a163790c7a72ef3cf4e6.006.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.3605.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Cape Suckling to Cape Cleare from 15 to 75 NM"
+   ],
+   "counties": [
+    "58712"
+   ],
+   "sent": "2026-12-13T10:45:00Z",
+   "first_sent": "2026-12-13T10:45:00Z",
+   "onset": "2026-12-14T14:00:00Z",
+   "ends": "2026-12-15T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b7a05e37fb9b21b478e3a163790c7a72ef3cf4e6.004.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -2839,14 +2839,14 @@
    "certainty": "Possible",
    "sender": "NWS Upton NY",
    "areas": [
+    "Long Island Sound East of the Mouth of the Connecticut River",
+    "Peconic and Gardiners Bays",
     "Moriches Inlet NY to Montauk Point NY out 20 NM",
     "Fire Island Inlet NY to Moriches Inlet NY out 20 NM",
     "Sandy Hook NJ to Fire Island Inlet NY out 20 NM",
     "Waters from Moriches Inlet NY to Montauk Point NY from 20 to 60 NM",
     "Waters from Fire Island Inlet NY to Moriches Inlet NY from 20 to 60 NM",
-    "Waters from Sandy Hook NJ to Fire Island Inlet NY out 20 to 60 NM",
-    "Long Island Sound East of the Mouth of the Connecticut River",
-    "Peconic and Gardiners Bays"
+    "Waters from Sandy Hook NJ to Fire Island Inlet NY out 20 to 60 NM"
    ],
    "counties": [
     "73332",
@@ -2862,7 +2862,7 @@
    "first_sent": "2026-12-12T06:28:00Z",
    "onset": "2026-12-14T21:00:00Z",
    "ends": "2026-12-15T11:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a8186e161bef1138210d34398688f90bbdb4cb2d.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a8186e161bef1138210d34398688f90bbdb4cb2d.003.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -3026,81 +3026,6 @@
    ],
    "lon": -118.062,
    "lat": 45.807,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KTFX.WS.W.0012.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Great Falls MT",
-   "areas": [
-    "Northwest Beaverhead County",
-    "Gallatin and Madison County Mountains and Centennial Mountains",
-    "Little Belt and Highwood Mountains",
-    "Big Belt, Bridger and Castle Mountains"
-   ],
-   "counties": [
-    "30001",
-    "30007",
-    "30013",
-    "30015",
-    "30031",
-    "30045",
-    "30049",
-    "30057",
-    "30059"
-   ],
-   "sent": "2026-12-13T06:31:00Z",
-   "first_sent": "2026-12-13T06:31:00Z",
-   "onset": "2026-12-13T12:00:00Z",
-   "ends": "2026-12-14T19:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.af18aadf7b58f0e6005727715ce7efb925f0663e.001.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -112.8929,
-     45.1339
-    ],
-    [
-     -111.4979,
-     46.3298
-    ],
-    [
-     -111.3503,
-     47.3166
-    ],
-    [
-     -110.4362,
-     47.8868
-    ],
-    [
-     -111.1639,
-     45.5181
-    ],
-    [
-     -110.3053,
-     47.0326
-    ],
-    [
-     -112.3829,
-     47.1221
-    ],
-    [
-     -111.9138,
-     45.3253
-    ],
-    [
-     -110.9217,
-     46.5857
-    ]
-   ],
-   "lon": -111.429,
-   "lat": 46.472,
    "countries": [
     "US"
    ]
@@ -3316,6 +3241,81 @@
    ],
    "lon": -105.822,
    "lat": 35.45,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KTFX.WS.W.0012.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Great Falls MT",
+   "areas": [
+    "Gallatin and Madison County Mountains and Centennial Mountains",
+    "Northwest Beaverhead County",
+    "Little Belt and Highwood Mountains",
+    "Big Belt, Bridger and Castle Mountains"
+   ],
+   "counties": [
+    "30001",
+    "30007",
+    "30013",
+    "30015",
+    "30031",
+    "30045",
+    "30049",
+    "30057",
+    "30059"
+   ],
+   "sent": "2026-12-13T14:23:00Z",
+   "first_sent": "2026-12-13T06:31:00Z",
+   "onset": "2026-12-13T12:00:00Z",
+   "ends": "2026-12-14T19:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fba2f580f8449fe1bb46d78c6c73c691ca37802f.004.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -112.8929,
+     45.1339
+    ],
+    [
+     -111.4979,
+     46.3298
+    ],
+    [
+     -111.3503,
+     47.3166
+    ],
+    [
+     -110.4362,
+     47.8868
+    ],
+    [
+     -111.1639,
+     45.5181
+    ],
+    [
+     -110.3053,
+     47.0326
+    ],
+    [
+     -112.3829,
+     47.1221
+    ],
+    [
+     -111.9138,
+     45.3253
+    ],
+    [
+     -110.9217,
+     46.5857
+    ]
+   ],
+   "lon": -111.429,
+   "lat": 46.472,
    "countries": [
     "US"
    ]
