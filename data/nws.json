@@ -2809,169 +2809,85 @@
    ]
   },
   {
-   "id": "KHGX.SV.A.0725.2026",
-   "event": "Severe Thunderstorm Watch",
+   "id": "KLCH.SV.W.0131.2026",
+   "event": "Severe Thunderstorm Warning",
    "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Houston/Galveston TX",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Lake Charles LA",
    "areas": [
-    "Austin, TX",
-    "Brazoria, TX",
-    "Brazos, TX",
-    "Burleson, TX",
-    "Chambers, TX",
-    "Colorado, TX",
-    "Fort Bend, TX",
-    "Galveston, TX",
-    "Grimes, TX",
-    "Harris, TX",
-    "Houston, TX",
-    "Jackson, TX",
-    "Liberty, TX",
-    "Madison, TX",
-    "Matagorda, TX",
-    "Montgomery, TX",
-    "Polk, TX",
-    "San Jacinto, TX",
-    "Trinity, TX",
-    "Walker, TX",
-    "Waller, TX",
-    "Washington, TX",
-    "Wharton, TX",
-    "Galveston Bay",
-    "Coastal waters from High Island to Freeport TX out 20 NM"
+    "Jasper, TX",
+    "Tyler, TX"
    ],
    "counties": [
-    "48015",
-    "48039",
-    "48041",
-    "48051",
-    "48071",
-    "48089",
-    "48157",
-    "48167",
-    "48185",
-    "48201",
-    "48225",
-    "48239",
-    "48291",
-    "48313",
-    "48321",
-    "48339",
-    "48373",
-    "48407",
-    "48455",
-    "48471",
-    "48473",
-    "48477",
-    "48481",
-    "77335",
-    "77355"
+    "48241",
+    "48457"
    ],
-   "sent": "2026-12-13T20:00:00Z",
-   "first_sent": "2026-12-13T20:00:00Z",
-   "onset": "2026-12-13T20:00:00Z",
-   "ends": "2026-12-14T03:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5694730c350a0fa03e3b30853e203dc69368d8a5.001.1",
-   "geometry": null,
+   "sent": "2026-12-14T02:27:00Z",
+   "first_sent": "2026-12-14T02:27:00Z",
+   "onset": "2026-12-14T02:27:00Z",
+   "ends": "2026-12-14T03:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2fcfc6ebb27dc12f74e9c121eaf866525e914c8a.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -94.49,
+       30.82
+      ],
+      [
+       -94.53,
+       31
+      ],
+      [
+       -94.4,
+       31.05
+      ],
+      [
+       -94.06,
+       31.11
+      ],
+      [
+       -94.04,
+       31.12
+      ],
+      [
+       -94.04,
+       31.13
+      ],
+      [
+       -94.03,
+       31.14
+      ],
+      [
+       -93.91,
+       31.16
+      ],
+      [
+       -93.87,
+       30.95
+      ],
+      [
+       -94.49,
+       30.82
+      ]
+     ]
+    ]
+   },
    "vtec": true,
    "points": [
     [
-     -96.2702,
-     29.8919
+     -94.0223,
+     30.7529
     ],
     [
-     -95.4346,
-     29.1678
-    ],
-    [
-     -96.3024,
-     30.6567
-    ],
-    [
-     -96.6221,
-     30.4935
-    ],
-    [
-     -94.6694,
-     29.6964
-    ],
-    [
-     -96.5089,
-     29.5963
-    ],
-    [
-     -95.771,
-     29.5266
-    ],
-    [
-     -94.8882,
-     29.2339
-    ],
-    [
-     -95.9881,
-     30.5432
-    ],
-    [
-     -95.393,
-     29.8573
-    ],
-    [
-     -95.4216,
-     31.323
-    ],
-    [
-     -96.5891,
-     28.9598
-    ],
-    [
-     -94.8441,
-     30.1585
-    ],
-    [
-     -95.9304,
-     30.9669
-    ],
-    [
-     -96.0015,
-     28.7748
-    ],
-    [
-     -95.5029,
-     30.2988
-    ],
-    [
-     -94.8373,
-     30.7846
-    ],
-    [
-     -95.1631,
-     30.5744
-    ],
-    [
-     -95.1517,
-     31.0967
-    ],
-    [
-     -95.5698,
-     30.7432
-    ],
-    [
-     -95.9821,
-     30.0136
-    ],
-    [
-     -96.4103,
-     30.2151
-    ],
-    [
-     -96.2297,
-     29.2785
+     -94.3757,
+     30.7693
     ]
    ],
-   "lon": -95.717,
-   "lat": 30.081,
+   "lon": -94.186,
+   "lat": 31.03,
    "countries": [
     "US"
    ]
@@ -3078,61 +2994,6 @@
    ],
    "lon": -94.209,
    "lat": 31.326,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KLCH.MA.W.0115.2026",
-   "event": "Special Marine Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Likely",
-   "sender": "NWS Lake Charles LA",
-   "areas": [
-    "Coastal waters from Intracoastal City to Cameron LA out 20 NM",
-    "Coastal waters from Lower Atchafalaya River to Intracoastal City LA out 20 NM"
-   ],
-   "counties": [
-    "77452",
-    "77455"
-   ],
-   "sent": "2026-12-14T01:45:00Z",
-   "first_sent": "2026-12-14T01:30:00Z",
-   "onset": "2026-12-14T01:30:00Z",
-   "ends": "2026-12-14T02:15:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.39e94ec780427030635fc9c584e40aa1b56e34be.002.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -92.12,
-       29.19
-      ],
-      [
-       -92.28,
-       29.28
-      ],
-      [
-       -92.01,
-       29.55
-      ],
-      [
-       -91.8,
-       29.42
-      ],
-      [
-       -92.12,
-       29.19
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [],
-   "lon": -92.066,
-   "lat": 29.326,
    "countries": [
     "US"
    ]
