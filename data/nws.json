@@ -1,6 +1,68 @@
 {
  "records": [
   {
+   "id": "KFFC.TO.W.0050.2026",
+   "event": "Tornado Warning",
+   "severity": "Extreme",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Peachtree City GA",
+   "areas": [
+    "Dodge, GA"
+   ],
+   "counties": [
+    "13091"
+   ],
+   "sent": "2026-12-14T07:33:00Z",
+   "first_sent": "2026-12-14T07:33:00Z",
+   "onset": "2026-12-14T07:33:00Z",
+   "ends": "2026-12-14T07:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6aedc435dbae4088623a4d3a426958f12b2950e1.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -83.23,
+       32.1
+      ],
+      [
+       -83.2,
+       32.33
+      ],
+      [
+       -83.08,
+       32.31
+      ],
+      [
+       -83.06,
+       32.27
+      ],
+      [
+       -83.1,
+       32.08
+      ],
+      [
+       -83.23,
+       32.1
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -83.1679,
+     32.1644
+    ]
+   ],
+   "lon": -83.15,
+   "lat": 32.198,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KMHX.CF.W.0005.2026",
    "event": "Coastal Flood Warning",
    "severity": "Severe",
@@ -472,222 +534,6 @@
    ]
   },
   {
-   "id": "KJAX.FL.W.0008.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Jacksonville FL",
-   "areas": [
-    "Baker, FL",
-    "Nassau, FL",
-    "Charlton, GA"
-   ],
-   "counties": [
-    "12003",
-    "12089",
-    "13049"
-   ],
-   "sent": "2026-12-14T02:41:00Z",
-   "first_sent": "2026-12-13T02:00:00Z",
-   "onset": "2026-12-15T02:00:00Z",
-   "ends": "2026-12-15T03:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.363a4b6d8584018d6afebaeb9c3c95337262ca49.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -82.21,
-       30.41
-      ],
-      [
-       -82.07,
-       30.38
-      ],
-      [
-       -82.04,
-       30.62
-      ],
-      [
-       -81.98,
-       30.62
-      ],
-      [
-       -82.03,
-       30.34
-      ],
-      [
-       -82.2,
-       30.35
-      ],
-      [
-       -82.21,
-       30.41
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -82.3023,
-     30.3244
-    ],
-    [
-     -81.7651,
-     30.606
-    ],
-    [
-     -82.1396,
-     30.7799
-    ]
-   ],
-   "lon": -82.106,
-   "lat": 30.447,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KJAX.FL.W.0009.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Jacksonville FL",
-   "areas": [
-    "Alachua, FL",
-    "Union, FL"
-   ],
-   "counties": [
-    "12001",
-    "12125"
-   ],
-   "sent": "2026-12-14T02:42:00Z",
-   "first_sent": "2026-12-13T18:09:00Z",
-   "onset": "2026-12-15T08:34:00Z",
-   "ends": "2026-12-15T03:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.97c2baa3fa1a43d68d9c28b80d1f3bb795dc6cc3.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -82.53,
-       29.95
-      ],
-      [
-       -82.51,
-       29.96
-      ],
-      [
-       -82.42,
-       29.93
-      ],
-      [
-       -82.42,
-       29.92
-      ],
-      [
-       -82.47,
-       29.92
-      ],
-      [
-       -82.53,
-       29.93
-      ],
-      [
-       -82.53,
-       29.95
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -82.3572,
-     29.6757
-    ],
-    [
-     -82.3669,
-     30.0543
-    ]
-   ],
-   "lon": -82.487,
-   "lat": 29.937,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KJAX.FL.W.0010.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Jacksonville FL",
-   "areas": [
-    "Clay, FL"
-   ],
-   "counties": [
-    "12019"
-   ],
-   "sent": "2026-12-14T02:56:00Z",
-   "first_sent": "2026-12-14T02:56:00Z",
-   "onset": "2026-12-15T04:12:00Z",
-   "ends": "2026-12-17T02:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a77bc13148d0c87b38a113c3768dc73b1402097a.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -81.89,
-       30.14
-      ],
-      [
-       -81.88,
-       30.1
-      ],
-      [
-       -81.84,
-       30.08
-      ],
-      [
-       -81.84,
-       30.07
-      ],
-      [
-       -81.91,
-       30.08
-      ],
-      [
-       -81.93,
-       30.13
-      ],
-      [
-       -81.89,
-       30.14
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -81.865,
-     29.9866
-    ]
-   ],
-   "lon": -81.883,
-   "lat": 30.106,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KMLB.FL.W.0003.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -985,6 +831,222 @@
    ],
    "lon": -81.402,
    "lat": 28.982,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KJAX.FL.W.0010.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Jacksonville FL",
+   "areas": [
+    "Clay, FL"
+   ],
+   "counties": [
+    "12019"
+   ],
+   "sent": "2026-12-14T07:10:00Z",
+   "first_sent": "2026-12-14T02:56:00Z",
+   "onset": "2026-12-15T04:34:00Z",
+   "ends": "2026-12-17T00:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.269f9aa6d58a38dfa76069e01189b97f31a57d98.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -81.89,
+       30.14
+      ],
+      [
+       -81.88,
+       30.1
+      ],
+      [
+       -81.84,
+       30.08
+      ],
+      [
+       -81.84,
+       30.07
+      ],
+      [
+       -81.91,
+       30.08
+      ],
+      [
+       -81.93,
+       30.13
+      ],
+      [
+       -81.89,
+       30.14
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -81.865,
+     29.9866
+    ]
+   ],
+   "lon": -81.883,
+   "lat": 30.106,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KJAX.FL.W.0008.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Jacksonville FL",
+   "areas": [
+    "Baker, FL",
+    "Nassau, FL",
+    "Charlton, GA"
+   ],
+   "counties": [
+    "12003",
+    "12089",
+    "13049"
+   ],
+   "sent": "2026-12-14T07:20:00Z",
+   "first_sent": "2026-12-13T02:00:00Z",
+   "onset": "2026-12-15T13:12:00Z",
+   "ends": "2026-12-15T07:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9d95eee410f2b2c41b49f68c31e2156840a63321.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -82.21,
+       30.41
+      ],
+      [
+       -82.07,
+       30.38
+      ],
+      [
+       -82.04,
+       30.62
+      ],
+      [
+       -81.98,
+       30.62
+      ],
+      [
+       -82.03,
+       30.34
+      ],
+      [
+       -82.2,
+       30.35
+      ],
+      [
+       -82.21,
+       30.41
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -82.3023,
+     30.3244
+    ],
+    [
+     -81.7651,
+     30.606
+    ],
+    [
+     -82.1396,
+     30.7799
+    ]
+   ],
+   "lon": -82.106,
+   "lat": 30.447,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KJAX.FL.W.0009.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Jacksonville FL",
+   "areas": [
+    "Alachua, FL",
+    "Union, FL"
+   ],
+   "counties": [
+    "12001",
+    "12125"
+   ],
+   "sent": "2026-12-14T07:20:00Z",
+   "first_sent": "2026-12-13T18:09:00Z",
+   "onset": "2026-12-15T11:08:00Z",
+   "ends": "2026-12-15T07:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.55704e4b5f5eb931d792ca2ff84bf03f72aeba4a.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -82.53,
+       29.95
+      ],
+      [
+       -82.51,
+       29.96
+      ],
+      [
+       -82.42,
+       29.93
+      ],
+      [
+       -82.42,
+       29.92
+      ],
+      [
+       -82.47,
+       29.92
+      ],
+      [
+       -82.53,
+       29.93
+      ],
+      [
+       -82.53,
+       29.95
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -82.3572,
+     29.6757
+    ],
+    [
+     -82.3669,
+     30.0543
+    ]
+   ],
+   "lon": -82.487,
+   "lat": 29.937,
    "countries": [
     "US"
    ]
@@ -1891,53 +1953,6 @@
    ]
   },
   {
-   "id": "KPSR.FZ.W.0007.2026",
-   "event": "Freeze Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Phoenix AZ",
-   "areas": [
-    "Aguila Valley",
-    "Tonto Basin",
-    "Pinal/Superstition Mountains",
-    "San Carlos",
-    "Dripping Springs",
-    "Northwest Pinal County"
-   ],
-   "counties": [
-    "04007",
-    "04013",
-    "04021"
-   ],
-   "sent": "2026-12-13T18:55:00Z",
-   "first_sent": "2026-12-13T07:18:00Z",
-   "onset": "2026-12-14T09:00:00Z",
-   "ends": "2026-12-14T16:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ef8df3a4ffc990b1b25aaed54d80d9d2d79b62b6.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -110.8119,
-     33.7896
-    ],
-    [
-     -112.4989,
-     33.3452
-    ],
-    [
-     -111.3663,
-     32.9185
-    ]
-   ],
-   "lon": -111.559,
-   "lat": 33.351,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KTWC.FZ.W.0004.2026",
    "event": "Freeze Warning",
    "severity": "Severe",
@@ -2076,6 +2091,53 @@
    ],
    "lon": -99.274,
    "lat": 29.709,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPSR.FZ.W.0007.2026",
+   "event": "Freeze Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Phoenix AZ",
+   "areas": [
+    "Aguila Valley",
+    "Tonto Basin",
+    "Pinal/Superstition Mountains",
+    "San Carlos",
+    "Dripping Springs",
+    "Northwest Pinal County"
+   ],
+   "counties": [
+    "04007",
+    "04013",
+    "04021"
+   ],
+   "sent": "2026-12-14T07:25:00Z",
+   "first_sent": "2026-12-13T07:18:00Z",
+   "onset": "2026-12-14T09:00:00Z",
+   "ends": "2026-12-14T16:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.dddcdbf62f4d10e8bd2c4e0003f1bab7e5c00fe1.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -110.8119,
+     33.7896
+    ],
+    [
+     -112.4989,
+     33.3452
+    ],
+    [
+     -111.3663,
+     32.9185
+    ]
+   ],
+   "lon": -111.559,
+   "lat": 33.351,
    "countries": [
     "US"
    ]
@@ -3008,11 +3070,11 @@
    ]
   },
   {
-   "id": "KGYX.HW.A.0001.2026",
-   "event": "High Wind Watch",
+   "id": "KGYX.HW.W.0001.2026",
+   "event": "High Wind Warning",
    "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
+   "urgency": "Expected",
+   "certainty": "Likely",
    "sender": "NWS Gray ME",
    "areas": [
     "Sagadahoc",
@@ -3026,11 +3088,11 @@
     "23023",
     "23027"
    ],
-   "sent": "2026-12-13T19:03:00Z",
-   "first_sent": "2026-12-13T19:03:00Z",
+   "sent": "2026-12-14T07:09:00Z",
+   "first_sent": "2026-12-14T07:09:00Z",
    "onset": "2026-12-15T04:00:00Z",
-   "ends": "2026-12-15T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.51a02dc67334002bcbf700547b2a1708b5b4cf95.001.1",
+   "ends": "2026-12-15T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.94cff5af794a9e8da0a2d07363cd2281017a0aae.001.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -3242,6 +3304,93 @@
    ]
   },
   {
+   "id": "KTBW.MA.W.0245.2026",
+   "event": "Special Marine Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS Tampa Bay Ruskin FL",
+   "areas": [
+    "Coastal waters from Tarpon Springs to Suwannee River FL out 20 NM",
+    "Coastal waters from Englewood to Tarpon Springs FL out 20 NM",
+    "Waters from Tarpon Springs to Suwannee River FL out 20 to 60 NM",
+    "Waters from Englewood to Tarpon Springs FL out 20 to 60 NM"
+   ],
+   "counties": [
+    "77850",
+    "77853",
+    "77870",
+    "77873"
+   ],
+   "sent": "2026-12-14T07:21:00Z",
+   "first_sent": "2026-12-14T07:21:00Z",
+   "onset": "2026-12-14T07:21:00Z",
+   "ends": "2026-12-14T08:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ad5544cc11ae5e09aaf89e7084b048f6df2ce74d.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -83.95,
+       28.72
+      ],
+      [
+       -83.6,
+       28.79
+      ],
+      [
+       -83.04,
+       28.66
+      ],
+      [
+       -83.14,
+       27.88
+      ],
+      [
+       -83.76,
+       27.8
+      ],
+      [
+       -83.77,
+       27.86
+      ],
+      [
+       -83.77,
+       28.1
+      ],
+      [
+       -83.79,
+       28.2
+      ],
+      [
+       -83.77,
+       28.35
+      ],
+      [
+       -83.8,
+       28.5
+      ],
+      [
+       -83.89,
+       28.64
+      ],
+      [
+       -83.95,
+       28.72
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [],
+   "lon": -83.686,
+   "lat": 28.352,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "PAFC.SR.W.1735.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -3421,49 +3570,6 @@
    "onset": "2026-12-14T14:00:00Z",
    "ends": "2026-12-15T02:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b7a05e37fb9b21b478e3a163790c7a72ef3cf4e6.015.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KOKX.SR.W.0004.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Upton NY",
-   "areas": [
-    "Long Island Sound East of the Mouth of the Connecticut River",
-    "Peconic and Gardiners Bays",
-    "South Shore Bays from Jones Inlet through Shinnecock Bay",
-    "Moriches Inlet NY to Montauk Point NY out 20 NM",
-    "Fire Island Inlet NY to Moriches Inlet NY out 20 NM",
-    "Sandy Hook NJ to Fire Island Inlet NY out 20 NM",
-    "Waters from Moriches Inlet NY to Montauk Point NY from 20 to 60 NM",
-    "Waters from Fire Island Inlet NY to Moriches Inlet NY from 20 to 60 NM",
-    "Waters from Sandy Hook NJ to Fire Island Inlet NY out 20 to 60 NM"
-   ],
-   "counties": [
-    "73332",
-    "73340",
-    "73345",
-    "73350",
-    "73353",
-    "73355",
-    "73380",
-    "73383",
-    "73385"
-   ],
-   "sent": "2026-12-13T18:15:00Z",
-   "first_sent": "2026-12-13T18:15:00Z",
-   "onset": "2026-12-14T21:00:00Z",
-   "ends": "2026-12-15T11:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.45e86a0bbd013caa92da7802ba1f2b714b63e571.004.2",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -3798,6 +3904,88 @@
    ]
   },
   {
+   "id": "KGYX.SR.W.0004.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Gray ME",
+   "areas": [
+    "Coastal Waters from Stonington, ME to Port Clyde, ME out 25 NM",
+    "Penobscot Bay",
+    "Coastal Waters from Port Clyde, ME to Cape Elizabeth, ME out 25 NM",
+    "Coastal Waters from Cape Elizabeth, ME to Merrimack River, MA out 25 NM",
+    "Waters from Stonington ME to Port Clyde ME from 25 to 60 NM",
+    "Waters from Port Clyde ME to Cape Elizabeth ME from 25 to 60 NM",
+    "Waters from Cape Elizabeth ME to Merrimack River MA from 25 to 60 NM"
+   ],
+   "counties": [
+    "73150",
+    "73151",
+    "73152",
+    "73154",
+    "73180",
+    "73182",
+    "73184"
+   ],
+   "sent": "2026-12-14T07:15:00Z",
+   "first_sent": "2026-12-14T07:15:00Z",
+   "onset": "2026-12-15T04:00:00Z",
+   "ends": "2026-12-15T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b49848fd70f3b96cb17a2e6ac3575c41e4409550.002.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KOKX.SR.W.0004.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Upton NY",
+   "areas": [
+    "Long Island Sound East of the Mouth of the Connecticut River",
+    "Peconic and Gardiners Bays",
+    "South Shore Bays from Jones Inlet through Shinnecock Bay",
+    "Moriches Inlet NY to Montauk Point NY out 20 NM",
+    "Fire Island Inlet NY to Moriches Inlet NY out 20 NM",
+    "Sandy Hook NJ to Fire Island Inlet NY out 20 NM",
+    "Waters from Moriches Inlet NY to Montauk Point NY from 20 to 60 NM",
+    "Waters from Fire Island Inlet NY to Moriches Inlet NY from 20 to 60 NM",
+    "Waters from Sandy Hook NJ to Fire Island Inlet NY out 20 to 60 NM"
+   ],
+   "counties": [
+    "73332",
+    "73340",
+    "73345",
+    "73350",
+    "73353",
+    "73355",
+    "73380",
+    "73383",
+    "73385"
+   ],
+   "sent": "2026-12-14T07:32:00Z",
+   "first_sent": "2026-12-13T18:15:00Z",
+   "onset": "2026-12-14T21:00:00Z",
+   "ends": "2026-12-15T11:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.54bbf07f6e646231f02caf2eac19aafaccd8c058.003.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KMHX.SR.A.0004.2026",
    "event": "Storm Watch",
    "severity": "Severe",
@@ -3826,131 +4014,6 @@
    "points": [],
    "lon": null,
    "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KGYX.SR.A.0003.2026",
-   "event": "Storm Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Gray ME",
-   "areas": [
-    "Penobscot Bay",
-    "Coastal Waters from Stonington, ME to Port Clyde, ME out 25 NM",
-    "Coastal Waters from Port Clyde, ME to Cape Elizabeth, ME out 25 NM",
-    "Coastal Waters from Cape Elizabeth, ME to Merrimack River, MA out 25 NM",
-    "Waters from Stonington ME to Port Clyde ME from 25 to 60 NM",
-    "Waters from Port Clyde ME to Cape Elizabeth ME from 25 to 60 NM",
-    "Waters from Cape Elizabeth ME to Merrimack River MA from 25 to 60 NM"
-   ],
-   "counties": [
-    "73150",
-    "73151",
-    "73152",
-    "73154",
-    "73180",
-    "73182",
-    "73184"
-   ],
-   "sent": "2026-12-13T23:13:00Z",
-   "first_sent": "2026-12-12T19:04:00Z",
-   "onset": "2026-12-15T02:00:00Z",
-   "ends": "2026-12-15T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6ef43ac97915ed1bd6d91eb28824386460a653e0.003.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KSGF.WS.W.0003.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Springfield MO",
-   "areas": [
-    "Texas",
-    "Greene",
-    "Webster",
-    "Wright",
-    "Newton",
-    "Lawrence",
-    "Christian",
-    "McDonald",
-    "Barry",
-    "Stone"
-   ],
-   "counties": [
-    "29009",
-    "29043",
-    "29077",
-    "29109",
-    "29119",
-    "29145",
-    "29209",
-    "29215",
-    "29225",
-    "29229"
-   ],
-   "sent": "2026-12-13T18:59:00Z",
-   "first_sent": "2026-12-13T18:59:00Z",
-   "onset": "2026-12-14T03:00:00Z",
-   "ends": "2026-12-15T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cc3eb99b74abde170d7f3ea68557d95e5e3e34a1.001.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -93.8343,
-     36.6994
-    ],
-    [
-     -93.1876,
-     36.9697
-    ],
-    [
-     -93.3406,
-     37.2582
-    ],
-    [
-     -93.8305,
-     37.1066
-    ],
-    [
-     -94.3437,
-     36.628
-    ],
-    [
-     -94.335,
-     36.9084
-    ],
-    [
-     -93.4578,
-     36.7458
-    ],
-    [
-     -91.9645,
-     37.3143
-    ],
-    [
-     -92.8761,
-     37.2808
-    ],
-    [
-     -92.48,
-     37.2676
-    ]
-   ],
-   "lon": -93.365,
-   "lat": 37.018,
    "countries": [
     "US"
    ]
@@ -4179,6 +4242,92 @@
    ],
    "lon": -118.062,
    "lat": 45.807,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KSGF.WS.W.0003.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Springfield MO",
+   "areas": [
+    "Texas",
+    "Greene",
+    "Webster",
+    "Wright",
+    "Newton",
+    "Lawrence",
+    "Christian",
+    "McDonald",
+    "Barry",
+    "Stone"
+   ],
+   "counties": [
+    "29009",
+    "29043",
+    "29077",
+    "29109",
+    "29119",
+    "29145",
+    "29209",
+    "29215",
+    "29225",
+    "29229"
+   ],
+   "sent": "2026-12-14T07:14:00Z",
+   "first_sent": "2026-12-13T18:59:00Z",
+   "onset": "2026-12-14T03:00:00Z",
+   "ends": "2026-12-15T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0e968d9d5d2b9f80962d2cd0ffc1d000173dfc7e.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -93.8343,
+     36.6994
+    ],
+    [
+     -93.1876,
+     36.9697
+    ],
+    [
+     -93.3406,
+     37.2582
+    ],
+    [
+     -93.8305,
+     37.1066
+    ],
+    [
+     -94.3437,
+     36.628
+    ],
+    [
+     -94.335,
+     36.9084
+    ],
+    [
+     -93.4578,
+     36.7458
+    ],
+    [
+     -91.9645,
+     37.3143
+    ],
+    [
+     -92.8761,
+     37.2808
+    ],
+    [
+     -92.48,
+     37.2676
+    ]
+   ],
+   "lon": -93.365,
+   "lat": 37.018,
    "countries": [
     "US"
    ]
