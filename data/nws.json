@@ -373,78 +373,6 @@
    ]
   },
   {
-   "id": "KLZK.FL.W.0015.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Little Rock AR",
-   "areas": [
-    "Jackson, AR",
-    "Woodruff, AR"
-   ],
-   "counties": [
-    "05067",
-    "05147"
-   ],
-   "sent": "2026-12-13T14:46:00Z",
-   "first_sent": "2026-12-11T16:29:00Z",
-   "onset": "2026-12-11T16:29:00Z",
-   "ends": "2026-12-14T05:15:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9c4b7bfc1d78221d810203aaeabbdaf2b0663d0e.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -91.33,
-       35.1
-      ],
-      [
-       -91.28,
-       35.22
-      ],
-      [
-       -91.23,
-       35.39
-      ],
-      [
-       -91.13,
-       35.38
-      ],
-      [
-       -91.17,
-       35.21
-      ],
-      [
-       -91.22,
-       35.08
-      ],
-      [
-       -91.33,
-       35.1
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -91.2232,
-     35.5965
-    ],
-    [
-     -91.2445,
-     35.1928
-    ]
-   ],
-   "lon": -91.241,
-   "lat": 35.211,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KMLB.FL.W.0006.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -892,6 +820,78 @@
    ],
    "lon": -82.487,
    "lat": 29.937,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLZK.FL.W.0015.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Little Rock AR",
+   "areas": [
+    "Jackson, AR",
+    "Woodruff, AR"
+   ],
+   "counties": [
+    "05067",
+    "05147"
+   ],
+   "sent": "2026-12-14T00:22:00Z",
+   "first_sent": "2026-12-11T16:29:00Z",
+   "onset": "2026-12-11T16:29:00Z",
+   "ends": "2026-12-14T12:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f4fa70025d6654d5ce9adde78b83757c5aa328ff.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -91.33,
+       35.1
+      ],
+      [
+       -91.28,
+       35.22
+      ],
+      [
+       -91.23,
+       35.39
+      ],
+      [
+       -91.13,
+       35.38
+      ],
+      [
+       -91.17,
+       35.21
+      ],
+      [
+       -91.22,
+       35.08
+      ],
+      [
+       -91.33,
+       35.1
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -91.2232,
+     35.5965
+    ],
+    [
+     -91.2445,
+     35.1928
+    ]
+   ],
+   "lon": -91.241,
+   "lat": 35.211,
    "countries": [
     "US"
    ]
@@ -2404,12 +2404,6 @@
    "certainty": "Likely",
    "sender": "NWS Boston/Norton MA",
    "areas": [
-    "Southeast Middlesex",
-    "Suffolk",
-    "Eastern Norfolk",
-    "Northern Bristol",
-    "Western Plymouth",
-    "Southeast Providence",
     "Eastern Essex",
     "Eastern Plymouth",
     "Southern Bristol",
@@ -2421,7 +2415,13 @@
     "Bristol",
     "Washington",
     "Newport",
-    "Block Island"
+    "Block Island",
+    "Southeast Middlesex",
+    "Suffolk",
+    "Eastern Norfolk",
+    "Northern Bristol",
+    "Western Plymouth",
+    "Southeast Providence"
    ],
    "counties": [
     "25001",
@@ -2443,7 +2443,7 @@
    "first_sent": "2026-12-13T17:06:00Z",
    "onset": "2026-12-15T00:00:00Z",
    "ends": "2026-12-15T13:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.869072deb6137f06a11b5a0c335df4b442bbdb3f.002.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.869072deb6137f06a11b5a0c335df4b442bbdb3f.001.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2899,134 +2899,6 @@
    ],
    "lon": -111.523,
    "lat": 47.917,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KHGX.SV.W.0124.2026",
-   "event": "Severe Thunderstorm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Houston/Galveston TX",
-   "areas": [
-    "Houston, TX",
-    "Trinity, TX"
-   ],
-   "counties": [
-    "48225",
-    "48455"
-   ],
-   "sent": "2026-12-13T23:56:00Z",
-   "first_sent": "2026-12-13T23:32:00Z",
-   "onset": "2026-12-13T23:32:00Z",
-   "ends": "2026-12-14T00:15:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6fd1ebe434f6f25dfc3a89810c9851ca0fef3239.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -95.01,
-       31.15
-      ],
-      [
-       -95.26,
-       31.22
-      ],
-      [
-       -95.16,
-       31.57
-      ],
-      [
-       -95.14,
-       31.56
-      ],
-      [
-       -95.14,
-       31.54
-      ],
-      [
-       -95.1,
-       31.52
-      ],
-      [
-       -95.09,
-       31.5
-      ],
-      [
-       -95.11,
-       31.49
-      ],
-      [
-       -95.1,
-       31.47
-      ],
-      [
-       -95.07,
-       31.46
-      ],
-      [
-       -95.07,
-       31.47
-      ],
-      [
-       -95.05,
-       31.45
-      ],
-      [
-       -95.01,
-       31.44
-      ],
-      [
-       -95.01,
-       31.42
-      ],
-      [
-       -94.98,
-       31.41
-      ],
-      [
-       -94.98,
-       31.4
-      ],
-      [
-       -94.95,
-       31.38
-      ],
-      [
-       -94.96,
-       31.38
-      ],
-      [
-       -94.96,
-       31.34
-      ],
-      [
-       -94.91,
-       31.34
-      ],
-      [
-       -95.01,
-       31.15
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -95.4216,
-     31.323
-    ],
-    [
-     -95.1517,
-     31.0967
-    ]
-   ],
-   "lon": -95.051,
-   "lat": 31.412,
    "countries": [
     "US"
    ]
@@ -3538,82 +3410,68 @@
    ]
   },
   {
-   "id": "KLCH.MA.W.0114.2026",
+   "id": "KLIX.MA.W.0389.2026",
    "event": "Special Marine Warning",
    "severity": "Severe",
    "urgency": "Immediate",
    "certainty": "Likely",
-   "sender": "NWS Lake Charles LA",
+   "sender": "NWS New Orleans LA",
    "areas": [
-    "Coastal waters from Intracoastal City to Cameron LA out 20 NM"
+    "Coastal waters from Port Fourchon Louisiana to Lower Atchafalaya River LA from 20 to 60 NM",
+    "Coastal waters from Southwest Pass of the Mississippi River to Port Fourchon Louisiana from 20 to 60 NM"
    ],
    "counties": [
-    "77452"
+    "77570",
+    "77572"
    ],
-   "sent": "2026-12-14T00:06:00Z",
-   "first_sent": "2026-12-13T23:28:00Z",
-   "onset": "2026-12-13T23:28:00Z",
-   "ends": "2026-12-14T00:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c9f6b9724b87d6d7c0f3d9d01e5ed88801d06f5f.002.1",
+   "sent": "2026-12-14T00:29:00Z",
+   "first_sent": "2026-12-14T00:29:00Z",
+   "onset": "2026-12-14T00:29:00Z",
+   "ends": "2026-12-14T01:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.353912ab3c2bae29fc32c6797d5fbadf2be5a3d9.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -93.27,
-       29.72
+       -90.97,
+       28.04
       ],
       [
-       -92.96,
-       29.74
+       -91.07,
+       28.14
       ],
       [
-       -92.8,
-       29.68
+       -90.17,
+       28.7
       ],
       [
-       -92.78,
-       29.61
+       -89.67,
+       27.97
       ],
       [
-       -92.81,
-       29.42
+       -89.78,
+       27.97
       ],
       [
-       -93.22,
-       29.43
+       -90.04,
+       28.08
       ],
       [
-       -93.24,
-       29.44
+       -90.35,
+       28.04
       ],
       [
-       -93.28,
-       29.43
-      ],
-      [
-       -93.33,
-       29.43
-      ],
-      [
-       -93.33,
-       29.45
-      ],
-      [
-       -93.29,
-       29.59
-      ],
-      [
-       -93.27,
-       29.72
+       -90.97,
+       28.04
       ]
      ]
     ]
    },
    "vtec": true,
    "points": [],
-   "lon": -93.132,
-   "lat": 29.555,
+   "lon": -90.377,
+   "lat": 28.122,
    "countries": [
     "US"
    ]
@@ -3673,33 +3531,6 @@
    ]
   },
   {
-   "id": "PAFC.SR.W.3607.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "Cape Cleare to Gore Point from 15 to 75 NM"
-   ],
-   "counties": [
-    "58716"
-   ],
-   "sent": "2026-12-13T10:45:00Z",
-   "first_sent": "2026-12-13T10:45:00Z",
-   "onset": "2026-12-14T14:00:00Z",
-   "ends": "2026-12-15T02:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b7a05e37fb9b21b478e3a163790c7a72ef3cf4e6.006.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFC.SR.W.3605.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -3717,6 +3548,33 @@
    "onset": "2026-12-14T14:00:00Z",
    "ends": "2026-12-15T02:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b7a05e37fb9b21b478e3a163790c7a72ef3cf4e6.004.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.3607.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Cape Cleare to Gore Point from 15 to 75 NM"
+   ],
+   "counties": [
+    "58716"
+   ],
+   "sent": "2026-12-13T10:45:00Z",
+   "first_sent": "2026-12-13T10:45:00Z",
+   "onset": "2026-12-14T14:00:00Z",
+   "ends": "2026-12-15T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b7a05e37fb9b21b478e3a163790c7a72ef3cf4e6.006.1",
    "geometry": null,
    "vtec": true,
    "points": [],
