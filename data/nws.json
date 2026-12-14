@@ -1,6 +1,68 @@
 {
  "records": [
   {
+   "id": "KTAE.TO.W.0066.2026",
+   "event": "Tornado Warning",
+   "severity": "Extreme",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Tallahassee FL",
+   "areas": [
+    "Coffee, AL"
+   ],
+   "counties": [
+    "01031"
+   ],
+   "sent": "2026-12-14T21:32:00Z",
+   "first_sent": "2026-12-14T21:32:00Z",
+   "onset": "2026-12-14T21:32:00Z",
+   "ends": "2026-12-14T22:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.265ae9553ff10c81b2c31f6b6be92392e04ffcb4.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -86.08,
+       31.25
+      ],
+      [
+       -86.11,
+       31.34
+      ],
+      [
+       -85.91,
+       31.4
+      ],
+      [
+       -85.87,
+       31.31
+      ],
+      [
+       -85.85,
+       31.22
+      ],
+      [
+       -86.08,
+       31.25
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -85.9896,
+     31.4023
+    ]
+   ],
+   "lon": -85.983,
+   "lat": 31.295,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KMLB.TO.A.0727.2026",
    "event": "Tornado Watch",
    "severity": "Extreme",
@@ -2612,6 +2674,72 @@
    ]
   },
   {
+   "id": "KCLE.FL.W.0030.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Cleveland OH",
+   "areas": [
+    "Trumbull, OH"
+   ],
+   "counties": [
+    "39155"
+   ],
+   "sent": "2026-12-14T21:27:00Z",
+   "first_sent": "2026-12-14T21:27:00Z",
+   "onset": "2026-12-15T01:00:00Z",
+   "ends": "2026-12-16T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6499f64a17c53f5bdf019c77d1e867795ef91bed.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -81,
+       41.33
+      ],
+      [
+       -80.93,
+       41.29
+      ],
+      [
+       -80.87,
+       41.28
+      ],
+      [
+       -80.92,
+       41.24
+      ],
+      [
+       -80.95,
+       41.24
+      ],
+      [
+       -81,
+       41.25
+      ],
+      [
+       -81,
+       41.33
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -80.7704,
+     41.3064
+    ]
+   ],
+   "lon": -80.953,
+   "lat": 41.28,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KTBW.FA.A.0004.2026",
    "event": "Flood Watch",
    "severity": "Severe",
@@ -3044,85 +3172,6 @@
    ]
   },
   {
-   "id": "KMHX.FA.A.0006.2026",
-   "event": "Flood Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Newport/Morehead City NC",
-   "areas": [
-    "Mainland Dare",
-    "Beaufort",
-    "Mainland Hyde",
-    "Jones",
-    "Pamlico",
-    "Southern Craven",
-    "West Carteret",
-    "East Carteret",
-    "Inland Onslow",
-    "Coastal Onslow",
-    "Northern Outer Banks",
-    "Ocracoke Island",
-    "Hatteras Island"
-   ],
-   "counties": [
-    "37013",
-    "37031",
-    "37049",
-    "37055",
-    "37095",
-    "37103",
-    "37133",
-    "37137"
-   ],
-   "sent": "2026-12-14T18:00:00Z",
-   "first_sent": "2026-12-13T18:37:00Z",
-   "onset": "2026-12-14T12:00:00Z",
-   "ends": "2026-12-15T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4e55ff3465376d525df4d49b2fab7b62a010396e.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -76.842,
-     35.4823
-    ],
-    [
-     -76.5359,
-     34.8583
-    ],
-    [
-     -77.0813,
-     35.1168
-    ],
-    [
-     -75.7675,
-     35.6063
-    ],
-    [
-     -76.1537,
-     35.4082
-    ],
-    [
-     -77.3562,
-     35.0323
-    ],
-    [
-     -77.4995,
-     34.7631
-    ],
-    [
-     -76.6653,
-     35.1476
-    ]
-   ],
-   "lon": -76.738,
-   "lat": 35.177,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KTAE.FA.A.0006.2026",
    "event": "Flood Watch",
    "severity": "Severe",
@@ -3254,6 +3303,45 @@
    ],
    "lon": -84.384,
    "lat": 30.287,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KMHX.FA.A.0006.2026",
+   "event": "Flood Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Newport/Morehead City NC",
+   "areas": [
+    "Northern Outer Banks",
+    "Ocracoke Island",
+    "Hatteras Island"
+   ],
+   "counties": [
+    "37055",
+    "37095"
+   ],
+   "sent": "2026-12-14T21:35:00Z",
+   "first_sent": "2026-12-13T18:37:00Z",
+   "onset": "2026-12-14T12:00:00Z",
+   "ends": "2026-12-15T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.67b6624ae84581bf8a1c08ed149231d26fb4d3da.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -75.7675,
+     35.6063
+    ],
+    [
+     -76.1537,
+     35.4082
+    ]
+   ],
+   "lon": -75.961,
+   "lat": 35.507,
    "countries": [
     "US"
    ]
@@ -4005,10 +4093,6 @@
    "certainty": "Possible",
    "sender": "NWS New Orleans LA",
    "areas": [
-    "East Feliciana",
-    "St. Helena",
-    "Northern Tangipahoa",
-    "Pike",
     "Iberville",
     "West Baton Rouge",
     "East Baton Rouge",
@@ -4037,6 +4121,10 @@
     "Southern Hancock",
     "Southern Harrison",
     "Southern Jackson",
+    "East Feliciana",
+    "St. Helena",
+    "Northern Tangipahoa",
+    "Pike",
     "Washington",
     "Pointe Coupee",
     "West Feliciana",
@@ -4077,7 +4165,7 @@
    "first_sent": "2026-12-14T18:03:00Z",
    "onset": "2026-12-16T03:00:00Z",
    "ends": "2026-12-16T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c839a52fc07db7afefde98e4d664880c41f3cc45.003.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c839a52fc07db7afefde98e4d664880c41f3cc45.004.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -5276,142 +5364,6 @@
    ]
   },
   {
-   "id": "KMLB.MA.W.0366.2026",
-   "event": "Special Marine Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Likely",
-   "sender": "NWS Melbourne FL",
-   "areas": [
-    "Flagler Beach to Volusia-Brevard County Line 0-20 nm",
-    "Flagler Beach to Volusia-Brevard County Line 20-60 nm"
-   ],
-   "counties": [
-    "75550",
-    "75570"
-   ],
-   "sent": "2026-12-14T20:26:00Z",
-   "first_sent": "2026-12-14T20:26:00Z",
-   "onset": "2026-12-14T20:26:00Z",
-   "ends": "2026-12-14T21:15:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bb92db55eeed7e582ed24a578f5bdef4acb49196.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -80.78,
-       29.07
-      ],
-      [
-       -80.53,
-       29.48
-      ],
-      [
-       -80.24,
-       29.48
-      ],
-      [
-       -80.08,
-       29.38
-      ],
-      [
-       -80.58,
-       28.96
-      ],
-      [
-       -80.78,
-       29.07
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [],
-   "lon": -80.498,
-   "lat": 29.24,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KMLB.MA.W.0367.2026",
-   "event": "Special Marine Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Likely",
-   "sender": "NWS Melbourne FL",
-   "areas": [
-    "Flagler Beach to Volusia-Brevard County Line 0-20 nm"
-   ],
-   "counties": [
-    "75550"
-   ],
-   "sent": "2026-12-14T21:06:00Z",
-   "first_sent": "2026-12-14T21:06:00Z",
-   "onset": "2026-12-14T21:06:00Z",
-   "ends": "2026-12-14T21:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1319d32512689bbe1b91185a07d5124eef3664ea.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -81.06,
-       29.24
-      ],
-      [
-       -80.87,
-       29.47
-      ],
-      [
-       -80.84,
-       29.48
-      ],
-      [
-       -80.69,
-       29.36
-      ],
-      [
-       -80.68,
-       29.35
-      ],
-      [
-       -80.67,
-       29.32
-      ],
-      [
-       -80.67,
-       29.31
-      ],
-      [
-       -80.95,
-       29.04
-      ],
-      [
-       -80.96,
-       29.05
-      ],
-      [
-       -81.01,
-       29.14
-      ],
-      [
-       -81.06,
-       29.24
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [],
-   "lon": -80.86,
-   "lat": 29.273,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFC.SR.W.1735.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -6153,8 +6105,8 @@
     "Cross Sound",
     "Cape Spencer to Cape Fairweather from 15 to 85 NM",
     "Cape Edgecumbe to Cape Spencer out to 15 NM",
-    "Cape Edgecumbe to Cape Spencer from 15 to 80 NM",
     "Cape Decision to Cape Edgecumbe out to 15 NM",
+    "Cape Edgecumbe to Cape Spencer from 15 to 80 NM",
     "Cape Decision to Cape Edgecumbe from 15 to 80 NM"
    ],
    "counties": [
