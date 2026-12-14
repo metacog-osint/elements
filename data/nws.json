@@ -1,6 +1,132 @@
 {
  "records": [
   {
+   "id": "KTAE.TO.W.0064.2026",
+   "event": "Tornado Warning",
+   "severity": "Extreme",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Tallahassee FL",
+   "areas": [
+    "Dixie, FL",
+    "Lafayette, FL",
+    "Taylor, FL"
+   ],
+   "counties": [
+    "12029",
+    "12067",
+    "12123"
+   ],
+   "sent": "2026-12-14T09:42:00Z",
+   "first_sent": "2026-12-14T09:42:00Z",
+   "onset": "2026-12-14T09:42:00Z",
+   "ends": "2026-12-14T10:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.540cb212b2c9ba666d0310a483be5deca4b915f2.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -83.07,
+       30.07
+      ],
+      [
+       -83.01,
+       30.03
+      ],
+      [
+       -83,
+       30.01
+      ],
+      [
+       -82.98,
+       30.01
+      ],
+      [
+       -82.96,
+       29.99
+      ],
+      [
+       -82.95,
+       29.96
+      ],
+      [
+       -82.93,
+       29.95
+      ],
+      [
+       -82.92,
+       29.89
+      ],
+      [
+       -82.89,
+       29.9
+      ],
+      [
+       -82.89,
+       29.89
+      ],
+      [
+       -82.88,
+       29.89
+      ],
+      [
+       -82.89,
+       29.83
+      ],
+      [
+       -82.93,
+       29.82
+      ],
+      [
+       -82.93,
+       29.8
+      ],
+      [
+       -82.92,
+       29.8
+      ],
+      [
+       -82.93,
+       29.79
+      ],
+      [
+       -83.49,
+       29.62
+      ],
+      [
+       -83.63,
+       29.82
+      ],
+      [
+       -83.07,
+       30.07
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -83.2362,
+     29.5527
+    ],
+    [
+     -83.1785,
+     29.9901
+    ],
+    [
+     -83.6396,
+     29.9671
+    ]
+   ],
+   "lon": -83.014,
+   "lat": 29.902,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KMHX.CF.W.0005.2026",
    "event": "Coastal Flood Warning",
    "severity": "Severe",
@@ -1936,7 +2062,6 @@
    "certainty": "Possible",
    "sender": "NWS Melbourne FL",
    "areas": [
-    "Osceola",
     "Okeechobee",
     "Coastal Indian River",
     "Coastal St. Lucie",
@@ -1944,6 +2069,7 @@
     "Inland Indian River",
     "Inland St. Lucie",
     "Inland Martin",
+    "Osceola",
     "Inland Volusia",
     "Northern Lake County",
     "Orange",
@@ -1973,7 +2099,7 @@
    "first_sent": "2026-12-13T04:46:00Z",
    "onset": "2026-12-13T23:00:00Z",
    "ends": "2026-12-16T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ec6741ddcaa9c75482fcdd62a6856dd0d7797432.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ec6741ddcaa9c75482fcdd62a6856dd0d7797432.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2112,62 +2238,6 @@
    ]
   },
   {
-   "id": "KEWX.FZ.W.0005.2026",
-   "event": "Freeze Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Austin/San Antonio TX",
-   "areas": [
-    "Val Verde",
-    "Hays",
-    "Kinney",
-    "Bexar",
-    "Comal"
-   ],
-   "counties": [
-    "48029",
-    "48091",
-    "48209",
-    "48271",
-    "48465"
-   ],
-   "sent": "2026-12-14T04:46:00Z",
-   "first_sent": "2026-12-13T19:23:00Z",
-   "onset": "2026-12-14T10:00:00Z",
-   "ends": "2026-12-14T15:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.99c76f31c5efddc9bacf6f6fc94e933063719e48.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -98.5201,
-     29.4487
-    ],
-    [
-     -98.2581,
-     29.8124
-    ],
-    [
-     -98.0293,
-     30.0612
-    ],
-    [
-     -100.4177,
-     29.3471
-    ],
-    [
-     -101.1433,
-     29.8753
-    ]
-   ],
-   "lon": -99.274,
-   "lat": 29.709,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KPSR.FZ.W.0007.2026",
    "event": "Freeze Warning",
    "severity": "Severe",
@@ -2210,6 +2280,62 @@
    ],
    "lon": -111.559,
    "lat": 33.351,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KEWX.FZ.W.0005.2026",
+   "event": "Freeze Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Austin/San Antonio TX",
+   "areas": [
+    "Val Verde",
+    "Hays",
+    "Kinney",
+    "Bexar",
+    "Comal"
+   ],
+   "counties": [
+    "48029",
+    "48091",
+    "48209",
+    "48271",
+    "48465"
+   ],
+   "sent": "2026-12-14T10:02:00Z",
+   "first_sent": "2026-12-13T19:23:00Z",
+   "onset": "2026-12-14T10:00:00Z",
+   "ends": "2026-12-14T15:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3e777f8d1ce848000042eb4775a22196c91ee961.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -98.5201,
+     29.4487
+    ],
+    [
+     -98.2581,
+     29.8124
+    ],
+    [
+     -98.0293,
+     30.0612
+    ],
+    [
+     -100.4177,
+     29.3471
+    ],
+    [
+     -101.1433,
+     29.8753
+    ]
+   ],
+   "lon": -99.274,
+   "lat": 29.709,
    "countries": [
     "US"
    ]
@@ -3369,76 +3495,131 @@
    ]
   },
   {
-   "id": "KJAX.MA.W.0277.2026",
-   "event": "Special Marine Warning",
+   "id": "KTAE.SV.W.0382.2026",
+   "event": "Severe Thunderstorm Warning",
    "severity": "Severe",
    "urgency": "Immediate",
-   "certainty": "Likely",
-   "sender": "NWS Jacksonville FL",
+   "certainty": "Observed",
+   "sender": "NWS Tallahassee FL",
    "areas": [
-    "Waters from Altamaha Sound GA to Fernandina Beach FL from 20 to 60 NM",
-    "Waters from Fernandina Beach to St. Augustine FL from 20 to 60 NM"
+    "Dixie, FL",
+    "Lafayette, FL",
+    "Taylor, FL"
    ],
    "counties": [
-    "75470",
-    "75472"
+    "12029",
+    "12067",
+    "12123"
    ],
-   "sent": "2026-12-14T09:11:00Z",
-   "first_sent": "2026-12-14T09:11:00Z",
-   "onset": "2026-12-14T09:11:00Z",
-   "ends": "2026-12-14T10:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.18b068622a23ba465e0eb73013f3d9e321a7ee39.001.1",
+   "sent": "2026-12-14T09:36:00Z",
+   "first_sent": "2026-12-14T09:36:00Z",
+   "onset": "2026-12-14T09:36:00Z",
+   "ends": "2026-12-14T11:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.60c8135f8c2a27d4944aa09ec078ebbb362c40a7.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -80.61,
-       30.33
+       -83.71,
+       29.9
       ],
       [
-       -80.45,
-       30.87
+       -83.16,
+       30.11
       ],
       [
-       -80.39,
-       30.78
+       -83.07,
+       30.08
       ],
       [
-       -80.43,
-       30.71
+       -82.96,
+       29.99
       ],
       [
-       -80.43,
-       30.64
+       -82.92,
+       29.89
       ],
       [
-       -80.41,
-       30.57
+       -82.89,
+       29.9
       ],
       [
-       -80.4,
-       30.48
+       -82.88,
+       29.87
       ],
       [
-       -80.37,
-       30.38
+       -82.94,
+       29.81
       ],
       [
-       -80.35,
-       30.28
+       -82.92,
+       29.8
       ],
       [
-       -80.61,
-       30.33
+       -82.95,
+       29.72
+      ],
+      [
+       -82.96,
+       29.72
+      ],
+      [
+       -82.94,
+       29.7
+      ],
+      [
+       -82.96,
+       29.7
+      ],
+      [
+       -82.97,
+       29.62
+      ],
+      [
+       -82.95,
+       29.58
+      ],
+      [
+       -82.94,
+       29.59
+      ],
+      [
+       -82.97,
+       29.54
+      ],
+      [
+       -83.55,
+       29.6
+      ],
+      [
+       -83.67,
+       29.69
+      ],
+      [
+       -83.71,
+       29.9
       ]
      ]
     ]
    },
    "vtec": true,
-   "points": [],
-   "lon": -80.445,
-   "lat": 30.537,
+   "points": [
+    [
+     -83.2362,
+     29.5527
+    ],
+    [
+     -83.1785,
+     29.9901
+    ],
+    [
+     -83.6396,
+     29.9671
+    ]
+   ],
+   "lon": -83.101,
+   "lat": 29.786,
    "countries": [
     "US"
    ]
@@ -3707,6 +3888,214 @@
    ]
   },
   {
+   "id": "KCHS.MA.W.0138.2026",
+   "event": "Special Marine Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS Charleston SC",
+   "areas": [
+    "Coastal waters from Edisto Beach SC to Savannah GA out 20 NM",
+    "Coastal waters from Savannah GA to Altamaha Sound GA out 20 nm, including Grays Reef National Marine Sanctuary"
+   ],
+   "counties": [
+    "75362",
+    "75364"
+   ],
+   "sent": "2026-12-14T09:54:00Z",
+   "first_sent": "2026-12-14T09:54:00Z",
+   "onset": "2026-12-14T09:54:00Z",
+   "ends": "2026-12-14T11:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.81cbab35a0285e59d7e92889222b63119556b32b.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -80.9,
+       31.78
+      ],
+      [
+       -80.82,
+       32.15
+      ],
+      [
+       -80.81,
+       32.14
+      ],
+      [
+       -80.75,
+       32.17
+      ],
+      [
+       -80.71,
+       32.21
+      ],
+      [
+       -80.78,
+       32.26
+      ],
+      [
+       -80.78,
+       32.29
+      ],
+      [
+       -80.76,
+       32.32
+      ],
+      [
+       -80.69,
+       32.34
+      ],
+      [
+       -80.61,
+       32.32
+      ],
+      [
+       -80.6,
+       32.3
+      ],
+      [
+       -80.47,
+       32.34
+      ],
+      [
+       -80.46,
+       32.38
+      ],
+      [
+       -80.48,
+       32.4
+      ],
+      [
+       -80.5,
+       32.44
+      ],
+      [
+       -80.42,
+       32.42
+      ],
+      [
+       -80.7,
+       31.73
+      ],
+      [
+       -80.9,
+       31.78
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [],
+   "lon": -80.674,
+   "lat": 32.209,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KCHS.MA.W.0139.2026",
+   "event": "Special Marine Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS Charleston SC",
+   "areas": [
+    "Coastal waters from Savannah GA to Altamaha Sound GA out 20 nm, including Grays Reef National Marine Sanctuary"
+   ],
+   "counties": [
+    "75364"
+   ],
+   "sent": "2026-12-14T10:03:00Z",
+   "first_sent": "2026-12-14T10:03:00Z",
+   "onset": "2026-12-14T10:03:00Z",
+   "ends": "2026-12-14T10:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eeb070884048e68f709ce7cee65cb17833cb91be.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -81.1,
+       31.66
+      ],
+      [
+       -81.07,
+       31.91
+      ],
+      [
+       -81.05,
+       31.91
+      ],
+      [
+       -81,
+       31.89
+      ],
+      [
+       -80.98,
+       31.91
+      ],
+      [
+       -81.01,
+       31.93
+      ],
+      [
+       -81.01,
+       31.95
+      ],
+      [
+       -81,
+       31.96
+      ],
+      [
+       -80.96,
+       31.99
+      ],
+      [
+       -80.94,
+       31.99
+      ],
+      [
+       -80.93,
+       31.98
+      ],
+      [
+       -80.88,
+       32.03
+      ],
+      [
+       -80.88,
+       32.02
+      ],
+      [
+       -80.85,
+       32.03
+      ],
+      [
+       -80.84,
+       32.02
+      ],
+      [
+       -80.95,
+       31.64
+      ],
+      [
+       -81.1,
+       31.66
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [],
+   "lon": -80.974,
+   "lat": 31.911,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "PAFC.SR.W.1735.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -3923,33 +4312,6 @@
    ]
   },
   {
-   "id": "PAFC.SR.W.1803.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "West of Barren Islands Including Kamishak Bay"
-   ],
-   "counties": [
-    "58730"
-   ],
-   "sent": "2026-12-13T22:41:00Z",
-   "first_sent": "2026-12-13T22:41:00Z",
-   "onset": "2026-12-14T14:00:00Z",
-   "ends": "2026-12-15T02:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1a6a03cb3d0661336a9b632b7bbd4b13f2a939fa.015.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFC.SR.W.1796.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -3967,6 +4329,33 @@
    "onset": "2026-12-14T14:00:00Z",
    "ends": "2026-12-15T02:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1a6a03cb3d0661336a9b632b7bbd4b13f2a939fa.006.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.1803.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "West of Barren Islands Including Kamishak Bay"
+   ],
+   "counties": [
+    "58730"
+   ],
+   "sent": "2026-12-13T22:41:00Z",
+   "first_sent": "2026-12-13T22:41:00Z",
+   "onset": "2026-12-14T14:00:00Z",
+   "ends": "2026-12-15T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1a6a03cb3d0661336a9b632b7bbd4b13f2a939fa.015.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -4644,6 +5033,38 @@
    ],
    "lon": -93.365,
    "lat": 37.018,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.WS.A.0018.2026",
+   "event": "Winter Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Kodiak Island Northeast"
+   ],
+   "counties": [
+    "02150"
+   ],
+   "sent": "2026-12-14T10:02:00Z",
+   "first_sent": "2026-12-14T10:02:00Z",
+   "onset": "2026-12-15T21:00:00Z",
+   "ends": "2026-12-16T22:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aff04cfa337b1fa6e4eee51c5edf0bfbf2188b39.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -153.9184,
+     57.7044
+    ]
+   ],
+   "lon": -153.918,
+   "lat": 57.704,
    "countries": [
     "US"
    ]
