@@ -90,12 +90,12 @@
    "certainty": "Possible",
    "sender": "NWS Melbourne FL",
    "areas": [
-    "Flagler Beach to Volusia-Brevard County Line 0-20 nm",
     "Lake, FL",
     "Orange, FL",
     "Osceola, FL",
     "Seminole, FL",
-    "Volusia, FL"
+    "Volusia, FL",
+    "Flagler Beach to Volusia-Brevard County Line 0-20 nm"
    ],
    "counties": [
     "12069",
@@ -109,7 +109,7 @@
    "first_sent": "2026-12-14T11:06:00Z",
    "onset": "2026-12-14T11:06:00Z",
    "ends": "2026-12-14T17:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.04d6b44117ce90f42d65038b862815b299a0ea2f.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.04d6b44117ce90f42d65038b862815b299a0ea2f.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -588,6 +588,176 @@
    ]
   },
   {
+   "id": "KCHS.FF.W.0023.2026",
+   "event": "Flash Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS Charleston SC",
+   "areas": [
+    "Berkeley, SC",
+    "Charleston, SC"
+   ],
+   "counties": [
+    "45015",
+    "45019"
+   ],
+   "sent": "2026-12-14T12:08:00Z",
+   "first_sent": "2026-12-14T12:08:00Z",
+   "onset": "2026-12-14T12:08:00Z",
+   "ends": "2026-12-14T15:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1edeec9b593273ef63b4d9014c9a7500e9e60249.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -80.1,
+       32.86
+      ],
+      [
+       -79.98,
+       32.93
+      ],
+      [
+       -79.84,
+       32.84
+      ],
+      [
+       -79.79,
+       32.79
+      ],
+      [
+       -79.84,
+       32.73
+      ],
+      [
+       -79.85,
+       32.73
+      ],
+      [
+       -79.86,
+       32.72
+      ],
+      [
+       -79.86,
+       32.71
+      ],
+      [
+       -79.86,
+       32.7
+      ],
+      [
+       -79.9,
+       32.67
+      ],
+      [
+       -80.03,
+       32.79
+      ],
+      [
+       -80.1,
+       32.86
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -79.9537,
+     33.2077
+    ],
+    [
+     -79.9425,
+     32.8005
+    ]
+   ],
+   "lon": -79.918,
+   "lat": 32.777,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KRNK.FF.W.0040.2026",
+   "event": "Flash Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS Blacksburg VA",
+   "areas": [
+    "Watauga, NC"
+   ],
+   "counties": [
+    "37189"
+   ],
+   "sent": "2026-12-14T12:16:00Z",
+   "first_sent": "2026-12-14T12:16:00Z",
+   "onset": "2026-12-14T12:16:00Z",
+   "ends": "2026-12-14T18:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1c7d84fa924c2b0dc1c47e434d06e5ab01f7d9ed.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -81.82,
+       36.15
+      ],
+      [
+       -81.76,
+       36.21
+      ],
+      [
+       -81.63,
+       36.23
+      ],
+      [
+       -81.58,
+       36.2
+      ],
+      [
+       -81.62,
+       36.16
+      ],
+      [
+       -81.73,
+       36.13
+      ],
+      [
+       -81.78,
+       36.11
+      ],
+      [
+       -81.81,
+       36.11
+      ],
+      [
+       -81.82,
+       36.14
+      ],
+      [
+       -81.82,
+       36.15
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -81.7099,
+     36.2354
+    ]
+   ],
+   "lon": -81.737,
+   "lat": 36.159,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KPSR.FA.W.0049.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -917,78 +1087,6 @@
    ],
    "lon": -112.653,
    "lat": 33.21,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KLZK.FL.W.0015.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Little Rock AR",
-   "areas": [
-    "Jackson, AR",
-    "Woodruff, AR"
-   ],
-   "counties": [
-    "05067",
-    "05147"
-   ],
-   "sent": "2026-12-14T00:22:00Z",
-   "first_sent": "2026-12-11T16:29:00Z",
-   "onset": "2026-12-11T16:29:00Z",
-   "ends": "2026-12-14T12:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f4fa70025d6654d5ce9adde78b83757c5aa328ff.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -91.33,
-       35.1
-      ],
-      [
-       -91.28,
-       35.22
-      ],
-      [
-       -91.23,
-       35.39
-      ],
-      [
-       -91.13,
-       35.38
-      ],
-      [
-       -91.17,
-       35.21
-      ],
-      [
-       -91.22,
-       35.08
-      ],
-      [
-       -91.33,
-       35.1
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -91.2232,
-     35.5965
-    ],
-    [
-     -91.2445,
-     35.1928
-    ]
-   ],
-   "lon": -91.241,
-   "lat": 35.211,
    "countries": [
     "US"
    ]
@@ -2843,11 +2941,11 @@
     "48473",
     "48477"
    ],
-   "sent": "2026-12-14T06:13:00Z",
+   "sent": "2026-12-14T12:19:00Z",
    "first_sent": "2026-12-13T04:13:00Z",
    "onset": "2026-12-15T06:00:00Z",
    "ends": "2026-12-15T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0266bbad3d393ee47a84e9dac46ff43a616e9499.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9803ba10fadd41f992d86c0b01bfc8a35503f71b.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -3813,50 +3911,118 @@
    ]
   },
   {
-   "id": "KJAX.SV.W.0271.2026",
+   "id": "KCHS.SV.W.0097.2026",
    "event": "Severe Thunderstorm Warning",
    "severity": "Severe",
    "urgency": "Immediate",
    "certainty": "Observed",
-   "sender": "NWS Jacksonville FL",
+   "sender": "NWS Charleston SC",
    "areas": [
-    "Baker, FL",
-    "Columbia, FL",
-    "Union, FL"
+    "Beaufort, SC",
+    "Berkeley, SC",
+    "Charleston, SC",
+    "Colleton, SC",
+    "Dorchester, SC"
    ],
    "counties": [
-    "12003",
-    "12023",
-    "12125"
+    "45013",
+    "45015",
+    "45019",
+    "45029",
+    "45035"
    ],
-   "sent": "2026-12-14T12:01:00Z",
-   "first_sent": "2026-12-14T11:35:00Z",
-   "onset": "2026-12-14T11:35:00Z",
-   "ends": "2026-12-14T12:15:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d6fb3adb7203157ef79a2594c0d2816c8edc5dae.001.1",
+   "sent": "2026-12-14T12:33:00Z",
+   "first_sent": "2026-12-14T12:19:00Z",
+   "onset": "2026-12-14T12:33:00Z",
+   "ends": "2026-12-14T13:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f47b05b8d656ea079396b3dab5d1948b290f3977.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -82.43,
-       29.99
+       -80.59,
+       32.29
       ],
       [
-       -82.52,
-       30.41
+       -80.27,
+       32.82
       ],
       [
-       -82.25,
-       30.47
+       -80.24,
+       33.27
       ],
       [
-       -82.25,
-       30.04
+       -79.73,
+       33.32
       ],
       [
-       -82.43,
-       29.99
+       -79.49,
+       33.24
+      ],
+      [
+       -79.5,
+       33
+      ],
+      [
+       -79.53,
+       33
+      ],
+      [
+       -79.57,
+       32.96
+      ],
+      [
+       -79.55,
+       32.93
+      ],
+      [
+       -79.56,
+       32.89
+      ],
+      [
+       -79.69,
+       32.78
+      ],
+      [
+       -79.85,
+       32.73
+      ],
+      [
+       -79.87,
+       32.67
+      ],
+      [
+       -79.97,
+       32.62
+      ],
+      [
+       -79.99,
+       32.58
+      ],
+      [
+       -80.1,
+       32.57
+      ],
+      [
+       -80.32,
+       32.45
+      ],
+      [
+       -80.45,
+       32.46
+      ],
+      [
+       -80.4,
+       32.4
+      ],
+      [
+       -80.43,
+       32.31
+      ],
+      [
+       -80.59,
+       32.29
       ]
      ]
     ]
@@ -3864,103 +4030,28 @@
    "vtec": true,
    "points": [
     [
-     -82.3023,
-     30.3244
+     -80.6894,
+     32.3581
     ],
     [
-     -82.6234,
-     30.2217
+     -79.9537,
+     33.2077
     ],
     [
-     -82.3669,
-     30.0543
+     -79.9425,
+     32.8005
+    ],
+    [
+     -80.6564,
+     32.8494
+    ],
+    [
+     -80.4047,
+     33.0822
     ]
    ],
-   "lon": -82.376,
-   "lat": 30.18,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KTBW.MA.W.0250.2026",
-   "event": "Special Marine Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Likely",
-   "sender": "NWS Tampa Bay Ruskin FL",
-   "areas": [
-    "Coastal waters from Tarpon Springs to Suwannee River FL out 20 NM",
-    "Coastal waters from Englewood to Tarpon Springs FL out 20 NM",
-    "Waters from Tarpon Springs to Suwannee River FL out 20 to 60 NM",
-    "Waters from Englewood to Tarpon Springs FL out 20 to 60 NM"
-   ],
-   "counties": [
-    "77850",
-    "77853",
-    "77870",
-    "77873"
-   ],
-   "sent": "2026-12-14T11:29:00Z",
-   "first_sent": "2026-12-14T11:29:00Z",
-   "onset": "2026-12-14T11:29:00Z",
-   "ends": "2026-12-14T12:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b13435a7802a0fcb4cc3b82d2328a61a3246073d.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -83.86,
-       28.6
-      ],
-      [
-       -83.82,
-       28.75
-      ],
-      [
-       -82.86,
-       28.83
-      ],
-      [
-       -82.9,
-       27.99
-      ],
-      [
-       -83.73,
-       27.67
-      ],
-      [
-       -83.77,
-       27.84
-      ],
-      [
-       -83.77,
-       28.1
-      ],
-      [
-       -83.79,
-       28.2
-      ],
-      [
-       -83.77,
-       28.35
-      ],
-      [
-       -83.8,
-       28.5
-      ],
-      [
-       -83.86,
-       28.6
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [],
-   "lon": -83.63,
-   "lat": 28.312,
+   "lon": -79.985,
+   "lat": 32.742,
    "countries": [
     "US"
    ]
@@ -4064,6 +4155,129 @@
    "points": [],
    "lon": -83.604,
    "lat": 29.242,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KTBW.MA.W.0251.2026",
+   "event": "Special Marine Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS Tampa Bay Ruskin FL",
+   "areas": [
+    "Coastal waters from Tarpon Springs to Suwannee River FL out 20 NM",
+    "Coastal waters from Englewood to Tarpon Springs FL out 20 NM",
+    "Waters from Tarpon Springs to Suwannee River FL out 20 to 60 NM",
+    "Waters from Englewood to Tarpon Springs FL out 20 to 60 NM"
+   ],
+   "counties": [
+    "77850",
+    "77853",
+    "77870",
+    "77873"
+   ],
+   "sent": "2026-12-14T12:29:00Z",
+   "first_sent": "2026-12-14T12:29:00Z",
+   "onset": "2026-12-14T12:29:00Z",
+   "ends": "2026-12-14T13:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2a925fe058c469ba5b1c6db8a22d2c903ce4f805.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -83.64,
+       27.73
+      ],
+      [
+       -83.49,
+       28.68
+      ],
+      [
+       -82.72,
+       28.98
+      ],
+      [
+       -82.64,
+       28.92
+      ],
+      [
+       -82.62,
+       28.9
+      ],
+      [
+       -82.63,
+       28.87
+      ],
+      [
+       -82.62,
+       28.76
+      ],
+      [
+       -82.63,
+       28.66
+      ],
+      [
+       -82.65,
+       28.62
+      ],
+      [
+       -82.63,
+       28.59
+      ],
+      [
+       -82.64,
+       28.56
+      ],
+      [
+       -82.62,
+       28.54
+      ],
+      [
+       -82.66,
+       28.47
+      ],
+      [
+       -82.67,
+       28.41
+      ],
+      [
+       -82.7,
+       28.39
+      ],
+      [
+       -82.73,
+       28.31
+      ],
+      [
+       -82.72,
+       28.26
+      ],
+      [
+       -82.78,
+       28.2
+      ],
+      [
+       -82.76,
+       28.09
+      ],
+      [
+       -82.77,
+       28.03
+      ],
+      [
+       -83.64,
+       27.73
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [],
+   "lon": -82.808,
+   "lat": 28.462,
    "countries": [
     "US"
    ]
@@ -4504,13 +4718,13 @@
    "sender": "NWS Boston/Norton MA",
    "areas": [
     "Narragansett Bay",
+    "Cape Cod Bay",
+    "Massachusetts Bay and Ipswich Bay",
     "Nantucket Sound",
     "Vineyard Sound",
     "Buzzards Bay",
     "Rhode Island Sound",
     "Block Island Sound",
-    "Cape Cod Bay",
-    "Massachusetts Bay and Ipswich Bay",
     "Coastal waters east of Ipswich Bay and the Stellwagen Bank National Marine Sanctuary",
     "Coastal waters from Provincetown MA to Chatham MA to Nantucket MA out 20 NM",
     "Ocean Waters from the Merrimack River to Plymouth from 40 to 60 NM",
