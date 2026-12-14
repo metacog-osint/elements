@@ -74,6 +74,9 @@
    "certainty": "Possible",
    "sender": "NWS Tampa Bay Ruskin FL",
    "areas": [
+    "Tampa Bay waters",
+    "Coastal waters from Tarpon Springs to Suwannee River FL out 20 NM",
+    "Coastal waters from Englewood to Tarpon Springs FL out 20 NM",
     "Citrus, FL",
     "Hardee, FL",
     "Hernando, FL",
@@ -82,10 +85,7 @@
     "Pasco, FL",
     "Pinellas, FL",
     "Polk, FL",
-    "Sumter, FL",
-    "Tampa Bay waters",
-    "Coastal waters from Tarpon Springs to Suwannee River FL out 20 NM",
-    "Coastal waters from Englewood to Tarpon Springs FL out 20 NM"
+    "Sumter, FL"
    ],
    "counties": [
     "12017",
@@ -105,7 +105,7 @@
    "first_sent": "2026-12-14T16:57:00Z",
    "onset": "2026-12-14T16:57:00Z",
    "ends": "2026-12-15T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fac436e5bd13ca096cd720cc96760e4dfd8a68cb.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fac436e5bd13ca096cd720cc96760e4dfd8a68cb.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -1102,6 +1102,64 @@
    ]
   },
   {
+   "id": "KTBW.FL.W.0025.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Tampa Bay Ruskin FL",
+   "areas": [
+    "Hardee, FL"
+   ],
+   "counties": [
+    "12049"
+   ],
+   "sent": "2026-12-14T14:12:00Z",
+   "first_sent": "2026-12-14T14:12:00Z",
+   "onset": "2026-12-16T09:22:00Z",
+   "ends": "2026-12-15T14:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.74dd41ffcf5d84dae8029e2fc212a2016ceadc1e.005.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -81.76,
+       27.62
+      ],
+      [
+       -81.79,
+       27.35
+      ],
+      [
+       -81.87,
+       27.35
+      ],
+      [
+       -81.84,
+       27.62
+      ],
+      [
+       -81.76,
+       27.62
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -81.8216,
+     27.4928
+    ]
+   ],
+   "lon": -81.804,
+   "lat": 27.512,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KTBW.FL.W.0024.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -1159,64 +1217,6 @@
    ],
    "lon": -81.887,
    "lat": 27.212,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KTBW.FL.W.0025.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Tampa Bay Ruskin FL",
-   "areas": [
-    "Hardee, FL"
-   ],
-   "counties": [
-    "12049"
-   ],
-   "sent": "2026-12-14T14:12:00Z",
-   "first_sent": "2026-12-14T14:12:00Z",
-   "onset": "2026-12-16T09:22:00Z",
-   "ends": "2026-12-15T14:15:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.74dd41ffcf5d84dae8029e2fc212a2016ceadc1e.005.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -81.76,
-       27.62
-      ],
-      [
-       -81.79,
-       27.35
-      ],
-      [
-       -81.87,
-       27.35
-      ],
-      [
-       -81.84,
-       27.62
-      ],
-      [
-       -81.76,
-       27.62
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -81.8216,
-     27.4928
-    ]
-   ],
-   "lon": -81.804,
-   "lat": 27.512,
    "countries": [
     "US"
    ]
@@ -2642,7 +2642,6 @@
    "certainty": "Possible",
    "sender": "NWS Melbourne FL",
    "areas": [
-    "Osceola",
     "Okeechobee",
     "Coastal Indian River",
     "Coastal St. Lucie",
@@ -2650,6 +2649,7 @@
     "Inland Indian River",
     "Inland St. Lucie",
     "Inland Martin",
+    "Osceola",
     "Inland Volusia",
     "Northern Lake County",
     "Orange",
@@ -2679,7 +2679,7 @@
    "first_sent": "2026-12-13T04:46:00Z",
    "onset": "2026-12-13T23:00:00Z",
    "ends": "2026-12-16T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ec6741ddcaa9c75482fcdd62a6856dd0d7797432.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ec6741ddcaa9c75482fcdd62a6856dd0d7797432.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -5174,139 +5174,64 @@
    ]
   },
   {
-   "id": "KILM.MA.W.0102.2026",
+   "id": "KTBW.MA.W.0258.2026",
    "event": "Special Marine Warning",
    "severity": "Severe",
    "urgency": "Immediate",
    "certainty": "Likely",
-   "sender": "NWS Wilmington NC",
+   "sender": "NWS Tampa Bay Ruskin FL",
    "areas": [
-    "Waters from Surf City NC to Little River Inlet SC from 20 to 60 NM",
-    "Waters from Little River Inlet SC to South Santee River SC from 20 to 60 NM"
+    "Coastal waters from Tarpon Springs to Suwannee River FL out 20 NM",
+    "Coastal waters from Englewood to Tarpon Springs FL out 20 NM",
+    "Waters from Tarpon Springs to Suwannee River FL out 20 to 60 NM",
+    "Waters from Englewood to Tarpon Springs FL out 20 to 60 NM"
    ],
    "counties": [
-    "75280",
-    "75284"
+    "77850",
+    "77853",
+    "77870",
+    "77873"
    ],
-   "sent": "2026-12-14T21:59:00Z",
-   "first_sent": "2026-12-14T21:59:00Z",
-   "onset": "2026-12-14T21:59:00Z",
+   "sent": "2026-12-14T22:44:00Z",
+   "first_sent": "2026-12-14T22:44:00Z",
+   "onset": "2026-12-14T22:44:00Z",
    "ends": "2026-12-14T23:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.683d2f6cf9b37009567a5b0e9d5f104b9085f5df.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2651392ecb190ec4956f968dc0efda40f715f523.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -77.72,
-       32.9
+       -83.49,
+       27.27
       ],
       [
-       -77.83,
-       33.25
+       -83.38,
+       28.1
       ],
       [
-       -76.99,
-       33.99
+       -82.89,
+       28.44
       ],
       [
-       -76.59,
-       33.64
+       -82.84,
+       28.06
       ],
       [
-       -76.82,
-       33.63
+       -82.84,
+       27.57
       ],
       [
-       -77.12,
-       33.19
-      ],
-      [
-       -77.34,
-       33.03
-      ],
-      [
-       -77.35,
-       33.03
-      ],
-      [
-       -77.46,
-       32.97
-      ],
-      [
-       -77.49,
-       32.95
-      ],
-      [
-       -77.72,
-       32.9
+       -83.49,
+       27.27
       ]
      ]
     ]
    },
    "vtec": true,
    "points": [],
-   "lon": -77.312,
-   "lat": 33.225,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KMHX.MA.W.0422.2026",
-   "event": "Special Marine Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Likely",
-   "sender": "NWS Newport/Morehead City NC",
-   "areas": [
-    "S of Cape Hatteras NC to Ocracoke Inlet NC out to 20 NM",
-    "S of Ocracoke Inlet NC to Cape Lookout NC out to 20 NM",
-    "Waters from Cape Hatteras to Ocracoke Inlet NC from 20 to 60 NM",
-    "Waters from Ocracoke Inlet to Cape Lookout NC from 20 to 60 NM"
-   ],
-   "counties": [
-    "75154",
-    "75156",
-    "75184",
-    "75186"
-   ],
-   "sent": "2026-12-14T22:00:00Z",
-   "first_sent": "2026-12-14T22:00:00Z",
-   "onset": "2026-12-14T22:00:00Z",
-   "ends": "2026-12-14T22:45:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.65b44b54fcd2bfd7d69d6f339cd480e494da3632.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -76.2,
-       34.47
-      ],
-      [
-       -76.33,
-       34.64
-      ],
-      [
-       -75.69,
-       35.03
-      ],
-      [
-       -75.51,
-       34.8
-      ],
-      [
-       -76.2,
-       34.47
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [],
-   "lon": -75.986,
-   "lat": 34.682,
+   "lon": -83.155,
+   "lat": 27.785,
    "countries": [
     "US"
    ]
@@ -5319,53 +5244,116 @@
    "certainty": "Likely",
    "sender": "NWS Newport/Morehead City NC",
    "areas": [
-    "S of Ocracoke Inlet NC to Cape Lookout NC out to 20 NM",
-    "S of Cape Lookout NC to Surf City NC out to 20 NM",
-    "Waters from Ocracoke Inlet to Cape Lookout NC from 20 to 60 NM",
-    "Waters from Cape Lookout  to Surf City NC from 20 to 60 NM"
+    "Waters from Ocracoke Inlet to Cape Lookout NC from 20 to 60 NM"
    ],
    "counties": [
-    "75156",
-    "75158",
-    "75186",
-    "75188"
+    "75186"
    ],
-   "sent": "2026-12-14T22:28:00Z",
+   "sent": "2026-12-14T23:01:00Z",
    "first_sent": "2026-12-14T22:28:00Z",
    "onset": "2026-12-14T22:28:00Z",
    "ends": "2026-12-14T23:15:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c2058b422c69b66db054122129769e6c0c53e2b6.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f4be05d309b624470341d438cafb2596b7549b23.002.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -76.4,
-       34.04
+       -76.16,
+       34.33
       ],
       [
-       -76.5,
-       34.08
+       -76.23,
+       34.39
       ],
       [
-       -76.4,
-       34.52
+       -76.18,
+       34.48
       ],
       [
-       -75.93,
-       34.43
+       -76.01,
+       34.45
       ],
       [
-       -76.4,
-       34.04
+       -76.09,
+       34.37
+      ],
+      [
+       -76.16,
+       34.33
       ]
      ]
     ]
    },
    "vtec": true,
    "points": [],
-   "lon": -76.326,
-   "lat": 34.222,
+   "lon": -76.138,
+   "lat": 34.392,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KILM.MA.W.0102.2026",
+   "event": "Special Marine Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS Wilmington NC",
+   "areas": [
+    "Waters from Surf City NC to Little River Inlet SC from 20 to 60 NM"
+   ],
+   "counties": [
+    "75280"
+   ],
+   "sent": "2026-12-14T23:03:00Z",
+   "first_sent": "2026-12-14T21:59:00Z",
+   "onset": "2026-12-14T21:59:00Z",
+   "ends": "2026-12-14T23:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c663de77bf0b245e71e68bad589759c16cc38129.002.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -76.82,
+       33.63
+      ],
+      [
+       -76.93,
+       33.47
+      ],
+      [
+       -77.28,
+       33.73
+      ],
+      [
+       -76.99,
+       33.99
+      ],
+      [
+       -76.79,
+       33.82
+      ],
+      [
+       -76.59,
+       33.64
+      ],
+      [
+       -76.7,
+       33.64
+      ],
+      [
+       -76.82,
+       33.63
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [],
+   "lon": -76.865,
+   "lat": 33.694,
    "countries": [
     "US"
    ]
@@ -5587,33 +5575,6 @@
    ]
   },
   {
-   "id": "PAFC.SR.W.1803.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "West of Barren Islands Including Kamishak Bay"
-   ],
-   "counties": [
-    "58730"
-   ],
-   "sent": "2026-12-13T22:41:00Z",
-   "first_sent": "2026-12-13T22:41:00Z",
-   "onset": "2026-12-14T14:00:00Z",
-   "ends": "2026-12-15T02:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1a6a03cb3d0661336a9b632b7bbd4b13f2a939fa.015.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFC.SR.W.1796.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -5631,6 +5592,33 @@
    "onset": "2026-12-14T14:00:00Z",
    "ends": "2026-12-15T02:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1a6a03cb3d0661336a9b632b7bbd4b13f2a939fa.006.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.1803.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "West of Barren Islands Including Kamishak Bay"
+   ],
+   "counties": [
+    "58730"
+   ],
+   "sent": "2026-12-13T22:41:00Z",
+   "first_sent": "2026-12-13T22:41:00Z",
+   "onset": "2026-12-14T14:00:00Z",
+   "ends": "2026-12-15T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1a6a03cb3d0661336a9b632b7bbd4b13f2a939fa.015.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -6071,8 +6059,8 @@
     "Cross Sound",
     "Cape Spencer to Cape Fairweather from 15 to 85 NM",
     "Cape Edgecumbe to Cape Spencer out to 15 NM",
-    "Cape Edgecumbe to Cape Spencer from 15 to 80 NM",
     "Cape Decision to Cape Edgecumbe out to 15 NM",
+    "Cape Edgecumbe to Cape Spencer from 15 to 80 NM",
     "Cape Decision to Cape Edgecumbe from 15 to 80 NM"
    ],
    "counties": [
@@ -6255,11 +6243,11 @@
    "counties": [
     "02150"
    ],
-   "sent": "2026-12-14T21:56:00Z",
+   "sent": "2026-12-14T22:47:00Z",
    "first_sent": "2026-12-14T10:02:00Z",
    "onset": "2026-12-15T21:00:00Z",
    "ends": "2026-12-16T22:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b9b4070ee71c821cc4d55388ed769013dc3baadb.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d860f3db33ff6358b378a30bf779eeb82f227ff3.003.1",
    "geometry": null,
    "vtec": true,
    "points": [
