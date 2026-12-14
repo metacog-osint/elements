@@ -1,7 +1,7 @@
 {
  "records": [
   {
-   "id": "KMLB.TO.A.0726.2026",
+   "id": "KMLB.TO.A.0727.2026",
    "event": "Tornado Watch",
    "severity": "Extreme",
    "urgency": "Future",
@@ -13,24 +13,32 @@
     "Orange, FL",
     "Osceola, FL",
     "Seminole, FL",
-    "Volusia, FL"
+    "Volusia, FL",
+    "Brevard, FL",
+    "Volusia-Brevard County Line to Sebastian Inlet 0-20 nm"
    ],
    "counties": [
+    "12009",
     "12069",
     "12095",
     "12097",
     "12117",
     "12127",
-    "75550"
+    "75550",
+    "75552"
    ],
-   "sent": "2026-12-14T11:06:00Z",
-   "first_sent": "2026-12-14T11:06:00Z",
-   "onset": "2026-12-14T11:06:00Z",
-   "ends": "2026-12-14T17:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.04d6b44117ce90f42d65038b862815b299a0ea2f.002.1",
+   "sent": "2026-12-14T16:56:00Z",
+   "first_sent": "2026-12-14T16:56:00Z",
+   "onset": "2026-12-14T16:56:00Z",
+   "ends": "2026-12-15T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9eb0577e562aba22cde70b3f84f56e416b3f5b2c.002.2",
    "geometry": null,
    "vtec": true,
    "points": [
+    [
+     -80.7003,
+     28.2983
+    ],
     [
      -81.7123,
      28.7641
@@ -52,37 +60,39 @@
      29.0578
     ]
    ],
-   "lon": -81.294,
-   "lat": 28.617,
+   "lon": -81.195,
+   "lat": 28.564,
    "countries": [
     "US"
    ]
   },
   {
-   "id": "KTBW.TO.A.0726.2026",
+   "id": "KTBW.TO.A.0727.2026",
    "event": "Tornado Watch",
    "severity": "Extreme",
    "urgency": "Future",
    "certainty": "Possible",
    "sender": "NWS Tampa Bay Ruskin FL",
    "areas": [
+    "Hardee, FL",
+    "Manatee, FL",
     "Citrus, FL",
     "Hernando, FL",
     "Hillsborough, FL",
-    "Levy, FL",
     "Pasco, FL",
     "Pinellas, FL",
     "Polk, FL",
     "Sumter, FL",
+    "Tampa Bay waters",
     "Coastal waters from Tarpon Springs to Suwannee River FL out 20 NM",
-    "Coastal waters from Englewood to Tarpon Springs FL out 20 NM",
-    "Tampa Bay waters"
+    "Coastal waters from Englewood to Tarpon Springs FL out 20 NM"
    ],
    "counties": [
     "12017",
+    "12049",
     "12053",
     "12057",
-    "12075",
+    "12081",
     "12101",
     "12103",
     "12105",
@@ -91,17 +101,21 @@
     "77850",
     "77853"
    ],
-   "sent": "2026-12-14T11:25:00Z",
-   "first_sent": "2026-12-14T11:04:00Z",
-   "onset": "2026-12-14T11:05:00Z",
-   "ends": "2026-12-14T17:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5e07dadeb79bef9d0aebcea866dbe058b424d44a.002.1",
+   "sent": "2026-12-14T16:57:00Z",
+   "first_sent": "2026-12-14T16:57:00Z",
+   "onset": "2026-12-14T16:57:00Z",
+   "ends": "2026-12-14T23:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a8d129f034a0874ea26d9c07eba1f66afd885259.004.1",
    "geometry": null,
    "vtec": true,
    "points": [
     [
      -82.5956,
      28.8503
+    ],
+    [
+     -81.8216,
+     27.4928
     ],
     [
      -82.526,
@@ -112,8 +126,8 @@
      27.8932
     ],
     [
-     -82.8312,
-     29.2719
+     -82.3931,
+     27.4756
     ],
     [
      -82.5024,
@@ -132,48 +146,8 @@
      28.7133
     ]
    ],
-   "lon": -82.425,
-   "lat": 28.431,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KJAX.TO.A.0726.2026",
-   "event": "Tornado Watch",
-   "severity": "Extreme",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Jacksonville FL",
-   "areas": [
-    "Coastal waters from St. Augustine to Flagler Beach FL out 20 NM",
-    "Flagler, FL",
-    "Marion, FL"
-   ],
-   "counties": [
-    "12035",
-    "12083",
-    "75454"
-   ],
-   "sent": "2026-12-14T16:25:00Z",
-   "first_sent": "2026-12-14T11:06:00Z",
-   "onset": "2026-12-14T11:06:00Z",
-   "ends": "2026-12-14T17:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d8875d431f1c010d04c90774b7023ebb1f1a036b.003.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -81.2863,
-     29.4749
-    ],
-    [
-     -82.0431,
-     29.2028
-    ]
-   ],
-   "lon": -81.665,
-   "lat": 29.339,
+   "lon": -82.309,
+   "lat": 28.127,
    "countries": [
     "US"
    ]
@@ -1726,6 +1700,64 @@
    ]
   },
   {
+   "id": "KTBW.FL.W.0025.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Tampa Bay Ruskin FL",
+   "areas": [
+    "Hardee, FL"
+   ],
+   "counties": [
+    "12049"
+   ],
+   "sent": "2026-12-14T14:12:00Z",
+   "first_sent": "2026-12-14T14:12:00Z",
+   "onset": "2026-12-16T09:22:00Z",
+   "ends": "2026-12-15T14:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.74dd41ffcf5d84dae8029e2fc212a2016ceadc1e.005.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -81.76,
+       27.62
+      ],
+      [
+       -81.79,
+       27.35
+      ],
+      [
+       -81.87,
+       27.35
+      ],
+      [
+       -81.84,
+       27.62
+      ],
+      [
+       -81.76,
+       27.62
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -81.8216,
+     27.4928
+    ]
+   ],
+   "lon": -81.804,
+   "lat": 27.512,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KTBW.FL.W.0024.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -1783,64 +1815,6 @@
    ],
    "lon": -81.887,
    "lat": 27.212,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KTBW.FL.W.0025.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Tampa Bay Ruskin FL",
-   "areas": [
-    "Hardee, FL"
-   ],
-   "counties": [
-    "12049"
-   ],
-   "sent": "2026-12-14T14:12:00Z",
-   "first_sent": "2026-12-14T14:12:00Z",
-   "onset": "2026-12-16T09:22:00Z",
-   "ends": "2026-12-15T14:15:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.74dd41ffcf5d84dae8029e2fc212a2016ceadc1e.005.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -81.76,
-       27.62
-      ],
-      [
-       -81.79,
-       27.35
-      ],
-      [
-       -81.87,
-       27.35
-      ],
-      [
-       -81.84,
-       27.62
-      ],
-      [
-       -81.76,
-       27.62
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -81.8216,
-     27.4928
-    ]
-   ],
-   "lon": -81.804,
-   "lat": 27.512,
    "countries": [
     "US"
    ]
@@ -2058,70 +2032,6 @@
    ]
   },
   {
-   "id": "KCAE.FL.W.0006.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Columbia SC",
-   "areas": [
-    "Calhoun, SC",
-    "Richland, SC"
-   ],
-   "counties": [
-    "45017",
-    "45079"
-   ],
-   "sent": "2026-12-14T15:37:00Z",
-   "first_sent": "2026-12-14T15:37:00Z",
-   "onset": "2026-12-16T16:17:00Z",
-   "ends": "2026-12-20T03:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a1a23129da871d10a628b03cb62385bfbeb5b444.002.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -80.9,
-       33.84
-      ],
-      [
-       -80.83,
-       33.8
-      ],
-      [
-       -80.85,
-       33.77
-      ],
-      [
-       -80.91,
-       33.8
-      ],
-      [
-       -80.9,
-       33.84
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -80.7803,
-     33.6748
-    ],
-    [
-     -80.898,
-     34.0291
-    ]
-   ],
-   "lon": -80.878,
-   "lat": 33.81,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KCAE.FL.W.0005.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -2187,6 +2097,70 @@
    ],
    "lon": -80.99,
    "lat": 33.904,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KCAE.FL.W.0006.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Columbia SC",
+   "areas": [
+    "Calhoun, SC",
+    "Richland, SC"
+   ],
+   "counties": [
+    "45017",
+    "45079"
+   ],
+   "sent": "2026-12-14T15:37:00Z",
+   "first_sent": "2026-12-14T15:37:00Z",
+   "onset": "2026-12-16T16:17:00Z",
+   "ends": "2026-12-20T03:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a1a23129da871d10a628b03cb62385bfbeb5b444.002.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -80.9,
+       33.84
+      ],
+      [
+       -80.83,
+       33.8
+      ],
+      [
+       -80.85,
+       33.77
+      ],
+      [
+       -80.91,
+       33.8
+      ],
+      [
+       -80.9,
+       33.84
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -80.7803,
+     33.6748
+    ],
+    [
+     -80.898,
+     34.0291
+    ]
+   ],
+   "lon": -80.878,
+   "lat": 33.81,
    "countries": [
     "US"
    ]
@@ -2566,6 +2540,116 @@
    ]
   },
   {
+   "id": "KGSP.FA.W.0010.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Greenville-Spartanburg SC",
+   "areas": [
+    "Avery, NC",
+    "Burke, NC",
+    "Caldwell, NC"
+   ],
+   "counties": [
+    "37011",
+    "37023",
+    "37027"
+   ],
+   "sent": "2026-12-14T16:46:00Z",
+   "first_sent": "2026-12-14T16:46:00Z",
+   "onset": "2026-12-14T16:46:00Z",
+   "ends": "2026-12-15T04:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3676a0ab32351af325fae07da212e68806aabfea.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -81.87,
+       35.98
+      ],
+      [
+       -81.89,
+       36
+      ],
+      [
+       -81.83,
+       36.1
+      ],
+      [
+       -81.82,
+       36.1
+      ],
+      [
+       -81.81,
+       36.11
+      ],
+      [
+       -81.79,
+       36.11
+      ],
+      [
+       -81.71,
+       36.12
+      ],
+      [
+       -81.63,
+       36.12
+      ],
+      [
+       -81.58,
+       35.85
+      ],
+      [
+       -81.62,
+       35.78
+      ],
+      [
+       -81.68,
+       35.77
+      ],
+      [
+       -81.72,
+       35.81
+      ],
+      [
+       -81.77,
+       35.89
+      ],
+      [
+       -81.81,
+       35.96
+      ],
+      [
+       -81.87,
+       35.98
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -81.9203,
+     36.0721
+    ],
+    [
+     -81.7062,
+     35.7462
+    ],
+    [
+     -81.5125,
+     35.9664
+    ]
+   ],
+   "lon": -81.76,
+   "lat": 35.979,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KJAX.FA.A.0008.2026",
    "event": "Flood Watch",
    "severity": "Severe",
@@ -2866,67 +2950,6 @@
    ]
   },
   {
-   "id": "KILM.FA.A.0003.2026",
-   "event": "Flood Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Wilmington NC",
-   "areas": [
-    "Inland Pender",
-    "Coastal Pender",
-    "Inland New Hanover",
-    "Coastal New Hanover",
-    "Inland Brunswick",
-    "Coastal Brunswick",
-    "Coastal Horry",
-    "Inland Georgetown",
-    "Coastal Georgetown",
-    "Central Horry"
-   ],
-   "counties": [
-    "37019",
-    "37129",
-    "37141",
-    "45043",
-    "45051"
-   ],
-   "sent": "2026-12-14T06:20:00Z",
-   "first_sent": "2026-12-13T16:01:00Z",
-   "onset": "2026-12-14T08:00:00Z",
-   "ends": "2026-12-14T20:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.58cc23a277b9d190da75b20067e6aef3bcaa0836.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -78.2278,
-     34.0388
-    ],
-    [
-     -77.8642,
-     34.1834
-    ],
-    [
-     -77.8881,
-     34.5126
-    ],
-    [
-     -79.2963,
-     33.4175
-    ],
-    [
-     -78.9767,
-     33.9093
-    ]
-   ],
-   "lon": -78.451,
-   "lat": 34.012,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KTBW.FA.A.0004.2026",
    "event": "Flood Watch",
    "severity": "Severe",
@@ -3059,7 +3082,6 @@
    "certainty": "Possible",
    "sender": "NWS Melbourne FL",
    "areas": [
-    "Osceola",
     "Okeechobee",
     "Coastal Indian River",
     "Coastal St. Lucie",
@@ -3067,6 +3089,7 @@
     "Inland Indian River",
     "Inland St. Lucie",
     "Inland Martin",
+    "Osceola",
     "Inland Volusia",
     "Northern Lake County",
     "Orange",
@@ -3096,7 +3119,7 @@
    "first_sent": "2026-12-13T04:46:00Z",
    "onset": "2026-12-13T23:00:00Z",
    "ends": "2026-12-16T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ec6741ddcaa9c75482fcdd62a6856dd0d7797432.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ec6741ddcaa9c75482fcdd62a6856dd0d7797432.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -3199,91 +3222,6 @@
    ],
    "lon": -81.239,
    "lat": 36.359,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KCHS.FA.A.0004.2026",
-   "event": "Flood Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Charleston SC",
-   "areas": [
-    "Long",
-    "Inland Bryan",
-    "Coastal Bryan",
-    "Inland Chatham",
-    "Coastal Chatham",
-    "Inland Liberty",
-    "Coastal Liberty",
-    "Inland McIntosh",
-    "Coastal McIntosh",
-    "Inland Jasper",
-    "Beaufort",
-    "Coastal Colleton",
-    "Charleston",
-    "Coastal Jasper"
-   ],
-   "counties": [
-    "13029",
-    "13051",
-    "13179",
-    "13183",
-    "13191",
-    "45013",
-    "45019",
-    "45029",
-    "45053"
-   ],
-   "sent": "2026-12-14T11:49:00Z",
-   "first_sent": "2026-12-13T18:27:00Z",
-   "onset": "2026-12-14T05:00:00Z",
-   "ends": "2026-12-14T17:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.415d30bb4f53bca7991b62d6e938a322d574b50d.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -81.4385,
-     32.018
-    ],
-    [
-     -81.0852,
-     31.9804
-    ],
-    [
-     -81.4579,
-     31.8075
-    ],
-    [
-     -81.7429,
-     31.7496
-    ],
-    [
-     -81.3721,
-     31.4856
-    ],
-    [
-     -80.6894,
-     32.3581
-    ],
-    [
-     -79.9425,
-     32.8005
-    ],
-    [
-     -80.6564,
-     32.8494
-    ],
-    [
-     -81.0216,
-     32.4306
-    ]
-   ],
-   "lon": -81.045,
-   "lat": 32.164,
    "countries": [
     "US"
    ]
@@ -3523,6 +3461,170 @@
    ]
   },
   {
+   "id": "KILM.FA.A.0003.2026",
+   "event": "Flood Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Wilmington NC",
+   "areas": [
+    "Inland Pender",
+    "Coastal Pender",
+    "Inland New Hanover",
+    "Coastal New Hanover",
+    "Inland Brunswick",
+    "Coastal Brunswick"
+   ],
+   "counties": [
+    "37019",
+    "37129",
+    "37141"
+   ],
+   "sent": "2026-12-14T16:55:00Z",
+   "first_sent": "2026-12-13T16:01:00Z",
+   "onset": "2026-12-14T08:00:00Z",
+   "ends": "2026-12-14T20:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8da95e1ad14b0e0efb5c8279c7d4cf5cd808d889.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -78.2278,
+     34.0388
+    ],
+    [
+     -77.8642,
+     34.1834
+    ],
+    [
+     -77.8881,
+     34.5126
+    ]
+   ],
+   "lon": -77.993,
+   "lat": 34.245,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KHGX.FZ.W.0005.2026",
+   "event": "Freeze Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Houston/Galveston TX",
+   "areas": [
+    "Houston",
+    "Trinity",
+    "Madison",
+    "Walker",
+    "San Jacinto",
+    "Polk",
+    "Burleson",
+    "Brazos",
+    "Washington",
+    "Grimes",
+    "Montgomery",
+    "Northern Liberty",
+    "Colorado",
+    "Austin",
+    "Waller",
+    "Southern Liberty"
+   ],
+   "counties": [
+    "48015",
+    "48041",
+    "48051",
+    "48089",
+    "48185",
+    "48225",
+    "48291",
+    "48313",
+    "48339",
+    "48373",
+    "48407",
+    "48455",
+    "48471",
+    "48473",
+    "48477"
+   ],
+   "sent": "2026-12-14T16:57:00Z",
+   "first_sent": "2026-12-14T16:57:00Z",
+   "onset": "2026-12-15T06:00:00Z",
+   "ends": "2026-12-15T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.34252a61ee72ec5d44a2f4b5ea7bd0c7d57e4b1c.001.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -96.2702,
+     29.8919
+    ],
+    [
+     -96.3024,
+     30.6567
+    ],
+    [
+     -96.6221,
+     30.4935
+    ],
+    [
+     -96.5089,
+     29.5963
+    ],
+    [
+     -95.9881,
+     30.5432
+    ],
+    [
+     -95.4216,
+     31.323
+    ],
+    [
+     -94.8441,
+     30.1585
+    ],
+    [
+     -95.9304,
+     30.9669
+    ],
+    [
+     -95.5029,
+     30.2988
+    ],
+    [
+     -94.8373,
+     30.7846
+    ],
+    [
+     -95.1631,
+     30.5744
+    ],
+    [
+     -95.1517,
+     31.0967
+    ],
+    [
+     -95.5698,
+     30.7432
+    ],
+    [
+     -95.9821,
+     30.0136
+    ],
+    [
+     -96.4103,
+     30.2151
+    ]
+   ],
+   "lon": -95.767,
+   "lat": 30.49,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KLIX.FZ.A.0004.2026",
    "event": "Freeze Watch",
    "severity": "Severe",
@@ -3592,122 +3694,6 @@
    ],
    "lon": -90.963,
    "lat": 30.926,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KHGX.FZ.A.0003.2026",
-   "event": "Freeze Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Houston/Galveston TX",
-   "areas": [
-    "Houston",
-    "Trinity",
-    "Madison",
-    "Walker",
-    "San Jacinto",
-    "Polk",
-    "Burleson",
-    "Brazos",
-    "Washington",
-    "Grimes",
-    "Montgomery",
-    "Northern Liberty",
-    "Colorado",
-    "Austin",
-    "Waller"
-   ],
-   "counties": [
-    "48015",
-    "48041",
-    "48051",
-    "48089",
-    "48185",
-    "48225",
-    "48291",
-    "48313",
-    "48339",
-    "48373",
-    "48407",
-    "48455",
-    "48471",
-    "48473",
-    "48477"
-   ],
-   "sent": "2026-12-14T12:19:00Z",
-   "first_sent": "2026-12-13T04:13:00Z",
-   "onset": "2026-12-15T06:00:00Z",
-   "ends": "2026-12-15T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9803ba10fadd41f992d86c0b01bfc8a35503f71b.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -96.2702,
-     29.8919
-    ],
-    [
-     -96.3024,
-     30.6567
-    ],
-    [
-     -96.6221,
-     30.4935
-    ],
-    [
-     -96.5089,
-     29.5963
-    ],
-    [
-     -95.9881,
-     30.5432
-    ],
-    [
-     -95.4216,
-     31.323
-    ],
-    [
-     -94.8441,
-     30.1585
-    ],
-    [
-     -95.9304,
-     30.9669
-    ],
-    [
-     -95.5029,
-     30.2988
-    ],
-    [
-     -94.8373,
-     30.7846
-    ],
-    [
-     -95.1631,
-     30.5744
-    ],
-    [
-     -95.1517,
-     31.0967
-    ],
-    [
-     -95.5698,
-     30.7432
-    ],
-    [
-     -95.9821,
-     30.0136
-    ],
-    [
-     -96.4103,
-     30.2151
-    ]
-   ],
-   "lon": -95.767,
-   "lat": 30.49,
    "countries": [
     "US"
    ]
@@ -4188,33 +4174,6 @@
    ]
   },
   {
-   "id": "PAFG.UP.W.9663.2026",
-   "event": "Heavy Freezing Spray Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Fairbanks AK",
-   "areas": [
-    "Cape Krusenstern to Cape Thompson out to 15 NM"
-   ],
-   "counties": [
-    "58810"
-   ],
-   "sent": "2026-12-14T12:46:00Z",
-   "first_sent": "2026-12-14T12:46:00Z",
-   "onset": "2026-12-14T12:00:00Z",
-   "ends": "2026-12-15T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6860cd66fb903594559eb28a6c6f69385830dc8b.010.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFG.UP.W.9669.2026",
    "event": "Heavy Freezing Spray Warning",
    "severity": "Severe",
@@ -4232,6 +4191,33 @@
    "onset": "2026-12-14T12:00:00Z",
    "ends": "2026-12-15T14:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6860cd66fb903594559eb28a6c6f69385830dc8b.013.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFG.UP.W.9663.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Fairbanks AK",
+   "areas": [
+    "Cape Krusenstern to Cape Thompson out to 15 NM"
+   ],
+   "counties": [
+    "58810"
+   ],
+   "sent": "2026-12-14T12:46:00Z",
+   "first_sent": "2026-12-14T12:46:00Z",
+   "onset": "2026-12-14T12:00:00Z",
+   "ends": "2026-12-15T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6860cd66fb903594559eb28a6c6f69385830dc8b.010.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -4500,66 +4486,6 @@
    ]
   },
   {
-   "id": "PAJK.HW.W.0018.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Juneau AK",
-   "areas": [
-    "Prince of Wales Island",
-    "Ketchikan Gateway Borough",
-    "Annette Island",
-    "City and Borough of Sitka",
-    "Western Kupreanof and Kuiu Island",
-    "Glacier Bay",
-    "Eastern Chichagof Island",
-    "Cape Fairweather to Lisianski Strait",
-    "City and Borough of Juneau"
-   ],
-   "counties": [
-    "02105",
-    "02110",
-    "02130",
-    "02198",
-    "02220"
-   ],
-   "sent": "2026-12-14T13:39:00Z",
-   "first_sent": "2026-12-13T21:26:00Z",
-   "onset": "2026-12-14T00:00:00Z",
-   "ends": "2026-12-15T03:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8a7492968160536bac443d9e0aa3d5e9948d6e80.003.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -135.8849,
-     58.4033
-    ],
-    [
-     -134.1784,
-     58.3729
-    ],
-    [
-     -131.1067,
-     55.4499
-    ],
-    [
-     -133.1624,
-     55.6828
-    ],
-    [
-     -135.3674,
-     57.1932
-    ]
-   ],
-   "lon": -133.94,
-   "lat": 57.02,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KILM.HW.W.0001.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -4572,21 +4498,18 @@
     "Inland New Hanover",
     "Coastal New Hanover",
     "Inland Brunswick",
-    "Coastal Brunswick",
-    "Coastal Horry",
-    "Central Horry"
+    "Coastal Brunswick"
    ],
    "counties": [
     "37019",
     "37129",
-    "37141",
-    "45051"
+    "37141"
    ],
-   "sent": "2026-12-14T15:53:00Z",
+   "sent": "2026-12-14T16:52:00Z",
    "first_sent": "2026-12-14T13:05:00Z",
    "onset": "2026-12-14T13:05:00Z",
    "ends": "2026-12-14T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.654bc701c5915d62d71553b62a256207f40b5241.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.988b276089c1dcbd10ad011ba3b91c8bad15d21c.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -4601,14 +4524,63 @@
     [
      -77.8881,
      34.5126
-    ],
-    [
-     -78.9767,
-     33.9093
     ]
    ],
-   "lon": -78.239,
-   "lat": 34.161,
+   "lon": -77.993,
+   "lat": 34.245,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAJK.HW.W.0018.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Juneau AK",
+   "areas": [
+    "Glacier Bay",
+    "Eastern Chichagof Island",
+    "Cape Fairweather to Lisianski Strait",
+    "City and Borough of Juneau",
+    "Prince of Wales Island",
+    "City and Borough of Sitka",
+    "Western Kupreanof and Kuiu Island"
+   ],
+   "counties": [
+    "02105",
+    "02110",
+    "02198",
+    "02220"
+   ],
+   "sent": "2026-12-14T17:04:00Z",
+   "first_sent": "2026-12-13T21:26:00Z",
+   "onset": "2026-12-14T00:00:00Z",
+   "ends": "2026-12-15T03:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.69d5c92d30805088a92d22e2b465b823c9a50c97.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -135.8849,
+     58.4033
+    ],
+    [
+     -134.1784,
+     58.3729
+    ],
+    [
+     -133.1624,
+     55.6828
+    ],
+    [
+     -135.3674,
+     57.1932
+    ]
+   ],
+   "lon": -134.648,
+   "lat": 57.413,
    "countries": [
     "US"
    ]
@@ -4785,167 +4757,6 @@
    ]
   },
   {
-   "id": "KMLB.SV.W.0127.2026",
-   "event": "Severe Thunderstorm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Melbourne FL",
-   "areas": [
-    "Volusia, FL"
-   ],
-   "counties": [
-    "12127"
-   ],
-   "sent": "2026-12-14T16:32:00Z",
-   "first_sent": "2026-12-14T16:32:00Z",
-   "onset": "2026-12-14T16:32:00Z",
-   "ends": "2026-12-14T17:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6cf0e9625cc6284c7c26110b035889e1d55446a5.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -81.06,
-       28.94
-      ],
-      [
-       -81.13,
-       29.12
-      ],
-      [
-       -80.99,
-       29.25
-      ],
-      [
-       -80.96,
-       29.19
-      ],
-      [
-       -80.91,
-       29.1
-      ],
-      [
-       -80.91,
-       29.09
-      ],
-      [
-       -80.9,
-       29.09
-      ],
-      [
-       -80.88,
-       29.07
-      ],
-      [
-       -81.06,
-       28.94
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -81.1618,
-     29.0578
-    ]
-   ],
-   "lon": -80.978,
-   "lat": 29.088,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KTBW.MA.W.0255.2026",
-   "event": "Special Marine Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Likely",
-   "sender": "NWS Tampa Bay Ruskin FL",
-   "areas": [
-    "Coastal waters from Tarpon Springs to Suwannee River FL out 20 NM",
-    "Coastal waters from Englewood to Tarpon Springs FL out 20 NM",
-    "Waters from Tarpon Springs to Suwannee River FL out 20 to 60 NM",
-    "Waters from Englewood to Tarpon Springs FL out 20 to 60 NM"
-   ],
-   "counties": [
-    "77850",
-    "77853",
-    "77870",
-    "77873"
-   ],
-   "sent": "2026-12-14T15:55:00Z",
-   "first_sent": "2026-12-14T15:55:00Z",
-   "onset": "2026-12-14T15:55:00Z",
-   "ends": "2026-12-14T17:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a3a75e5a25f0da7f00e9c2fa792c6816f8ebd8fe.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -83.66,
-       27.67
-      ],
-      [
-       -83.47,
-       28.2
-      ],
-      [
-       -82.69,
-       28.74
-      ],
-      [
-       -82.67,
-       28.42
-      ],
-      [
-       -82.7,
-       28.39
-      ],
-      [
-       -82.7,
-       28.33
-      ],
-      [
-       -82.73,
-       28.31
-      ],
-      [
-       -82.72,
-       28.26
-      ],
-      [
-       -82.74,
-       28.22
-      ],
-      [
-       -82.78,
-       28.2
-      ],
-      [
-       -82.76,
-       28.07
-      ],
-      [
-       -83.66,
-       27.67
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [],
-   "lon": -82.94,
-   "lat": 28.207,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KMLB.MA.W.0363.2026",
    "event": "Special Marine Warning",
    "severity": "Severe",
@@ -4958,11 +4769,11 @@
    "counties": [
     "75550"
    ],
-   "sent": "2026-12-14T16:26:00Z",
+   "sent": "2026-12-14T16:38:00Z",
    "first_sent": "2026-12-14T16:26:00Z",
    "onset": "2026-12-14T16:26:00Z",
    "ends": "2026-12-14T17:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.927be8b24a34dcdc3e748517b27b266f2ca70e69.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5901cb50c843109751127e4d6bf67fc90a81f13f.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
@@ -5014,6 +4825,93 @@
    "points": [],
    "lon": -80.881,
    "lat": 29.2,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KTBW.MA.W.0256.2026",
+   "event": "Special Marine Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS Tampa Bay Ruskin FL",
+   "areas": [
+    "Coastal waters from Tarpon Springs to Suwannee River FL out 20 NM",
+    "Coastal waters from Englewood to Tarpon Springs FL out 20 NM",
+    "Waters from Tarpon Springs to Suwannee River FL out 20 to 60 NM",
+    "Waters from Englewood to Tarpon Springs FL out 20 to 60 NM"
+   ],
+   "counties": [
+    "77850",
+    "77853",
+    "77870",
+    "77873"
+   ],
+   "sent": "2026-12-14T16:59:00Z",
+   "first_sent": "2026-12-14T16:59:00Z",
+   "onset": "2026-12-14T16:59:00Z",
+   "ends": "2026-12-14T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.82fec88ff34710ad560428e9719e2beb107970b5.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -83.33,
+       27.95
+      ],
+      [
+       -83.4,
+       28.28
+      ],
+      [
+       -82.77,
+       28.66
+      ],
+      [
+       -82.66,
+       28.44
+      ],
+      [
+       -82.67,
+       28.4
+      ],
+      [
+       -82.7,
+       28.39
+      ],
+      [
+       -82.69,
+       28.37
+      ],
+      [
+       -82.71,
+       28.35
+      ],
+      [
+       -82.7,
+       28.33
+      ],
+      [
+       -82.73,
+       28.31
+      ],
+      [
+       -82.72,
+       28.26
+      ],
+      [
+       -83.33,
+       27.95
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [],
+   "lon": -82.867,
+   "lat": 28.308,
    "countries": [
     "US"
    ]
@@ -5073,33 +4971,6 @@
    ]
   },
   {
-   "id": "PAFC.SR.W.3607.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "Cape Cleare to Gore Point from 15 to 75 NM"
-   ],
-   "counties": [
-    "58716"
-   ],
-   "sent": "2026-12-13T10:45:00Z",
-   "first_sent": "2026-12-13T10:45:00Z",
-   "onset": "2026-12-14T14:00:00Z",
-   "ends": "2026-12-15T02:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b7a05e37fb9b21b478e3a163790c7a72ef3cf4e6.006.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFC.SR.W.3605.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -5117,6 +4988,33 @@
    "onset": "2026-12-14T14:00:00Z",
    "ends": "2026-12-15T02:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b7a05e37fb9b21b478e3a163790c7a72ef3cf4e6.004.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.3607.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Cape Cleare to Gore Point from 15 to 75 NM"
+   ],
+   "counties": [
+    "58716"
+   ],
+   "sent": "2026-12-13T10:45:00Z",
+   "first_sent": "2026-12-13T10:45:00Z",
+   "onset": "2026-12-14T14:00:00Z",
+   "ends": "2026-12-15T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b7a05e37fb9b21b478e3a163790c7a72ef3cf4e6.006.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -5235,33 +5133,6 @@
    ]
   },
   {
-   "id": "PAFC.SR.W.1803.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "West of Barren Islands Including Kamishak Bay"
-   ],
-   "counties": [
-    "58730"
-   ],
-   "sent": "2026-12-13T22:41:00Z",
-   "first_sent": "2026-12-13T22:41:00Z",
-   "onset": "2026-12-14T14:00:00Z",
-   "ends": "2026-12-15T02:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1a6a03cb3d0661336a9b632b7bbd4b13f2a939fa.015.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFC.SR.W.1796.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -5279,6 +5150,33 @@
    "onset": "2026-12-14T14:00:00Z",
    "ends": "2026-12-15T02:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1a6a03cb3d0661336a9b632b7bbd4b13f2a939fa.006.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.1803.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "West of Barren Islands Including Kamishak Bay"
+   ],
+   "counties": [
+    "58730"
+   ],
+   "sent": "2026-12-13T22:41:00Z",
+   "first_sent": "2026-12-13T22:41:00Z",
+   "onset": "2026-12-14T14:00:00Z",
+   "ends": "2026-12-15T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1a6a03cb3d0661336a9b632b7bbd4b13f2a939fa.015.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -5454,13 +5352,13 @@
    "sender": "NWS Boston/Norton MA",
    "areas": [
     "Narragansett Bay",
-    "Cape Cod Bay",
-    "Massachusetts Bay and Ipswich Bay",
     "Nantucket Sound",
     "Vineyard Sound",
     "Buzzards Bay",
     "Rhode Island Sound",
     "Block Island Sound",
+    "Cape Cod Bay",
+    "Massachusetts Bay and Ipswich Bay",
     "Coastal waters east of Ipswich Bay and the Stellwagen Bank National Marine Sanctuary",
     "Coastal waters from Provincetown MA to Chatham MA to Nantucket MA out 20 NM",
     "Ocean Waters from the Merrimack River to Plymouth from 40 to 60 NM",
