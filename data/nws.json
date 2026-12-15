@@ -732,6 +732,64 @@
    ]
   },
   {
+   "id": "KTBW.FL.W.0021.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Tampa Bay Ruskin FL",
+   "areas": [
+    "Hillsborough, FL"
+   ],
+   "counties": [
+    "12057"
+   ],
+   "sent": "2026-12-15T02:16:00Z",
+   "first_sent": "2026-12-14T14:12:00Z",
+   "onset": "2026-12-15T22:36:00Z",
+   "ends": "2026-12-18T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2b5075748433bdab8e612384632273a39d51ad2a.002.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -82.31,
+       27.63
+      ],
+      [
+       -82.43,
+       27.64
+      ],
+      [
+       -82.43,
+       27.7
+      ],
+      [
+       -82.31,
+       27.7
+      ],
+      [
+       -82.31,
+       27.63
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -82.38,
+     27.8932
+    ]
+   ],
+   "lon": -82.358,
+   "lat": 27.66,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KTBW.FL.W.0020.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -793,64 +851,6 @@
    ],
    "lon": -82.246,
    "lat": 27.48,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KTBW.FL.W.0021.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Tampa Bay Ruskin FL",
-   "areas": [
-    "Hillsborough, FL"
-   ],
-   "counties": [
-    "12057"
-   ],
-   "sent": "2026-12-15T02:16:00Z",
-   "first_sent": "2026-12-14T14:12:00Z",
-   "onset": "2026-12-15T22:36:00Z",
-   "ends": "2026-12-18T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2b5075748433bdab8e612384632273a39d51ad2a.002.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -82.31,
-       27.63
-      ],
-      [
-       -82.43,
-       27.64
-      ],
-      [
-       -82.43,
-       27.7
-      ],
-      [
-       -82.31,
-       27.7
-      ],
-      [
-       -82.31,
-       27.63
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -82.38,
-     27.8932
-    ]
-   ],
-   "lon": -82.358,
-   "lat": 27.66,
    "countries": [
     "US"
    ]
@@ -3842,33 +3842,6 @@
    ]
   },
   {
-   "id": "PAFG.UP.W.9669.2026",
-   "event": "Heavy Freezing Spray Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Fairbanks AK",
-   "areas": [
-    "Etolin Strait to Kwemeluk Pass from 15 to 90 NM"
-   ],
-   "counties": [
-    "58850"
-   ],
-   "sent": "2026-12-14T12:46:00Z",
-   "first_sent": "2026-12-14T12:46:00Z",
-   "onset": "2026-12-14T12:00:00Z",
-   "ends": "2026-12-15T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6860cd66fb903594559eb28a6c6f69385830dc8b.013.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFG.UP.W.9663.2026",
    "event": "Heavy Freezing Spray Warning",
    "severity": "Severe",
@@ -3886,6 +3859,33 @@
    "onset": "2026-12-14T12:00:00Z",
    "ends": "2026-12-15T14:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6860cd66fb903594559eb28a6c6f69385830dc8b.010.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFG.UP.W.9669.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Fairbanks AK",
+   "areas": [
+    "Etolin Strait to Kwemeluk Pass from 15 to 90 NM"
+   ],
+   "counties": [
+    "58850"
+   ],
+   "sent": "2026-12-14T12:46:00Z",
+   "first_sent": "2026-12-14T12:46:00Z",
+   "onset": "2026-12-14T12:00:00Z",
+   "ends": "2026-12-15T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6860cd66fb903594559eb28a6c6f69385830dc8b.013.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -4247,120 +4247,6 @@
    ]
   },
   {
-   "id": "KBOX.HW.W.0007.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Boston/Norton MA",
-   "areas": [
-    "Eastern Essex",
-    "Eastern Plymouth",
-    "Southern Bristol",
-    "Southern Plymouth",
-    "Barnstable",
-    "Dukes",
-    "Nantucket",
-    "Eastern Kent",
-    "Bristol",
-    "Washington",
-    "Newport",
-    "Block Island",
-    "Southeast Middlesex",
-    "Suffolk",
-    "Eastern Norfolk",
-    "Northern Bristol",
-    "Western Plymouth",
-    "Southeast Providence"
-   ],
-   "counties": [
-    "25001",
-    "25005",
-    "25007",
-    "25009",
-    "25017",
-    "25019",
-    "25021",
-    "25023",
-    "25025",
-    "44001",
-    "44003",
-    "44005",
-    "44007",
-    "44009"
-   ],
-   "sent": "2026-12-14T18:55:00Z",
-   "first_sent": "2026-12-13T17:06:00Z",
-   "onset": "2026-12-15T00:00:00Z",
-   "ends": "2026-12-15T13:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b2abd39aa56fa4b13d620b775ac4e8a54639581c.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -70.1648,
-     41.7061
-    ],
-    [
-     -71.0889,
-     41.7486
-    ],
-    [
-     -70.7015,
-     41.381
-    ],
-    [
-     -70.8649,
-     42.6427
-    ],
-    [
-     -71.3949,
-     42.4817
-    ],
-    [
-     -70.1022,
-     41.2934
-    ],
-    [
-     -71.1811,
-     42.1717
-    ],
-    [
-     -70.7419,
-     41.9872
-    ],
-    [
-     -71.0183,
-     42.3386
-    ],
-    [
-     -71.2867,
-     41.7068
-    ],
-    [
-     -71.5803,
-     41.6751
-    ],
-    [
-     -71.2831,
-     41.501
-    ],
-    [
-     -71.5786,
-     41.8698
-    ],
-    [
-     -71.6203,
-     41.3968
-    ]
-   ],
-   "lon": -71.043,
-   "lat": 41.85,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KCAR.HW.W.0002.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -4597,56 +4483,6 @@
    ],
    "lon": -111.109,
    "lat": 47.602,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KGYX.HW.W.0001.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Gray ME",
-   "areas": [
-    "Sagadahoc",
-    "Lincoln",
-    "Knox",
-    "Coastal Waldo"
-   ],
-   "counties": [
-    "23013",
-    "23015",
-    "23023",
-    "23027"
-   ],
-   "sent": "2026-12-15T07:12:00Z",
-   "first_sent": "2026-12-14T07:09:00Z",
-   "onset": "2026-12-15T04:00:00Z",
-   "ends": "2026-12-15T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.126361ee3f8e8a19c0d61714eefbf39eb104baed.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -69.0385,
-     44.042
-    ],
-    [
-     -69.5136,
-     43.9948
-    ],
-    [
-     -69.8442,
-     43.9168
-    ],
-    [
-     -69.1174,
-     44.475
-    ]
-   ],
-   "lon": -69.378,
-   "lat": 44.107,
    "countries": [
     "US"
    ]
@@ -5005,45 +4841,6 @@
    "onset": "2026-12-15T04:00:00Z",
    "ends": "2026-12-15T14:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.de324d1c2feccaf29daf9efb9fdb9be6c40f124d.003.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KGYX.SR.W.0004.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Gray ME",
-   "areas": [
-    "Coastal Waters from Stonington, ME to Port Clyde, ME out 25 NM",
-    "Penobscot Bay",
-    "Coastal Waters from Port Clyde, ME to Cape Elizabeth, ME out 25 NM",
-    "Coastal Waters from Cape Elizabeth, ME to Merrimack River, MA out 25 NM",
-    "Waters from Stonington ME to Port Clyde ME from 25 to 60 NM",
-    "Waters from Port Clyde ME to Cape Elizabeth ME from 25 to 60 NM",
-    "Waters from Cape Elizabeth ME to Merrimack River MA from 25 to 60 NM"
-   ],
-   "counties": [
-    "73150",
-    "73151",
-    "73152",
-    "73154",
-    "73180",
-    "73182",
-    "73184"
-   ],
-   "sent": "2026-12-15T07:19:00Z",
-   "first_sent": "2026-12-14T07:15:00Z",
-   "onset": "2026-12-15T04:00:00Z",
-   "ends": "2026-12-15T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bd5804424bb889fbfba55fd7d44fc0a527c72ba6.002.1",
    "geometry": null,
    "vtec": true,
    "points": [],
