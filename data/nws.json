@@ -1,7 +1,71 @@
 {
  "records": [
   {
-   "id": "KTBW.TO.W.0009.2026",
+   "id": "KTBW.TO.W.0010.2026",
+   "event": "Tornado Warning",
+   "severity": "Extreme",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Tampa Bay Ruskin FL",
+   "areas": [
+    "Hillsborough, FL",
+    "Pinellas, FL"
+   ],
+   "counties": [
+    "12057",
+    "12103"
+   ],
+   "sent": "2026-12-15T00:09:00Z",
+   "first_sent": "2026-12-15T00:09:00Z",
+   "onset": "2026-12-15T00:09:00Z",
+   "ends": "2026-12-15T00:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.605c928b701cf0cfae9c845278cbb50f6d4659aa.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -82.73,
+       27.98
+      ],
+      [
+       -82.7,
+       28.03
+      ],
+      [
+       -82.44,
+       27.95
+      ],
+      [
+       -82.52,
+       27.8
+      ],
+      [
+       -82.73,
+       27.98
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -82.38,
+     27.8932
+    ],
+    [
+     -82.7981,
+     27.9053
+    ]
+   ],
+   "lon": -82.624,
+   "lat": 27.948,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KTBW.TO.W.0011.2026",
    "event": "Tornado Warning",
    "severity": "Extreme",
    "urgency": "Immediate",
@@ -13,46 +77,74 @@
    "counties": [
     "12103"
    ],
-   "sent": "2026-12-15T00:02:00Z",
-   "first_sent": "2026-12-14T23:38:00Z",
-   "onset": "2026-12-15T00:02:00Z",
-   "ends": "2026-12-15T00:15:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.20dafa5ddc17beb328a336ee584a9c49173b63bf.001.1",
+   "sent": "2026-12-15T00:33:00Z",
+   "first_sent": "2026-12-15T00:22:00Z",
+   "onset": "2026-12-15T00:33:00Z",
+   "ends": "2026-12-15T01:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0d06707e183b28243954a15091a98127734bb548.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -82.76,
-       28.01
+       -82.69,
+       27.86
       ],
       [
-       -82.75,
-       28.04
+       -82.65,
+       27.92
       ],
       [
-       -82.73,
-       28.08
+       -82.62,
+       27.92
       ],
       [
-       -82.7,
-       28.1
+       -82.62,
+       27.91
+      ],
+      [
+       -82.63,
+       27.9
+      ],
+      [
+       -82.62,
+       27.9
+      ],
+      [
+       -82.63,
+       27.89
+      ],
+      [
+       -82.58,
+       27.89
+      ],
+      [
+       -82.57,
+       27.88
+      ],
+      [
+       -82.59,
+       27.86
+      ],
+      [
+       -82.59,
+       27.85
+      ],
+      [
+       -82.58,
+       27.84
+      ],
+      [
+       -82.58,
+       27.83
       ],
       [
        -82.68,
-       28.14
+       27.81
       ],
       [
-       -82.65,
-       28.14
-      ],
-      [
-       -82.65,
-       28
-      ],
-      [
-       -82.76,
-       28.01
+       -82.69,
+       27.86
       ]
      ]
     ]
@@ -64,8 +156,66 @@
      27.9053
     ]
    ],
-   "lon": -82.71,
-   "lat": 28.065,
+   "lon": -82.621,
+   "lat": 27.875,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KHUN.TO.W.0021.2026",
+   "event": "Tornado Warning",
+   "severity": "Extreme",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Huntsville AL",
+   "areas": [
+    "Jackson, AL"
+   ],
+   "counties": [
+    "01071"
+   ],
+   "sent": "2026-12-15T00:35:00Z",
+   "first_sent": "2026-12-15T00:24:00Z",
+   "onset": "2026-12-15T00:35:00Z",
+   "ends": "2026-12-15T01:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fbd5e662cb78e85b2fa4255f05b3b03ae55908ab.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -86.07,
+       34.77
+      ],
+      [
+       -86.08,
+       34.84
+      ],
+      [
+       -85.85,
+       34.93
+      ],
+      [
+       -85.85,
+       34.79
+      ],
+      [
+       -86.07,
+       34.77
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -85.9801,
+     34.7641
+    ]
+   ],
+   "lon": -85.984,
+   "lat": 34.82,
    "countries": [
     "US"
    ]
@@ -2182,122 +2332,6 @@
    ]
   },
   {
-   "id": "KGSP.FA.W.0010.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Likely",
-   "sender": "NWS Greenville-Spartanburg SC",
-   "areas": [
-    "Burke, NC",
-    "Caldwell, NC"
-   ],
-   "counties": [
-    "37023",
-    "37027"
-   ],
-   "sent": "2026-12-14T21:54:00Z",
-   "first_sent": "2026-12-14T16:46:00Z",
-   "onset": "2026-12-14T16:46:00Z",
-   "ends": "2026-12-15T04:45:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7393b50f2a56ce4b7aea0c03a99282d641fa55ee.002.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -81.88,
-       35.99
-      ],
-      [
-       -81.86,
-       35.98
-      ],
-      [
-       -81.83,
-       35.97
-      ],
-      [
-       -81.82,
-       35.97
-      ],
-      [
-       -81.81,
-       35.96
-      ],
-      [
-       -81.74,
-       36.07
-      ],
-      [
-       -81.76,
-       36.08
-      ],
-      [
-       -81.74,
-       36.08
-      ],
-      [
-       -81.71,
-       36.09
-      ],
-      [
-       -81.66,
-       36.09
-      ],
-      [
-       -81.63,
-       36.08
-      ],
-      [
-       -81.58,
-       35.85
-      ],
-      [
-       -81.62,
-       35.78
-      ],
-      [
-       -81.68,
-       35.77
-      ],
-      [
-       -81.72,
-       35.81
-      ],
-      [
-       -81.81,
-       35.95
-      ],
-      [
-       -81.86,
-       35.97
-      ],
-      [
-       -81.88,
-       35.99
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -81.7062,
-     35.7462
-    ],
-    [
-     -81.5125,
-     35.9664
-    ]
-   ],
-   "lon": -81.755,
-   "lat": 35.971,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KRNK.FA.W.0011.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -2479,6 +2513,170 @@
    ],
    "lon": -82.52,
    "lat": 40.064,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KGSP.FA.W.0010.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS Greenville-Spartanburg SC",
+   "areas": [
+    "Burke, NC",
+    "Caldwell, NC"
+   ],
+   "counties": [
+    "37023",
+    "37027"
+   ],
+   "sent": "2026-12-15T00:22:00Z",
+   "first_sent": "2026-12-14T16:46:00Z",
+   "onset": "2026-12-14T16:46:00Z",
+   "ends": "2026-12-15T04:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ed3d553c703fd2521fc1bb6255ddedbb6e6a32c2.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -81.64,
+       35.85
+      ],
+      [
+       -81.63,
+       35.83
+      ],
+      [
+       -81.61,
+       35.82
+      ],
+      [
+       -81.6,
+       35.82
+      ],
+      [
+       -81.62,
+       35.78
+      ],
+      [
+       -81.68,
+       35.77
+      ],
+      [
+       -81.72,
+       35.81
+      ],
+      [
+       -81.76,
+       35.87
+      ],
+      [
+       -81.78,
+       35.93
+      ],
+      [
+       -81.73,
+       35.94
+      ],
+      [
+       -81.7,
+       35.89
+      ],
+      [
+       -81.64,
+       35.85
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -81.7062,
+     35.7462
+    ],
+    [
+     -81.5125,
+     35.9664
+    ]
+   ],
+   "lon": -81.676,
+   "lat": 35.847,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KTAE.FL.W.0011.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Tallahassee FL",
+   "areas": [
+    "Dixie, FL",
+    "Taylor, FL"
+   ],
+   "counties": [
+    "12029",
+    "12123"
+   ],
+   "sent": "2026-12-15T00:33:00Z",
+   "first_sent": "2026-12-15T00:33:00Z",
+   "onset": "2026-12-15T00:33:00Z",
+   "ends": "2026-12-15T15:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b246c06947efd2c9266603ed358eb1d71620da7d.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -83.28,
+       29.82
+      ],
+      [
+       -83.33,
+       29.67
+      ],
+      [
+       -83.4,
+       29.64
+      ],
+      [
+       -83.43,
+       29.68
+      ],
+      [
+       -83.37,
+       29.73
+      ],
+      [
+       -83.35,
+       29.82
+      ],
+      [
+       -83.28,
+       29.82
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -83.2362,
+     29.5527
+    ],
+    [
+     -83.6396,
+     29.9671
+    ]
+   ],
+   "lon": -83.349,
+   "lat": 29.74,
    "countries": [
     "US"
    ]
@@ -5127,110 +5325,102 @@
    ]
   },
   {
-   "id": "KTBW.MA.W.0259.2026",
+   "id": "KTBW.MA.W.0260.2026",
    "event": "Special Marine Warning",
    "severity": "Severe",
    "urgency": "Immediate",
    "certainty": "Likely",
    "sender": "NWS Tampa Bay Ruskin FL",
    "areas": [
-    "Coastal waters from Tarpon Springs to Suwannee River FL out 20 NM",
-    "Coastal waters from Englewood to Tarpon Springs FL out 20 NM",
-    "Waters from Englewood to Tarpon Springs FL out 20 to 60 NM"
+    "Tampa Bay waters"
    ],
    "counties": [
-    "77850",
-    "77853",
-    "77873"
+    "77830"
    ],
-   "sent": "2026-12-14T23:25:00Z",
-   "first_sent": "2026-12-14T23:25:00Z",
-   "onset": "2026-12-14T23:25:00Z",
-   "ends": "2026-12-15T00:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.72d8cb6ae193d8ed5473537ec08b4b1cac25c29e.001.1",
+   "sent": "2026-12-15T00:10:00Z",
+   "first_sent": "2026-12-15T00:10:00Z",
+   "onset": "2026-12-15T00:10:00Z",
+   "ends": "2026-12-15T01:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d31e7b8ebdf884e2783407ac50728a479eea8074.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -83.2,
-       27.56
-      ],
-      [
-       -83.24,
-       27.7
-      ],
-      [
-       -83.13,
-       27.95
-      ],
-      [
-       -83.05,
-       28.29
-      ],
-      [
-       -82.7,
-       28.34
-      ],
-      [
-       -82.78,
-       28.2
-      ],
-      [
-       -82.76,
-       28.09
-      ],
-      [
-       -82.82,
-       27.84
-      ],
-      [
-       -82.83,
-       27.84
+       -82.74,
+       27.85
       ],
       [
        -82.72,
+       27.76
+      ],
+      [
+       -82.65,
+       27.72
+      ],
+      [
+       -82.63,
+       27.79
+      ],
+      [
+       -82.64,
+       27.87
+      ],
+      [
+       -82.74,
+       27.93
+      ],
+      [
+       -82.69,
+       28.05
+      ],
+      [
+       -82.55,
+       27.98
+      ],
+      [
+       -82.53,
+       27.85
+      ],
+      [
+       -82.46,
+       27.97
+      ],
+      [
+       -82.41,
+       27.96
+      ],
+      [
+       -82.38,
+       27.86
+      ],
+      [
+       -82.39,
+       27.76
+      ],
+      [
+       -82.5,
        27.69
       ],
       [
-       -82.73,
-       27.62
-      ],
-      [
-       -82.76,
-       27.6
+       -82.66,
+       27.48
       ],
       [
        -82.75,
        27.54
       ],
       [
-       -82.7,
-       27.48
-      ],
-      [
-       -82.61,
-       27.45
-      ],
-      [
-       -82.64,
-       27.33
-      ],
-      [
-       -83.26,
-       27.38
-      ],
-      [
-       -83.2,
-       27.56
+       -82.74,
+       27.85
       ]
      ]
     ]
    },
    "vtec": true,
    "points": [],
-   "lon": -82.882,
-   "lat": 27.748,
+   "lon": -82.599,
+   "lat": 27.818,
    "countries": [
     "US"
    ]
