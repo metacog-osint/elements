@@ -1,6 +1,92 @@
 {
  "records": [
   {
+   "id": "KTFX.SQ.W.0018.2026",
+   "event": "Snow Squall Warning",
+   "severity": "Extreme",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Great Falls MT",
+   "areas": [
+    "Gallatin, MT"
+   ],
+   "counties": [
+    "30031"
+   ],
+   "sent": "2026-12-15T18:35:00Z",
+   "first_sent": "2026-12-15T18:35:00Z",
+   "onset": "2026-12-15T18:35:00Z",
+   "ends": "2026-12-15T19:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ec522df8ad89e9c17f627cf71f97557ee1d2ee06.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -111.32,
+       45.6
+      ],
+      [
+       -111.2,
+       45.8
+      ],
+      [
+       -111.15,
+       45.92
+      ],
+      [
+       -110.79,
+       45.92
+      ],
+      [
+       -110.79,
+       45.79
+      ],
+      [
+       -110.8,
+       45.79
+      ],
+      [
+       -110.79,
+       45.59
+      ],
+      [
+       -110.86,
+       45.59
+      ],
+      [
+       -110.86,
+       45.53
+      ],
+      [
+       -110.92,
+       45.53
+      ],
+      [
+       -110.92,
+       45.48
+      ],
+      [
+       -111.32,
+       45.6
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -111.1639,
+     45.5181
+    ]
+   ],
+   "lon": -110.977,
+   "lat": 45.678,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "PGUM.FW.A.0002.2026",
    "event": "Fire Weather Watch",
    "severity": "Severe",
@@ -13,11 +99,11 @@
    "counties": [
     "66010"
    ],
-   "sent": "2026-12-15T05:47:00Z",
+   "sent": "2026-12-15T18:30:00Z",
    "first_sent": "2026-12-14T04:48:00Z",
    "onset": "2026-12-14T20:00:00Z",
    "ends": "2026-12-19T08:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1f9d64d58842a8820fbb16397c6ebc2c1b2678c3.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.16b87c15e712a3346eed445ffc78f792f458d46b.001.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -2753,21 +2839,17 @@
    ]
   },
   {
-   "id": "KLIX.FZ.A.0005.2026",
-   "event": "Freeze Watch",
+   "id": "KLIX.FZ.W.0010.2026",
+   "event": "Freeze Warning",
    "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
+   "urgency": "Expected",
+   "certainty": "Likely",
    "sender": "NWS New Orleans LA",
    "areas": [
     "Pointe Coupee",
     "West Feliciana",
-    "Wilkinson",
-    "Amite",
     "East Feliciana",
     "St. Helena",
-    "Northern Tangipahoa",
-    "Pike",
     "Washington",
     "Iberville",
     "West Baton Rouge",
@@ -2775,6 +2857,7 @@
     "Assumption",
     "St. James",
     "St. John The Baptist",
+    "Northern Tangipahoa",
     "Southeast St. Tammany",
     "Northern St. Tammany",
     "Southwestern St. Tammany",
@@ -2784,11 +2867,9 @@
     "Southern Livingston",
     "Western Ascension",
     "Eastern Ascension",
-    "Upper Plaquemines",
-    "Central Jefferson",
-    "Upper Lafourche",
-    "Upper Terrebonne",
-    "Lower St. Charles",
+    "Wilkinson",
+    "Amite",
+    "Pike",
     "Walthall",
     "Pearl River",
     "Northern Hancock",
@@ -2804,18 +2885,13 @@
     "22033",
     "22037",
     "22047",
-    "22051",
-    "22057",
     "22063",
-    "22075",
     "22077",
-    "22089",
     "22091",
     "22093",
     "22095",
     "22103",
     "22105",
-    "22109",
     "22117",
     "22121",
     "22125",
@@ -2828,11 +2904,11 @@
     "28147",
     "28157"
    ],
-   "sent": "2026-12-15T00:03:00Z",
-   "first_sent": "2026-12-14T18:03:00Z",
+   "sent": "2026-12-15T18:10:00Z",
+   "first_sent": "2026-12-15T18:10:00Z",
    "onset": "2026-12-16T03:00:00Z",
    "ends": "2026-12-16T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.61162a251ba94fe10a971135c093acf83ba7c2a0.001.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4603238cf4df2ad55269e3434c97fe60e0117bfc.001.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2857,28 +2933,12 @@
      30.2707
     ],
     [
-     -90.0362,
-     29.5033
-    ],
-    [
-     -90.3948,
-     29.492
-    ],
-    [
      -90.7275,
      30.4404
     ],
     [
-     -89.5761,
-     29.2824
-    ],
-    [
      -91.6046,
      30.7083
-    ],
-    [
-     -90.3579,
-     29.9057
     ],
     [
      -90.7083,
@@ -2899,10 +2959,6 @@
     [
      -90.4065,
      30.6213
-    ],
-    [
-     -90.8437,
-     29.3341
     ],
     [
      -90.0463,
@@ -2949,8 +3005,8 @@
      31.1611
     ]
    ],
-   "lon": -90.484,
-   "lat": 30.407,
+   "lon": -90.537,
+   "lat": 30.603,
    "countries": [
     "US"
    ]
@@ -3198,6 +3254,209 @@
    ],
    "lon": -82.529,
    "lat": 31.095,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLIX.FZ.A.0005.2026",
+   "event": "Freeze Watch",
+   "severity": "Severe",
+   "urgency": "Past",
+   "certainty": "Observed",
+   "sender": "NWS New Orleans LA",
+   "areas": [
+    "Pointe Coupee",
+    "West Feliciana",
+    "East Feliciana",
+    "St. Helena",
+    "Washington",
+    "Iberville",
+    "West Baton Rouge",
+    "East Baton Rouge",
+    "Assumption",
+    "St. James",
+    "St. John The Baptist",
+    "Northern Tangipahoa",
+    "Southeast St. Tammany",
+    "Northern St. Tammany",
+    "Southwestern St. Tammany",
+    "Central Tangipahoa",
+    "Lower Tangipahoa",
+    "Northern Livingston",
+    "Southern Livingston",
+    "Western Ascension",
+    "Eastern Ascension",
+    "Wilkinson",
+    "Amite",
+    "Pike",
+    "Walthall",
+    "Pearl River",
+    "Northern Hancock",
+    "Northern Harrison",
+    "Northern Jackson",
+    "Southern Hancock",
+    "Southern Harrison",
+    "Southern Jackson",
+    "Upper Plaquemines",
+    "Central Jefferson",
+    "Upper Lafourche",
+    "Upper Terrebonne",
+    "Lower St. Charles"
+   ],
+   "counties": [
+    "22005",
+    "22007",
+    "22033",
+    "22037",
+    "22047",
+    "22051",
+    "22057",
+    "22063",
+    "22075",
+    "22077",
+    "22089",
+    "22091",
+    "22093",
+    "22095",
+    "22103",
+    "22105",
+    "22109",
+    "22117",
+    "22121",
+    "22125",
+    "28005",
+    "28045",
+    "28047",
+    "28059",
+    "28109",
+    "28113",
+    "28147",
+    "28157"
+   ],
+   "sent": "2026-12-15T18:10:00Z",
+   "first_sent": "2026-12-14T18:03:00Z",
+   "onset": "2026-12-16T03:00:00Z",
+   "ends": "2026-12-16T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4603238cf4df2ad55269e3434c97fe60e0117bfc.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -90.9125,
+     30.2064
+    ],
+    [
+     -91.0652,
+     29.9033
+    ],
+    [
+     -91.0931,
+     30.5439
+    ],
+    [
+     -91.0434,
+     30.8398
+    ],
+    [
+     -91.3659,
+     30.2707
+    ],
+    [
+     -90.0362,
+     29.5033
+    ],
+    [
+     -90.3948,
+     29.492
+    ],
+    [
+     -90.7275,
+     30.4404
+    ],
+    [
+     -89.5761,
+     29.2824
+    ],
+    [
+     -91.6046,
+     30.7083
+    ],
+    [
+     -90.3579,
+     29.9057
+    ],
+    [
+     -90.7083,
+     30.8225
+    ],
+    [
+     -90.794,
+     30.0248
+    ],
+    [
+     -90.491,
+     30.1441
+    ],
+    [
+     -89.952,
+     30.41
+    ],
+    [
+     -90.4065,
+     30.6213
+    ],
+    [
+     -90.8437,
+     29.3341
+    ],
+    [
+     -90.0463,
+     30.8521
+    ],
+    [
+     -91.3098,
+     30.4641
+    ],
+    [
+     -91.4218,
+     30.8734
+    ],
+    [
+     -90.7955,
+     31.2039
+    ],
+    [
+     -89.4828,
+     30.3916
+    ],
+    [
+     -89.0834,
+     30.4165
+    ],
+    [
+     -88.6251,
+     30.456
+    ],
+    [
+     -89.5869,
+     30.7748
+    ],
+    [
+     -90.3977,
+     31.1775
+    ],
+    [
+     -90.1034,
+     31.1645
+    ],
+    [
+     -91.3246,
+     31.1611
+    ]
+   ],
+   "lon": -90.484,
+   "lat": 30.407,
    "countries": [
     "US"
    ]
@@ -3937,6 +4196,58 @@
    ]
   },
   {
+   "id": "KBYZ.HW.W.0022.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Billings MT",
+   "areas": [
+    "Northern Stillwater",
+    "Golden Valley",
+    "Judith Gap",
+    "Northern Sweet Grass",
+    "Melville Foothills",
+    "Southern Wheatland"
+   ],
+   "counties": [
+    "30037",
+    "30095",
+    "30097",
+    "30107"
+   ],
+   "sent": "2026-12-15T12:01:00Z",
+   "first_sent": "2026-12-15T04:18:00Z",
+   "onset": "2026-12-15T12:01:00Z",
+   "ends": "2026-12-16T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.50477a4647bbbeff1b2cc0b3fb79b6c1d796d60a.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -109.1746,
+     46.3806
+    ],
+    [
+     -109.3817,
+     45.6589
+    ],
+    [
+     -109.9448,
+     45.8113
+    ],
+    [
+     -109.8577,
+     46.497
+    ]
+   ],
+   "lon": -109.59,
+   "lat": 46.087,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KTFX.HW.W.0043.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -3944,24 +4255,24 @@
    "certainty": "Likely",
    "sender": "NWS Great Falls MT",
    "areas": [
-    "Big Belt, Bridger and Castle Mountains",
-    "Hill County",
-    "Northern Blaine County",
-    "Eastern Pondera and Eastern Teton",
-    "Western and Central Chouteau County",
     "East Glacier Park Region",
     "Northern High Plains",
     "Eastern Glacier, Western Toole, and Central Pondera",
     "Southern Rocky Mountain Front",
     "Southern High Plains",
     "Eastern Toole and Liberty",
+    "Hill County",
+    "Northern Blaine County",
+    "Eastern Pondera and Eastern Teton",
+    "Western and Central Chouteau County",
     "Bears Paw Mountains and Southern Blaine",
     "Cascade County below 5000ft",
     "Judith Basin County and Judith Gap",
     "Fergus County below 4500ft",
     "Upper Blackfoot and MacDonald Pass",
     "Snowy and Judith Mountains",
-    "Helena Valley"
+    "Helena Valley",
+    "Big Belt, Bridger and Castle Mountains"
    ],
    "counties": [
     "30005",
@@ -3980,11 +4291,11 @@
     "30099",
     "30101"
    ],
-   "sent": "2026-12-15T06:14:00Z",
+   "sent": "2026-12-15T18:29:00Z",
    "first_sent": "2026-12-14T08:32:00Z",
    "onset": "2026-12-15T01:00:00Z",
    "ends": "2026-12-16T03:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.55ab2cefce69f90c078e075026892a73fb5efa87.001.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1e05698bd45ada2d58183ff303a59e063be58acb.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -4063,11 +4374,11 @@
    "certainty": "Likely",
    "sender": "NWS Cheyenne WY",
    "areas": [
-    "North Snowy Range Foothills",
-    "Ferris/Seminoe/Shirley Mountains",
     "Central Laramie Range and Southwest Platte County",
     "South Laramie Range",
-    "South Laramie Range Foothills"
+    "South Laramie Range Foothills",
+    "Ferris/Seminoe/Shirley Mountains",
+    "North Snowy Range Foothills"
    ],
    "counties": [
     "56001",
@@ -4075,11 +4386,11 @@
     "56021",
     "56031"
    ],
-   "sent": "2026-12-15T07:40:00Z",
+   "sent": "2026-12-15T18:35:00Z",
    "first_sent": "2026-12-14T18:18:00Z",
    "onset": "2026-12-15T06:00:00Z",
    "ends": "2026-12-17T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3ae6ae3da94296e335e85006582e727271a42fa1.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.62ff87543a4e6ea0fe9ead68a020f9a1300da55e.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -4102,58 +4413,6 @@
    ],
    "lon": -105.567,
    "lat": 41.698,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KBYZ.HW.W.0022.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Billings MT",
-   "areas": [
-    "Northern Stillwater",
-    "Golden Valley",
-    "Judith Gap",
-    "Northern Sweet Grass",
-    "Melville Foothills",
-    "Southern Wheatland"
-   ],
-   "counties": [
-    "30037",
-    "30095",
-    "30097",
-    "30107"
-   ],
-   "sent": "2026-12-15T12:01:00Z",
-   "first_sent": "2026-12-15T04:18:00Z",
-   "onset": "2026-12-15T12:01:00Z",
-   "ends": "2026-12-16T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.50477a4647bbbeff1b2cc0b3fb79b6c1d796d60a.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -109.1746,
-     46.3806
-    ],
-    [
-     -109.3817,
-     45.6589
-    ],
-    [
-     -109.9448,
-     45.8113
-    ],
-    [
-     -109.8577,
-     46.497
-    ]
-   ],
-   "lon": -109.59,
-   "lat": 46.087,
    "countries": [
     "US"
    ]
@@ -4350,286 +4609,6 @@
    ]
   },
   {
-   "id": "KTFX.SQ.W.0015.2026",
-   "event": "Snow Squall Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Great Falls MT",
-   "areas": [
-    "Broadwater, MT",
-    "Cascade, MT",
-    "Gallatin, MT",
-    "Judith Basin, MT",
-    "Lewis and Clark, MT",
-    "Meagher, MT"
-   ],
-   "counties": [
-    "30007",
-    "30013",
-    "30031",
-    "30045",
-    "30049",
-    "30059"
-   ],
-   "sent": "2026-12-15T17:46:00Z",
-   "first_sent": "2026-12-15T17:46:00Z",
-   "onset": "2026-12-15T17:46:00Z",
-   "ends": "2026-12-15T18:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f6c015168851f28c49366e64da37d339b77e62e2.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -111.85,
-       46.57
-      ],
-      [
-       -111.32,
-       46.84
-      ],
-      [
-       -110.84,
-       47.27
-      ],
-      [
-       -110.13,
-       47.3
-      ],
-      [
-       -109.76,
-       47.19
-      ],
-      [
-       -109.76,
-       46.9
-      ],
-      [
-       -109.84,
-       46.83
-      ],
-      [
-       -109.78,
-       46.69
-      ],
-      [
-       -109.97,
-       46.75
-      ],
-      [
-       -110.27,
-       46.71
-      ],
-      [
-       -110.28,
-       46.18
-      ],
-      [
-       -110.78,
-       46.19
-      ],
-      [
-       -110.79,
-       45.59
-      ],
-      [
-       -110.92,
-       45.53
-      ],
-      [
-       -110.92,
-       45.45
-      ],
-      [
-       -111.81,
-       45.79
-      ],
-      [
-       -111.66,
-       45.83
-      ],
-      [
-       -111.66,
-       46.05
-      ],
-      [
-       -111.78,
-       46.05
-      ],
-      [
-       -111.79,
-       46.57
-      ],
-      [
-       -111.85,
-       46.57
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -111.4979,
-     46.3298
-    ],
-    [
-     -111.3503,
-     47.3166
-    ],
-    [
-     -111.1639,
-     45.5181
-    ],
-    [
-     -110.3053,
-     47.0326
-    ],
-    [
-     -112.3829,
-     47.1221
-    ],
-    [
-     -110.9217,
-     46.5857
-    ]
-   ],
-   "lon": -110.846,
-   "lat": 46.421,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KTFX.SQ.W.0016.2026",
-   "event": "Snow Squall Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Great Falls MT",
-   "areas": [
-    "Beaverhead, MT",
-    "Madison, MT"
-   ],
-   "counties": [
-    "30001",
-    "30057"
-   ],
-   "sent": "2026-12-15T17:48:00Z",
-   "first_sent": "2026-12-15T17:48:00Z",
-   "onset": "2026-12-15T17:48:00Z",
-   "ends": "2026-12-15T18:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eddf1f8e5454e38bd309fe24357d6f27b1d03681.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -113.49,
-       45.07
-      ],
-      [
-       -112.62,
-       45.56
-      ],
-      [
-       -111.81,
-       45.8
-      ],
-      [
-       -111.54,
-       45.64
-      ],
-      [
-       -111.35,
-       45.59
-      ],
-      [
-       -111.37,
-       45.03
-      ],
-      [
-       -111.66,
-       44.85
-      ],
-      [
-       -112.51,
-       44.47
-      ],
-      [
-       -112.78,
-       44.48
-      ],
-      [
-       -112.84,
-       44.43
-      ],
-      [
-       -112.81,
-       44.38
-      ],
-      [
-       -112.84,
-       44.36
-      ],
-      [
-       -113,
-       44.45
-      ],
-      [
-       -113.09,
-       44.6
-      ],
-      [
-       -113.05,
-       44.63
-      ],
-      [
-       -113.13,
-       44.77
-      ],
-      [
-       -113.25,
-       44.82
-      ],
-      [
-       -113.34,
-       44.79
-      ],
-      [
-       -113.49,
-       44.93
-      ],
-      [
-       -113.44,
-       45.01
-      ],
-      [
-       -113.49,
-       45.07
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -112.8929,
-     45.1339
-    ],
-    [
-     -111.9138,
-     45.3253
-    ]
-   ],
-   "lon": -112.71,
-   "lat": 44.892,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KBYZ.SQ.W.0001.2026",
    "event": "Snow Squall Warning",
    "severity": "Severe",
@@ -4646,11 +4625,11 @@
     "30097",
     "30107"
    ],
-   "sent": "2026-12-15T17:54:00Z",
+   "sent": "2026-12-15T18:28:00Z",
    "first_sent": "2026-12-15T17:54:00Z",
    "onset": "2026-12-15T17:54:00Z",
    "ends": "2026-12-15T18:45:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ab675003798e86090cc2ec07ce27544c2fec348a.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2b42d9c20b1d3640f31650ca73fe1ad71386c642.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
@@ -4727,6 +4706,280 @@
    ],
    "lon": -110.352,
    "lat": 46.067,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KTFX.SQ.W.0017.2026",
+   "event": "Snow Squall Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Great Falls MT",
+   "areas": [
+    "Beaverhead, MT",
+    "Broadwater, MT",
+    "Gallatin, MT",
+    "Madison, MT",
+    "Meagher, MT"
+   ],
+   "counties": [
+    "30001",
+    "30007",
+    "30031",
+    "30057",
+    "30059"
+   ],
+   "sent": "2026-12-15T18:30:00Z",
+   "first_sent": "2026-12-15T18:30:00Z",
+   "onset": "2026-12-15T18:30:00Z",
+   "ends": "2026-12-15T19:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b5937631119ebd79db0e45ae89849cc6032faee0.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -112.39,
+       44.71
+      ],
+      [
+       -111.73,
+       45.57
+      ],
+      [
+       -111.25,
+       46.71
+      ],
+      [
+       -110.56,
+       46.74
+      ],
+      [
+       -110.33,
+       46.67
+      ],
+      [
+       -110.27,
+       46.71
+      ],
+      [
+       -110.28,
+       46.18
+      ],
+      [
+       -110.78,
+       46.19
+      ],
+      [
+       -110.79,
+       45.59
+      ],
+      [
+       -110.92,
+       45.53
+      ],
+      [
+       -110.92,
+       45.35
+      ],
+      [
+       -111.04,
+       45.35
+      ],
+      [
+       -111.05,
+       44.47
+      ],
+      [
+       -111.23,
+       44.58
+      ],
+      [
+       -111.38,
+       44.76
+      ],
+      [
+       -111.52,
+       44.64
+      ],
+      [
+       -111.46,
+       44.54
+      ],
+      [
+       -111.7,
+       44.56
+      ],
+      [
+       -111.82,
+       44.51
+      ],
+      [
+       -111.87,
+       44.56
+      ],
+      [
+       -112.39,
+       44.71
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -112.8929,
+     45.1339
+    ],
+    [
+     -111.4979,
+     46.3298
+    ],
+    [
+     -111.1639,
+     45.5181
+    ],
+    [
+     -111.9138,
+     45.3253
+    ],
+    [
+     -110.9217,
+     46.5857
+    ]
+   ],
+   "lon": -111.223,
+   "lat": 45.363,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KTBW.MA.W.0267.2026",
+   "event": "Special Marine Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS Tampa Bay Ruskin FL",
+   "areas": [
+    "Tampa Bay waters",
+    "Coastal waters from Englewood to Tarpon Springs FL out 20 NM"
+   ],
+   "counties": [
+    "77830",
+    "77853"
+   ],
+   "sent": "2026-12-15T18:09:00Z",
+   "first_sent": "2026-12-15T18:09:00Z",
+   "onset": "2026-12-15T18:09:00Z",
+   "ends": "2026-12-15T18:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4cd160a0c5c4b19a6083f2a27569cac44ed393c5.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -82.91,
+       27.89
+      ],
+      [
+       -82.95,
+       27.97
+      ],
+      [
+       -82.79,
+       28.08
+      ],
+      [
+       -82.71,
+       27.89
+      ],
+      [
+       -82.91,
+       27.89
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [],
+   "lon": -82.854,
+   "lat": 27.944,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KTBW.MA.W.0268.2026",
+   "event": "Special Marine Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS Tampa Bay Ruskin FL",
+   "areas": [
+    "Tampa Bay waters",
+    "Coastal waters from Englewood to Tarpon Springs FL out 20 NM",
+    "Waters from Englewood to Tarpon Springs FL out 20 to 60 NM"
+   ],
+   "counties": [
+    "77830",
+    "77853",
+    "77873"
+   ],
+   "sent": "2026-12-15T18:17:00Z",
+   "first_sent": "2026-12-15T18:17:00Z",
+   "onset": "2026-12-15T18:17:00Z",
+   "ends": "2026-12-15T18:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7fbbc03fd8f0a8320cc764a7092066c89848635d.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -83.29,
+       27.37
+      ],
+      [
+       -83.03,
+       27.48
+      ],
+      [
+       -82.78,
+       27.63
+      ],
+      [
+       -82.62,
+       27.49
+      ],
+      [
+       -82.63,
+       27.46
+      ],
+      [
+       -82.6,
+       27.44
+      ],
+      [
+       -82.86,
+       27.27
+      ],
+      [
+       -83.18,
+       27.12
+      ],
+      [
+       -83.29,
+       27.37
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [],
+   "lon": -82.92,
+   "lat": 27.403,
    "countries": [
     "US"
    ]
