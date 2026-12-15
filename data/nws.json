@@ -1,81 +1,59 @@
 {
  "records": [
   {
-   "id": "KTBW.TO.A.0728.2026",
-   "event": "Tornado Watch",
+   "id": "KMFL.TO.W.0005.2026",
+   "event": "Tornado Warning",
    "severity": "Extreme",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Tampa Bay Ruskin FL",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Miami FL",
    "areas": [
-    "DeSoto, FL",
-    "Sarasota, FL",
-    "Hardee, FL",
-    "Hillsborough, FL",
-    "Manatee, FL",
-    "Pasco, FL",
-    "Pinellas, FL",
-    "Polk, FL",
-    "Tampa Bay waters",
-    "Coastal waters from Tarpon Springs to Suwannee River FL out 20 NM",
-    "Coastal waters from Englewood to Tarpon Springs FL out 20 NM"
+    "Miami-Dade, FL"
    ],
    "counties": [
-    "12027",
-    "12049",
-    "12057",
-    "12081",
-    "12101",
-    "12103",
-    "12105",
-    "12115",
-    "77830",
-    "77850",
-    "77853"
+    "12086"
    ],
-   "sent": "2026-12-14T23:46:00Z",
-   "first_sent": "2026-12-14T23:46:00Z",
-   "onset": "2026-12-14T23:46:00Z",
-   "ends": "2026-12-15T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f42708dc8f26ab2398f505e8b7b63ff8d020672b.004.1",
-   "geometry": null,
+   "sent": "2026-12-15T03:41:00Z",
+   "first_sent": "2026-12-15T03:41:00Z",
+   "onset": "2026-12-15T03:41:00Z",
+   "ends": "2026-12-15T04:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.80f5069133b246644c8395a06923add431d3d07d.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -80.68,
+       25.77
+      ],
+      [
+       -80.72,
+       25.81
+      ],
+      [
+       -80.6,
+       25.93
+      ],
+      [
+       -80.51,
+       25.86
+      ],
+      [
+       -80.68,
+       25.77
+      ]
+     ]
+    ]
+   },
    "vtec": true,
    "points": [
     [
-     -81.8063,
-     27.1906
-    ],
-    [
-     -81.8216,
-     27.4928
-    ],
-    [
-     -82.38,
-     27.8932
-    ],
-    [
-     -82.3931,
-     27.4756
-    ],
-    [
-     -82.5024,
-     28.3047
-    ],
-    [
-     -82.7981,
-     27.9053
-    ],
-    [
-     -81.6943,
-     27.9549
-    ],
-    [
-     -82.4248,
-     27.2235
+     -80.5037,
+     25.616
     ]
    ],
-   "lon": -82.228,
-   "lat": 27.68,
+   "lon": -80.638,
+   "lat": 25.828,
    "countries": [
     "US"
    ]
@@ -128,6 +106,70 @@
    ],
    "lon": -81.074,
    "lat": 28.39,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KTBW.TO.A.0728.2026",
+   "event": "Tornado Watch",
+   "severity": "Extreme",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Tampa Bay Ruskin FL",
+   "areas": [
+    "Coastal waters from Englewood to Tarpon Springs FL out 20 NM",
+    "DeSoto, FL",
+    "Hardee, FL",
+    "Hillsborough, FL",
+    "Manatee, FL",
+    "Polk, FL",
+    "Sarasota, FL"
+   ],
+   "counties": [
+    "12027",
+    "12049",
+    "12057",
+    "12081",
+    "12105",
+    "12115",
+    "77853"
+   ],
+   "sent": "2026-12-15T03:07:00Z",
+   "first_sent": "2026-12-14T23:46:00Z",
+   "onset": "2026-12-14T23:46:00Z",
+   "ends": "2026-12-15T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7549c6720f261926c2f62fcf4e24b02783349869.004.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -81.8063,
+     27.1906
+    ],
+    [
+     -81.8216,
+     27.4928
+    ],
+    [
+     -82.38,
+     27.8932
+    ],
+    [
+     -82.3931,
+     27.4756
+    ],
+    [
+     -81.6943,
+     27.9549
+    ],
+    [
+     -82.4248,
+     27.2235
+    ]
+   ],
+   "lon": -82.087,
+   "lat": 27.538,
    "countries": [
     "US"
    ]
@@ -195,130 +237,6 @@
    "lat": null,
    "countries": [
     "GU"
-   ]
-  },
-  {
-   "id": "KLCH.FL.W.0050.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Lake Charles LA",
-   "areas": [
-    "Calcasieu, LA"
-   ],
-   "counties": [
-    "22019"
-   ],
-   "sent": "2026-12-14T14:35:00Z",
-   "first_sent": "2026-12-14T14:35:00Z",
-   "onset": "2026-12-14T14:35:00Z",
-   "ends": "2026-12-16T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4ca66a4fb94145a21d53439095cdf632481653e3.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -93.09,
-       30.36
-      ],
-      [
-       -93.03,
-       30.29
-      ],
-      [
-       -93.28,
-       30.14
-      ],
-      [
-       -93.35,
-       30.17
-      ],
-      [
-       -93.32,
-       30.35
-      ],
-      [
-       -93.09,
-       30.36
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -93.358,
-     30.2296
-    ]
-   ],
-   "lon": -93.193,
-   "lat": 30.278,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KLCH.FL.W.0049.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Lake Charles LA",
-   "areas": [
-    "Calcasieu, LA"
-   ],
-   "counties": [
-    "22019"
-   ],
-   "sent": "2026-12-14T14:35:00Z",
-   "first_sent": "2026-12-14T14:35:00Z",
-   "onset": "2026-12-14T14:35:00Z",
-   "ends": "2026-12-15T10:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4ca66a4fb94145a21d53439095cdf632481653e3.002.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -93.14,
-       30.38
-      ],
-      [
-       -93.03,
-       30.31
-      ],
-      [
-       -93.08,
-       30.25
-      ],
-      [
-       -93.21,
-       30.19
-      ],
-      [
-       -93.29,
-       30.3
-      ],
-      [
-       -93.14,
-       30.38
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -93.358,
-     30.2296
-    ]
-   ],
-   "lon": -93.148,
-   "lat": 30.302,
-   "countries": [
-    "US"
    ]
   },
   {
@@ -2781,6 +2699,206 @@
    ],
    "lon": -75.418,
    "lat": 39.966,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPHI.FA.W.0033.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Mount Holly NJ",
+   "areas": [
+    "Montgomery, PA"
+   ],
+   "counties": [
+    "42091"
+   ],
+   "sent": "2026-12-15T03:10:00Z",
+   "first_sent": "2026-12-15T03:10:00Z",
+   "onset": "2026-12-15T03:10:00Z",
+   "ends": "2026-12-15T07:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f3bf2967ccf4ed44c6b762ba95b287d239efd176.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.53,
+       40.39
+      ],
+      [
+       -75.53,
+       40.44
+      ],
+      [
+       -75.53,
+       40.45
+      ],
+      [
+       -75.5,
+       40.43
+      ],
+      [
+       -75.5,
+       40.36
+      ],
+      [
+       -75.52,
+       40.37
+      ],
+      [
+       -75.52,
+       40.38
+      ],
+      [
+       -75.53,
+       40.39
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -75.3702,
+     40.21
+    ]
+   ],
+   "lon": -75.52,
+   "lat": 40.401,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KCLE.FL.W.0031.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Cleveland OH",
+   "areas": [
+    "Holmes, OH",
+    "Wayne, OH"
+   ],
+   "counties": [
+    "39075",
+    "39169"
+   ],
+   "sent": "2026-12-15T03:25:00Z",
+   "first_sent": "2026-12-15T03:25:00Z",
+   "onset": "2026-12-15T05:19:00Z",
+   "ends": "2026-12-16T20:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.42c8882cfe03665d1df21f021283a18d286204bb.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -82.03,
+       40.99
+      ],
+      [
+       -81.93,
+       40.99
+      ],
+      [
+       -81.9,
+       40.67
+      ],
+      [
+       -81.91,
+       40.45
+      ],
+      [
+       -82.02,
+       40.45
+      ],
+      [
+       -82.03,
+       40.99
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -81.93,
+     40.5656
+    ],
+    [
+     -81.8872,
+     40.8297
+    ]
+   ],
+   "lon": -81.97,
+   "lat": 40.757,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLCH.FL.W.0050.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Lake Charles LA",
+   "areas": [
+    "Calcasieu, LA"
+   ],
+   "counties": [
+    "22019"
+   ],
+   "sent": "2026-12-15T03:40:00Z",
+   "first_sent": "2026-12-14T14:35:00Z",
+   "onset": "2026-12-14T14:35:00Z",
+   "ends": "2026-12-16T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8d1a1af69b457bac2fccead7b42428fab49a94c8.002.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -93.09,
+       30.36
+      ],
+      [
+       -93.03,
+       30.29
+      ],
+      [
+       -93.28,
+       30.14
+      ],
+      [
+       -93.35,
+       30.17
+      ],
+      [
+       -93.32,
+       30.35
+      ],
+      [
+       -93.09,
+       30.36
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -93.358,
+     30.2296
+    ]
+   ],
+   "lon": -93.193,
+   "lat": 30.278,
    "countries": [
     "US"
    ]
@@ -5978,11 +6096,11 @@
     "75184",
     "75186"
    ],
-   "sent": "2026-12-15T03:01:00Z",
+   "sent": "2026-12-15T03:11:00Z",
    "first_sent": "2026-12-13T05:33:00Z",
    "onset": "2026-12-14T15:00:00Z",
    "ends": "2026-12-15T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4e671fac85665dff3cc5749ff9c5d31fe2de2cc7.005.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5379af7bd0a2c6d068e8329d3bd43b19cc0fd338.004.1",
    "geometry": null,
    "vtec": true,
    "points": [],
