@@ -45,11 +45,11 @@
    "counties": [
     "66010"
    ],
-   "sent": "2026-12-16T06:05:00Z",
+   "sent": "2026-12-16T17:57:00Z",
    "first_sent": "2026-12-14T04:48:00Z",
    "onset": "2026-12-14T20:00:00Z",
    "ends": "2026-12-19T08:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.943875134dc23af5a79e688d8b31c8d98f8308dc.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8d501adaaf41dfa79d318947ff4f75203eed5a79.001.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -3526,10 +3526,10 @@
    "certainty": "Possible",
    "sender": "NWS Juneau AK",
    "areas": [
-    "City and Borough of Sitka",
-    "Western Kupreanof and Kuiu Island",
     "Ketchikan Gateway Borough",
     "Annette Island",
+    "City and Borough of Sitka",
+    "Western Kupreanof and Kuiu Island",
     "Prince of Wales Island"
    ],
    "counties": [
@@ -3537,11 +3537,11 @@
     "02198",
     "02220"
    ],
-   "sent": "2026-12-16T13:03:00Z",
+   "sent": "2026-12-16T17:48:00Z",
    "first_sent": "2026-12-16T13:03:00Z",
    "onset": "2026-12-17T09:00:00Z",
    "ends": "2026-12-18T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c57891f9cf2932aab2fded849a47dcf7f4eecfa1.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ef50839b319c5f8c148f1851531ad738596d9709.002.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -3727,50 +3727,6 @@
    ]
   },
   {
-   "id": "KBTV.WS.W.0004.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Burlington VT",
-   "areas": [
-    "Orleans",
-    "Essex",
-    "Caledonia"
-   ],
-   "counties": [
-    "50005",
-    "50009",
-    "50019"
-   ],
-   "sent": "2026-12-16T06:21:00Z",
-   "first_sent": "2026-12-16T06:21:00Z",
-   "onset": "2026-12-16T15:00:00Z",
-   "ends": "2026-12-17T04:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0b470c38181d7de8b17ca23aac3735487a5e8c47.001.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -72.1122,
-     44.4688
-    ],
-    [
-     -71.7327,
-     44.724
-    ],
-    [
-     -72.2516,
-     44.8284
-    ]
-   ],
-   "lon": -72.032,
-   "lat": 44.674,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KCAR.WS.W.0007.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -3827,11 +3783,11 @@
    "counties": [
     "02100"
    ],
-   "sent": "2026-12-16T14:56:00Z",
+   "sent": "2026-12-16T17:58:00Z",
    "first_sent": "2026-12-15T14:08:00Z",
    "onset": "2026-12-16T06:00:00Z",
    "ends": "2026-12-17T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3f52057e7291e71b17fe8dffaae374e47e4672a7.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ffe13edd80e3a777945ca5e93ce299324eb483e6.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -3842,6 +3798,50 @@
    ],
    "lon": -135.576,
    "lat": 59.098,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KBTV.WS.W.0004.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Burlington VT",
+   "areas": [
+    "Orleans",
+    "Essex",
+    "Caledonia"
+   ],
+   "counties": [
+    "50005",
+    "50009",
+    "50019"
+   ],
+   "sent": "2026-12-16T18:02:00Z",
+   "first_sent": "2026-12-16T06:21:00Z",
+   "onset": "2026-12-16T15:00:00Z",
+   "ends": "2026-12-17T04:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c071a2c39d5dcfdc62f12628c3ecb883d80e681f.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -72.1122,
+     44.4688
+    ],
+    [
+     -71.7327,
+     44.724
+    ],
+    [
+     -72.2516,
+     44.8284
+    ]
+   ],
+   "lon": -72.032,
+   "lat": 44.674,
    "countries": [
     "US"
    ]
