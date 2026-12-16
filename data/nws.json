@@ -3083,74 +3083,6 @@
    ]
   },
   {
-   "id": "KAMA.HW.W.0008.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Amarillo TX",
-   "areas": [
-    "Donley",
-    "Collingsworth",
-    "Hutchinson",
-    "Roberts",
-    "Hemphill",
-    "Gray",
-    "Wheeler"
-   ],
-   "counties": [
-    "48087",
-    "48129",
-    "48179",
-    "48211",
-    "48233",
-    "48393",
-    "48483"
-   ],
-   "sent": "2026-12-16T16:02:00Z",
-   "first_sent": "2026-12-16T14:09:00Z",
-   "onset": "2026-12-16T14:11:00Z",
-   "ends": "2026-12-17T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b4122af598db6a2fc9ea931f03fb9529fc06bcbe.003.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -100.2721,
-     34.9634
-    ],
-    [
-     -100.8158,
-     34.955
-    ],
-    [
-     -100.8124,
-     35.4025
-    ],
-    [
-     -100.2792,
-     35.816
-    ],
-    [
-     -101.3627,
-     35.837
-    ],
-    [
-     -100.8367,
-     35.8386
-    ],
-    [
-     -100.2531,
-     35.3926
-    ]
-   ],
-   "lon": -100.662,
-   "lat": 35.458,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KLUB.HW.W.0005.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -3844,94 +3776,6 @@
    ]
   },
   {
-   "id": "KMSO.WS.A.0006.2026",
-   "event": "Winter Storm Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Missoula MT",
-   "areas": [
-    "Kootenai/Cabinet Region",
-    "Lower Clark Fork Region",
-    "West Glacier Region",
-    "Bitterroot/Sapphire Mountains",
-    "Potomac/Seeley Lake Region",
-    "Northern Clearwater Mountains",
-    "Southern Clearwater Mountains"
-   ],
-   "counties": [
-    "16035",
-    "16049",
-    "30029",
-    "30039",
-    "30047",
-    "30053",
-    "30061",
-    "30063",
-    "30077",
-    "30081",
-    "30089"
-   ],
-   "sent": "2026-12-16T19:33:00Z",
-   "first_sent": "2026-12-16T19:33:00Z",
-   "onset": "2026-12-18T12:00:00Z",
-   "ends": "2026-12-21T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a413c05362bca019b486af9c524b67adb7c4872c.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -115.6535,
-     46.6726
-    ],
-    [
-     -115.4673,
-     45.8496
-    ],
-    [
-     -114.0521,
-     48.2954
-    ],
-    [
-     -113.4274,
-     46.396
-    ],
-    [
-     -114.0837,
-     47.6429
-    ],
-    [
-     -115.4632,
-     48.5524
-    ],
-    [
-     -115.0854,
-     47.1297
-    ],
-    [
-     -113.8927,
-     47.0273
-    ],
-    [
-     -112.9311,
-     46.8442
-    ],
-    [
-     -114.1058,
-     46.0777
-    ],
-    [
-     -115.1803,
-     47.7565
-    ]
-   ],
-   "lon": -114.486,
-   "lat": 47.113,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KPDT.WS.A.0006.2026",
    "event": "Winter Storm Watch",
    "severity": "Severe",
@@ -4169,6 +4013,59 @@
    ]
   },
   {
+   "id": "KMSO.WS.A.0006.2026",
+   "event": "Winter Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Missoula MT",
+   "areas": [
+    "Bitterroot/Sapphire Mountains",
+    "Potomac/Seeley Lake Region"
+   ],
+   "counties": [
+    "30039",
+    "30047",
+    "30063",
+    "30077",
+    "30081"
+   ],
+   "sent": "2026-12-16T22:04:00Z",
+   "first_sent": "2026-12-16T19:33:00Z",
+   "onset": "2026-12-19T00:00:00Z",
+   "ends": "2026-12-21T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ab71e39a06d036d435f026f569526e3681bd21e9.004.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -113.4274,
+     46.396
+    ],
+    [
+     -114.0837,
+     47.6429
+    ],
+    [
+     -113.8927,
+     47.0273
+    ],
+    [
+     -112.9311,
+     46.8442
+    ],
+    [
+     -114.1058,
+     46.0777
+    ]
+   ],
+   "lon": -113.688,
+   "lat": 46.798,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KMSO.WS.A.0007.2026",
    "event": "Winter Storm Watch",
    "severity": "Severe",
@@ -4176,11 +4073,11 @@
    "certainty": "Possible",
    "sender": "NWS Missoula MT",
    "areas": [
-    "Kootenai/Cabinet Region",
-    "Lower Clark Fork Region",
     "Northern Clearwater Mountains",
     "Southern Clearwater Mountains",
-    "West Glacier Region"
+    "West Glacier Region",
+    "Kootenai/Cabinet Region",
+    "Lower Clark Fork Region"
    ],
    "counties": [
     "16035",
@@ -4192,11 +4089,11 @@
     "30063",
     "30089"
    ],
-   "sent": "2026-12-16T21:34:00Z",
+   "sent": "2026-12-16T22:04:00Z",
    "first_sent": "2026-12-16T21:34:00Z",
    "onset": "2026-12-18T12:00:00Z",
    "ends": "2026-12-21T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1be90d9f74fbfa3f1bc83a94ce89ca14dbe2a95b.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ab71e39a06d036d435f026f569526e3681bd21e9.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
