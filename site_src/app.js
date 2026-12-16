@@ -925,7 +925,7 @@
         if (swxShown[e.id]) document.getElementById("map").scrollIntoView({ block: "nearest" });
       });
       if (can && e.open) btn.disabled = true;
-      return [h("span", null, [swxName(e), notes ? h("span", { "class": "sub" }, [notes]) : null, det]), when(e.start), e.peak ? when(e.peak) : "—",
+      return [h("span", null, [swxName(e), notes ? h("span", { "class": "sub" }, [notes]) : null, det]), (e.start_truncated ? "before " : "") + when(e.start), e.peak ? when(e.peak) : "—",
         e.open ? (live ? "in progress" : "in progress at the last reading") : e.end ? when(e.end) : "not given", btn]; }), { 1: 1, 2: 1, 3: 1 })
       : empty(s.generated ? "No geomagnetic storm, solar radiation storm or radio blackout at NOAA level 1 or above "
         + (s.episodes_from === "file" ? "was recorded" : "showed in a reading")

@@ -180,6 +180,31 @@ class FromFile(unittest.TestCase):
         g = next(e for e in rec["events"] if e["id"] == "G-2026-12-10T12:00Z")
         self.assertEqual((g["open"], g["end"], g.get("end_unknown")), (False, None, True))
 
+    def test_a_radio_blackout_shows_its_flare_class_and_keeps_the_flux(self):
+        r = next(e for e in swx.from_file(doc("current_episodes.json")) if e["scale"] == "R")
+        self.assertEqual((r["value_max"], r["flux_max"]), ("M5.2", 5.2e-05))
+
+    def test_a_scale_whose_series_was_not_read_ends_nothing(self):
+        rec = swx.reading(doc("current_episodes.json"), None, NOW)
+        d = at(doc("current_episodes.json"), 60)
+        d["episodes"] = [e for e in d["episodes"] if e["scale"] == "R"]
+        d["episodes_series"] = {"G": True, "R": True, "S": False}
+        ev = {e["id"]: e for e in swx.reading(d, rec, later(60))["events"]}
+        self.assertTrue(ev["S-2026-12-10T07:25Z"]["open"])                         # not read: as it was
+        self.assertTrue(ev["G-2026-12-10T12:00Z"].get("end_unknown"))              # read, and no longer listed
+
+    def test_a_storm_longer_than_the_series_keeps_its_id_start_and_peak(self):
+        rec = swx.reading(doc("current_episodes.json"), None, NOW)
+        for m in (60, 120):                                                        # the series' start moves each run
+            d = at(doc("current_episodes.json"), m)
+            s = next(e for e in d["episodes"] if e["scale"] == "S")
+            s.update({"id": f"S-moved-{m}", "start": "2026-12-10T12:%02d:00Z" % (m // 10), "peak": "2026-12-10T13:00:00Z",
+                      "value_max": 20.0, "start_truncated": True})
+            rec = swx.reading(d, rec, later(m))
+        got = [e for e in rec["events"] if e["scale"] == "S"]
+        self.assertEqual([(e["id"], e["start"], e["peak"], e["value_max"], e["open"], "start_truncated" in e) for e in got],
+                         [("S-2026-12-10T07:25Z", "2026-12-10T07:25:00Z", "2026-12-10T11:40:00Z", 41.2, True, False)])
+
     def test_events_kept_by_reading_give_way_when_the_file_lists_episodes(self):
         rec = swx.reading(doc(), None, NOW)                              # two open events kept by reading
         rec = swx.reading(at(doc("current_episodes.json"), 30), rec, later(30))

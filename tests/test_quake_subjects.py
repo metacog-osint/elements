@@ -107,12 +107,15 @@ class UsgsIdChanged(unittest.TestCase):
         self.assertNotIn("ids", p["measures"])
 
     def test_an_earthquake_that_ended_and_returns_under_its_other_id_reopens_as_the_same_subject(self):
-        s1, _, _ = step({}, self.T1, [ALASKA])
-        s2, l2, _ = step(s1, self.T2, [])
+        other = copy.deepcopy(NEIC)                          # a second earthquake: a feed with no items ends nothing
+        other["id"] = "us6000zzzz"
+        other["properties"].update({"ids": ",us6000zzzz,", "time": NEIC["properties"]["time"] - 86400000})
+        s1, _, _ = step({}, self.T1, [ALASKA, other])
+        s2, l2, _ = step(s1, self.T2, [other])
         self.assertEqual(changes(l2), [("ended", OLD)])
-        s3, l3, _ = step(s2, self.T3, [NEIC])
+        s3, l3, _ = step(s2, self.T3, [NEIC, other])
         self.assertEqual(changes(l3), [("new", NEW)])
-        self.assertEqual(list(s3["open"]), [OLD])
+        self.assertEqual(sorted(s3["open"]), [OLD, "elements:usgs:us6000zzzz"])
 
     def test_two_events_never_share_a_subject(self):
         other = copy.deepcopy(NEIC)

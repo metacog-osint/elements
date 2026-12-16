@@ -270,6 +270,9 @@ page on 11 Dec 2026. That text says what a level can do; it is not a report that
 **An event** is one spell at level 1 or above on one scale, with its highest level.
 - When the file lists `episodes`, those are the events: start, peak and end come from NOAA's own series crossing its
   level-1 threshold, at the cadence NOAA measures them (a geomagnetic storm's are the bounds of 3-hour Kp windows).
+  NOAA's series covers 7 days: a storm that began before it keeps the start, the id and the higher peak Elements
+  already holds, and one Elements never saw begin is shown as starting before the series does. A scale whose series
+  the file says was not read (`episodes_series`) ends nothing.
 - When it does not, Elements opens an event at the first reading that shows a scale at level 1 or above, raises its
   peak when a later reading is higher, and ends it at the first reading that shows level 0. Those times are the
   readings', not the storm's, and the event says so. The file is not rebuilt on a fixed clock, so readings can be

@@ -104,11 +104,48 @@ def from_file(doc: dict) -> list[dict] | None:
         scale, start, level = str(e.get("scale") or "").upper(), _iso(e.get("start")), _level(e.get("level_max"))
         if scale not in SCALES or not start or not level:
             continue
-        end = _iso(e.get("end"))
-        out.append({"id": str(e.get("id") or f"{scale}-{start}"), "scale": scale, "level_max": level,
-                    "value_max": e.get("value_max"), "start": start, "peak": _iso(e.get("peak")), "end": end,
-                    "open": end is None, "times": "source", "basis": e.get("basis") or None,
-                    "estimated": bool(e.get("estimated"))})
+        end, value, flux = _iso(e.get("end")), e.get("value_max"), None
+        if scale == "R" and not isinstance(value, str):      # the X-ray flux (W/m2); the flare's class is beside it
+            value, flux = e.get("class_max") or None, value
+        ev = {"id": str(e.get("id") or f"{scale}-{start}"), "scale": scale, "level_max": level,
+              "value_max": value, "start": start, "peak": _iso(e.get("peak")), "end": end,
+              "open": end is None, "times": "source", "basis": e.get("basis") or None,
+              "estimated": bool(e.get("estimated"))}
+        if flux is not None:
+            ev["flux_max"] = flux
+        if e.get("start_truncated"):
+            ev["start_truncated"] = True
+        out.append(ev)
+    return out
+
+
+def series_not_read(doc: dict) -> set[str]:
+    """The scales whose NOAA series the file says it could not read (`episodes_series`): no episode listed for one of
+    them does not mean there was none."""
+    s = (doc or {}).get("episodes_series")
+    return {k for k in SCALES if isinstance(s, dict) and s.get(k) is False}
+
+
+def carry_start(held: list[dict], listed: list[dict]) -> list[dict]:
+    """`listed` with each episode that was already under way when NOAA's 7-day series begins (`start_truncated`) put
+    back on the held event it continues: that event's id and start, and its peak when that was the higher. The file
+    can only date such an episode to the start of the series, which moves on every run, so its id would too."""
+    out = []
+    for e in listed:
+        h = next((x for x in sorted(held, key=lambda x: x.get("start") or "", reverse=True)
+                  if e.get("start_truncated") and x["scale"] == e["scale"] and x.get("times") == "source"
+                  and (x.get("start") or "") <= e["start"] and (x.get("open") or (x.get("end") or "") >= e["start"])), None)
+        if h:
+            e = {k: v for k, v in e.items() if k != "start_truncated"} | {"id": h["id"], "start": h["start"]}
+            if h.get("start_truncated"):
+                e["start_truncated"] = True
+            if (h["level_max"], _value_rank(e["scale"], h.get("value_max"))) > (
+                    e["level_max"], _value_rank(e["scale"], e.get("value_max"))):
+                e.update({k: h.get(k) for k in ("level_max", "value_max", "peak")})
+                e.pop("flux_max", None)
+                if h.get("flux_max") is not None:
+                    e["flux_max"] = h["flux_max"]
+        out.append(e)
     return out
 
 
@@ -147,15 +184,22 @@ def from_readings(doc: dict, held: list[dict]) -> list[dict]:
     return out
 
 
-def merge(held: list[dict], listed: list[dict]) -> list[dict]:
+def merge(held: list[dict], listed: list[dict], unread: set | frozenset = frozenset()) -> list[dict]:
     """The file's episodes over the held events. A listed episode replaces the held one of the same id. A held event
     the file no longer lists stays as it was (the list covers a few days); if it was still open it is closed with no
     end time (`end_unknown`), since the file that would have ended it no longer names it. Events kept by reading
-    (`times: "read"`) that are still open give way to the file's own."""
+    (`times: "read"`) that are still open give way to the file's own. On a scale in `unread` (its series was not read)
+    the held events stay exactly as they were."""
+    listed = carry_start(held, listed)
     ids = {e["id"] for e in listed}
     out = list(listed)
     for e in held:
-        if e["id"] in ids or (e.get("times") == "read" and e.get("open")):
+        if e["id"] in ids:
+            continue
+        if e["scale"] in unread:
+            out.append(dict(e))
+            continue
+        if e.get("times") == "read" and e.get("open"):
             continue
         e = dict(e)
         if e.get("open"):
@@ -216,7 +260,7 @@ def reading(doc: dict, held: dict | None, now: datetime) -> dict:
     current = is_current(doc, now)
     if current:
         listed = from_file(doc)
-        events = merge(events, listed) if listed is not None else from_readings(doc, events)
+        events = merge(events, listed, series_not_read(doc)) if listed is not None else from_readings(doc, events)
     text = doc.get("scale_text")
     return {"contract": doc.get("contract"), "generated": _iso(doc.get("generated")), "current": current,
             "since": held.get("since") or (_iso(doc.get("generated")) if current else None),   # the first reading kept
