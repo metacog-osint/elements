@@ -194,84 +194,6 @@
    ]
   },
   {
-   "id": "KCHS.FL.W.0003.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Charleston SC",
-   "areas": [
-    "Berkeley, SC",
-    "Georgetown, SC",
-    "Williamsburg, SC"
-   ],
-   "counties": [
-    "45015",
-    "45043",
-    "45089"
-   ],
-   "sent": "2026-12-16T14:29:00Z",
-   "first_sent": "2026-12-16T14:29:00Z",
-   "onset": "2026-12-16T19:30:00Z",
-   "ends": "2026-12-17T14:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.49316f72b67861bc1abbeab95c17b47321e2898d.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -80.02,
-       33.47
-      ],
-      [
-       -79.98,
-       33.54
-      ],
-      [
-       -79.37,
-       33.25
-      ],
-      [
-       -79.38,
-       33.21
-      ],
-      [
-       -79.51,
-       33.2
-      ],
-      [
-       -79.76,
-       33.29
-      ],
-      [
-       -80.02,
-       33.47
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -79.9537,
-     33.2077
-    ],
-    [
-     -79.2963,
-     33.4175
-    ],
-    [
-     -79.7165,
-     33.6265
-    ]
-   ],
-   "lon": -79.72,
-   "lat": 33.347,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KMLB.FL.W.0003.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -461,72 +383,6 @@
    ],
    "lon": -80.88,
    "lat": 28.406,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KJAX.FL.W.0010.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Jacksonville FL",
-   "areas": [
-    "Clay, FL"
-   ],
-   "counties": [
-    "12019"
-   ],
-   "sent": "2026-12-16T15:02:00Z",
-   "first_sent": "2026-12-14T02:56:00Z",
-   "onset": "2026-12-15T09:45:00Z",
-   "ends": "2026-12-16T22:55:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4801fbfc2d69f1386f2f4e1ea4f5fc5be644d746.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -81.89,
-       30.14
-      ],
-      [
-       -81.88,
-       30.1
-      ],
-      [
-       -81.84,
-       30.08
-      ],
-      [
-       -81.84,
-       30.07
-      ],
-      [
-       -81.91,
-       30.08
-      ],
-      [
-       -81.93,
-       30.13
-      ],
-      [
-       -81.89,
-       30.14
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -81.865,
-     29.9866
-    ]
-   ],
-   "lon": -81.883,
-   "lat": 30.106,
    "countries": [
     "US"
    ]
@@ -1769,6 +1625,84 @@
    ],
    "lon": -82.106,
    "lat": 30.447,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KCHS.FL.W.0003.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Charleston SC",
+   "areas": [
+    "Berkeley, SC",
+    "Georgetown, SC",
+    "Williamsburg, SC"
+   ],
+   "counties": [
+    "45015",
+    "45043",
+    "45089"
+   ],
+   "sent": "2026-12-16T19:03:00Z",
+   "first_sent": "2026-12-16T14:29:00Z",
+   "onset": "2026-12-17T09:45:00Z",
+   "ends": "2026-12-17T19:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1b3687bed2d5bf3f74a5160face61f6499d676ba.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -80.02,
+       33.47
+      ],
+      [
+       -79.98,
+       33.54
+      ],
+      [
+       -79.37,
+       33.25
+      ],
+      [
+       -79.38,
+       33.21
+      ],
+      [
+       -79.51,
+       33.2
+      ],
+      [
+       -79.76,
+       33.29
+      ],
+      [
+       -80.02,
+       33.47
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -79.9537,
+     33.2077
+    ],
+    [
+     -79.2963,
+     33.4175
+    ],
+    [
+     -79.7165,
+     33.6265
+    ]
+   ],
+   "lon": -79.72,
+   "lat": 33.347,
    "countries": [
     "US"
    ]
@@ -3175,56 +3109,6 @@
    ]
   },
   {
-   "id": "KCYS.HW.W.0049.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Cheyenne WY",
-   "areas": [
-    "North Snowy Range Foothills",
-    "Central Laramie Range and Southwest Platte County",
-    "South Laramie Range",
-    "South Laramie Range Foothills"
-   ],
-   "counties": [
-    "56001",
-    "56007",
-    "56021",
-    "56031"
-   ],
-   "sent": "2026-12-16T07:48:00Z",
-   "first_sent": "2026-12-14T18:18:00Z",
-   "onset": "2026-12-15T06:00:00Z",
-   "ends": "2026-12-17T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4cfdfde2fabbf01d07005d0cd24a6b3c2c2afe2d.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -105.7219,
-     41.6655
-    ],
-    [
-     -106.9332,
-     41.7036
-    ],
-    [
-     -104.6604,
-     41.2928
-    ],
-    [
-     -104.954,
-     42.1316
-    ]
-   ],
-   "lon": -105.567,
-   "lat": 41.698,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KGLD.HW.W.0005.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -3855,50 +3739,6 @@
    ]
   },
   {
-   "id": "KCAR.WS.W.0007.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Caribou ME",
-   "areas": [
-    "Northwest Aroostook",
-    "Northern Somerset",
-    "Northern Piscataquis"
-   ],
-   "counties": [
-    "23003",
-    "23021",
-    "23025"
-   ],
-   "sent": "2026-12-16T07:11:00Z",
-   "first_sent": "2026-12-15T18:36:00Z",
-   "onset": "2026-12-16T21:00:00Z",
-   "ends": "2026-12-17T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2321430228d8c0b5261b144e50e1c05f09cb0de7.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -68.6124,
-     46.7092
-    ],
-    [
-     -69.1022,
-     45.9156
-    ],
-    [
-     -69.9561,
-     45.5036
-    ]
-   ],
-   "lon": -69.224,
-   "lat": 46.043,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAJK.WS.W.0021.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -3970,6 +3810,57 @@
    ],
    "lon": -72.032,
    "lat": 44.674,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KCAR.WS.W.0007.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Caribou ME",
+   "areas": [
+    "Northeast Aroostook",
+    "Northern Penobscot",
+    "Northwest Aroostook",
+    "Northern Somerset",
+    "Northern Piscataquis"
+   ],
+   "counties": [
+    "23003",
+    "23019",
+    "23021",
+    "23025"
+   ],
+   "sent": "2026-12-16T18:35:00Z",
+   "first_sent": "2026-12-15T18:36:00Z",
+   "onset": "2026-12-16T21:00:00Z",
+   "ends": "2026-12-17T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5fb193425d50f8f6d5cca19260e4e1162bf30bc2.001.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -68.6124,
+     46.7092
+    ],
+    [
+     -68.6666,
+     45.4093
+    ],
+    [
+     -69.1022,
+     45.9156
+    ],
+    [
+     -69.9561,
+     45.5036
+    ]
+   ],
+   "lon": -69.084,
+   "lat": 45.884,
    "countries": [
     "US"
    ]
