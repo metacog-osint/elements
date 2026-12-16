@@ -362,64 +362,6 @@
    ]
   },
   {
-   "id": "KBOX.FL.W.0015.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Boston/Norton MA",
-   "areas": [
-    "Washington, RI"
-   ],
-   "counties": [
-    "44009"
-   ],
-   "sent": "2026-12-15T21:45:00Z",
-   "first_sent": "2026-12-15T21:45:00Z",
-   "onset": "2026-12-15T21:53:00Z",
-   "ends": "2026-12-16T08:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a28ce0dcb38cfbf8fff7f63a02ff795df39b393f.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -71.76,
-       41.43
-      ],
-      [
-       -71.74,
-       41.6
-      ],
-      [
-       -71.63,
-       41.6
-      ],
-      [
-       -71.64,
-       41.44
-      ],
-      [
-       -71.76,
-       41.43
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -71.6203,
-     41.3968
-    ]
-   ],
-   "lon": -71.706,
-   "lat": 41.5,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KILN.FL.W.0071.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -2280,6 +2222,64 @@
    ]
   },
   {
+   "id": "KBOX.FL.W.0015.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Boston/Norton MA",
+   "areas": [
+    "Washington, RI"
+   ],
+   "counties": [
+    "44009"
+   ],
+   "sent": "2026-12-16T05:59:00Z",
+   "first_sent": "2026-12-15T21:45:00Z",
+   "onset": "2026-12-15T21:53:00Z",
+   "ends": "2026-12-16T11:25:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d8b49a16f25c2cbbbeb3f8feefba9185d55c3e6b.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -71.76,
+       41.43
+      ],
+      [
+       -71.74,
+       41.6
+      ],
+      [
+       -71.63,
+       41.6
+      ],
+      [
+       -71.64,
+       41.44
+      ],
+      [
+       -71.76,
+       41.43
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -71.6203,
+     41.3968
+    ]
+   ],
+   "lon": -71.706,
+   "lat": 41.5,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KTAE.FZ.W.0015.2026",
    "event": "Freeze Warning",
    "severity": "Severe",
@@ -3642,33 +3642,6 @@
    ]
   },
   {
-   "id": "PAFC.UP.W.4569.2026",
-   "event": "Heavy Freezing Spray Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "Bristol Bay greater than 15 NM"
-   ],
-   "counties": [
-    "58760"
-   ],
-   "sent": "2026-12-15T12:36:00Z",
-   "first_sent": "2026-12-15T12:36:00Z",
-   "onset": "2026-12-16T14:00:00Z",
-   "ends": "2026-12-17T02:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.031.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFC.UP.W.4578.2026",
    "event": "Heavy Freezing Spray Warning",
    "severity": "Severe",
@@ -3686,6 +3659,33 @@
    "onset": "2026-12-16T02:00:00Z",
    "ends": "2026-12-17T02:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.035.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.UP.W.4569.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Bristol Bay greater than 15 NM"
+   ],
+   "counties": [
+    "58760"
+   ],
+   "sent": "2026-12-15T12:36:00Z",
+   "first_sent": "2026-12-15T12:36:00Z",
+   "onset": "2026-12-16T14:00:00Z",
+   "ends": "2026-12-17T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0063d55302414f70aaa0ad00a1ae317a704528b0.031.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -3804,33 +3804,6 @@
    ]
   },
   {
-   "id": "PAFG.UP.W.3804.2026",
-   "event": "Heavy Freezing Spray Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Fairbanks AK",
-   "areas": [
-    "South Side of Saint Lawrence Island out to 15 NM"
-   ],
-   "counties": [
-    "58816"
-   ],
-   "sent": "2026-12-15T12:46:00Z",
-   "first_sent": "2026-12-15T12:46:00Z",
-   "onset": "2026-12-15T12:00:00Z",
-   "ends": "2026-12-16T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aedb935c4944688bc5b5469dee9798a5e3dc6c3c.011.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFG.UP.W.3803.2026",
    "event": "Heavy Freezing Spray Warning",
    "severity": "Severe",
@@ -3848,6 +3821,33 @@
    "onset": "2026-12-15T12:00:00Z",
    "ends": "2026-12-17T02:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aedb935c4944688bc5b5469dee9798a5e3dc6c3c.010.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFG.UP.W.3804.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Fairbanks AK",
+   "areas": [
+    "South Side of Saint Lawrence Island out to 15 NM"
+   ],
+   "counties": [
+    "58816"
+   ],
+   "sent": "2026-12-15T12:46:00Z",
+   "first_sent": "2026-12-15T12:46:00Z",
+   "onset": "2026-12-15T12:00:00Z",
+   "ends": "2026-12-16T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aedb935c4944688bc5b5469dee9798a5e3dc6c3c.011.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -4209,57 +4209,6 @@
    ]
   },
   {
-   "id": "KCYS.HW.W.0049.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Cheyenne WY",
-   "areas": [
-    "Central Laramie Range and Southwest Platte County",
-    "South Laramie Range",
-    "South Laramie Range Foothills",
-    "North Snowy Range Foothills",
-    "Ferris/Seminoe/Shirley Mountains"
-   ],
-   "counties": [
-    "56001",
-    "56007",
-    "56021",
-    "56031"
-   ],
-   "sent": "2026-12-15T18:35:00Z",
-   "first_sent": "2026-12-14T18:18:00Z",
-   "onset": "2026-12-15T06:00:00Z",
-   "ends": "2026-12-17T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.62ff87543a4e6ea0fe9ead68a020f9a1300da55e.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -105.7219,
-     41.6655
-    ],
-    [
-     -106.9332,
-     41.7036
-    ],
-    [
-     -104.6604,
-     41.2928
-    ],
-    [
-     -104.954,
-     42.1316
-    ]
-   ],
-   "lon": -105.567,
-   "lat": 41.698,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KGGW.HW.W.0019.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -4481,6 +4430,56 @@
    ],
    "lon": -103.811,
    "lat": 39.154,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KCYS.HW.W.0049.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Cheyenne WY",
+   "areas": [
+    "Central Laramie Range and Southwest Platte County",
+    "South Laramie Range",
+    "South Laramie Range Foothills",
+    "North Snowy Range Foothills"
+   ],
+   "counties": [
+    "56001",
+    "56007",
+    "56021",
+    "56031"
+   ],
+   "sent": "2026-12-16T05:48:00Z",
+   "first_sent": "2026-12-14T18:18:00Z",
+   "onset": "2026-12-15T06:00:00Z",
+   "ends": "2026-12-17T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7cd52c9426e61f0850d95379254cd95b18f9c3aa.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -105.7219,
+     41.6655
+    ],
+    [
+     -106.9332,
+     41.7036
+    ],
+    [
+     -104.6604,
+     41.2928
+    ],
+    [
+     -104.954,
+     42.1316
+    ]
+   ],
+   "lon": -105.567,
+   "lat": 41.698,
    "countries": [
     "US"
    ]
@@ -5089,11 +5088,11 @@
    "counties": [
     "02100"
    ],
-   "sent": "2026-12-15T22:04:00Z",
+   "sent": "2026-12-16T05:52:00Z",
    "first_sent": "2026-12-15T14:08:00Z",
    "onset": "2026-12-16T06:00:00Z",
    "ends": "2026-12-17T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1c635d9d1097131c319730a5a0c4348e4f12f364.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.31eabea429108f3a3cb767c566a76c2d1885c074.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
