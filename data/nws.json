@@ -3189,64 +3189,70 @@
    ]
   },
   {
-   "id": "KPUB.HW.W.0010.2026",
+   "id": "KCYS.HW.W.0050.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Cheyenne WY",
+   "areas": [
+    "North Snowy Range Foothills"
+   ],
+   "counties": [
+    "56001",
+    "56007"
+   ],
+   "sent": "2026-12-16T21:15:00Z",
+   "first_sent": "2026-12-16T21:15:00Z",
+   "onset": "2026-12-16T21:15:00Z",
+   "ends": "2026-12-18T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c2b4753120e0564a59814b207659bee4cc3a6750.001.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -105.7219,
+     41.6655
+    ],
+    [
+     -106.9332,
+     41.7036
+    ]
+   ],
+   "lon": -106.328,
+   "lat": 41.685,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPUB.HW.W.0011.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
    "urgency": "Expected",
    "certainty": "Likely",
    "sender": "NWS Pueblo CO",
    "areas": [
-    "La Junta Vicinity/Otero County",
-    "Las Animas Vicinity/Bent County",
-    "Crowley County",
-    "Western Kiowa County",
-    "Eastern Kiowa County",
-    "Lamar Vicinity/Prowers County",
     "Springfield Vicinity/Baca County"
    ],
    "counties": [
-    "08009",
-    "08011",
-    "08025",
-    "08061",
-    "08089",
-    "08099"
+    "08009"
    ],
-   "sent": "2026-12-16T19:55:00Z",
-   "first_sent": "2026-12-16T04:39:00Z",
-   "onset": "2026-12-16T09:00:00Z",
+   "sent": "2026-12-16T21:17:00Z",
+   "first_sent": "2026-12-16T21:17:00Z",
+   "onset": "2026-12-16T21:17:00Z",
    "ends": "2026-12-17T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aa8ef193ad16fc1c942adc860923ba6f2d2134be.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.83f9c45fa1f5e8274fc8d30c418a171410212a90.001.2",
    "geometry": null,
    "vtec": true,
    "points": [
     [
      -102.5437,
      37.3098
-    ],
-    [
-     -103.0776,
-     37.9319
-    ],
-    [
-     -103.7727,
-     38.3062
-    ],
-    [
-     -102.7568,
-     38.3877
-    ],
-    [
-     -103.7213,
-     37.8842
-    ],
-    [
-     -102.3918,
-     37.9584
     ]
    ],
-   "lon": -103.044,
-   "lat": 37.963,
+   "lon": -102.544,
+   "lat": 37.31,
    "countries": [
     "US"
    ]
@@ -3349,56 +3355,6 @@
    ],
    "lon": -112.322,
    "lat": 48.104,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KCYS.HW.A.0053.2026",
-   "event": "High Wind Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Cheyenne WY",
-   "areas": [
-    "South Laramie Range",
-    "South Laramie Range Foothills",
-    "North Snowy Range Foothills",
-    "Central Laramie Range and Southwest Platte County"
-   ],
-   "counties": [
-    "56001",
-    "56007",
-    "56021",
-    "56031"
-   ],
-   "sent": "2026-12-16T19:10:00Z",
-   "first_sent": "2026-12-16T19:10:00Z",
-   "onset": "2026-12-17T09:00:00Z",
-   "ends": "2026-12-18T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d9129eb96785bbac86cd5aa1ea826544ee048305.003.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -105.7219,
-     41.6655
-    ],
-    [
-     -106.9332,
-     41.7036
-    ],
-    [
-     -104.6604,
-     41.2928
-    ],
-    [
-     -104.954,
-     42.1316
-    ]
-   ],
-   "lon": -105.567,
-   "lat": 41.698,
    "countries": [
     "US"
    ]
@@ -3513,6 +3469,50 @@
    ],
    "lon": -119.719,
    "lat": 39.357,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KCYS.HW.A.0053.2026",
+   "event": "High Wind Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Cheyenne WY",
+   "areas": [
+    "South Laramie Range",
+    "South Laramie Range Foothills",
+    "Central Laramie Range and Southwest Platte County"
+   ],
+   "counties": [
+    "56001",
+    "56021",
+    "56031"
+   ],
+   "sent": "2026-12-16T21:15:00Z",
+   "first_sent": "2026-12-16T19:10:00Z",
+   "onset": "2026-12-17T09:00:00Z",
+   "ends": "2026-12-18T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c2b4753120e0564a59814b207659bee4cc3a6750.003.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -105.7219,
+     41.6655
+    ],
+    [
+     -104.6604,
+     41.2928
+    ],
+    [
+     -104.954,
+     42.1316
+    ]
+   ],
+   "lon": -105.112,
+   "lat": 41.697,
    "countries": [
     "US"
    ]
@@ -4164,6 +4164,77 @@
    ],
    "lon": -122.62,
    "lat": 47.689,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KMSO.WS.A.0007.2026",
+   "event": "Winter Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Missoula MT",
+   "areas": [
+    "Kootenai/Cabinet Region",
+    "Lower Clark Fork Region",
+    "Northern Clearwater Mountains",
+    "Southern Clearwater Mountains",
+    "West Glacier Region"
+   ],
+   "counties": [
+    "16035",
+    "16049",
+    "30029",
+    "30047",
+    "30053",
+    "30061",
+    "30063",
+    "30089"
+   ],
+   "sent": "2026-12-16T21:34:00Z",
+   "first_sent": "2026-12-16T21:34:00Z",
+   "onset": "2026-12-18T12:00:00Z",
+   "ends": "2026-12-21T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1be90d9f74fbfa3f1bc83a94ce89ca14dbe2a95b.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -115.6535,
+     46.6726
+    ],
+    [
+     -115.4673,
+     45.8496
+    ],
+    [
+     -114.0521,
+     48.2954
+    ],
+    [
+     -114.0837,
+     47.6429
+    ],
+    [
+     -115.4632,
+     48.5524
+    ],
+    [
+     -115.0854,
+     47.1297
+    ],
+    [
+     -113.8927,
+     47.0273
+    ],
+    [
+     -115.1803,
+     47.7565
+    ]
+   ],
+   "lon": -114.86,
+   "lat": 47.366,
    "countries": [
     "US"
    ]
