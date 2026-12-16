@@ -1,107 +1,107 @@
 {
  "usgs-earthquakes": {
-  "last_ok": "2026-12-16T07:35:38Z",
+  "last_ok": "2026-12-16T08:05:52Z",
   "last_error": null,
   "failures": 0,
-  "checked_at": "2026-12-16T07:35:38Z",
+  "checked_at": "2026-12-16T08:05:52Z",
   "detail": "119 records"
  },
  "gdacs": {
   "last_ok": "2026-12-16T07:35:38Z",
-  "last_error": "2026-12-16T05:05:50Z",
-  "failures": 0,
-  "checked_at": "2026-12-16T07:35:38Z",
-  "detail": "31 records"
+  "last_error": "2026-12-16T08:05:52Z",
+  "failures": 1,
+  "checked_at": "2026-12-16T08:05:52Z",
+  "detail": "31 records (network: TimeoutError; network: TimeoutError)"
  },
  "nhc": {
-  "last_ok": "2026-12-16T07:35:38Z",
+  "last_ok": "2026-12-16T08:05:52Z",
   "last_error": null,
   "failures": 0,
-  "checked_at": "2026-12-16T07:35:38Z",
+  "checked_at": "2026-12-16T08:05:52Z",
   "detail": "0 records"
  },
  "copernicus-ems": {
-  "last_ok": "2026-12-16T07:35:38Z",
+  "last_ok": "2026-12-16T08:05:52Z",
   "last_error": null,
   "failures": 0,
-  "checked_at": "2026-12-16T07:35:38Z",
+  "checked_at": "2026-12-16T08:05:52Z",
   "detail": "50 records"
  },
  "nasa-firms": {
-  "last_ok": "2026-12-16T07:35:38Z",
+  "last_ok": "2026-12-16T08:05:52Z",
   "last_error": "2026-12-15T03:35:40Z",
   "failures": 0,
-  "checked_at": "2026-12-16T07:35:38Z",
-  "detail": "106,532 detections in 5,790 cells via api; no rows from Suomi-NPP; key used 144 of 5000 transactions"
+  "checked_at": "2026-12-16T08:05:52Z",
+  "detail": "106,282 detections in 5,698 cells via api; no rows from Suomi-NPP; key used 144 of 5000 transactions"
  },
  "usgs-volcanoes": {
-  "last_ok": "2026-12-16T07:35:38Z",
+  "last_ok": "2026-12-16T08:05:52Z",
   "last_error": "2026-12-15T16:05:42Z",
   "failures": 0,
-  "checked_at": "2026-12-16T07:35:38Z",
+  "checked_at": "2026-12-16T08:05:52Z",
   "detail": "3 records"
  },
  "nws-alerts": {
-  "last_ok": "2026-12-16T07:35:38Z",
+  "last_ok": "2026-12-16T08:05:52Z",
   "last_error": "2026-12-12T19:35:51Z",
   "failures": 0,
-  "checked_at": "2026-12-16T07:35:38Z",
-  "detail": "98 records"
+  "checked_at": "2026-12-16T08:05:52Z",
+  "detail": "97 records"
  },
  "spc-outlook": {
-  "last_ok": "2026-12-16T07:35:38Z",
+  "last_ok": "2026-12-16T08:05:52Z",
   "last_error": "2026-11-29T20:05:29Z",
   "failures": 0,
-  "checked_at": "2026-12-16T07:35:38Z",
+  "checked_at": "2026-12-16T08:05:52Z",
   "detail": "0 records"
  },
  "noaa-tsunami": {
-  "last_ok": "2026-12-16T07:35:38Z",
+  "last_ok": "2026-12-16T08:05:52Z",
   "last_error": null,
   "failures": 0,
-  "checked_at": "2026-12-16T07:35:38Z",
+  "checked_at": "2026-12-16T08:05:52Z",
   "detail": "41 records"
  },
  "us-drought-monitor": {
-  "last_ok": "2026-12-16T07:35:38Z",
+  "last_ok": "2026-12-16T08:05:52Z",
   "last_error": "2026-12-13T20:35:51Z",
   "failures": 0,
-  "checked_at": "2026-12-16T07:35:38Z",
+  "checked_at": "2026-12-16T08:05:52Z",
   "detail": "week of 2026-12-08: 28.5% in drought, map of 2026-12-08"
  },
  "meteoalarm": {
   "last_ok": "2026-12-16T07:35:38Z",
-  "last_error": "2026-12-16T04:05:51Z",
-  "failures": 0,
-  "checked_at": "2026-12-16T07:35:38Z",
-  "detail": "364 warnings in force in 22 countries (yellow 354, orange 10, red 0) (1 of 39 countries failed: netherlands: ValueError: response over 25165824 bytes)"
+  "last_error": "2026-12-16T08:05:52Z",
+  "failures": 1,
+  "checked_at": "2026-12-16T08:05:52Z",
+  "detail": "every country failed: andorra: network: TimeoutError; austria: network: TimeoutError; belgium: network: TimeoutError"
  },
  "emsc": {
-  "last_ok": "2026-12-16T07:35:38Z",
+  "last_ok": "2026-12-16T08:05:52Z",
   "last_error": "2026-12-10T20:05:47Z",
   "failures": 0,
-  "checked_at": "2026-12-16T07:35:38Z",
+  "checked_at": "2026-12-16T08:05:52Z",
   "detail": "122 records"
  },
  "nifc-wfigs": {
-  "last_ok": "2026-12-16T07:35:38Z",
+  "last_ok": "2026-12-16T08:05:52Z",
   "last_error": "2026-12-08T20:35:44Z",
   "failures": 0,
-  "checked_at": "2026-12-16T07:35:38Z",
-  "detail": "144 records"
+  "checked_at": "2026-12-16T08:05:52Z",
+  "detail": "145 records"
  },
  "nrc-events": {
-  "last_ok": "2026-12-16T07:35:38Z",
+  "last_ok": "2026-12-16T08:05:52Z",
   "last_error": null,
   "failures": 0,
-  "checked_at": "2026-12-16T07:35:38Z",
+  "checked_at": "2026-12-16T08:05:52Z",
   "detail": "13 records (report 20261210: no events found)"
  },
  "nrc-reactor-status": {
-  "last_ok": "2026-12-16T07:35:38Z",
+  "last_ok": "2026-12-16T08:05:52Z",
   "last_error": null,
   "failures": 0,
-  "checked_at": "2026-12-16T07:35:38Z",
+  "checked_at": "2026-12-16T08:05:52Z",
   "detail": "31 report dates, newest 2026-12-15: 95 units, 5 at 0%"
  }
 }
