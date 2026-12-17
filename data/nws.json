@@ -45,11 +45,11 @@
    "counties": [
     "66010"
    ],
-   "sent": "2026-12-17T05:12:00Z",
+   "sent": "2026-12-17T19:18:00Z",
    "first_sent": "2026-12-14T04:48:00Z",
    "onset": "2026-12-14T20:00:00Z",
    "ends": "2026-12-19T08:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.439b87943dea675203386877c1e4f9d88b93d7f2.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.93c388c7fc3e4f132aafe27c7699404099d8b429.001.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -900,6 +900,78 @@
    ]
   },
   {
+   "id": "KJAX.FL.W.0016.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Jacksonville FL",
+   "areas": [
+    "Columbia, FL",
+    "Gilchrist, FL"
+   ],
+   "counties": [
+    "12023",
+    "12041"
+   ],
+   "sent": "2026-12-17T15:49:00Z",
+   "first_sent": "2026-12-15T13:56:00Z",
+   "onset": "2026-12-18T18:00:00Z",
+   "ends": "2026-12-18T16:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4279e2f671bb11c197572c20358fc8864b027e3d.004.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -82.76,
+       29.93
+      ],
+      [
+       -82.68,
+       29.85
+      ],
+      [
+       -82.66,
+       29.84
+      ],
+      [
+       -82.66,
+       29.82
+      ],
+      [
+       -82.71,
+       29.82
+      ],
+      [
+       -82.79,
+       29.9
+      ],
+      [
+       -82.76,
+       29.93
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -82.6234,
+     30.2217
+    ],
+    [
+     -82.7958,
+     29.7235
+    ]
+   ],
+   "lon": -82.717,
+   "lat": 29.87,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KJAX.FL.W.0013.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -1039,78 +1111,6 @@
    ],
    "lon": -82.487,
    "lat": 29.937,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KJAX.FL.W.0016.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Jacksonville FL",
-   "areas": [
-    "Columbia, FL",
-    "Gilchrist, FL"
-   ],
-   "counties": [
-    "12023",
-    "12041"
-   ],
-   "sent": "2026-12-17T15:49:00Z",
-   "first_sent": "2026-12-15T13:56:00Z",
-   "onset": "2026-12-18T18:00:00Z",
-   "ends": "2026-12-18T16:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4279e2f671bb11c197572c20358fc8864b027e3d.004.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -82.76,
-       29.93
-      ],
-      [
-       -82.68,
-       29.85
-      ],
-      [
-       -82.66,
-       29.84
-      ],
-      [
-       -82.66,
-       29.82
-      ],
-      [
-       -82.71,
-       29.82
-      ],
-      [
-       -82.79,
-       29.9
-      ],
-      [
-       -82.76,
-       29.93
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -82.6234,
-     30.2217
-    ],
-    [
-     -82.7958,
-     29.7235
-    ]
-   ],
-   "lon": -82.717,
-   "lat": 29.87,
    "countries": [
     "US"
    ]
@@ -3319,78 +3319,36 @@
    ]
   },
   {
-   "id": "KTFX.WS.A.0011.2026",
-   "event": "Winter Storm Watch",
+   "id": "KMSO.WS.W.0006.2026",
+   "event": "Winter Storm Warning",
    "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Great Falls MT",
-   "areas": [
-    "East Glacier Park Region"
-   ],
-   "counties": [
-    "30035",
-    "30073"
-   ],
-   "sent": "2026-12-17T06:36:00Z",
-   "first_sent": "2026-12-16T19:17:00Z",
-   "onset": "2026-12-18T15:00:00Z",
-   "ends": "2026-12-19T15:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.685f76445ca09a8bb41ef95d2711d896b7b943d3.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -112.9905,
-     48.7057
-    ],
-    [
-     -112.2208,
-     48.2286
-    ]
-   ],
-   "lon": -112.606,
-   "lat": 48.467,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KMSO.WS.A.0007.2026",
-   "event": "Winter Storm Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
+   "urgency": "Expected",
+   "certainty": "Likely",
    "sender": "NWS Missoula MT",
    "areas": [
-    "Lower Clark Fork Region",
-    "Kootenai/Cabinet Region",
-    "Northern Clearwater Mountains",
+    "Bitterroot/Sapphire Mountains",
     "Southern Clearwater Mountains",
+    "Lower Clark Fork Region",
     "West Glacier Region"
    ],
    "counties": [
-    "16035",
     "16049",
     "30029",
+    "30039",
     "30047",
-    "30053",
     "30061",
     "30063",
+    "30081",
     "30089"
    ],
-   "sent": "2026-12-17T07:15:00Z",
-   "first_sent": "2026-12-16T21:34:00Z",
-   "onset": "2026-12-18T12:00:00Z",
+   "sent": "2026-12-17T19:32:00Z",
+   "first_sent": "2026-12-17T19:32:00Z",
+   "onset": "2026-12-19T18:00:00Z",
    "ends": "2026-12-21T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.72b830cc92181f6b8ad693e88fe9fb7b5aeabd99.001.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.70ab3ca78f53eab1d0d29463e64ff46c49e557b7.004.3",
    "geometry": null,
    "vtec": true,
    "points": [
-    [
-     -115.6535,
-     46.6726
-    ],
     [
      -115.4673,
      45.8496
@@ -3400,12 +3358,12 @@
      48.2954
     ],
     [
-     -114.0837,
-     47.6429
+     -113.4274,
+     46.396
     ],
     [
-     -115.4632,
-     48.5524
+     -114.0837,
+     47.6429
     ],
     [
      -115.0854,
@@ -3416,65 +3374,16 @@
      47.0273
     ],
     [
+     -114.1058,
+     46.0777
+    ],
+    [
      -115.1803,
      47.7565
     ]
    ],
-   "lon": -114.86,
-   "lat": 47.366,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KMSO.WS.A.0006.2026",
-   "event": "Winter Storm Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Missoula MT",
-   "areas": [
-    "Bitterroot/Sapphire Mountains",
-    "Potomac/Seeley Lake Region"
-   ],
-   "counties": [
-    "30039",
-    "30047",
-    "30063",
-    "30077",
-    "30081"
-   ],
-   "sent": "2026-12-17T07:15:00Z",
-   "first_sent": "2026-12-16T19:33:00Z",
-   "onset": "2026-12-19T00:00:00Z",
-   "ends": "2026-12-21T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.72b830cc92181f6b8ad693e88fe9fb7b5aeabd99.005.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -113.4274,
-     46.396
-    ],
-    [
-     -114.0837,
-     47.6429
-    ],
-    [
-     -113.8927,
-     47.0273
-    ],
-    [
-     -112.9311,
-     46.8442
-    ],
-    [
-     -114.1058,
-     46.0777
-    ]
-   ],
-   "lon": -113.688,
-   "lat": 46.798,
+   "lon": -114.412,
+   "lat": 47.022,
    "countries": [
     "US"
    ]
@@ -3811,6 +3720,96 @@
    ],
    "lon": -123.127,
    "lat": 42.573,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KMSO.WS.A.0008.2026",
+   "event": "Winter Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Missoula MT",
+   "areas": [
+    "Kootenai/Cabinet Region"
+   ],
+   "counties": [
+    "30029",
+    "30053",
+    "30089"
+   ],
+   "sent": "2026-12-17T19:32:00Z",
+   "first_sent": "2026-12-17T19:32:00Z",
+   "onset": "2026-12-20T12:00:00Z",
+   "ends": "2026-12-21T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.70ab3ca78f53eab1d0d29463e64ff46c49e557b7.005.3",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -114.0521,
+     48.2954
+    ],
+    [
+     -115.4632,
+     48.5524
+    ],
+    [
+     -115.1803,
+     47.7565
+    ]
+   ],
+   "lon": -114.899,
+   "lat": 48.201,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KTFX.WS.A.0012.2026",
+   "event": "Winter Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Great Falls MT",
+   "areas": [
+    "East Glacier Park Region",
+    "Southern Rocky Mountain Front"
+   ],
+   "counties": [
+    "30035",
+    "30049",
+    "30073",
+    "30099"
+   ],
+   "sent": "2026-12-17T19:34:00Z",
+   "first_sent": "2026-12-17T19:34:00Z",
+   "onset": "2026-12-19T18:00:00Z",
+   "ends": "2026-12-21T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.205402a8feffbd6e554de8bad32c0b549f8b4329.001.3",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -112.9905,
+     48.7057
+    ],
+    [
+     -112.3829,
+     47.1221
+    ],
+    [
+     -112.2208,
+     48.2286
+    ],
+    [
+     -112.2817,
+     47.819
+    ]
+   ],
+   "lon": -112.469,
+   "lat": 47.969,
    "countries": [
     "US"
    ]
