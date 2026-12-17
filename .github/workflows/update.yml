@@ -127,6 +127,11 @@ jobs:
       - name: Build site
         if: steps.tests.outcome == 'success'
         run: python tools/elements.py build
+      # The feed as it will be served, checked against the tradecraft contract (a NaN or Infinity makes a browser's
+      # JSON.parse refuse the whole file). A failure stops the deploy, so the last good site stays up.
+      - name: Lint the feed
+        if: steps.tests.outcome == 'success'
+        run: python doctrine/kit/tic.py lint site/data/feed.geojson --doctrine doctrine
       - uses: actions/configure-pages@v5
         if: steps.tests.outcome == 'success'
       - uses: actions/upload-pages-artifact@v3
