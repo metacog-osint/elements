@@ -3003,9 +3003,9 @@
    "certainty": "Likely",
    "sender": "NWS Cheyenne WY",
    "areas": [
-    "Central Laramie Range and Southwest Platte County",
     "South Laramie Range",
     "South Laramie Range Foothills",
+    "Central Laramie Range and Southwest Platte County",
     "North Snowy Range Foothills"
    ],
    "counties": [
@@ -3018,7 +3018,7 @@
    "first_sent": "2026-12-16T21:15:00Z",
    "onset": "2026-12-16T21:15:00Z",
    "ends": "2026-12-18T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.25194d364d3bfbe31b0e98d4510b0ea0640849f8.001.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.25194d364d3bfbe31b0e98d4510b0ea0640849f8.003.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -3383,77 +3383,6 @@
    ]
   },
   {
-   "id": "KOTX.WS.A.0009.2026",
-   "event": "Winter Storm Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Spokane WA",
-   "areas": [
-    "Central Panhandle Mountains",
-    "Northern Panhandle",
-    "Central Chelan County",
-    "Western Chelan County",
-    "Western Okanogan County"
-   ],
-   "counties": [
-    "16009",
-    "16017",
-    "16021",
-    "16055",
-    "16057",
-    "16079",
-    "53007",
-    "53047"
-   ],
-   "sent": "2026-12-17T05:34:00Z",
-   "first_sent": "2026-12-16T19:54:00Z",
-   "onset": "2026-12-18T00:00:00Z",
-   "ends": "2026-12-21T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.850843d04634433f07af6a1d6ee5437f90cbb4ff.001.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -116.6335,
-     47.2185
-    ],
-    [
-     -116.6274,
-     48.3246
-    ],
-    [
-     -116.5247,
-     48.7731
-    ],
-    [
-     -116.6959,
-     47.676
-    ],
-    [
-     -116.731,
-     46.8189
-    ],
-    [
-     -115.8851,
-     47.3477
-    ],
-    [
-     -120.619,
-     47.861
-    ],
-    [
-     -119.7422,
-     48.5485
-    ]
-   ],
-   "lon": -117.432,
-   "lat": 47.821,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KPDT.WS.A.0006.2026",
    "event": "Winter Storm Watch",
    "severity": "Severe",
@@ -3755,6 +3684,77 @@
    ],
    "lon": -121.964,
    "lat": 47.752,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KOTX.WS.A.0009.2026",
+   "event": "Winter Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Spokane WA",
+   "areas": [
+    "Central Chelan County",
+    "Western Chelan County",
+    "Western Okanogan County",
+    "Northern Panhandle",
+    "Central Panhandle Mountains"
+   ],
+   "counties": [
+    "16009",
+    "16017",
+    "16021",
+    "16055",
+    "16057",
+    "16079",
+    "53007",
+    "53047"
+   ],
+   "sent": "2026-12-17T10:50:00Z",
+   "first_sent": "2026-12-16T19:54:00Z",
+   "onset": "2026-12-18T00:00:00Z",
+   "ends": "2026-12-21T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.31c9704ad18cabff3b3e9ba5d15d6ac3c2707c82.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -116.6335,
+     47.2185
+    ],
+    [
+     -116.6274,
+     48.3246
+    ],
+    [
+     -116.5247,
+     48.7731
+    ],
+    [
+     -116.6959,
+     47.676
+    ],
+    [
+     -116.731,
+     46.8189
+    ],
+    [
+     -115.8851,
+     47.3477
+    ],
+    [
+     -120.619,
+     47.861
+    ],
+    [
+     -119.7422,
+     48.5485
+    ]
+   ],
+   "lon": -117.432,
+   "lat": 47.821,
    "countries": [
     "US"
    ]
