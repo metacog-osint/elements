@@ -3055,11 +3055,11 @@
    ]
   },
   {
-   "id": "KTFX.HW.A.0042.2026",
-   "event": "High Wind Watch",
+   "id": "KTFX.HW.W.0044.2026",
+   "event": "High Wind Warning",
    "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
+   "urgency": "Expected",
+   "certainty": "Likely",
    "sender": "NWS Great Falls MT",
    "areas": [
     "East Glacier Park Region",
@@ -3075,11 +3075,11 @@
     "30099",
     "30101"
    ],
-   "sent": "2026-12-16T18:22:00Z",
-   "first_sent": "2026-12-16T18:22:00Z",
+   "sent": "2026-12-17T06:26:00Z",
+   "first_sent": "2026-12-17T06:26:00Z",
    "onset": "2026-12-18T01:00:00Z",
-   "ends": "2026-12-19T03:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b2b3c296907291d01b0abca80c867b5968f880f0.001.1",
+   "ends": "2026-12-19T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.32e3221404ab90626bb7d6026c336c71f407bc56.001.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -3264,6 +3264,54 @@
    ],
    "lon": -105.112,
    "lat": 41.697,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KTFX.HW.A.0043.2026",
+   "event": "High Wind Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Great Falls MT",
+   "areas": [
+    "Eastern Toole and Liberty",
+    "Judith Basin County and Judith Gap"
+   ],
+   "counties": [
+    "30027",
+    "30045",
+    "30051",
+    "30101"
+   ],
+   "sent": "2026-12-17T06:26:00Z",
+   "first_sent": "2026-12-17T06:26:00Z",
+   "onset": "2026-12-18T12:00:00Z",
+   "ends": "2026-12-19T03:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.32e3221404ab90626bb7d6026c336c71f407bc56.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -109.233,
+     47.2218
+    ],
+    [
+     -110.3053,
+     47.0326
+    ],
+    [
+     -111.0369,
+     48.5597
+    ],
+    [
+     -111.7335,
+     48.6451
+    ]
+   ],
+   "lon": -110.577,
+   "lat": 47.865,
    "countries": [
     "US"
    ]
@@ -3660,10 +3708,10 @@
    "certainty": "Possible",
    "sender": "NWS Missoula MT",
    "areas": [
-    "Northern Clearwater Mountains",
-    "Southern Clearwater Mountains",
     "Kootenai/Cabinet Region",
     "Lower Clark Fork Region",
+    "Northern Clearwater Mountains",
+    "Southern Clearwater Mountains",
     "West Glacier Region"
    ],
    "counties": [
@@ -3680,7 +3728,7 @@
    "first_sent": "2026-12-16T21:34:00Z",
    "onset": "2026-12-18T12:00:00Z",
    "ends": "2026-12-21T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ab71e39a06d036d435f026f569526e3681bd21e9.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ab71e39a06d036d435f026f569526e3681bd21e9.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -3732,10 +3780,10 @@
    "sender": "NWS Spokane WA",
    "areas": [
     "Central Panhandle Mountains",
-    "Northern Panhandle",
     "Central Chelan County",
     "Western Chelan County",
-    "Western Okanogan County"
+    "Western Okanogan County",
+    "Northern Panhandle"
    ],
    "counties": [
     "16009",
