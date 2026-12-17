@@ -1086,66 +1086,6 @@
    ]
   },
   {
-   "id": "KBOX.FL.W.0016.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Boston/Norton MA",
-   "areas": [
-    "New London, CT",
-    "Washington, RI"
-   ],
-   "counties": [
-    "09011",
-    "44009"
-   ],
-   "sent": "2026-12-17T02:19:00Z",
-   "first_sent": "2026-12-17T02:19:00Z",
-   "onset": "2026-12-17T06:00:00Z",
-   "ends": "2026-12-18T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c439c379ed0f8f69f1197a25047ac17c9de7f804.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -71.89,
-       41.34
-      ],
-      [
-       -71.88,
-       41.44
-      ],
-      [
-       -71.77,
-       41.46
-      ],
-      [
-       -71.74,
-       41.35
-      ],
-      [
-       -71.89,
-       41.34
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -71.6203,
-     41.3968
-    ]
-   ],
-   "lon": -71.834,
-   "lat": 41.386,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KJAX.FL.W.0008.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -1637,6 +1577,66 @@
    ],
    "lon": -80.99,
    "lat": 33.904,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KBOX.FL.W.0016.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Boston/Norton MA",
+   "areas": [
+    "New London, CT",
+    "Washington, RI"
+   ],
+   "counties": [
+    "09011",
+    "44009"
+   ],
+   "sent": "2026-12-17T13:17:00Z",
+   "first_sent": "2026-12-17T02:19:00Z",
+   "onset": "2026-12-17T06:00:00Z",
+   "ends": "2026-12-18T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.96b684391a97ae8bd2eb6152ce7166680c8cd5da.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -71.89,
+       41.34
+      ],
+      [
+       -71.88,
+       41.44
+      ],
+      [
+       -71.77,
+       41.46
+      ],
+      [
+       -71.74,
+       41.35
+      ],
+      [
+       -71.89,
+       41.34
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -71.6203,
+     41.3968
+    ]
+   ],
+   "lon": -71.834,
+   "lat": 41.386,
    "countries": [
     "US"
    ]
@@ -3010,6 +3010,33 @@
    ]
   },
   {
+   "id": "PAFC.UP.W.5374.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "West of Barren Islands Including Kamishak Bay"
+   ],
+   "counties": [
+    "58730"
+   ],
+   "sent": "2026-12-17T13:10:00Z",
+   "first_sent": "2026-12-17T13:10:00Z",
+   "onset": "2026-12-18T14:00:00Z",
+   "ends": "2026-12-19T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4e890960d3adcc1338960acc1919ccad2540eaa0.015.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KTFX.HW.W.0044.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -3111,9 +3138,9 @@
    "certainty": "Likely",
    "sender": "NWS Cheyenne WY",
    "areas": [
-    "Central Laramie Range and Southwest Platte County",
     "South Laramie Range",
     "South Laramie Range Foothills",
+    "Central Laramie Range and Southwest Platte County",
     "North Snowy Range Foothills"
    ],
    "counties": [
@@ -3126,7 +3153,7 @@
    "first_sent": "2026-12-16T21:15:00Z",
    "onset": "2026-12-16T21:15:00Z",
    "ends": "2026-12-18T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.25194d364d3bfbe31b0e98d4510b0ea0640849f8.001.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.25194d364d3bfbe31b0e98d4510b0ea0640849f8.003.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -3822,6 +3849,60 @@
    ]
   },
   {
+   "id": "PAFC.SR.W.5381.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Shelikof Strait"
+   ],
+   "counties": [
+    "58738"
+   ],
+   "sent": "2026-12-17T13:10:00Z",
+   "first_sent": "2026-12-17T13:10:00Z",
+   "onset": "2026-12-18T14:00:00Z",
+   "ends": "2026-12-19T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4e890960d3adcc1338960acc1919ccad2540eaa0.022.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.5378.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Marmot Island To Sitkinak from 15 to 85 NM"
+   ],
+   "counties": [
+    "58734"
+   ],
+   "sent": "2026-12-17T13:10:00Z",
+   "first_sent": "2026-12-17T13:10:00Z",
+   "onset": "2026-12-18T14:00:00Z",
+   "ends": "2026-12-19T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4e890960d3adcc1338960acc1919ccad2540eaa0.019.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "PAJK.WS.W.0021.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -4130,10 +4211,10 @@
    "certainty": "Possible",
    "sender": "NWS Spokane WA",
    "areas": [
-    "Northern Panhandle",
     "Central Chelan County",
     "Western Chelan County",
     "Western Okanogan County",
+    "Northern Panhandle",
     "Central Panhandle Mountains"
    ],
    "counties": [
@@ -4150,7 +4231,7 @@
    "first_sent": "2026-12-16T19:54:00Z",
    "onset": "2026-12-18T00:00:00Z",
    "ends": "2026-12-21T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.31c9704ad18cabff3b3e9ba5d15d6ac3c2707c82.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.31c9704ad18cabff3b3e9ba5d15d6ac3c2707c82.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
