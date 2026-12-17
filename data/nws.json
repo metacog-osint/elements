@@ -72,11 +72,11 @@
    "counties": [
     "12011"
    ],
-   "sent": "2026-12-17T16:52:00Z",
+   "sent": "2026-12-17T18:00:00Z",
    "first_sent": "2026-12-17T16:52:00Z",
    "onset": "2026-12-17T16:52:00Z",
-   "ends": "2026-12-17T18:15:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0212194894f48c1bbf28e23ab4d4af7cf2cb9aa4.001.1",
+   "ends": "2026-12-17T19:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a711c8330d10afaa43e72ec529b2e2efbd5ccd11.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
@@ -900,78 +900,6 @@
    ]
   },
   {
-   "id": "KJAX.FL.W.0016.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Jacksonville FL",
-   "areas": [
-    "Columbia, FL",
-    "Gilchrist, FL"
-   ],
-   "counties": [
-    "12023",
-    "12041"
-   ],
-   "sent": "2026-12-17T15:49:00Z",
-   "first_sent": "2026-12-15T13:56:00Z",
-   "onset": "2026-12-18T18:00:00Z",
-   "ends": "2026-12-18T16:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4279e2f671bb11c197572c20358fc8864b027e3d.004.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -82.76,
-       29.93
-      ],
-      [
-       -82.68,
-       29.85
-      ],
-      [
-       -82.66,
-       29.84
-      ],
-      [
-       -82.66,
-       29.82
-      ],
-      [
-       -82.71,
-       29.82
-      ],
-      [
-       -82.79,
-       29.9
-      ],
-      [
-       -82.76,
-       29.93
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -82.6234,
-     30.2217
-    ],
-    [
-     -82.7958,
-     29.7235
-    ]
-   ],
-   "lon": -82.717,
-   "lat": 29.87,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KJAX.FL.W.0013.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -1111,6 +1039,78 @@
    ],
    "lon": -82.487,
    "lat": 29.937,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KJAX.FL.W.0016.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Jacksonville FL",
+   "areas": [
+    "Columbia, FL",
+    "Gilchrist, FL"
+   ],
+   "counties": [
+    "12023",
+    "12041"
+   ],
+   "sent": "2026-12-17T15:49:00Z",
+   "first_sent": "2026-12-15T13:56:00Z",
+   "onset": "2026-12-18T18:00:00Z",
+   "ends": "2026-12-18T16:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4279e2f671bb11c197572c20358fc8864b027e3d.004.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -82.76,
+       29.93
+      ],
+      [
+       -82.68,
+       29.85
+      ],
+      [
+       -82.66,
+       29.84
+      ],
+      [
+       -82.66,
+       29.82
+      ],
+      [
+       -82.71,
+       29.82
+      ],
+      [
+       -82.79,
+       29.9
+      ],
+      [
+       -82.76,
+       29.93
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -82.6234,
+     30.2217
+    ],
+    [
+     -82.7958,
+     29.7235
+    ]
+   ],
+   "lon": -82.717,
+   "lat": 29.87,
    "countries": [
     "US"
    ]
@@ -2561,6 +2561,51 @@
    ]
   },
   {
+   "id": "KBOI.HW.A.0002.2026",
+   "event": "High Wind Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Boise ID",
+   "areas": [
+    "Southwest Highlands",
+    "Owyhee Mountains",
+    "Harney County",
+    "Malheur County"
+   ],
+   "counties": [
+    "16073",
+    "41025",
+    "41045"
+   ],
+   "sent": "2026-12-17T17:56:00Z",
+   "first_sent": "2026-12-17T17:56:00Z",
+   "onset": "2026-12-20T18:00:00Z",
+   "ends": "2026-12-21T03:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0f52037df44086ed742bdbbb492f303542b587f6.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -116.1897,
+     42.5729
+    ],
+    [
+     -118.9872,
+     43.0644
+    ],
+    [
+     -117.6032,
+     43.1886
+    ]
+   ],
+   "lon": -117.593,
+   "lat": 42.942,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "PAFC.SR.W.4928.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -3058,6 +3103,109 @@
    ]
   },
   {
+   "id": "KSEW.WS.W.0007.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Seattle WA",
+   "areas": [
+    "Cascades of Whatcom and Skagit Counties",
+    "Cascades of Snohomish and Northern King Counties",
+    "Cascades of Southern King County",
+    "Cascades of Pierce and Lewis Counties"
+   ],
+   "counties": [
+    "53033",
+    "53041",
+    "53053",
+    "53057",
+    "53061",
+    "53073"
+   ],
+   "sent": "2026-12-17T17:41:00Z",
+   "first_sent": "2026-12-17T17:41:00Z",
+   "onset": "2026-12-18T00:00:00Z",
+   "ends": "2026-12-21T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.359e58bdf15002156f92baee272c52f94d4ce717.001.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -121.834,
+     47.4906
+    ],
+    [
+     -122.3774,
+     46.5801
+    ],
+    [
+     -122.1532,
+     47.0514
+    ],
+    [
+     -121.8158,
+     48.4933
+    ],
+    [
+     -121.765,
+     48.0549
+    ],
+    [
+     -121.8364,
+     48.8427
+    ]
+   ],
+   "lon": -121.964,
+   "lat": 47.752,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPDT.WS.W.0008.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Pendleton OR",
+   "areas": [
+    "Upper Slopes of the Eastern Washington Cascades Crest",
+    "Lower Slopes of the Eastern Washington Cascades Crest"
+   ],
+   "counties": [
+    "53037",
+    "53039",
+    "53077"
+   ],
+   "sent": "2026-12-17T17:42:00Z",
+   "first_sent": "2026-12-17T17:42:00Z",
+   "onset": "2026-12-18T12:00:00Z",
+   "ends": "2026-12-21T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.97f8cb803df2da79eb7474869fce207ccc236181.001.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -120.6767,
+     47.1244
+    ],
+    [
+     -120.7793,
+     45.8704
+    ],
+    [
+     -120.7401,
+     46.4566
+    ]
+   ],
+   "lon": -120.732,
+   "lat": 46.484,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KTFX.WS.A.0011.2026",
    "event": "Winter Storm Watch",
    "severity": "Severe",
@@ -3261,66 +3409,6 @@
    ]
   },
   {
-   "id": "KSEW.WS.A.0009.2026",
-   "event": "Winter Storm Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Seattle WA",
-   "areas": [
-    "Cascades of Whatcom and Skagit Counties",
-    "Cascades of Snohomish and Northern King Counties",
-    "Cascades of Southern King County",
-    "Cascades of Pierce and Lewis Counties"
-   ],
-   "counties": [
-    "53033",
-    "53041",
-    "53053",
-    "53057",
-    "53061",
-    "53073"
-   ],
-   "sent": "2026-12-17T08:05:00Z",
-   "first_sent": "2026-12-16T20:29:00Z",
-   "onset": "2026-12-18T00:00:00Z",
-   "ends": "2026-12-21T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4c7804de73928d5fd67d1b1688ae0886496319e0.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -121.834,
-     47.4906
-    ],
-    [
-     -122.3774,
-     46.5801
-    ],
-    [
-     -122.1532,
-     47.0514
-    ],
-    [
-     -121.8158,
-     48.4933
-    ],
-    [
-     -121.765,
-     48.0549
-    ],
-    [
-     -121.8364,
-     48.8427
-    ]
-   ],
-   "lon": -121.964,
-   "lat": 47.752,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KOTX.WS.A.0009.2026",
    "event": "Winter Storm Watch",
    "severity": "Severe",
@@ -3328,10 +3416,10 @@
    "certainty": "Possible",
    "sender": "NWS Spokane WA",
    "areas": [
-    "Northern Panhandle",
     "Central Chelan County",
     "Western Chelan County",
     "Western Okanogan County",
+    "Northern Panhandle",
     "Central Panhandle Mountains"
    ],
    "counties": [
@@ -3348,7 +3436,7 @@
    "first_sent": "2026-12-16T19:54:00Z",
    "onset": "2026-12-18T00:00:00Z",
    "ends": "2026-12-21T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.31c9704ad18cabff3b3e9ba5d15d6ac3c2707c82.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.31c9704ad18cabff3b3e9ba5d15d6ac3c2707c82.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -3462,23 +3550,18 @@
    "certainty": "Possible",
    "sender": "NWS Pendleton OR",
    "areas": [
-    "East Slopes of the Oregon Cascades",
-    "Upper Slopes of the Eastern Washington Cascades Crest",
-    "Lower Slopes of the Eastern Washington Cascades Crest"
+    "East Slopes of the Oregon Cascades"
    ],
    "counties": [
     "41017",
     "41031",
-    "41065",
-    "53037",
-    "53039",
-    "53077"
+    "41065"
    ],
-   "sent": "2026-12-17T17:29:00Z",
+   "sent": "2026-12-17T17:42:00Z",
    "first_sent": "2026-12-16T19:57:00Z",
-   "onset": "2026-12-18T12:00:00Z",
+   "onset": "2026-12-20T12:00:00Z",
    "ends": "2026-12-22T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d369b92be953bb57ac2a1c5e2d167cbf28fd2ed8.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.97f8cb803df2da79eb7474869fce207ccc236181.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -3493,22 +3576,10 @@
     [
      -121.1651,
      45.1645
-    ],
-    [
-     -120.6767,
-     47.1244
-    ],
-    [
-     -120.7793,
-     45.8704
-    ],
-    [
-     -120.7401,
-     46.4566
     ]
    ],
-   "lon": -120.961,
-   "lat": 45.529,
+   "lon": -121.19,
+   "lat": 44.575,
    "countries": [
     "US"
    ]
