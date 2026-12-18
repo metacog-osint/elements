@@ -1,38 +1,6 @@
 {
  "records": [
   {
-   "id": "PAFC.BZ.W.0015.2026",
-   "event": "Blizzard Warning",
-   "severity": "Extreme",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "Aleutians East Borough"
-   ],
-   "counties": [
-    "02013"
-   ],
-   "sent": "2026-12-18T02:52:00Z",
-   "first_sent": "2026-12-16T12:46:00Z",
-   "onset": "2026-12-16T21:00:00Z",
-   "ends": "2026-12-18T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9ea86c6cd2635e9006acb4e60c1ca3eeda78b104.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -161.9975,
-     55.245
-    ]
-   ],
-   "lon": -161.998,
-   "lat": 55.245,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KCAE.FL.W.0005.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -1373,6 +1341,72 @@
    ]
   },
   {
+   "id": "KSEW.FL.W.0043.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Seattle WA",
+   "areas": [
+    "Mason, WA"
+   ],
+   "counties": [
+    "53045"
+   ],
+   "sent": "2026-12-18T05:51:00Z",
+   "first_sent": "2026-12-18T05:51:00Z",
+   "onset": "2026-12-18T08:12:00Z",
+   "ends": "2026-12-19T04:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6cf5d2a2d9789d6292a0136f910ee24c53f45b13.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -123.1,
+       47.33
+      ],
+      [
+       -123.16,
+       47.28
+      ],
+      [
+       -123.33,
+       47.33
+      ],
+      [
+       -123.25,
+       47.34
+      ],
+      [
+       -123.19,
+       47.32
+      ],
+      [
+       -123.15,
+       47.35
+      ],
+      [
+       -123.1,
+       47.33
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -123.1731,
+     47.3508
+    ]
+   ],
+   "lon": -123.183,
+   "lat": 47.326,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KSEW.FA.A.0016.2026",
    "event": "Flood Watch",
    "severity": "Severe",
@@ -1942,51 +1976,6 @@
    ],
    "lon": -117.593,
    "lat": 42.942,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KBYZ.HW.A.0019.2026",
-   "event": "High Wind Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Billings MT",
-   "areas": [
-    "Judith Gap",
-    "Northern Sweet Grass",
-    "Melville Foothills",
-    "Southern Wheatland"
-   ],
-   "counties": [
-    "30037",
-    "30097",
-    "30107"
-   ],
-   "sent": "2026-12-17T19:43:00Z",
-   "first_sent": "2026-12-17T11:54:00Z",
-   "onset": "2026-12-18T12:00:00Z",
-   "ends": "2026-12-19T03:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5f145f8e220a21a77ddde66d8b3f50286f06c615.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -109.1746,
-     46.3806
-    ],
-    [
-     -109.9448,
-     45.8113
-    ],
-    [
-     -109.8577,
-     46.497
-    ]
-   ],
-   "lon": -109.659,
-   "lat": 46.23,
    "countries": [
     "US"
    ]
@@ -2723,49 +2712,6 @@
    ]
   },
   {
-   "id": "KPDT.WS.W.0008.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Pendleton OR",
-   "areas": [
-    "Upper Slopes of the Eastern Washington Cascades Crest",
-    "Lower Slopes of the Eastern Washington Cascades Crest"
-   ],
-   "counties": [
-    "53037",
-    "53039",
-    "53077"
-   ],
-   "sent": "2026-12-17T22:43:00Z",
-   "first_sent": "2026-12-17T17:42:00Z",
-   "onset": "2026-12-18T12:00:00Z",
-   "ends": "2026-12-21T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.87ec7cfac11faf1547dcabd503d52b4f9d9fc6b4.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -120.6767,
-     47.1244
-    ],
-    [
-     -120.7793,
-     45.8704
-    ],
-    [
-     -120.7401,
-     46.4566
-    ]
-   ],
-   "lon": -120.732,
-   "lat": 46.484,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KPQR.WS.W.0006.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -2803,6 +2749,60 @@
    ],
    "lon": -122.373,
    "lat": 45.998,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPDT.WS.W.0008.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Pendleton OR",
+   "areas": [
+    "Upper Slopes of the Eastern Washington Cascades Crest",
+    "Lower Slopes of the Eastern Washington Cascades Crest",
+    "Northwest Blue Mountains"
+   ],
+   "counties": [
+    "53013",
+    "53037",
+    "53039",
+    "53071",
+    "53077"
+   ],
+   "sent": "2026-12-18T05:46:00Z",
+   "first_sent": "2026-12-17T17:42:00Z",
+   "onset": "2026-12-18T12:00:00Z",
+   "ends": "2026-12-21T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ffad6215e41e22a895f17adf71edb924d7c1f2d8.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -117.9116,
+     46.2929
+    ],
+    [
+     -120.6767,
+     47.1244
+    ],
+    [
+     -120.7793,
+     45.8704
+    ],
+    [
+     -118.4804,
+     46.2546
+    ],
+    [
+     -120.7401,
+     46.4566
+    ]
+   ],
+   "lon": -119.718,
+   "lat": 46.4,
    "countries": [
     "US"
    ]
@@ -3132,48 +3132,6 @@
    ]
   },
   {
-   "id": "KPDT.WS.A.0006.2026",
-   "event": "Winter Storm Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Pendleton OR",
-   "areas": [
-    "East Slopes of the Oregon Cascades"
-   ],
-   "counties": [
-    "41017",
-    "41031",
-    "41065"
-   ],
-   "sent": "2026-12-17T22:43:00Z",
-   "first_sent": "2026-12-16T19:57:00Z",
-   "onset": "2026-12-20T12:00:00Z",
-   "ends": "2026-12-22T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.87ec7cfac11faf1547dcabd503d52b4f9d9fc6b4.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -121.2256,
-     43.9151
-    ],
-    [
-     -121.1786,
-     44.6452
-    ],
-    [
-     -121.1651,
-     45.1645
-    ]
-   ],
-   "lon": -121.19,
-   "lat": 44.575,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KPQR.WS.A.0007.2026",
    "event": "Winter Storm Watch",
    "severity": "Severe",
@@ -3322,6 +3280,48 @@
    ],
    "lon": -112.469,
    "lat": 47.969,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPDT.WS.A.0006.2026",
+   "event": "Winter Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Pendleton OR",
+   "areas": [
+    "East Slopes of the Oregon Cascades"
+   ],
+   "counties": [
+    "41017",
+    "41031",
+    "41065"
+   ],
+   "sent": "2026-12-18T05:46:00Z",
+   "first_sent": "2026-12-16T19:57:00Z",
+   "onset": "2026-12-20T12:00:00Z",
+   "ends": "2026-12-22T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ffad6215e41e22a895f17adf71edb924d7c1f2d8.004.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -121.2256,
+     43.9151
+    ],
+    [
+     -121.1786,
+     44.6452
+    ],
+    [
+     -121.1651,
+     45.1645
+    ]
+   ],
+   "lon": -121.19,
+   "lat": 44.575,
    "countries": [
     "US"
    ]
