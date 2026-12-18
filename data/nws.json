@@ -2154,38 +2154,6 @@
    ]
   },
   {
-   "id": "KHNX.HW.W.0005.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Hanford CA",
-   "areas": [
-    "Mojave Desert Slopes"
-   ],
-   "counties": [
-    "06029"
-   ],
-   "sent": "2026-12-18T11:52:00Z",
-   "first_sent": "2026-12-18T11:52:00Z",
-   "onset": "2026-12-21T00:00:00Z",
-   "ends": "2026-12-22T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8cf0e2cd7adcec024f798e962bb4aa8f67d35835.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -118.7295,
-     35.3466
-    ]
-   ],
-   "lon": -118.73,
-   "lat": 35.347,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KTFX.HW.W.0044.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -2368,6 +2336,38 @@
    ],
    "lon": -117.593,
    "lat": 42.942,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KHNX.HW.W.0005.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Hanford CA",
+   "areas": [
+    "Mojave Desert Slopes"
+   ],
+   "counties": [
+    "06029"
+   ],
+   "sent": "2026-12-18T19:34:00Z",
+   "first_sent": "2026-12-18T11:52:00Z",
+   "onset": "2026-12-21T00:00:00Z",
+   "ends": "2026-12-22T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a3a7501b4c9d6385fbae5910cd6457b6ac161633.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -118.7295,
+     35.3466
+    ]
+   ],
+   "lon": -118.73,
+   "lat": 35.347,
    "countries": [
     "US"
    ]
@@ -3310,15 +3310,15 @@
    "certainty": "Likely",
    "sender": "NWS Portland OR",
    "areas": [
-    "North Oregon Coast Range",
     "North Oregon Cascades",
     "Cascades of Marion and Linn Counties",
     "Cascades of Lane County",
+    "North Oregon Coast Range",
+    "South Washington Cascades",
     "West Columbia River Gorge of Oregon above 500 ft",
     "Clackamas County Cascade Foothills",
     "Cascade Foothills of Marion and Linn Counties",
-    "Lane County Cascade Foothills",
-    "South Washington Cascades"
+    "Lane County Cascade Foothills"
    ],
    "counties": [
     "41005",
@@ -3336,11 +3336,11 @@
     "53015",
     "53059"
    ],
-   "sent": "2026-12-18T19:04:00Z",
+   "sent": "2026-12-18T19:21:00Z",
    "first_sent": "2026-12-17T18:45:00Z",
    "onset": "2026-12-18T12:00:00Z",
    "ends": "2026-12-22T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ca389626af2f21f7b1cccc322c9d0826e67881f6.001.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.31e55eb4c2f35016e2080e1e534816cc8d983a8b.004.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -3403,6 +3403,48 @@
    ],
    "lon": -122.74,
    "lat": 45.411,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KRIW.WS.W.0008.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Riverton WY",
+   "areas": [
+    "Absaroka Mountains"
+   ],
+   "counties": [
+    "56013",
+    "56017",
+    "56029"
+   ],
+   "sent": "2026-12-18T19:27:00Z",
+   "first_sent": "2026-12-18T19:27:00Z",
+   "onset": "2026-12-19T00:00:00Z",
+   "ends": "2026-12-20T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8af4d62e15a981662691d5c30c7afc4fded53fad.001.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -108.6089,
+     43.0548
+    ],
+    [
+     -108.4351,
+     43.7202
+    ],
+    [
+     -109.5936,
+     44.4924
+    ]
+   ],
+   "lon": -108.879,
+   "lat": 43.756,
    "countries": [
     "US"
    ]
@@ -3551,95 +3593,6 @@
    ],
    "lon": -109.722,
    "lat": 45.539,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KRIW.WS.A.0010.2026",
-   "event": "Winter Storm Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Riverton WY",
-   "areas": [
-    "Absaroka Mountains"
-   ],
-   "counties": [
-    "56013",
-    "56017",
-    "56029"
-   ],
-   "sent": "2026-12-18T06:27:00Z",
-   "first_sent": "2026-12-18T06:27:00Z",
-   "onset": "2026-12-19T00:00:00Z",
-   "ends": "2026-12-20T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a366541eccf0777094fe87e4ec4609a82bb8aa2e.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -108.6089,
-     43.0548
-    ],
-    [
-     -108.4351,
-     43.7202
-    ],
-    [
-     -109.5936,
-     44.4924
-    ]
-   ],
-   "lon": -108.879,
-   "lat": 43.756,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KEKA.WS.A.0005.2026",
-   "event": "Winter Storm Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Eureka CA",
-   "areas": [
-    "Northeastern Interior Humboldt",
-    "Southeastern Interior Humboldt",
-    "Southern Trinity",
-    "Northwestern and Central Trinity",
-    "Northeastern Trinity",
-    "Interior Del Norte"
-   ],
-   "counties": [
-    "06015",
-    "06023",
-    "06105"
-   ],
-   "sent": "2026-12-18T07:18:00Z",
-   "first_sent": "2026-12-17T20:53:00Z",
-   "onset": "2026-12-20T12:00:00Z",
-   "ends": "2026-12-22T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.31ec561ac7d4f6b1887feed729b987b463dff5b0.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -123.981,
-     41.7499
-    ],
-    [
-     -123.9262,
-     40.7067
-    ],
-    [
-     -123.1147,
-     40.6479
-    ]
-   ],
-   "lon": -123.674,
-   "lat": 41.035,
    "countries": [
     "US"
    ]
@@ -3911,25 +3864,31 @@
    "certainty": "Possible",
    "sender": "NWS Portland OR",
    "areas": [
-    "Central Oregon Coast Range"
+    "Central Oregon Coast Range",
+    "Upper Hood River Valley"
    ],
    "counties": [
     "41003",
+    "41027",
     "41039",
     "41041",
     "41053"
    ],
-   "sent": "2026-12-18T19:04:00Z",
+   "sent": "2026-12-18T19:21:00Z",
    "first_sent": "2026-12-17T18:45:00Z",
    "onset": "2026-12-20T12:00:00Z",
    "ends": "2026-12-22T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ca389626af2f21f7b1cccc322c9d0826e67881f6.005.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.31e55eb4c2f35016e2080e1e534816cc8d983a8b.006.1",
    "geometry": null,
    "vtec": true,
    "points": [
     [
      -123.4247,
      44.4939
+    ],
+    [
+     -121.656,
+     45.5118
     ],
     [
      -122.8976,
@@ -3944,8 +3903,55 @@
      44.9004
     ]
    ],
-   "lon": -123.408,
-   "lat": 44.491,
+   "lon": -123.058,
+   "lat": 44.695,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KEKA.WS.A.0005.2026",
+   "event": "Winter Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Eureka CA",
+   "areas": [
+    "Northeastern Trinity",
+    "Southeastern Interior Humboldt",
+    "Interior Del Norte",
+    "Southern Trinity",
+    "Northwestern and Central Trinity",
+    "Northeastern Interior Humboldt"
+   ],
+   "counties": [
+    "06015",
+    "06023",
+    "06105"
+   ],
+   "sent": "2026-12-18T19:22:00Z",
+   "first_sent": "2026-12-17T20:53:00Z",
+   "onset": "2026-12-20T12:00:00Z",
+   "ends": "2026-12-22T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4d07c3c522bd75d77042306a5cac76f963a77b12.005.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -123.981,
+     41.7499
+    ],
+    [
+     -123.9262,
+     40.7067
+    ],
+    [
+     -123.1147,
+     40.6479
+    ]
+   ],
+   "lon": -123.674,
+   "lat": 41.035,
    "countries": [
     "US"
    ]
