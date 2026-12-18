@@ -229,6 +229,74 @@
    ]
   },
   {
+   "id": "KJAX.FL.W.0018.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Jacksonville FL",
+   "areas": [
+    "Alachua, FL",
+    "Columbia, FL"
+   ],
+   "counties": [
+    "12001",
+    "12023"
+   ],
+   "sent": "2026-12-18T01:37:00Z",
+   "first_sent": "2026-12-17T02:45:00Z",
+   "onset": "2026-12-19T02:00:00Z",
+   "ends": "2026-12-19T01:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.211fa2347db5a4ef77ba7307950c7283bf4a17e5.002.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -82.66,
+       29.84
+      ],
+      [
+       -82.61,
+       29.87
+      ],
+      [
+       -82.57,
+       29.87
+      ],
+      [
+       -82.62,
+       29.82
+      ],
+      [
+       -82.66,
+       29.82
+      ],
+      [
+       -82.66,
+       29.84
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -82.3572,
+     29.6757
+    ],
+    [
+     -82.6234,
+     30.2217
+    ]
+   ],
+   "lon": -82.63,
+   "lat": 29.843,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KJAX.FL.W.0009.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -296,74 +364,6 @@
    ],
    "lon": -82.487,
    "lat": 29.937,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KJAX.FL.W.0018.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Jacksonville FL",
-   "areas": [
-    "Alachua, FL",
-    "Columbia, FL"
-   ],
-   "counties": [
-    "12001",
-    "12023"
-   ],
-   "sent": "2026-12-18T01:37:00Z",
-   "first_sent": "2026-12-17T02:45:00Z",
-   "onset": "2026-12-19T02:00:00Z",
-   "ends": "2026-12-19T01:45:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.211fa2347db5a4ef77ba7307950c7283bf4a17e5.002.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -82.66,
-       29.84
-      ],
-      [
-       -82.61,
-       29.87
-      ],
-      [
-       -82.57,
-       29.87
-      ],
-      [
-       -82.62,
-       29.82
-      ],
-      [
-       -82.66,
-       29.82
-      ],
-      [
-       -82.66,
-       29.84
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -82.3572,
-     29.6757
-    ],
-    [
-     -82.6234,
-     30.2217
-    ]
-   ],
-   "lon": -82.63,
-   "lat": 29.843,
    "countries": [
     "US"
    ]
@@ -580,268 +580,6 @@
    ],
    "lon": -83.349,
    "lat": 29.74,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KTBW.FL.W.0023.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Tampa Bay Ruskin FL",
-   "areas": [
-    "DeSoto, FL"
-   ],
-   "counties": [
-    "12027"
-   ],
-   "sent": "2026-12-18T02:19:00Z",
-   "first_sent": "2026-12-15T15:28:00Z",
-   "onset": "2026-12-16T02:41:00Z",
-   "ends": "2026-12-20T21:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1fdfa8226aef7ef76fd7bff02bd7eaacb95d7d04.004.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -81.94,
-       27.26
-      ],
-      [
-       -81.98,
-       27.08
-      ],
-      [
-       -82.02,
-       27.08
-      ],
-      [
-       -82.01,
-       27.26
-      ],
-      [
-       -81.94,
-       27.26
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -81.8063,
-     27.1906
-    ]
-   ],
-   "lon": -81.978,
-   "lat": 27.188,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KTBW.FL.W.0021.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Tampa Bay Ruskin FL",
-   "areas": [
-    "Hillsborough, FL"
-   ],
-   "counties": [
-    "12057"
-   ],
-   "sent": "2026-12-18T02:19:00Z",
-   "first_sent": "2026-12-14T14:12:00Z",
-   "onset": "2026-12-16T07:12:00Z",
-   "ends": "2026-12-18T16:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1fdfa8226aef7ef76fd7bff02bd7eaacb95d7d04.005.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -82.31,
-       27.63
-      ],
-      [
-       -82.43,
-       27.64
-      ],
-      [
-       -82.43,
-       27.7
-      ],
-      [
-       -82.31,
-       27.7
-      ],
-      [
-       -82.31,
-       27.63
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -82.38,
-     27.8932
-    ]
-   ],
-   "lon": -82.358,
-   "lat": 27.66,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KTBW.FL.W.0024.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Tampa Bay Ruskin FL",
-   "areas": [
-    "DeSoto, FL"
-   ],
-   "counties": [
-    "12027"
-   ],
-   "sent": "2026-12-18T02:19:00Z",
-   "first_sent": "2026-12-14T14:12:00Z",
-   "onset": "2026-12-16T20:24:00Z",
-   "ends": "2026-12-22T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1fdfa8226aef7ef76fd7bff02bd7eaacb95d7d04.003.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -81.79,
-       27.35
-      ],
-      [
-       -81.89,
-       27.14
-      ],
-      [
-       -81.97,
-       27.04
-      ],
-      [
-       -82.02,
-       27.04
-      ],
-      [
-       -81.86,
-       27.35
-      ],
-      [
-       -81.79,
-       27.35
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -81.8063,
-     27.1906
-    ]
-   ],
-   "lon": -81.887,
-   "lat": 27.212,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KTBW.FL.W.0030.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Tampa Bay Ruskin FL",
-   "areas": [
-    "Hernando, FL",
-    "Sumter, FL"
-   ],
-   "counties": [
-    "12053",
-    "12119"
-   ],
-   "sent": "2026-12-18T02:19:00Z",
-   "first_sent": "2026-12-16T20:54:00Z",
-   "onset": "2026-12-16T20:54:00Z",
-   "ends": "2026-12-23T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1fdfa8226aef7ef76fd7bff02bd7eaacb95d7d04.002.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -82.2,
-       28.57
-      ],
-      [
-       -82.19,
-       28.57
-      ],
-      [
-       -82.17,
-       28.56
-      ],
-      [
-       -82.16,
-       28.56
-      ],
-      [
-       -82.15,
-       28.57
-      ],
-      [
-       -82.14,
-       28.56
-      ],
-      [
-       -82.14,
-       28.57
-      ],
-      [
-       -82.16,
-       28.58
-      ],
-      [
-       -82.19,
-       28.58
-      ],
-      [
-       -82.2,
-       28.57
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -82.526,
-     28.556
-    ],
-    [
-     -82.0696,
-     28.7133
-    ]
-   ],
-   "lon": -82.17,
-   "lat": 28.569,
    "countries": [
     "US"
    ]
@@ -1337,109 +1075,321 @@
    ]
   },
   {
-   "id": "PAFC.UP.W.8313.2026",
-   "event": "Heavy Freezing Spray Warning",
+   "id": "KTBW.FL.W.0031.2026",
+   "event": "Flood Warning",
    "severity": "Severe",
    "urgency": "Expected",
    "certainty": "Likely",
-   "sender": "NWS Anchorage AK",
+   "sender": "NWS Tampa Bay Ruskin FL",
    "areas": [
-    "Kuskokwim Delta and Etolin Strait out to 15 NM"
+    "Pasco, FL"
    ],
    "counties": [
-    "58763"
+    "12101"
    ],
-   "sent": "2026-12-16T23:33:00Z",
-   "first_sent": "2026-12-16T23:33:00Z",
-   "onset": "2026-12-17T14:00:00Z",
-   "ends": "2026-12-18T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6ec7d2a763f92e5d37f10b485f78aec3ecb2fa94.034.2",
-   "geometry": null,
+   "sent": "2026-12-18T13:44:00Z",
+   "first_sent": "2026-12-18T13:44:00Z",
+   "onset": "2026-12-18T18:00:00Z",
+   "ends": "2026-12-21T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e2deecc48c027095c2e2f0622880aa77c6d35cb7.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -82.34,
+       28.19
+      ],
+      [
+       -82.34,
+       28.14
+      ],
+      [
+       -82.4,
+       28.14
+      ],
+      [
+       -82.4,
+       28.19
+      ],
+      [
+       -82.34,
+       28.19
+      ]
+     ]
+    ]
+   },
    "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
+   "points": [
+    [
+     -82.5024,
+     28.3047
+    ]
+   ],
+   "lon": -82.364,
+   "lat": 28.17,
    "countries": [
     "US"
    ]
   },
   {
-   "id": "PAFC.UP.W.8311.2026",
-   "event": "Heavy Freezing Spray Warning",
+   "id": "KTBW.FL.W.0030.2026",
+   "event": "Flood Warning",
    "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Anchorage AK",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Tampa Bay Ruskin FL",
    "areas": [
-    "Bristol Bay from Cape Chichagof to Cape Pierce out to 15 NM"
+    "Hernando, FL",
+    "Sumter, FL"
    ],
    "counties": [
-    "58762"
+    "12053",
+    "12119"
    ],
-   "sent": "2026-12-16T23:33:00Z",
-   "first_sent": "2026-12-16T23:33:00Z",
-   "onset": "2026-12-17T14:00:00Z",
-   "ends": "2026-12-18T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6ec7d2a763f92e5d37f10b485f78aec3ecb2fa94.033.2",
-   "geometry": null,
+   "sent": "2026-12-18T13:45:00Z",
+   "first_sent": "2026-12-16T20:54:00Z",
+   "onset": "2026-12-16T20:54:00Z",
+   "ends": "2026-12-23T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.53d596fb1ee0883299d993eaa23768176935ed14.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -82.2,
+       28.57
+      ],
+      [
+       -82.19,
+       28.57
+      ],
+      [
+       -82.17,
+       28.56
+      ],
+      [
+       -82.16,
+       28.56
+      ],
+      [
+       -82.15,
+       28.57
+      ],
+      [
+       -82.14,
+       28.56
+      ],
+      [
+       -82.14,
+       28.57
+      ],
+      [
+       -82.16,
+       28.58
+      ],
+      [
+       -82.19,
+       28.58
+      ],
+      [
+       -82.2,
+       28.57
+      ]
+     ]
+    ]
+   },
    "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
+   "points": [
+    [
+     -82.526,
+     28.556
+    ],
+    [
+     -82.0696,
+     28.7133
+    ]
+   ],
+   "lon": -82.17,
+   "lat": 28.569,
    "countries": [
     "US"
    ]
   },
   {
-   "id": "PAFG.UP.W.7317.2026",
-   "event": "Heavy Freezing Spray Warning",
+   "id": "KTBW.FL.W.0024.2026",
+   "event": "Flood Warning",
    "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Fairbanks AK",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Tampa Bay Ruskin FL",
    "areas": [
-    "Southwest of Saint Lawrence Island from 15 to 100 NM"
+    "DeSoto, FL"
    ],
    "counties": [
-    "58851"
+    "12027"
    ],
-   "sent": "2026-12-17T12:46:00Z",
-   "first_sent": "2026-12-17T12:46:00Z",
-   "onset": "2026-12-18T02:00:00Z",
-   "ends": "2026-12-18T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f0ace1b3b74f1a6ece2759239749023f37e8a4bb.014.2",
-   "geometry": null,
+   "sent": "2026-12-18T13:45:00Z",
+   "first_sent": "2026-12-14T14:12:00Z",
+   "onset": "2026-12-16T20:24:00Z",
+   "ends": "2026-12-22T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.806c630030a45b994ce85c9ed29cfa3001baa418.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -81.79,
+       27.35
+      ],
+      [
+       -81.89,
+       27.14
+      ],
+      [
+       -81.97,
+       27.04
+      ],
+      [
+       -82.02,
+       27.04
+      ],
+      [
+       -81.86,
+       27.35
+      ],
+      [
+       -81.79,
+       27.35
+      ]
+     ]
+    ]
+   },
    "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
+   "points": [
+    [
+     -81.8063,
+     27.1906
+    ]
+   ],
+   "lon": -81.887,
+   "lat": 27.212,
    "countries": [
     "US"
    ]
   },
   {
-   "id": "PAFC.UP.W.6917.2026",
-   "event": "Heavy Freezing Spray Warning",
+   "id": "KTBW.FL.W.0021.2026",
+   "event": "Flood Warning",
    "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Anchorage AK",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Tampa Bay Ruskin FL",
    "areas": [
-    "Bristol Bay from Cape Chichagof to Cape Pierce out to 15 NM"
+    "Hillsborough, FL"
    ],
    "counties": [
-    "58762"
+    "12057"
    ],
-   "sent": "2026-12-17T13:01:00Z",
-   "first_sent": "2026-12-17T13:01:00Z",
-   "onset": "2026-12-17T13:00:00Z",
-   "ends": "2026-12-18T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b4a5a0591ee75ee132e8d167796b4dfed85cf1eb.033.2",
-   "geometry": null,
+   "sent": "2026-12-18T13:47:00Z",
+   "first_sent": "2026-12-14T14:12:00Z",
+   "onset": "2026-12-16T07:12:00Z",
+   "ends": "2026-12-18T22:08:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.15fa325354a85695e54c5c23582643e6a11011c5.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -82.31,
+       27.63
+      ],
+      [
+       -82.43,
+       27.64
+      ],
+      [
+       -82.43,
+       27.7
+      ],
+      [
+       -82.31,
+       27.7
+      ],
+      [
+       -82.31,
+       27.63
+      ]
+     ]
+    ]
+   },
    "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
+   "points": [
+    [
+     -82.38,
+     27.8932
+    ]
+   ],
+   "lon": -82.358,
+   "lat": 27.66,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KTBW.FL.W.0023.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Tampa Bay Ruskin FL",
+   "areas": [
+    "DeSoto, FL"
+   ],
+   "counties": [
+    "12027"
+   ],
+   "sent": "2026-12-18T13:47:00Z",
+   "first_sent": "2026-12-15T15:28:00Z",
+   "onset": "2026-12-16T02:41:00Z",
+   "ends": "2026-12-20T21:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ed0901465bfdc7325dc809e6e6180a15b6d15d08.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -81.94,
+       27.26
+      ],
+      [
+       -81.98,
+       27.08
+      ],
+      [
+       -82.02,
+       27.08
+      ],
+      [
+       -82.01,
+       27.26
+      ],
+      [
+       -81.94,
+       27.26
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -81.8063,
+     27.1906
+    ]
+   ],
+   "lon": -81.978,
+   "lat": 27.188,
    "countries": [
     "US"
    ]
@@ -1462,141 +1412,6 @@
    "onset": "2026-12-18T14:00:00Z",
    "ends": "2026-12-19T02:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4e890960d3adcc1338960acc1919ccad2540eaa0.015.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "PAFC.UP.W.3481.2026",
-   "event": "Heavy Freezing Spray Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "Kuskokwim Delta and Etolin Strait out to 15 NM"
-   ],
-   "counties": [
-    "58763"
-   ],
-   "sent": "2026-12-17T23:04:00Z",
-   "first_sent": "2026-12-17T23:04:00Z",
-   "onset": "2026-12-18T02:00:00Z",
-   "ends": "2026-12-18T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.91af3b76def8e634a3d51f4d497149fcb8c79252.034.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "PAFC.UP.W.3479.2026",
-   "event": "Heavy Freezing Spray Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "Bristol Bay from Cape Chichagof to Cape Pierce out to 15 NM"
-   ],
-   "counties": [
-    "58762"
-   ],
-   "sent": "2026-12-17T23:04:00Z",
-   "first_sent": "2026-12-17T23:04:00Z",
-   "onset": "2026-12-18T02:00:00Z",
-   "ends": "2026-12-18T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.91af3b76def8e634a3d51f4d497149fcb8c79252.033.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "PAFG.UP.W.7260.2026",
-   "event": "Heavy Freezing Spray Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Fairbanks AK",
-   "areas": [
-    "South Side of Saint Lawrence Island out to 15 NM"
-   ],
-   "counties": [
-    "58816"
-   ],
-   "sent": "2026-12-18T00:49:00Z",
-   "first_sent": "2026-12-18T00:49:00Z",
-   "onset": "2026-12-18T02:00:00Z",
-   "ends": "2026-12-18T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.19665306cd1234b3b20f79f817aedc11ccb05b8b.011.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "PAFG.UP.W.7261.2026",
-   "event": "Heavy Freezing Spray Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Fairbanks AK",
-   "areas": [
-    "Southwest of Saint Lawrence Island from 15 to 100 NM"
-   ],
-   "counties": [
-    "58851"
-   ],
-   "sent": "2026-12-18T00:49:00Z",
-   "first_sent": "2026-12-18T00:49:00Z",
-   "onset": "2026-12-18T02:00:00Z",
-   "ends": "2026-12-18T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.19665306cd1234b3b20f79f817aedc11ccb05b8b.014.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "PAFG.UP.W.7263.2026",
-   "event": "Heavy Freezing Spray Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Fairbanks AK",
-   "areas": [
-    "Kwemeluk Pass to Kwikpak Pass from 15 to 90 NM"
-   ],
-   "counties": [
-    "58853"
-   ],
-   "sent": "2026-12-18T00:49:00Z",
-   "first_sent": "2026-12-18T00:49:00Z",
-   "onset": "2026-12-18T00:00:00Z",
-   "ends": "2026-12-18T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.19665306cd1234b3b20f79f817aedc11ccb05b8b.016.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -2072,33 +1887,6 @@
    ]
   },
   {
-   "id": "PAFC.SR.W.8280.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "Castle Cape to Cape Tolstoi from 15 to 100 NM"
-   ],
-   "counties": [
-    "58753"
-   ],
-   "sent": "2026-12-16T23:33:00Z",
-   "first_sent": "2026-12-16T23:33:00Z",
-   "onset": "2026-12-18T02:00:00Z",
-   "ends": "2026-12-18T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6ec7d2a763f92e5d37f10b485f78aec3ecb2fa94.005.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFC.SR.W.6887.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -2170,60 +1958,6 @@
    "onset": "2026-12-18T02:00:00Z",
    "ends": "2026-12-19T02:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b4a5a0591ee75ee132e8d167796b4dfed85cf1eb.005.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "PAFC.SR.W.6892.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "Port Heiden to Nelson Lagoon from 15 to 60 NM"
-   ],
-   "counties": [
-    "58757"
-   ],
-   "sent": "2026-12-17T13:01:00Z",
-   "first_sent": "2026-12-17T13:01:00Z",
-   "onset": "2026-12-18T02:00:00Z",
-   "ends": "2026-12-18T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b4a5a0591ee75ee132e8d167796b4dfed85cf1eb.009.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "PAFC.SR.W.6920.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "Kuskokwim Delta from 15 to 80 NM"
-   ],
-   "counties": [
-    "58764"
-   ],
-   "sent": "2026-12-17T13:01:00Z",
-   "first_sent": "2026-12-17T13:01:00Z",
-   "onset": "2026-12-18T02:00:00Z",
-   "ends": "2026-12-18T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b4a5a0591ee75ee132e8d167796b4dfed85cf1eb.035.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -2332,60 +2066,6 @@
    "onset": "2026-12-17T23:00:00Z",
    "ends": "2026-12-19T02:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.91af3b76def8e634a3d51f4d497149fcb8c79252.005.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "PAFC.SR.W.3454.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "Port Heiden to Nelson Lagoon from 15 to 60 NM"
-   ],
-   "counties": [
-    "58757"
-   ],
-   "sent": "2026-12-17T23:04:00Z",
-   "first_sent": "2026-12-17T23:04:00Z",
-   "onset": "2026-12-18T02:00:00Z",
-   "ends": "2026-12-18T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.91af3b76def8e634a3d51f4d497149fcb8c79252.009.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "PAFC.SR.W.3482.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "Kuskokwim Delta from 15 to 80 NM"
-   ],
-   "counties": [
-    "58764"
-   ],
-   "sent": "2026-12-17T23:04:00Z",
-   "first_sent": "2026-12-17T23:04:00Z",
-   "onset": "2026-12-18T02:00:00Z",
-   "ends": "2026-12-18T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.91af3b76def8e634a3d51f4d497149fcb8c79252.035.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -3251,9 +2931,9 @@
    "sender": "NWS Eureka CA",
    "areas": [
     "Northeastern Interior Humboldt",
-    "Southeastern Interior Humboldt",
     "Southern Trinity",
     "Northwestern and Central Trinity",
+    "Southeastern Interior Humboldt",
     "Northeastern Trinity",
     "Interior Del Norte"
    ],
