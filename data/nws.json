@@ -2147,51 +2147,6 @@
    ]
   },
   {
-   "id": "KBOI.HW.W.0002.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Boise ID",
-   "areas": [
-    "Southwest Highlands",
-    "Owyhee Mountains",
-    "Harney County",
-    "Malheur County"
-   ],
-   "counties": [
-    "16073",
-    "41025",
-    "41045"
-   ],
-   "sent": "2026-12-18T17:45:00Z",
-   "first_sent": "2026-12-18T17:45:00Z",
-   "onset": "2026-12-20T18:00:00Z",
-   "ends": "2026-12-21T03:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0e43d87f3f290634fa1a5ed9fb27c08365632821.001.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -116.1897,
-     42.5729
-    ],
-    [
-     -118.9872,
-     43.0644
-    ],
-    [
-     -117.6032,
-     43.1886
-    ]
-   ],
-   "lon": -117.593,
-   "lat": 42.942,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KEKA.HW.W.0004.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -2411,6 +2366,51 @@
    ],
    "lon": -111.914,
    "lat": 45.325,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KBOI.HW.W.0002.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Boise ID",
+   "areas": [
+    "Southwest Highlands",
+    "Owyhee Mountains",
+    "Harney County",
+    "Malheur County"
+   ],
+   "counties": [
+    "16073",
+    "41025",
+    "41045"
+   ],
+   "sent": "2026-12-19T08:08:00Z",
+   "first_sent": "2026-12-18T17:45:00Z",
+   "onset": "2026-12-20T18:00:00Z",
+   "ends": "2026-12-21T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.02a45acd3836ce4188656b36caf00924dc24799a.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -116.1897,
+     42.5729
+    ],
+    [
+     -118.9872,
+     43.0644
+    ],
+    [
+     -117.6032,
+     43.1886
+    ]
+   ],
+   "lon": -117.593,
+   "lat": 42.942,
    "countries": [
     "US"
    ]
@@ -3732,77 +3732,6 @@
    ]
   },
   {
-   "id": "KOTX.WS.W.0009.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Spokane WA",
-   "areas": [
-    "Central Chelan County",
-    "Western Chelan County",
-    "Western Okanogan County",
-    "Northern Panhandle",
-    "Central Panhandle Mountains"
-   ],
-   "counties": [
-    "16009",
-    "16017",
-    "16021",
-    "16055",
-    "16057",
-    "16079",
-    "53007",
-    "53047"
-   ],
-   "sent": "2026-12-19T07:53:00Z",
-   "first_sent": "2026-12-17T18:16:00Z",
-   "onset": "2026-12-18T00:00:00Z",
-   "ends": "2026-12-21T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9705737b8ef5763670ee7cc863b1da3823f2ba38.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -116.6335,
-     47.2185
-    ],
-    [
-     -116.6274,
-     48.3246
-    ],
-    [
-     -116.5247,
-     48.7731
-    ],
-    [
-     -116.6959,
-     47.676
-    ],
-    [
-     -116.731,
-     46.8189
-    ],
-    [
-     -115.8851,
-     47.3477
-    ],
-    [
-     -120.619,
-     47.861
-    ],
-    [
-     -119.7422,
-     48.5485
-    ]
-   ],
-   "lon": -117.432,
-   "lat": 47.821,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KSTO.WS.W.0007.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -3957,6 +3886,127 @@
    ]
   },
   {
+   "id": "KOTX.WS.W.0009.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Spokane WA",
+   "areas": [
+    "Northern Panhandle",
+    "Central Panhandle Mountains",
+    "Central Chelan County",
+    "Western Chelan County",
+    "Western Okanogan County"
+   ],
+   "counties": [
+    "16009",
+    "16017",
+    "16021",
+    "16055",
+    "16057",
+    "16079",
+    "53007",
+    "53047"
+   ],
+   "sent": "2026-12-19T08:08:00Z",
+   "first_sent": "2026-12-17T18:16:00Z",
+   "onset": "2026-12-18T00:00:00Z",
+   "ends": "2026-12-21T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d88b9ae84de0213959562ac3c31a83241566a7a8.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -116.6335,
+     47.2185
+    ],
+    [
+     -116.6274,
+     48.3246
+    ],
+    [
+     -116.5247,
+     48.7731
+    ],
+    [
+     -116.6959,
+     47.676
+    ],
+    [
+     -116.731,
+     46.8189
+    ],
+    [
+     -115.8851,
+     47.3477
+    ],
+    [
+     -120.619,
+     47.861
+    ],
+    [
+     -119.7422,
+     48.5485
+    ]
+   ],
+   "lon": -117.432,
+   "lat": 47.821,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KTFX.WS.W.0013.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Great Falls MT",
+   "areas": [
+    "Southern Rocky Mountain Front",
+    "East Glacier Park Region",
+    "Northern High Plains",
+    "Southern High Plains"
+   ],
+   "counties": [
+    "30035",
+    "30049",
+    "30073",
+    "30099"
+   ],
+   "sent": "2026-12-19T08:15:00Z",
+   "first_sent": "2026-12-19T08:15:00Z",
+   "onset": "2026-12-20T06:00:00Z",
+   "ends": "2026-12-21T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.80d8011b09ab427e52c156ef317e1db2a011b411.002.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -112.9905,
+     48.7057
+    ],
+    [
+     -112.3829,
+     47.1221
+    ],
+    [
+     -112.2208,
+     48.2286
+    ],
+    [
+     -112.2817,
+     47.819
+    ]
+   ],
+   "lon": -112.469,
+   "lat": 47.969,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KMSO.WS.A.0008.2026",
    "event": "Winter Storm Watch",
    "severity": "Severe",
@@ -4000,76 +4050,6 @@
    ],
    "lon": -114.695,
    "lat": 48.062,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KTFX.WS.A.0012.2026",
-   "event": "Winter Storm Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Great Falls MT",
-   "areas": [
-    "East Glacier Park Region",
-    "Southern Rocky Mountain Front",
-    "Little Belt and Highwood Mountains",
-    "Upper Blackfoot and MacDonald Pass"
-   ],
-   "counties": [
-    "30013",
-    "30015",
-    "30035",
-    "30045",
-    "30049",
-    "30059",
-    "30073",
-    "30099"
-   ],
-   "sent": "2026-12-18T19:54:00Z",
-   "first_sent": "2026-12-17T19:34:00Z",
-   "onset": "2026-12-19T18:00:00Z",
-   "ends": "2026-12-21T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a4fbc76a1cc59c40e0c9be9f637b8baf462f516b.002.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -111.3503,
-     47.3166
-    ],
-    [
-     -110.4362,
-     47.8868
-    ],
-    [
-     -112.9905,
-     48.7057
-    ],
-    [
-     -110.3053,
-     47.0326
-    ],
-    [
-     -112.3829,
-     47.1221
-    ],
-    [
-     -110.9217,
-     46.5857
-    ],
-    [
-     -112.2208,
-     48.2286
-    ],
-    [
-     -112.2817,
-     47.819
-    ]
-   ],
-   "lon": -111.611,
-   "lat": 47.587,
    "countries": [
     "US"
    ]
@@ -4280,11 +4260,12 @@
    "certainty": "Possible",
    "sender": "NWS Spokane WA",
    "areas": [
+    "Okanogan Highlands",
+    "Coeur d'Alene Area",
+    "Idaho Palouse",
     "Wenatchee Area",
     "Waterville Plateau",
-    "Northeast Mountains",
-    "Coeur d'Alene Area",
-    "Idaho Palouse"
+    "Northeast Mountains"
    ],
    "counties": [
     "16009",
@@ -4292,16 +4273,18 @@
     "16057",
     "53007",
     "53017",
+    "53019",
     "53025",
+    "53047",
     "53051",
     "53063",
     "53065"
    ],
-   "sent": "2026-12-19T07:53:00Z",
+   "sent": "2026-12-19T08:08:00Z",
    "first_sent": "2026-12-18T19:47:00Z",
    "onset": "2026-12-20T09:00:00Z",
    "ends": "2026-12-21T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9705737b8ef5763670ee7cc863b1da3823f2ba38.006.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d88b9ae84de0213959562ac3c31a83241566a7a8.004.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -4326,8 +4309,16 @@
      47.7418
     ],
     [
+     -118.5336,
+     48.4733
+    ],
+    [
      -119.4678,
      47.2136
+    ],
+    [
+     -119.7422,
+     48.5485
     ],
     [
      -117.2322,
@@ -4342,8 +4333,55 @@
      48.3887
     ]
    ],
-   "lon": -118.037,
-   "lat": 47.676,
+   "lon": -118.237,
+   "lat": 47.828,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KTFX.WS.A.0012.2026",
+   "event": "Winter Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Great Falls MT",
+   "areas": [
+    "Little Belt and Highwood Mountains"
+   ],
+   "counties": [
+    "30013",
+    "30015",
+    "30045",
+    "30059"
+   ],
+   "sent": "2026-12-19T08:15:00Z",
+   "first_sent": "2026-12-17T19:34:00Z",
+   "onset": "2026-12-20T06:00:00Z",
+   "ends": "2026-12-21T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.80d8011b09ab427e52c156ef317e1db2a011b411.014.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -111.3503,
+     47.3166
+    ],
+    [
+     -110.4362,
+     47.8868
+    ],
+    [
+     -110.3053,
+     47.0326
+    ],
+    [
+     -110.9217,
+     46.5857
+    ]
+   ],
+   "lon": -110.753,
+   "lat": 47.205,
    "countries": [
     "US"
    ]
