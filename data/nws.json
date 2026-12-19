@@ -2322,9 +2322,9 @@
    "certainty": "Likely",
    "sender": "NWS Eureka CA",
    "areas": [
+    "Northern Coastal Humboldt",
     "Northeastern Interior Humboldt",
     "Southeastern Interior Humboldt",
-    "Northern Coastal Humboldt",
     "Coastal Del Norte",
     "Interior Del Norte",
     "Southwestern Humboldt"
@@ -2337,7 +2337,7 @@
    "first_sent": "2026-12-18T23:34:00Z",
    "onset": "2026-12-20T09:00:00Z",
    "ends": "2026-12-21T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.032332d565007aca3fd0d6ac3a612e15360f6bc4.001.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.032332d565007aca3fd0d6ac3a612e15360f6bc4.003.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2364,10 +2364,10 @@
    "certainty": "Likely",
    "sender": "NWS Cheyenne WY",
    "areas": [
-    "South Laramie Range",
-    "South Laramie Range Foothills",
     "Central Laramie Range and Southwest Platte County",
-    "North Snowy Range Foothills"
+    "North Snowy Range Foothills",
+    "South Laramie Range",
+    "South Laramie Range Foothills"
    ],
    "counties": [
     "56001",
@@ -2379,7 +2379,7 @@
    "first_sent": "2026-12-18T07:45:00Z",
    "onset": "2026-12-18T09:00:00Z",
    "ends": "2026-12-20T15:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.73a6b5cdd5bd5419f9c697c954a2cbe821b13062.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.73a6b5cdd5bd5419f9c697c954a2cbe821b13062.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2713,8 +2713,8 @@
    "certainty": "Observed",
    "sender": "NWS Eureka CA",
    "areas": [
-    "Waters from Pt. St. George to Cape Mendocino CA from 10 to 60 nm",
-    "Coastal waters from Pt. St. George to Cape Mendocino CA out 10 nm"
+    "Coastal waters from Pt. St. George to Cape Mendocino CA out 10 nm",
+    "Waters from Pt. St. George to Cape Mendocino CA from 10 to 60 nm"
    ],
    "counties": [
     "57450",
@@ -2724,7 +2724,7 @@
    "first_sent": "2026-12-19T00:26:00Z",
    "onset": "2026-12-20T09:00:00Z",
    "ends": "2026-12-21T01:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.94138e1d0f08d8e8d506c1b5ea6fc41854a48d2b.004.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.94138e1d0f08d8e8d506c1b5ea6fc41854a48d2b.003.2",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -2789,82 +2789,6 @@
    ]
   },
   {
-   "id": "KMSO.WS.W.0006.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Missoula MT",
-   "areas": [
-    "Potomac/Seeley Lake Region",
-    "Lower Clark Fork Region",
-    "West Glacier Region",
-    "Southern Clearwater Mountains",
-    "Bitterroot/Sapphire Mountains"
-   ],
-   "counties": [
-    "16049",
-    "30029",
-    "30039",
-    "30047",
-    "30061",
-    "30063",
-    "30077",
-    "30081",
-    "30089"
-   ],
-   "sent": "2026-12-18T18:39:00Z",
-   "first_sent": "2026-12-17T19:32:00Z",
-   "onset": "2026-12-19T18:00:00Z",
-   "ends": "2026-12-21T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.418113a077456a13f5532624b99d5182bb93e769.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -115.4673,
-     45.8496
-    ],
-    [
-     -114.0521,
-     48.2954
-    ],
-    [
-     -113.4274,
-     46.396
-    ],
-    [
-     -114.0837,
-     47.6429
-    ],
-    [
-     -115.0854,
-     47.1297
-    ],
-    [
-     -113.8927,
-     47.0273
-    ],
-    [
-     -112.9311,
-     46.8442
-    ],
-    [
-     -114.1058,
-     46.0777
-    ],
-    [
-     -115.1803,
-     47.7565
-    ]
-   ],
-   "lon": -114.247,
-   "lat": 47.002,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KLOX.WS.W.0002.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -2910,11 +2834,11 @@
    "certainty": "Likely",
    "sender": "NWS Portland OR",
    "areas": [
-    "North Oregon Coast Range",
     "West Columbia River Gorge of Oregon above 500 ft",
     "Clackamas County Cascade Foothills",
     "Cascade Foothills of Marion and Linn Counties",
     "Lane County Cascade Foothills",
+    "North Oregon Coast Range",
     "South Washington Cascades",
     "North Oregon Cascades",
     "Cascades of Marion and Linn Counties",
@@ -2940,7 +2864,7 @@
    "first_sent": "2026-12-17T18:45:00Z",
    "onset": "2026-12-18T12:00:00Z",
    "ends": "2026-12-22T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b5c1b60993aafedc8dcf7a036a178017ff7f7d8f.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b5c1b60993aafedc8dcf7a036a178017ff7f7d8f.003.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -3706,33 +3630,52 @@
    ]
   },
   {
-   "id": "KMSO.WS.A.0008.2026",
-   "event": "Winter Storm Watch",
+   "id": "KMSO.WS.W.0006.2026",
+   "event": "Winter Storm Warning",
    "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
+   "urgency": "Expected",
+   "certainty": "Likely",
    "sender": "NWS Missoula MT",
    "areas": [
+    "Kootenai/Cabinet Region",
     "Flathead/Mission Valleys",
-    "Kootenai/Cabinet Region"
+    "Lower Clark Fork Region",
+    "Bitterroot/Sapphire Mountains",
+    "West Glacier Region",
+    "Southern Clearwater Mountains",
+    "Potomac/Seeley Lake Region"
    ],
    "counties": [
+    "16049",
     "30029",
+    "30039",
     "30047",
     "30053",
+    "30061",
+    "30063",
+    "30077",
+    "30081",
     "30089"
    ],
-   "sent": "2026-12-18T18:39:00Z",
+   "sent": "2026-12-19T16:48:00Z",
    "first_sent": "2026-12-17T19:32:00Z",
-   "onset": "2026-12-20T12:00:00Z",
+   "onset": "2026-12-19T18:00:00Z",
    "ends": "2026-12-21T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.418113a077456a13f5532624b99d5182bb93e769.009.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ac2c7b2384341de303a02bc75ffe01cd8ab7992e.001.2",
    "geometry": null,
    "vtec": true,
    "points": [
     [
+     -115.4673,
+     45.8496
+    ],
+    [
      -114.0521,
      48.2954
+    ],
+    [
+     -113.4274,
+     46.396
     ],
     [
      -114.0837,
@@ -3743,12 +3686,28 @@
      48.5524
     ],
     [
+     -115.0854,
+     47.1297
+    ],
+    [
+     -113.8927,
+     47.0273
+    ],
+    [
+     -112.9311,
+     46.8442
+    ],
+    [
+     -114.1058,
+     46.0777
+    ],
+    [
      -115.1803,
      47.7565
     ]
    ],
-   "lon": -114.695,
-   "lat": 48.062,
+   "lon": -114.369,
+   "lat": 47.157,
    "countries": [
     "US"
    ]
