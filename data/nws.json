@@ -1,6 +1,44 @@
 {
  "records": [
   {
+   "id": "KLOX.CF.W.0004.2026",
+   "event": "Coastal Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Los Angeles/Oxnard CA",
+   "areas": [
+    "San Luis Obispo County Beaches",
+    "Santa Barbara County Central Coast Beaches"
+   ],
+   "counties": [
+    "06079",
+    "06083"
+   ],
+   "sent": "2026-12-19T18:32:00Z",
+   "first_sent": "2026-12-19T18:32:00Z",
+   "onset": "2026-12-21T11:00:00Z",
+   "ends": "2026-12-21T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0a83f90a6a3ddb923a7ad4e7a353a2bfe583741f.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -120.4489,
+     35.3882
+    ],
+    [
+     -120.0384,
+     34.5367
+    ]
+   ],
+   "lon": -120.244,
+   "lat": 34.962,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KPUB.FW.A.0069.2026",
    "event": "Fire Weather Watch",
    "severity": "Severe",
@@ -28,6 +66,82 @@
    ],
    "lon": -104.528,
    "lat": 38.831,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KBOU.FW.A.0045.2026",
+   "event": "Fire Weather Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Denver CO",
+   "areas": [
+    "North Douglas County Below 6000 Feet/Denver/West Adams and Arapahoe Counties/East Broomfield County",
+    "Central and East Adams and Arapahoe Counties",
+    "North and Northeast Elbert County Below 6000 Feet/North Lincoln County",
+    "Southeast Elbert County Below 6000 Feet/South Lincoln County",
+    "Washington County"
+   ],
+   "counties": [
+    "08001",
+    "08005",
+    "08014",
+    "08031",
+    "08035",
+    "08039",
+    "08059",
+    "08073",
+    "08121"
+   ],
+   "sent": "2026-12-19T18:33:00Z",
+   "first_sent": "2026-12-19T18:33:00Z",
+   "onset": "2026-12-21T16:00:00Z",
+   "ends": "2026-12-22T01:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.21b3e7b713cb2ee17de54f2da9e489ec407e17f8.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -104.3319,
+     39.8743
+    ],
+    [
+     -104.3317,
+     39.6446
+    ],
+    [
+     -105.0509,
+     39.9539
+    ],
+    [
+     -104.8811,
+     39.7619
+    ],
+    [
+     -104.926,
+     39.3254
+    ],
+    [
+     -104.1141,
+     39.3152
+    ],
+    [
+     -105.2455,
+     39.5795
+    ],
+    [
+     -103.5076,
+     38.9937
+    ],
+    [
+     -103.2097,
+     39.9658
+    ]
+   ],
+   "lon": -104.4,
+   "lat": 39.602,
    "countries": [
     "US"
    ]
@@ -2182,107 +2296,6 @@
    ]
   },
   {
-   "id": "KMFR.HW.W.0010.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Medford OR",
-   "areas": [
-    "South Central Oregon Coast",
-    "Curry County Coast",
-    "Central Siskiyou County",
-    "Northeast Siskiyou and Northwest Modoc Counties",
-    "Modoc County",
-    "Klamath Basin",
-    "Northern and Eastern Klamath County and Western Lake County",
-    "Central and Eastern Lake County"
-   ],
-   "counties": [
-    "06049",
-    "06093",
-    "41011",
-    "41015",
-    "41019",
-    "41035",
-    "41037"
-   ],
-   "sent": "2026-12-19T09:03:00Z",
-   "first_sent": "2026-12-18T16:56:00Z",
-   "onset": "2026-12-20T06:00:00Z",
-   "ends": "2026-12-21T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a8fca03d227e16f1569060c6bb30907330a82a61.003.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -120.7184,
-     41.5929
-    ],
-    [
-     -122.5333,
-     41.588
-    ],
-    [
-     -124.0941,
-     43.1859
-    ],
-    [
-     -124.2109,
-     42.4664
-    ],
-    [
-     -123.1545,
-     43.2863
-    ],
-    [
-     -121.6462,
-     42.6838
-    ],
-    [
-     -120.3898,
-     42.7884
-    ]
-   ],
-   "lon": -122.392,
-   "lat": 42.513,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KHNX.HW.W.0005.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Hanford CA",
-   "areas": [
-    "Mojave Desert Slopes"
-   ],
-   "counties": [
-    "06029"
-   ],
-   "sent": "2026-12-19T11:33:00Z",
-   "first_sent": "2026-12-18T11:52:00Z",
-   "onset": "2026-12-21T00:00:00Z",
-   "ends": "2026-12-22T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ea50414cec9bf83cc27aea9ba0f23741295555d0.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -118.7295,
-     35.3466
-    ]
-   ],
-   "lon": -118.73,
-   "lat": 35.347,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KTFX.HW.W.0045.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -2322,9 +2335,9 @@
    "certainty": "Likely",
    "sender": "NWS Eureka CA",
    "areas": [
-    "Northern Coastal Humboldt",
     "Northeastern Interior Humboldt",
     "Southeastern Interior Humboldt",
+    "Northern Coastal Humboldt",
     "Coastal Del Norte",
     "Interior Del Norte",
     "Southwestern Humboldt"
@@ -2337,7 +2350,7 @@
    "first_sent": "2026-12-18T23:34:00Z",
    "onset": "2026-12-20T09:00:00Z",
    "ends": "2026-12-21T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.032332d565007aca3fd0d6ac3a612e15360f6bc4.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.032332d565007aca3fd0d6ac3a612e15360f6bc4.001.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2364,10 +2377,10 @@
    "certainty": "Likely",
    "sender": "NWS Cheyenne WY",
    "areas": [
-    "Central Laramie Range and Southwest Platte County",
-    "North Snowy Range Foothills",
     "South Laramie Range",
-    "South Laramie Range Foothills"
+    "South Laramie Range Foothills",
+    "Central Laramie Range and Southwest Platte County",
+    "North Snowy Range Foothills"
    ],
    "counties": [
     "56001",
@@ -2379,7 +2392,7 @@
    "first_sent": "2026-12-18T07:45:00Z",
    "onset": "2026-12-18T09:00:00Z",
    "ends": "2026-12-20T15:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.73a6b5cdd5bd5419f9c697c954a2cbe821b13062.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.73a6b5cdd5bd5419f9c697c954a2cbe821b13062.003.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2402,6 +2415,107 @@
    ],
    "lon": -105.567,
    "lat": 41.698,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KHNX.HW.W.0005.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Hanford CA",
+   "areas": [
+    "Mojave Desert Slopes"
+   ],
+   "counties": [
+    "06029"
+   ],
+   "sent": "2026-12-19T18:22:00Z",
+   "first_sent": "2026-12-18T11:52:00Z",
+   "onset": "2026-12-21T00:00:00Z",
+   "ends": "2026-12-22T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1d5d70eaf06024370f1aba3dc1a3b96208904b16.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -118.7295,
+     35.3466
+    ]
+   ],
+   "lon": -118.73,
+   "lat": 35.347,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KMFR.HW.W.0010.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Medford OR",
+   "areas": [
+    "South Central Oregon Coast",
+    "Curry County Coast",
+    "Northeast Siskiyou and Northwest Modoc Counties",
+    "Modoc County",
+    "Klamath Basin",
+    "Northern and Eastern Klamath County and Western Lake County",
+    "Central and Eastern Lake County",
+    "Central Siskiyou County"
+   ],
+   "counties": [
+    "06049",
+    "06093",
+    "41011",
+    "41015",
+    "41019",
+    "41035",
+    "41037"
+   ],
+   "sent": "2026-12-19T18:29:00Z",
+   "first_sent": "2026-12-18T16:56:00Z",
+   "onset": "2026-12-20T06:00:00Z",
+   "ends": "2026-12-21T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cac78014d52d1f4ba64fe66098c152ace8c63a51.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -120.7184,
+     41.5929
+    ],
+    [
+     -122.5333,
+     41.588
+    ],
+    [
+     -124.0941,
+     43.1859
+    ],
+    [
+     -124.2109,
+     42.4664
+    ],
+    [
+     -123.1545,
+     43.2863
+    ],
+    [
+     -121.6462,
+     42.6838
+    ],
+    [
+     -120.3898,
+     42.7884
+    ]
+   ],
+   "lon": -122.392,
+   "lat": 42.513,
    "countries": [
     "US"
    ]
@@ -2713,8 +2827,8 @@
    "certainty": "Observed",
    "sender": "NWS Eureka CA",
    "areas": [
-    "Coastal waters from Pt. St. George to Cape Mendocino CA out 10 nm",
-    "Waters from Pt. St. George to Cape Mendocino CA from 10 to 60 nm"
+    "Waters from Pt. St. George to Cape Mendocino CA from 10 to 60 nm",
+    "Coastal waters from Pt. St. George to Cape Mendocino CA out 10 nm"
    ],
    "counties": [
     "57450",
@@ -2724,7 +2838,7 @@
    "first_sent": "2026-12-19T00:26:00Z",
    "onset": "2026-12-20T09:00:00Z",
    "ends": "2026-12-21T01:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.94138e1d0f08d8e8d506c1b5ea6fc41854a48d2b.003.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.94138e1d0f08d8e8d506c1b5ea6fc41854a48d2b.004.2",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -2834,11 +2948,11 @@
    "certainty": "Likely",
    "sender": "NWS Portland OR",
    "areas": [
+    "North Oregon Coast Range",
     "West Columbia River Gorge of Oregon above 500 ft",
     "Clackamas County Cascade Foothills",
     "Cascade Foothills of Marion and Linn Counties",
     "Lane County Cascade Foothills",
-    "North Oregon Coast Range",
     "South Washington Cascades",
     "North Oregon Cascades",
     "Cascades of Marion and Linn Counties",
@@ -2864,7 +2978,7 @@
    "first_sent": "2026-12-17T18:45:00Z",
    "onset": "2026-12-18T12:00:00Z",
    "ends": "2026-12-22T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b5c1b60993aafedc8dcf7a036a178017ff7f7d8f.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b5c1b60993aafedc8dcf7a036a178017ff7f7d8f.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
