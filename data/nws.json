@@ -2133,11 +2133,11 @@
    "certainty": "Likely",
    "sender": "NWS Reno NV",
    "areas": [
-    "Greater Reno-Carson City-Minden Area",
     "Greater Lake Tahoe Area",
     "Greater Lake Tahoe Area",
     "Mineral and Southern Lyon Counties",
     "Western Nevada Basin and Range including Pyramid Lake",
+    "Greater Reno-Carson City-Minden Area",
     "Surprise Valley California",
     "Lassen-Eastern Plumas-Eastern Sierra Counties",
     "Northern Washoe County",
@@ -2166,7 +2166,7 @@
    "first_sent": "2026-12-18T09:35:00Z",
    "onset": "2026-12-20T12:00:00Z",
    "ends": "2026-12-21T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bfa247c734d25041157c12305c29a1e0966d20d5.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bfa247c734d25041157c12305c29a1e0966d20d5.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2972,39 +2972,6 @@
    ]
   },
   {
-   "id": "KMFR.SR.W.0007.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Medford OR",
-   "areas": [
-    "Coastal waters from Florence to Cape Blanco OR out 10 nm",
-    "Coastal waters from Cape Blanco OR to Pt. St. George CA out 10 nm",
-    "Waters from Florence to Cape Blanco OR from 10 to 60 nm",
-    "Waters from Cape Blanco OR to Pt. St. George CA from 10 to 60 nm"
-   ],
-   "counties": [
-    "57350",
-    "57356",
-    "57370",
-    "57376"
-   ],
-   "sent": "2026-12-19T10:21:00Z",
-   "first_sent": "2026-12-19T10:21:00Z",
-   "onset": "2026-12-20T09:00:00Z",
-   "ends": "2026-12-21T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5f9ce43c33d5cf9e204d7f4c01228c8a282ebf55.001.3",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFC.SR.W.4035.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -3092,6 +3059,39 @@
    ]
   },
   {
+   "id": "KMFR.SR.W.0007.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Medford OR",
+   "areas": [
+    "Coastal waters from Florence to Cape Blanco OR out 10 nm",
+    "Coastal waters from Cape Blanco OR to Pt. St. George CA out 10 nm",
+    "Waters from Florence to Cape Blanco OR from 10 to 60 nm",
+    "Waters from Cape Blanco OR to Pt. St. George CA from 10 to 60 nm"
+   ],
+   "counties": [
+    "57350",
+    "57356",
+    "57370",
+    "57376"
+   ],
+   "sent": "2026-12-19T21:39:00Z",
+   "first_sent": "2026-12-19T10:21:00Z",
+   "onset": "2026-12-20T09:00:00Z",
+   "ends": "2026-12-21T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.34ef9b0d34fda449b8d1dd748e1e897a5a284b8a.001.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KPQR.WS.W.0006.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -3099,11 +3099,11 @@
    "certainty": "Likely",
    "sender": "NWS Portland OR",
    "areas": [
+    "North Oregon Coast Range",
     "West Columbia River Gorge of Oregon above 500 ft",
     "Clackamas County Cascade Foothills",
     "Cascade Foothills of Marion and Linn Counties",
     "Lane County Cascade Foothills",
-    "North Oregon Coast Range",
     "South Washington Cascades",
     "North Oregon Cascades",
     "Cascades of Marion and Linn Counties",
@@ -3129,7 +3129,7 @@
    "first_sent": "2026-12-17T18:45:00Z",
    "onset": "2026-12-18T12:00:00Z",
    "ends": "2026-12-22T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b5c1b60993aafedc8dcf7a036a178017ff7f7d8f.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b5c1b60993aafedc8dcf7a036a178017ff7f7d8f.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -3325,8 +3325,6 @@
    "certainty": "Likely",
    "sender": "NWS Sacramento CA",
    "areas": [
-    "Western Shasta County Mountains Above 3000 ft",
-    "Tehama County Coast Range Above 3000 ft",
     "Eastern Shasta County Mountains and Southern Cascades Above 3000 ft",
     "Burney Basin",
     "Lassen Volcanic National Park",
@@ -3336,7 +3334,9 @@
     "Sierra Nevada of El Dorado and Amador Counties Between 3000-5000 ft Including Highway 50",
     "Sierra Nevada of El Dorado-Amador-Northern Alpine Counties Above 5000 ft Including Highway 50",
     "Sierra Nevada of Calaveras and Tuolumne Counties Between 3000-5000 ft",
-    "Sierra Nevada of Calaveras-Tuolumne-Southern Alpine Counties Above 5000 ft"
+    "Sierra Nevada of Calaveras-Tuolumne-Southern Alpine Counties Above 5000 ft",
+    "Western Shasta County Mountains Above 3000 ft",
+    "Tehama County Coast Range Above 3000 ft"
    ],
    "counties": [
     "06003",
@@ -3357,7 +3357,7 @@
    "first_sent": "2026-12-18T19:38:00Z",
    "onset": "2026-12-20T18:00:00Z",
    "ends": "2026-12-22T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.89d962bd8284b0fdde35056bbcf588eff25620d3.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.89d962bd8284b0fdde35056bbcf588eff25620d3.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
