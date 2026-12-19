@@ -360,78 +360,6 @@
    ]
   },
   {
-   "id": "KJAX.FL.W.0009.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Jacksonville FL",
-   "areas": [
-    "Alachua, FL",
-    "Union, FL"
-   ],
-   "counties": [
-    "12001",
-    "12125"
-   ],
-   "sent": "2026-12-19T13:23:00Z",
-   "first_sent": "2026-12-13T18:09:00Z",
-   "onset": "2026-12-15T08:40:00Z",
-   "ends": "2026-12-20T13:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e81fb13a81897bc2726feef0934f53685e7d6163.004.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -82.53,
-       29.95
-      ],
-      [
-       -82.51,
-       29.96
-      ],
-      [
-       -82.42,
-       29.93
-      ],
-      [
-       -82.42,
-       29.92
-      ],
-      [
-       -82.47,
-       29.92
-      ],
-      [
-       -82.53,
-       29.93
-      ],
-      [
-       -82.53,
-       29.95
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -82.3572,
-     29.6757
-    ],
-    [
-     -82.3669,
-     30.0543
-    ]
-   ],
-   "lon": -82.487,
-   "lat": 29.937,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KJAX.FL.W.0013.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -499,6 +427,78 @@
    ],
    "lon": -82.571,
    "lat": 29.909,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KJAX.FL.W.0009.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Jacksonville FL",
+   "areas": [
+    "Alachua, FL",
+    "Union, FL"
+   ],
+   "counties": [
+    "12001",
+    "12125"
+   ],
+   "sent": "2026-12-19T13:23:00Z",
+   "first_sent": "2026-12-13T18:09:00Z",
+   "onset": "2026-12-15T08:40:00Z",
+   "ends": "2026-12-20T13:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e81fb13a81897bc2726feef0934f53685e7d6163.004.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -82.53,
+       29.95
+      ],
+      [
+       -82.51,
+       29.96
+      ],
+      [
+       -82.42,
+       29.93
+      ],
+      [
+       -82.42,
+       29.92
+      ],
+      [
+       -82.47,
+       29.92
+      ],
+      [
+       -82.53,
+       29.93
+      ],
+      [
+       -82.53,
+       29.95
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -82.3572,
+     29.6757
+    ],
+    [
+     -82.3669,
+     30.0543
+    ]
+   ],
+   "lon": -82.487,
+   "lat": 29.937,
    "countries": [
     "US"
    ]
@@ -2322,9 +2322,9 @@
    "certainty": "Likely",
    "sender": "NWS Eureka CA",
    "areas": [
-    "Northern Coastal Humboldt",
     "Northeastern Interior Humboldt",
     "Southeastern Interior Humboldt",
+    "Northern Coastal Humboldt",
     "Coastal Del Norte",
     "Interior Del Norte",
     "Southwestern Humboldt"
@@ -2337,7 +2337,7 @@
    "first_sent": "2026-12-18T23:34:00Z",
    "onset": "2026-12-20T09:00:00Z",
    "ends": "2026-12-21T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.032332d565007aca3fd0d6ac3a612e15360f6bc4.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.032332d565007aca3fd0d6ac3a612e15360f6bc4.001.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2462,9 +2462,6 @@
    "certainty": "Possible",
    "sender": "NWS Pueblo CO",
    "areas": [
-    "Northern El Paso County/Monument Ridge/Rampart Range Below 7500 Ft",
-    "Colorado Springs Vicinity/Southern El Paso County/Rampart Range Below 7400 Ft",
-    "Pueblo Vicinity/Pueblo County Below 6300 Feet",
     "Western/Central Fremont County Below 8500 Ft",
     "Wet Mountain Valley Below 8500 Ft",
     "Canon City Vicinity/Eastern Fremont County",
@@ -2480,7 +2477,10 @@
     "Wet Mountains between 6300 and 10000Ft",
     "Wet Mountains above 10000 Ft",
     "Teller County/Rampart Range above 7500fT/Pike's Peak Between 7500 And 11000 Ft",
-    "Pikes Peak above 11000 Ft"
+    "Pikes Peak above 11000 Ft",
+    "Northern El Paso County/Monument Ridge/Rampart Range Below 7500 Ft",
+    "Colorado Springs Vicinity/Southern El Paso County/Rampart Range Below 7400 Ft",
+    "Pueblo Vicinity/Pueblo County Below 6300 Feet"
    ],
    "counties": [
     "08003",
@@ -2497,11 +2497,11 @@
     "08109",
     "08119"
    ],
-   "sent": "2026-12-19T13:16:00Z",
+   "sent": "2026-12-19T17:17:00Z",
    "first_sent": "2026-12-19T06:36:00Z",
    "onset": "2026-12-21T12:00:00Z",
    "ends": "2026-12-22T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.75c43551d47e9a8418181da7e597726869ef4116.004.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.89394a231e5ef528494ecb7c8d6a2b5bbc98e98b.003.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2834,11 +2834,11 @@
    "certainty": "Likely",
    "sender": "NWS Portland OR",
    "areas": [
+    "North Oregon Coast Range",
     "West Columbia River Gorge of Oregon above 500 ft",
     "Clackamas County Cascade Foothills",
     "Cascade Foothills of Marion and Linn Counties",
     "Lane County Cascade Foothills",
-    "North Oregon Coast Range",
     "South Washington Cascades",
     "North Oregon Cascades",
     "Cascades of Marion and Linn Counties",
@@ -2864,7 +2864,7 @@
    "first_sent": "2026-12-17T18:45:00Z",
    "onset": "2026-12-18T12:00:00Z",
    "ends": "2026-12-22T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b5c1b60993aafedc8dcf7a036a178017ff7f7d8f.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b5c1b60993aafedc8dcf7a036a178017ff7f7d8f.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -3295,56 +3295,6 @@
    ]
   },
   {
-   "id": "KTFX.WS.W.0013.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Great Falls MT",
-   "areas": [
-    "Southern Rocky Mountain Front",
-    "East Glacier Park Region",
-    "Southern High Plains",
-    "Northern High Plains"
-   ],
-   "counties": [
-    "30035",
-    "30049",
-    "30073",
-    "30099"
-   ],
-   "sent": "2026-12-19T11:50:00Z",
-   "first_sent": "2026-12-19T08:15:00Z",
-   "onset": "2026-12-20T06:00:00Z",
-   "ends": "2026-12-21T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ede57e17172b2b7b3d04edb5d19b6fa6bf07b548.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -112.9905,
-     48.7057
-    ],
-    [
-     -112.3829,
-     47.1221
-    ],
-    [
-     -112.2208,
-     48.2286
-    ],
-    [
-     -112.2817,
-     47.819
-    ]
-   ],
-   "lon": -112.469,
-   "lat": 47.969,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KEKA.WS.W.0005.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -3713,6 +3663,56 @@
    ]
   },
   {
+   "id": "KTFX.WS.W.0013.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Great Falls MT",
+   "areas": [
+    "Southern High Plains",
+    "Southern Rocky Mountain Front",
+    "Northern High Plains",
+    "East Glacier Park Region"
+   ],
+   "counties": [
+    "30035",
+    "30049",
+    "30073",
+    "30099"
+   ],
+   "sent": "2026-12-19T17:13:00Z",
+   "first_sent": "2026-12-19T08:15:00Z",
+   "onset": "2026-12-20T06:00:00Z",
+   "ends": "2026-12-21T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.14e547602f77ceeace9ea33323621afeccf2b43c.003.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -112.9905,
+     48.7057
+    ],
+    [
+     -112.3829,
+     47.1221
+    ],
+    [
+     -112.2208,
+     48.2286
+    ],
+    [
+     -112.2817,
+     47.819
+    ]
+   ],
+   "lon": -112.469,
+   "lat": 47.969,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KPQR.WS.A.0007.2026",
    "event": "Winter Storm Watch",
    "severity": "Severe",
@@ -3853,53 +3853,6 @@
    ]
   },
   {
-   "id": "KTFX.WS.A.0012.2026",
-   "event": "Winter Storm Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Great Falls MT",
-   "areas": [
-    "Little Belt and Highwood Mountains"
-   ],
-   "counties": [
-    "30013",
-    "30015",
-    "30045",
-    "30059"
-   ],
-   "sent": "2026-12-19T11:50:00Z",
-   "first_sent": "2026-12-17T19:34:00Z",
-   "onset": "2026-12-20T06:00:00Z",
-   "ends": "2026-12-21T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ede57e17172b2b7b3d04edb5d19b6fa6bf07b548.013.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -111.3503,
-     47.3166
-    ],
-    [
-     -110.4362,
-     47.8868
-    ],
-    [
-     -110.3053,
-     47.0326
-    ],
-    [
-     -110.9217,
-     46.5857
-    ]
-   ],
-   "lon": -110.753,
-   "lat": 47.205,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFG.WS.A.0041.2026",
    "event": "Winter Storm Watch",
    "severity": "Severe",
@@ -4006,6 +3959,53 @@
    ],
    "lon": -119.609,
    "lat": 45.531,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KTFX.WS.A.0012.2026",
+   "event": "Winter Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Great Falls MT",
+   "areas": [
+    "Little Belt and Highwood Mountains"
+   ],
+   "counties": [
+    "30013",
+    "30015",
+    "30045",
+    "30059"
+   ],
+   "sent": "2026-12-19T17:13:00Z",
+   "first_sent": "2026-12-17T19:34:00Z",
+   "onset": "2026-12-20T06:00:00Z",
+   "ends": "2026-12-21T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.14e547602f77ceeace9ea33323621afeccf2b43c.013.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -111.3503,
+     47.3166
+    ],
+    [
+     -110.4362,
+     47.8868
+    ],
+    [
+     -110.3053,
+     47.0326
+    ],
+    [
+     -110.9217,
+     46.5857
+    ]
+   ],
+   "lon": -110.753,
+   "lat": 47.205,
    "countries": [
     "US"
    ]
