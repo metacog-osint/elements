@@ -2169,9 +2169,9 @@
    "areas": [
     "South Laramie Range",
     "South Laramie Range Foothills",
-    "Central Laramie County",
     "Central Laramie Range and Southwest Platte County",
-    "North Snowy Range Foothills"
+    "North Snowy Range Foothills",
+    "Central Laramie County"
    ],
    "counties": [
     "56001",
@@ -3046,10 +3046,10 @@
    "certainty": "Likely",
    "sender": "NWS Portland OR",
    "areas": [
+    "North Oregon Coast Range",
     "North Oregon Cascades",
     "Cascades of Marion and Linn Counties",
     "Cascades of Lane County",
-    "North Oregon Coast Range",
     "South Washington Cascades",
     "West Columbia River Gorge of Oregon above 500 ft",
     "Clackamas County Cascade Foothills",
@@ -3076,7 +3076,7 @@
    "first_sent": "2026-12-17T18:45:00Z",
    "onset": "2026-12-18T12:00:00Z",
    "ends": "2026-12-22T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.31e55eb4c2f35016e2080e1e534816cc8d983a8b.004.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.31e55eb4c2f35016e2080e1e534816cc8d983a8b.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -3282,60 +3282,6 @@
    ],
    "lon": -120.834,
    "lat": 39.328,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KPDT.WS.W.0008.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Pendleton OR",
-   "areas": [
-    "Northwest Blue Mountains",
-    "Upper Slopes of the Eastern Washington Cascades Crest",
-    "Lower Slopes of the Eastern Washington Cascades Crest"
-   ],
-   "counties": [
-    "53013",
-    "53037",
-    "53039",
-    "53071",
-    "53077"
-   ],
-   "sent": "2026-12-18T22:53:00Z",
-   "first_sent": "2026-12-17T17:42:00Z",
-   "onset": "2026-12-18T12:00:00Z",
-   "ends": "2026-12-21T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.60dd183009629e3ec1816d3326e0960fe038ccc9.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -117.9116,
-     46.2929
-    ],
-    [
-     -120.6767,
-     47.1244
-    ],
-    [
-     -120.7793,
-     45.8704
-    ],
-    [
-     -118.4804,
-     46.2546
-    ],
-    [
-     -120.7401,
-     46.4566
-    ]
-   ],
-   "lon": -119.718,
-   "lat": 46.4,
    "countries": [
     "US"
    ]
@@ -3735,6 +3681,79 @@
    ]
   },
   {
+   "id": "KPDT.WS.W.0008.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Pendleton OR",
+   "areas": [
+    "East Slopes of the Oregon Cascades",
+    "Northwest Blue Mountains",
+    "Upper Slopes of the Eastern Washington Cascades Crest",
+    "Lower Slopes of the Eastern Washington Cascades Crest",
+    "Simcoe Highlands",
+    "Kittitas Valley",
+    "Yakima Valley"
+   ],
+   "counties": [
+    "41017",
+    "41031",
+    "41065",
+    "53013",
+    "53037",
+    "53039",
+    "53071",
+    "53077"
+   ],
+   "sent": "2026-12-19T06:20:00Z",
+   "first_sent": "2026-12-17T17:42:00Z",
+   "onset": "2026-12-18T12:00:00Z",
+   "ends": "2026-12-22T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.601115db27a783a40266905a4923b1f2ed35927d.003.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -121.2256,
+     43.9151
+    ],
+    [
+     -121.1786,
+     44.6452
+    ],
+    [
+     -121.1651,
+     45.1645
+    ],
+    [
+     -117.9116,
+     46.2929
+    ],
+    [
+     -120.6767,
+     47.1244
+    ],
+    [
+     -120.7793,
+     45.8704
+    ],
+    [
+     -118.4804,
+     46.2546
+    ],
+    [
+     -120.7401,
+     46.4566
+    ]
+   ],
+   "lon": -120.27,
+   "lat": 45.715,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KMSO.WS.A.0008.2026",
    "event": "Winter Storm Watch",
    "severity": "Severe",
@@ -3906,66 +3925,6 @@
    ]
   },
   {
-   "id": "KPDT.WS.A.0006.2026",
-   "event": "Winter Storm Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Pendleton OR",
-   "areas": [
-    "Simcoe Highlands",
-    "Kittitas Valley",
-    "Yakima Valley",
-    "East Slopes of the Oregon Cascades"
-   ],
-   "counties": [
-    "41017",
-    "41031",
-    "41065",
-    "53037",
-    "53039",
-    "53077"
-   ],
-   "sent": "2026-12-18T22:53:00Z",
-   "first_sent": "2026-12-16T19:57:00Z",
-   "onset": "2026-12-19T20:00:00Z",
-   "ends": "2026-12-22T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.60dd183009629e3ec1816d3326e0960fe038ccc9.005.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -121.2256,
-     43.9151
-    ],
-    [
-     -121.1786,
-     44.6452
-    ],
-    [
-     -121.1651,
-     45.1645
-    ],
-    [
-     -120.6767,
-     47.1244
-    ],
-    [
-     -120.7793,
-     45.8704
-    ],
-    [
-     -120.7401,
-     46.4566
-    ]
-   ],
-   "lon": -120.961,
-   "lat": 45.529,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFG.WS.A.0041.2026",
    "event": "Winter Storm Watch",
    "severity": "Severe",
@@ -4095,6 +4054,76 @@
    ],
    "lon": -123.115,
    "lat": 40.648,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPDT.WS.A.0007.2026",
+   "event": "Winter Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Pendleton OR",
+   "areas": [
+    "Foothills of the Southern Blue Mountains of Oregon",
+    "North Central Oregon",
+    "Foothills of the Northern Blue Mountains of Oregon",
+    "Foothills of the Blue Mountains of Washington"
+   ],
+   "counties": [
+    "41021",
+    "41049",
+    "41055",
+    "41059",
+    "41065",
+    "41069",
+    "53013",
+    "53071"
+   ],
+   "sent": "2026-12-19T06:20:00Z",
+   "first_sent": "2026-12-19T06:20:00Z",
+   "onset": "2026-12-20T06:00:00Z",
+   "ends": "2026-12-21T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.601115db27a783a40266905a4923b1f2ed35927d.007.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -120.2762,
+     45.383
+    ],
+    [
+     -119.6023,
+     45.4255
+    ],
+    [
+     -120.6785,
+     45.3992
+    ],
+    [
+     -118.7339,
+     45.5912
+    ],
+    [
+     -121.1651,
+     45.1645
+    ],
+    [
+     -120.0269,
+     44.7364
+    ],
+    [
+     -117.9116,
+     46.2929
+    ],
+    [
+     -118.4804,
+     46.2546
+    ]
+   ],
+   "lon": -119.609,
+   "lat": 45.531,
    "countries": [
     "US"
    ]
