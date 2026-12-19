@@ -3194,6 +3194,35 @@
    ]
   },
   {
+   "id": "KEKA.SR.W.0008.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Eureka CA",
+   "areas": [
+    "Coastal waters from Pt. St. George to Cape Mendocino CA out 10 nm",
+    "Waters from Pt. St. George to Cape Mendocino CA from 10 to 60 nm"
+   ],
+   "counties": [
+    "57450",
+    "57470"
+   ],
+   "sent": "2026-12-19T00:26:00Z",
+   "first_sent": "2026-12-19T00:26:00Z",
+   "onset": "2026-12-20T09:00:00Z",
+   "ends": "2026-12-21T01:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0ba20fc54168563d779a03665ff4ff6f463e02f1.003.3",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KSEW.WS.W.0007.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -4059,53 +4088,6 @@
    ]
   },
   {
-   "id": "KEKA.WS.A.0005.2026",
-   "event": "Winter Storm Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Eureka CA",
-   "areas": [
-    "Northeastern Trinity",
-    "Southeastern Interior Humboldt",
-    "Interior Del Norte",
-    "Southern Trinity",
-    "Northwestern and Central Trinity",
-    "Northeastern Interior Humboldt"
-   ],
-   "counties": [
-    "06015",
-    "06023",
-    "06105"
-   ],
-   "sent": "2026-12-18T19:22:00Z",
-   "first_sent": "2026-12-17T20:53:00Z",
-   "onset": "2026-12-20T12:00:00Z",
-   "ends": "2026-12-22T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4d07c3c522bd75d77042306a5cac76f963a77b12.005.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -123.981,
-     41.7499
-    ],
-    [
-     -123.9262,
-     40.7067
-    ],
-    [
-     -123.1147,
-     40.6479
-    ]
-   ],
-   "lon": -123.674,
-   "lat": 41.035,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KOTX.WS.A.0010.2026",
    "event": "Winter Storm Watch",
    "severity": "Severe",
@@ -4314,6 +4296,53 @@
    ],
    "lon": -163.69,
    "lat": 63.534,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KEKA.WS.A.0005.2026",
+   "event": "Winter Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Eureka CA",
+   "areas": [
+    "Southeastern Interior Humboldt",
+    "Northeastern Interior Humboldt",
+    "Southern Trinity",
+    "Northwestern and Central Trinity",
+    "Northeastern Trinity",
+    "Interior Del Norte"
+   ],
+   "counties": [
+    "06015",
+    "06023",
+    "06105"
+   ],
+   "sent": "2026-12-19T00:24:00Z",
+   "first_sent": "2026-12-17T20:53:00Z",
+   "onset": "2026-12-20T12:00:00Z",
+   "ends": "2026-12-22T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a8879f5f9d6136c119241cd0803d4cc637eaed7e.003.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -123.981,
+     41.7499
+    ],
+    [
+     -123.9262,
+     40.7067
+    ],
+    [
+     -123.1147,
+     40.6479
+    ]
+   ],
+   "lon": -123.674,
+   "lat": 41.035,
    "countries": [
     "US"
    ]
