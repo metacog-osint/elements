@@ -1774,11 +1774,11 @@
    ]
   },
   {
-   "id": "KJAX.FZ.A.0019.2026",
-   "event": "Freeze Watch",
+   "id": "KJAX.FZ.W.0025.2026",
+   "event": "Freeze Warning",
    "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
+   "urgency": "Expected",
+   "certainty": "Likely",
    "sender": "NWS Jacksonville FL",
    "areas": [
     "Suwannee",
@@ -1815,11 +1815,11 @@
     "13299",
     "13305"
    ],
-   "sent": "2026-12-18T16:30:00Z",
-   "first_sent": "2026-12-18T16:30:00Z",
+   "sent": "2026-12-19T05:45:00Z",
+   "first_sent": "2026-12-19T05:45:00Z",
    "onset": "2026-12-20T07:00:00Z",
    "ends": "2026-12-20T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6e2ac52c9025e4b8a72eb85d0b5d208d550689c3.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7ca49b7705d8dc173f07e05e5a61d785d06ee58.001.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2169,9 +2169,9 @@
    "areas": [
     "South Laramie Range",
     "South Laramie Range Foothills",
+    "Central Laramie County",
     "Central Laramie Range and Southwest Platte County",
-    "North Snowy Range Foothills",
-    "Central Laramie County"
+    "North Snowy Range Foothills"
    ],
    "counties": [
     "56001",
@@ -2851,6 +2851,39 @@
    "onset": "2026-12-20T09:00:00Z",
    "ends": "2026-12-21T01:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b1e7a016cbeae0a802ccac6634e0393116449fe4.004.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KMFR.SR.A.0003.2026",
+   "event": "Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Medford OR",
+   "areas": [
+    "Coastal waters from Florence to Cape Blanco OR out 10 nm",
+    "Coastal waters from Cape Blanco OR to Pt. St. George CA out 10 nm",
+    "Waters from Florence to Cape Blanco OR from 10 to 60 nm",
+    "Waters from Cape Blanco OR to Pt. St. George CA from 10 to 60 nm"
+   ],
+   "counties": [
+    "57350",
+    "57356",
+    "57370",
+    "57376"
+   ],
+   "sent": "2026-12-19T05:46:00Z",
+   "first_sent": "2026-12-19T05:46:00Z",
+   "onset": "2026-12-20T09:00:00Z",
+   "ends": "2026-12-21T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.35ff15c0d7381a64a1e31c09c7a870977951a3fd.001.3",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -3663,6 +3696,45 @@
    ]
   },
   {
+   "id": "KEKA.WS.W.0005.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Eureka CA",
+   "areas": [
+    "Northeastern Interior Humboldt",
+    "Interior Del Norte",
+    "Southeastern Interior Humboldt"
+   ],
+   "counties": [
+    "06015",
+    "06023"
+   ],
+   "sent": "2026-12-19T05:37:00Z",
+   "first_sent": "2026-12-19T05:37:00Z",
+   "onset": "2026-12-20T12:00:00Z",
+   "ends": "2026-12-22T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4bf6ed9f323d1c88dada46f4eca12fabaa098a13.002.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -123.981,
+     41.7499
+    ],
+    [
+     -123.9262,
+     40.7067
+    ]
+   ],
+   "lon": -123.954,
+   "lat": 41.228,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KMSO.WS.A.0008.2026",
    "event": "Winter Storm Watch",
    "severity": "Severe",
@@ -3935,53 +4007,6 @@
    ]
   },
   {
-   "id": "KEKA.WS.A.0005.2026",
-   "event": "Winter Storm Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Eureka CA",
-   "areas": [
-    "Southeastern Interior Humboldt",
-    "Northeastern Interior Humboldt",
-    "Southern Trinity",
-    "Northwestern and Central Trinity",
-    "Northeastern Trinity",
-    "Interior Del Norte"
-   ],
-   "counties": [
-    "06015",
-    "06023",
-    "06105"
-   ],
-   "sent": "2026-12-19T00:24:00Z",
-   "first_sent": "2026-12-17T20:53:00Z",
-   "onset": "2026-12-20T12:00:00Z",
-   "ends": "2026-12-22T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a8879f5f9d6136c119241cd0803d4cc637eaed7e.003.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -123.981,
-     41.7499
-    ],
-    [
-     -123.9262,
-     40.7067
-    ],
-    [
-     -123.1147,
-     40.6479
-    ]
-   ],
-   "lon": -123.674,
-   "lat": 41.035,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KOTX.WS.A.0010.2026",
    "event": "Winter Storm Watch",
    "severity": "Severe",
@@ -4036,6 +4061,40 @@
    ],
    "lon": -118.712,
    "lat": 47.895,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KEKA.WS.A.0005.2026",
+   "event": "Winter Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Eureka CA",
+   "areas": [
+    "Northeastern Trinity",
+    "Southern Trinity",
+    "Northwestern and Central Trinity"
+   ],
+   "counties": [
+    "06105"
+   ],
+   "sent": "2026-12-19T05:37:00Z",
+   "first_sent": "2026-12-17T20:53:00Z",
+   "onset": "2026-12-20T18:00:00Z",
+   "ends": "2026-12-22T11:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4bf6ed9f323d1c88dada46f4eca12fabaa098a13.005.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -123.1147,
+     40.6479
+    ]
+   ],
+   "lon": -123.115,
+   "lat": 40.648,
    "countries": [
     "US"
    ]
