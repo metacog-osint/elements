@@ -503,78 +503,6 @@
    ]
   },
   {
-   "id": "KJAX.FL.W.0013.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Jacksonville FL",
-   "areas": [
-    "Alachua, FL",
-    "Columbia, FL"
-   ],
-   "counties": [
-    "12001",
-    "12023"
-   ],
-   "sent": "2026-12-19T13:23:00Z",
-   "first_sent": "2026-12-14T13:17:00Z",
-   "onset": "2026-12-16T02:00:00Z",
-   "ends": "2026-12-20T13:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e81fb13a81897bc2726feef0934f53685e7d6163.003.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -82.61,
-       29.88
-      ],
-      [
-       -82.59,
-       29.94
-      ],
-      [
-       -82.53,
-       29.95
-      ],
-      [
-       -82.53,
-       29.93
-      ],
-      [
-       -82.56,
-       29.91
-      ],
-      [
-       -82.57,
-       29.87
-      ],
-      [
-       -82.61,
-       29.88
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -82.3572,
-     29.6757
-    ],
-    [
-     -82.6234,
-     30.2217
-    ]
-   ],
-   "lon": -82.571,
-   "lat": 29.909,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KJAX.FL.W.0009.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -642,6 +570,78 @@
    ],
    "lon": -82.487,
    "lat": 29.937,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KJAX.FL.W.0013.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Jacksonville FL",
+   "areas": [
+    "Alachua, FL",
+    "Columbia, FL"
+   ],
+   "counties": [
+    "12001",
+    "12023"
+   ],
+   "sent": "2026-12-19T13:23:00Z",
+   "first_sent": "2026-12-14T13:17:00Z",
+   "onset": "2026-12-16T02:00:00Z",
+   "ends": "2026-12-20T13:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e81fb13a81897bc2726feef0934f53685e7d6163.003.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -82.61,
+       29.88
+      ],
+      [
+       -82.59,
+       29.94
+      ],
+      [
+       -82.53,
+       29.95
+      ],
+      [
+       -82.53,
+       29.93
+      ],
+      [
+       -82.56,
+       29.91
+      ],
+      [
+       -82.57,
+       29.87
+      ],
+      [
+       -82.61,
+       29.88
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -82.3572,
+     29.6757
+    ],
+    [
+     -82.6234,
+     30.2217
+    ]
+   ],
+   "lon": -82.571,
+   "lat": 29.909,
    "countries": [
     "US"
    ]
@@ -2614,27 +2614,27 @@
    "certainty": "Likely",
    "sender": "NWS Eureka CA",
    "areas": [
-    "Northern Coastal Humboldt",
-    "Northwestern Interior Mendocino",
-    "Southwestern Interior Mendocino",
-    "Southeastern Interior Mendocino",
     "Southwestern Humboldt",
     "Northeastern Interior Humboldt",
     "Southeastern Interior Humboldt",
+    "Coastal Mendocino",
+    "Northwestern Interior Mendocino",
+    "Southwestern Interior Mendocino",
+    "Southeastern Interior Mendocino",
     "Coastal Del Norte",
     "Interior Del Norte",
-    "Coastal Mendocino"
+    "Northern Coastal Humboldt"
    ],
    "counties": [
     "06015",
     "06023",
     "06045"
    ],
-   "sent": "2026-12-19T19:57:00Z",
+   "sent": "2026-12-19T20:05:00Z",
    "first_sent": "2026-12-18T23:34:00Z",
    "onset": "2026-12-20T09:00:00Z",
    "ends": "2026-12-21T05:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.98161241165074f952b9af2d7f2a7df2d002a881.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0889c4318d30ff379d532ee0dd5302a524a1752e.003.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -3733,55 +3733,6 @@
    ]
   },
   {
-   "id": "KSEW.WS.W.0007.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Seattle WA",
-   "areas": [
-    "Cascades of Snohomish and Northern King Counties",
-    "Cascades of Southern King County",
-    "Cascades of Pierce and Lewis Counties"
-   ],
-   "counties": [
-    "53033",
-    "53041",
-    "53053",
-    "53061"
-   ],
-   "sent": "2026-12-19T19:29:00Z",
-   "first_sent": "2026-12-17T17:41:00Z",
-   "onset": "2026-12-18T00:00:00Z",
-   "ends": "2026-12-21T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d0e549feae03c01038b11f614f9078ce02a953d2.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -121.834,
-     47.4906
-    ],
-    [
-     -122.3774,
-     46.5801
-    ],
-    [
-     -122.1532,
-     47.0514
-    ],
-    [
-     -121.765,
-     48.0549
-    ]
-   ],
-   "lon": -122.032,
-   "lat": 47.294,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KREV.WS.W.0006.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -4022,6 +3973,55 @@
    ],
    "lon": -112.469,
    "lat": 47.969,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KSEW.WS.W.0007.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Seattle WA",
+   "areas": [
+    "Cascades of Snohomish and Northern King Counties",
+    "Cascades of Southern King County",
+    "Cascades of Pierce and Lewis Counties"
+   ],
+   "counties": [
+    "53033",
+    "53041",
+    "53053",
+    "53061"
+   ],
+   "sent": "2026-12-19T20:14:00Z",
+   "first_sent": "2026-12-17T17:41:00Z",
+   "onset": "2026-12-18T00:00:00Z",
+   "ends": "2026-12-21T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.032df20a41ea775aff11e3c8a1b076469591fd60.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -121.834,
+     47.4906
+    ],
+    [
+     -122.3774,
+     46.5801
+    ],
+    [
+     -122.1532,
+     47.0514
+    ],
+    [
+     -121.765,
+     48.0549
+    ]
+   ],
+   "lon": -122.032,
+   "lat": 47.294,
    "countries": [
     "US"
    ]
