@@ -135,11 +135,11 @@
     "08063",
     "08125"
    ],
-   "sent": "2026-12-20T06:53:00Z",
+   "sent": "2026-12-20T12:50:00Z",
    "first_sent": "2026-12-20T06:53:00Z",
    "onset": "2026-12-21T16:00:00Z",
    "ends": "2026-12-22T01:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.dc02969d296619ab6a30c6de14c612b4500bb18f.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1a5135a74110384f1b61a0d42854c83d2b55ecc8.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -3215,6 +3215,69 @@
    ]
   },
   {
+   "id": "KCRP.MA.W.0076.2026",
+   "event": "Special Marine Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS Corpus Christi TX",
+   "areas": [
+    "Waters from Baffin Bay to Port Aransas from 20 to 60 NM",
+    "Waters from Port Aransas to Matagorda Ship Channel from 20 to 60 NM"
+   ],
+   "counties": [
+    "77270",
+    "77275"
+   ],
+   "sent": "2026-12-20T13:05:00Z",
+   "first_sent": "2026-12-20T13:05:00Z",
+   "onset": "2026-12-20T13:05:00Z",
+   "ends": "2026-12-20T14:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7255f3d06dbeaa86e26f80ac4e8ef62385519a92.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -96.59,
+       27.14
+      ],
+      [
+       -96.45,
+       27.88
+      ],
+      [
+       -95.75,
+       27.79
+      ],
+      [
+       -96.09,
+       27.26
+      ],
+      [
+       -96.17,
+       27.16
+      ],
+      [
+       -96.21,
+       27.08
+      ],
+      [
+       -96.59,
+       27.14
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [],
+   "lon": -96.264,
+   "lat": 27.35,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "PAFG.SR.W.7062.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -3445,8 +3508,8 @@
    "sender": "NWS Eureka CA",
    "areas": [
     "Coastal waters from Cape Mendocino to Pt. Arena CA out 10 nm",
-    "Waters from Pt. St. George to Cape Mendocino CA from 10 to 60 nm",
     "Waters from Cape Mendocino to Pt. Arena CA from 10 to 60 nm",
+    "Waters from Pt. St. George to Cape Mendocino CA from 10 to 60 nm",
     "Coastal waters from Pt. St. George to Cape Mendocino CA out 10 nm"
    ],
    "counties": [
@@ -3733,6 +3796,8 @@
    "certainty": "Likely",
    "sender": "NWS Sacramento CA",
    "areas": [
+    "Western Shasta County Mountains Above 3000 ft",
+    "Tehama County Coast Range Above 3000 ft",
     "Eastern Shasta County Mountains and Southern Cascades Above 3000 ft",
     "Burney Basin",
     "Lassen Volcanic National Park",
@@ -3742,9 +3807,7 @@
     "Sierra Nevada of El Dorado and Amador Counties Between 3000-5000 ft Including Highway 50",
     "Sierra Nevada of El Dorado-Amador-Northern Alpine Counties Above 5000 ft Including Highway 50",
     "Sierra Nevada of Calaveras and Tuolumne Counties Between 3000-5000 ft",
-    "Sierra Nevada of Calaveras-Tuolumne-Southern Alpine Counties Above 5000 ft",
-    "Western Shasta County Mountains Above 3000 ft",
-    "Tehama County Coast Range Above 3000 ft"
+    "Sierra Nevada of Calaveras-Tuolumne-Southern Alpine Counties Above 5000 ft"
    ],
    "counties": [
     "06003",
@@ -3765,7 +3828,7 @@
    "first_sent": "2026-12-18T19:38:00Z",
    "onset": "2026-12-20T18:00:00Z",
    "ends": "2026-12-22T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.89d962bd8284b0fdde35056bbcf588eff25620d3.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.89d962bd8284b0fdde35056bbcf588eff25620d3.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -4007,12 +4070,12 @@
    "certainty": "Likely",
    "sender": "NWS Spokane WA",
    "areas": [
-    "Central Chelan County",
-    "Western Chelan County",
-    "Western Okanogan County",
     "Coeur d'Alene Area",
     "Upper Columbia Basin",
     "Spokane Area",
+    "Central Chelan County",
+    "Western Chelan County",
+    "Western Okanogan County",
     "Wenatchee Area",
     "Waterville Plateau",
     "Northern Panhandle",
@@ -4042,7 +4105,7 @@
    "first_sent": "2026-12-17T18:16:00Z",
    "onset": "2026-12-18T00:00:00Z",
    "ends": "2026-12-21T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.15e0a2cb696ee2d063440e2cd1582c48e4902251.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.15e0a2cb696ee2d063440e2cd1582c48e4902251.004.1",
    "geometry": null,
    "vtec": true,
    "points": [
