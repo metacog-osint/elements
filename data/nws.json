@@ -512,84 +512,6 @@
    ]
   },
   {
-   "id": "KCHS.FL.W.0003.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Charleston SC",
-   "areas": [
-    "Berkeley, SC",
-    "Georgetown, SC",
-    "Williamsburg, SC"
-   ],
-   "counties": [
-    "45015",
-    "45043",
-    "45089"
-   ],
-   "sent": "2026-12-20T01:10:00Z",
-   "first_sent": "2026-12-16T14:29:00Z",
-   "onset": "2026-12-17T22:30:00Z",
-   "ends": "2026-12-21T01:15:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.275a5c8bb2dffebda8a1d8d9b05882bb224a1b4e.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -80.02,
-       33.47
-      ],
-      [
-       -79.98,
-       33.54
-      ],
-      [
-       -79.37,
-       33.25
-      ],
-      [
-       -79.38,
-       33.21
-      ],
-      [
-       -79.51,
-       33.2
-      ],
-      [
-       -79.76,
-       33.29
-      ],
-      [
-       -80.02,
-       33.47
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -79.9537,
-     33.2077
-    ],
-    [
-     -79.2963,
-     33.4175
-    ],
-    [
-     -79.7165,
-     33.6265
-    ]
-   ],
-   "lon": -79.72,
-   "lat": 33.347,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KJAX.FL.W.0013.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -1377,6 +1299,84 @@
    ],
    "lon": -91.241,
    "lat": 35.211,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KCHS.FL.W.0003.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Charleston SC",
+   "areas": [
+    "Berkeley, SC",
+    "Georgetown, SC",
+    "Williamsburg, SC"
+   ],
+   "counties": [
+    "45015",
+    "45043",
+    "45089"
+   ],
+   "sent": "2026-12-20T13:31:00Z",
+   "first_sent": "2026-12-16T14:29:00Z",
+   "onset": "2026-12-17T22:30:00Z",
+   "ends": "2026-12-21T13:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2c53bff24ddfcba3fb0edd33f8b786b8252e3ad4.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -80.02,
+       33.47
+      ],
+      [
+       -79.98,
+       33.54
+      ],
+      [
+       -79.37,
+       33.25
+      ],
+      [
+       -79.38,
+       33.21
+      ],
+      [
+       -79.51,
+       33.2
+      ],
+      [
+       -79.76,
+       33.29
+      ],
+      [
+       -80.02,
+       33.47
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -79.9537,
+     33.2077
+    ],
+    [
+     -79.2963,
+     33.4175
+    ],
+    [
+     -79.7165,
+     33.6265
+    ]
+   ],
+   "lon": -79.72,
+   "lat": 33.347,
    "countries": [
     "US"
    ]
@@ -2298,6 +2298,87 @@
    ]
   },
   {
+   "id": "PAFG.UP.W.7761.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Fairbanks AK",
+   "areas": [
+    "Kwemeluk Pass to Kwikpak Pass from 15 to 90 NM"
+   ],
+   "counties": [
+    "58853"
+   ],
+   "sent": "2026-12-20T13:17:00Z",
+   "first_sent": "2026-12-20T13:17:00Z",
+   "onset": "2026-12-20T13:00:00Z",
+   "ends": "2026-12-21T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cea36b152feff2ab794b438839ac6a2017e3dfb2.016.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFG.UP.W.7758.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Fairbanks AK",
+   "areas": [
+    "Etolin Strait to Kwemeluk Pass from 15 to 90 NM"
+   ],
+   "counties": [
+    "58850"
+   ],
+   "sent": "2026-12-20T13:17:00Z",
+   "first_sent": "2026-12-20T13:17:00Z",
+   "onset": "2026-12-20T13:00:00Z",
+   "ends": "2026-12-21T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cea36b152feff2ab794b438839ac6a2017e3dfb2.013.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFG.UP.W.7760.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Fairbanks AK",
+   "areas": [
+    "Southwest of Saint Lawrence Island from 15 to 100 NM"
+   ],
+   "counties": [
+    "58851"
+   ],
+   "sent": "2026-12-20T13:17:00Z",
+   "first_sent": "2026-12-20T13:17:00Z",
+   "onset": "2026-12-20T13:00:00Z",
+   "ends": "2026-12-21T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cea36b152feff2ab794b438839ac6a2017e3dfb2.014.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KBOI.HW.W.0002.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -2860,116 +2941,6 @@
    ]
   },
   {
-   "id": "KPUB.HW.A.0009.2026",
-   "event": "High Wind Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Pueblo CO",
-   "areas": [
-    "Northern El Paso County/Monument Ridge/Rampart Range Below 7500 Ft",
-    "Colorado Springs Vicinity/Southern El Paso County/Rampart Range Below 7400 Ft",
-    "Pueblo Vicinity/Pueblo County Below 6300 Feet",
-    "Western/Central Fremont County Below 8500 Ft",
-    "Wet Mountain Valley Below 8500 Ft",
-    "Canon City Vicinity/Eastern Fremont County",
-    "Walsenburg Vicinity/Upper Huerfano River Basin Below 7500 Ft",
-    "Trinidad Vicinity/Western Las Animas County Below 7500 Ft",
-    "Del Norte Vicinity/Northern San Luis Valley Below 8500 Ft",
-    "Alamosa  Vicinity/Central San Luis Valley Below 8500 Ft",
-    "Southern San Luis Valley",
-    "Northern Sangre de Cristo Mountains Between 8500 And 11000 Ft",
-    "Northern Sangre de Cristo Mountains above 11000 Ft",
-    "Southern Sangre De Cristo Mountains Between 7500 and 11000 Ft",
-    "Southern Sangre De Cristo Mountains Above 11000 Ft",
-    "Wet Mountains between 6300 and 10000Ft",
-    "Wet Mountains above 10000 Ft",
-    "Teller County/Rampart Range above 7500fT/Pike's Peak Between 7500 And 11000 Ft",
-    "Pikes Peak above 11000 Ft"
-   ],
-   "counties": [
-    "08003",
-    "08015",
-    "08021",
-    "08023",
-    "08027",
-    "08041",
-    "08043",
-    "08055",
-    "08071",
-    "08101",
-    "08105",
-    "08109",
-    "08119"
-   ],
-   "sent": "2026-12-20T02:38:00Z",
-   "first_sent": "2026-12-19T06:36:00Z",
-   "onset": "2026-12-21T12:00:00Z",
-   "ends": "2026-12-22T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.556dceabf6e0b53f4214ab69cac083f056a49b94.004.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -105.788,
-     37.5684
-    ],
-    [
-     -106.3,
-     38.7346
-    ],
-    [
-     -106.1764,
-     37.2134
-    ],
-    [
-     -105.4289,
-     37.2775
-    ],
-    [
-     -105.3735,
-     38.102
-    ],
-    [
-     -104.5277,
-     38.8311
-    ],
-    [
-     -105.425,
-     38.4552
-    ],
-    [
-     -104.9599,
-     37.6878
-    ],
-    [
-     -104.0441,
-     37.3188
-    ],
-    [
-     -104.4847,
-     38.1628
-    ],
-    [
-     -106.4531,
-     37.4859
-    ],
-    [
-     -106.2347,
-     38.0317
-    ],
-    [
-     -105.1874,
-     38.87
-    ]
-   ],
-   "lon": -105.414,
-   "lat": 37.98,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KUNR.HW.A.0007.2026",
    "event": "High Wind Watch",
    "severity": "Severe",
@@ -3081,6 +3052,116 @@
    ],
    "lon": -107.809,
    "lat": 45.138,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPUB.HW.A.0009.2026",
+   "event": "High Wind Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Pueblo CO",
+   "areas": [
+    "Northern Sangre de Cristo Mountains Between 8500 And 11000 Ft",
+    "Northern Sangre de Cristo Mountains above 11000 Ft",
+    "Southern Sangre De Cristo Mountains Between 7500 and 11000 Ft",
+    "Southern Sangre De Cristo Mountains Above 11000 Ft",
+    "Wet Mountains between 6300 and 10000Ft",
+    "Wet Mountains above 10000 Ft",
+    "Teller County/Rampart Range above 7500fT/Pike's Peak Between 7500 And 11000 Ft",
+    "Pikes Peak above 11000 Ft",
+    "Western/Central Fremont County Below 8500 Ft",
+    "Wet Mountain Valley Below 8500 Ft",
+    "Canon City Vicinity/Eastern Fremont County",
+    "Walsenburg Vicinity/Upper Huerfano River Basin Below 7500 Ft",
+    "Trinidad Vicinity/Western Las Animas County Below 7500 Ft",
+    "Del Norte Vicinity/Northern San Luis Valley Below 8500 Ft",
+    "Alamosa  Vicinity/Central San Luis Valley Below 8500 Ft",
+    "Southern San Luis Valley",
+    "Northern El Paso County/Monument Ridge/Rampart Range Below 7500 Ft",
+    "Colorado Springs Vicinity/Southern El Paso County/Rampart Range Below 7400 Ft",
+    "Pueblo Vicinity/Pueblo County Below 6300 Feet"
+   ],
+   "counties": [
+    "08003",
+    "08015",
+    "08021",
+    "08023",
+    "08027",
+    "08041",
+    "08043",
+    "08055",
+    "08071",
+    "08101",
+    "08105",
+    "08109",
+    "08119"
+   ],
+   "sent": "2026-12-20T13:23:00Z",
+   "first_sent": "2026-12-19T06:36:00Z",
+   "onset": "2026-12-21T12:00:00Z",
+   "ends": "2026-12-22T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e3354fa9568c363fef0041e22d4fe1baacd7edff.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -105.788,
+     37.5684
+    ],
+    [
+     -106.3,
+     38.7346
+    ],
+    [
+     -106.1764,
+     37.2134
+    ],
+    [
+     -105.4289,
+     37.2775
+    ],
+    [
+     -105.3735,
+     38.102
+    ],
+    [
+     -104.5277,
+     38.8311
+    ],
+    [
+     -105.425,
+     38.4552
+    ],
+    [
+     -104.9599,
+     37.6878
+    ],
+    [
+     -104.0441,
+     37.3188
+    ],
+    [
+     -104.4847,
+     38.1628
+    ],
+    [
+     -106.4531,
+     37.4859
+    ],
+    [
+     -106.2347,
+     38.0317
+    ],
+    [
+     -105.1874,
+     38.87
+    ]
+   ],
+   "lon": -105.414,
+   "lat": 37.98,
    "countries": [
     "US"
    ]
@@ -3508,8 +3589,8 @@
    "sender": "NWS Eureka CA",
    "areas": [
     "Coastal waters from Cape Mendocino to Pt. Arena CA out 10 nm",
-    "Waters from Cape Mendocino to Pt. Arena CA from 10 to 60 nm",
     "Waters from Pt. St. George to Cape Mendocino CA from 10 to 60 nm",
+    "Waters from Cape Mendocino to Pt. Arena CA from 10 to 60 nm",
     "Coastal waters from Pt. St. George to Cape Mendocino CA out 10 nm"
    ],
    "counties": [
@@ -3796,8 +3877,6 @@
    "certainty": "Likely",
    "sender": "NWS Sacramento CA",
    "areas": [
-    "Western Shasta County Mountains Above 3000 ft",
-    "Tehama County Coast Range Above 3000 ft",
     "Eastern Shasta County Mountains and Southern Cascades Above 3000 ft",
     "Burney Basin",
     "Lassen Volcanic National Park",
@@ -3807,7 +3886,9 @@
     "Sierra Nevada of El Dorado and Amador Counties Between 3000-5000 ft Including Highway 50",
     "Sierra Nevada of El Dorado-Amador-Northern Alpine Counties Above 5000 ft Including Highway 50",
     "Sierra Nevada of Calaveras and Tuolumne Counties Between 3000-5000 ft",
-    "Sierra Nevada of Calaveras-Tuolumne-Southern Alpine Counties Above 5000 ft"
+    "Sierra Nevada of Calaveras-Tuolumne-Southern Alpine Counties Above 5000 ft",
+    "Western Shasta County Mountains Above 3000 ft",
+    "Tehama County Coast Range Above 3000 ft"
    ],
    "counties": [
     "06003",
@@ -3828,7 +3909,7 @@
    "first_sent": "2026-12-18T19:38:00Z",
    "onset": "2026-12-20T18:00:00Z",
    "ends": "2026-12-22T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.89d962bd8284b0fdde35056bbcf588eff25620d3.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.89d962bd8284b0fdde35056bbcf588eff25620d3.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -4070,12 +4151,12 @@
    "certainty": "Likely",
    "sender": "NWS Spokane WA",
    "areas": [
-    "Coeur d'Alene Area",
-    "Upper Columbia Basin",
-    "Spokane Area",
     "Central Chelan County",
     "Western Chelan County",
     "Western Okanogan County",
+    "Coeur d'Alene Area",
+    "Upper Columbia Basin",
+    "Spokane Area",
     "Wenatchee Area",
     "Waterville Plateau",
     "Northern Panhandle",
@@ -4105,7 +4186,7 @@
    "first_sent": "2026-12-17T18:16:00Z",
    "onset": "2026-12-18T00:00:00Z",
    "ends": "2026-12-21T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.15e0a2cb696ee2d063440e2cd1582c48e4902251.004.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.15e0a2cb696ee2d063440e2cd1582c48e4902251.003.1",
    "geometry": null,
    "vtec": true,
    "points": [
