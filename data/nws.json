@@ -1558,9 +1558,9 @@
     "Central La Paz",
     "San Carlos",
     "Globe/Miami",
+    "Dripping Springs",
     "Superior",
-    "Apache Junction/Gold Canyon",
-    "Dripping Springs"
+    "Apache Junction/Gold Canyon"
    ],
    "counties": [
     "04007",
@@ -1612,14 +1612,14 @@
     "Globe/Miami",
     "Imperial Valley",
     "Aguila Valley",
-    "Parker Valley",
-    "Palo Verde Valley",
     "Southeast Yuma County",
     "Gila River Valley",
     "Tonopah Desert",
     "Gila Bend",
     "West Pinal County",
-    "Sonoran Desert Natl Monument"
+    "Sonoran Desert Natl Monument",
+    "Parker Valley",
+    "Palo Verde Valley"
    ],
    "counties": [
     "04007",
@@ -2253,76 +2253,6 @@
    ]
   },
   {
-   "id": "KMFR.HW.W.0010.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Medford OR",
-   "areas": [
-    "South Central Oregon Coast",
-    "Curry County Coast",
-    "Northeast Siskiyou and Northwest Modoc Counties",
-    "Modoc County",
-    "Klamath Basin",
-    "Northern and Eastern Klamath County and Western Lake County",
-    "Central and Eastern Lake County",
-    "Western Siskiyou County",
-    "Central Siskiyou County"
-   ],
-   "counties": [
-    "06049",
-    "06093",
-    "41011",
-    "41015",
-    "41019",
-    "41035",
-    "41037"
-   ],
-   "sent": "2026-12-20T16:47:00Z",
-   "first_sent": "2026-12-18T16:56:00Z",
-   "onset": "2026-12-20T06:00:00Z",
-   "ends": "2026-12-21T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b7e41bbbc979d3687c40d1f742d22d8cea1bed3c.003.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -120.7184,
-     41.5929
-    ],
-    [
-     -122.5333,
-     41.588
-    ],
-    [
-     -124.0941,
-     43.1859
-    ],
-    [
-     -124.2109,
-     42.4664
-    ],
-    [
-     -123.1545,
-     43.2863
-    ],
-    [
-     -121.6462,
-     42.6838
-    ],
-    [
-     -120.3898,
-     42.7884
-    ]
-   ],
-   "lon": -122.392,
-   "lat": 42.513,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KPUB.HW.W.0012.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -2914,6 +2844,76 @@
    ]
   },
   {
+   "id": "KMFR.HW.W.0010.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Medford OR",
+   "areas": [
+    "Western Siskiyou County",
+    "Central Siskiyou County",
+    "Northeast Siskiyou and Northwest Modoc Counties",
+    "Modoc County",
+    "Klamath Basin",
+    "Northern and Eastern Klamath County and Western Lake County",
+    "Central and Eastern Lake County",
+    "South Central Oregon Coast",
+    "Curry County Coast"
+   ],
+   "counties": [
+    "06049",
+    "06093",
+    "41011",
+    "41015",
+    "41019",
+    "41035",
+    "41037"
+   ],
+   "sent": "2026-12-20T22:40:00Z",
+   "first_sent": "2026-12-18T16:56:00Z",
+   "onset": "2026-12-20T06:00:00Z",
+   "ends": "2026-12-21T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ed2ac92a2681beab48ad33e57b238c618214debc.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -120.7184,
+     41.5929
+    ],
+    [
+     -122.5333,
+     41.588
+    ],
+    [
+     -124.0941,
+     43.1859
+    ],
+    [
+     -124.2109,
+     42.4664
+    ],
+    [
+     -123.1545,
+     43.2863
+    ],
+    [
+     -121.6462,
+     42.6838
+    ],
+    [
+     -120.3898,
+     42.7884
+    ]
+   ],
+   "lon": -122.392,
+   "lat": 42.513,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KABQ.HW.A.0010.2026",
    "event": "High Wind Watch",
    "severity": "Severe",
@@ -3352,6 +3352,85 @@
    ],
    "lon": -105.567,
    "lat": 41.698,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAJK.HW.A.0014.2026",
+   "event": "High Wind Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Juneau AK",
+   "areas": [
+    "City and Borough of Yakutat",
+    "Glacier Bay",
+    "Eastern Chichagof Island",
+    "Cape Fairweather to Lisianski Strait",
+    "City and Borough of Sitka",
+    "Admiralty Island",
+    "City and Borough of Juneau",
+    "Petersburg Borough",
+    "Western Kupreanof and Kuiu Island",
+    "Prince of Wales Island",
+    "City and Borough of Wrangell",
+    "Ketchikan Gateway Borough",
+    "Annette Island"
+   ],
+   "counties": [
+    "02105",
+    "02110",
+    "02130",
+    "02195",
+    "02198",
+    "02220",
+    "02275",
+    "02282"
+   ],
+   "sent": "2026-12-20T22:39:00Z",
+   "first_sent": "2026-12-20T22:39:00Z",
+   "onset": "2026-12-23T06:00:00Z",
+   "ends": "2026-12-24T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ed4290b203fd85a6dfcc6fa627b33da5402201ae.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -135.8849,
+     58.4033
+    ],
+    [
+     -134.1784,
+     58.3729
+    ],
+    [
+     -131.1067,
+     55.4499
+    ],
+    [
+     -133.0086,
+     57.1125
+    ],
+    [
+     -133.1624,
+     55.6828
+    ],
+    [
+     -135.3674,
+     57.1932
+    ],
+    [
+     -132.0268,
+     56.1808
+    ],
+    [
+     -140.4168,
+     60.0175
+    ]
+   ],
+   "lon": -134.394,
+   "lat": 57.302,
    "countries": [
     "US"
    ]
@@ -3865,39 +3944,6 @@
    ]
   },
   {
-   "id": "KEKA.SR.W.0008.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Eureka CA",
-   "areas": [
-    "Waters from Pt. St. George to Cape Mendocino CA from 10 to 60 nm",
-    "Coastal waters from Pt. St. George to Cape Mendocino CA out 10 nm",
-    "Waters from Cape Mendocino to Pt. Arena CA from 10 to 60 nm",
-    "Coastal waters from Cape Mendocino to Pt. Arena CA out 10 nm"
-   ],
-   "counties": [
-    "57450",
-    "57455",
-    "57470",
-    "57475"
-   ],
-   "sent": "2026-12-20T16:19:00Z",
-   "first_sent": "2026-12-19T00:26:00Z",
-   "onset": "2026-12-20T09:00:00Z",
-   "ends": "2026-12-21T07:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b5a97478f9e736b035dc51fa0c3ca9952b396808.003.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KMFR.SR.W.0007.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -3921,6 +3967,39 @@
    "onset": "2026-12-20T09:00:00Z",
    "ends": "2026-12-21T06:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f6b594bda109026e3b94a9dc6c8f340497d74d94.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KEKA.SR.W.0008.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Eureka CA",
+   "areas": [
+    "Waters from Pt. St. George to Cape Mendocino CA from 10 to 60 nm",
+    "Coastal waters from Pt. St. George to Cape Mendocino CA out 10 nm",
+    "Waters from Cape Mendocino to Pt. Arena CA from 10 to 60 nm",
+    "Coastal waters from Cape Mendocino to Pt. Arena CA out 10 nm"
+   ],
+   "counties": [
+    "57450",
+    "57455",
+    "57470",
+    "57475"
+   ],
+   "sent": "2026-12-20T22:57:00Z",
+   "first_sent": "2026-12-19T00:26:00Z",
+   "onset": "2026-12-20T09:00:00Z",
+   "ends": "2026-12-21T07:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.daf199ea5896c0e12046328a7b7a989ccd9cd479.003.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -4256,9 +4335,9 @@
     "West Glacier Region",
     "Southern Clearwater Mountains",
     "Flathead/Mission Valleys",
-    "Lower Clark Fork Region",
     "Kootenai/Cabinet Region",
     "Bitterroot/Sapphire Mountains",
+    "Lower Clark Fork Region",
     "Potomac/Seeley Lake Region"
    ],
    "counties": [
@@ -4505,124 +4584,6 @@
    ]
   },
   {
-   "id": "KPQR.WS.W.0006.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Portland OR",
-   "areas": [
-    "Upper Hood River Valley",
-    "North Oregon Coast Range",
-    "Willapa Hills",
-    "North Oregon Cascades",
-    "Cascades of Marion and Linn Counties",
-    "Cascades of Lane County",
-    "West Columbia River Gorge of Oregon above 500 ft",
-    "Clackamas County Cascade Foothills",
-    "Cascade Foothills of Marion and Linn Counties",
-    "Lane County Cascade Foothills",
-    "South Washington Cascade Foothills",
-    "South Washington Cascades"
-   ],
-   "counties": [
-    "41005",
-    "41007",
-    "41009",
-    "41027",
-    "41039",
-    "41043",
-    "41047",
-    "41051",
-    "41057",
-    "41067",
-    "41071",
-    "53011",
-    "53015",
-    "53049",
-    "53059",
-    "53069"
-   ],
-   "sent": "2026-12-20T20:24:00Z",
-   "first_sent": "2026-12-17T18:45:00Z",
-   "onset": "2026-12-18T12:00:00Z",
-   "ends": "2026-12-22T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ab91fd1060246fc91a7e766cf2d16cabffe40bd0.003.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -122.1951,
-     45.1605
-    ],
-    [
-     -123.705,
-     46.0245
-    ],
-    [
-     -123.0811,
-     45.9419
-    ],
-    [
-     -121.656,
-     45.5118
-    ],
-    [
-     -122.8976,
-     43.9283
-    ],
-    [
-     -122.5372,
-     44.4889
-    ],
-    [
-     -122.5763,
-     44.9009
-    ],
-    [
-     -122.4174,
-     45.5477
-    ],
-    [
-     -123.7593,
-     45.4559
-    ],
-    [
-     -123.0976,
-     45.5535
-    ],
-    [
-     -123.3164,
-     45.2478
-    ],
-    [
-     -122.486,
-     45.7717
-    ],
-    [
-     -122.6785,
-     46.1968
-    ],
-    [
-     -123.7824,
-     46.5566
-    ],
-    [
-     -121.9532,
-     46.0248
-    ],
-    [
-     -123.4245,
-     46.2946
-    ]
-   ],
-   "lon": -122.848,
-   "lat": 45.538,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KSEW.WS.W.0007.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -4816,6 +4777,126 @@
    ],
    "lon": -118.697,
    "lat": 34.278,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPQR.WS.W.0006.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Portland OR",
+   "areas": [
+    "Upper Hood River Valley",
+    "South Washington Coast",
+    "Willapa and Wahkiakum Lowlands",
+    "North Oregon Coast Range",
+    "Willapa Hills",
+    "North Oregon Cascades",
+    "Cascades of Marion and Linn Counties",
+    "Cascades of Lane County",
+    "South Washington Cascades",
+    "West Columbia River Gorge of Oregon above 500 ft",
+    "Clackamas County Cascade Foothills",
+    "Cascade Foothills of Marion and Linn Counties",
+    "Lane County Cascade Foothills",
+    "South Washington Cascade Foothills"
+   ],
+   "counties": [
+    "41005",
+    "41007",
+    "41009",
+    "41027",
+    "41039",
+    "41043",
+    "41047",
+    "41051",
+    "41057",
+    "41067",
+    "41071",
+    "53011",
+    "53015",
+    "53049",
+    "53059",
+    "53069"
+   ],
+   "sent": "2026-12-20T22:59:00Z",
+   "first_sent": "2026-12-17T18:45:00Z",
+   "onset": "2026-12-18T12:00:00Z",
+   "ends": "2026-12-22T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0ec14879f94307ccf49eca2b821171275825116e.004.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -122.1951,
+     45.1605
+    ],
+    [
+     -123.705,
+     46.0245
+    ],
+    [
+     -123.0811,
+     45.9419
+    ],
+    [
+     -121.656,
+     45.5118
+    ],
+    [
+     -122.8976,
+     43.9283
+    ],
+    [
+     -122.5372,
+     44.4889
+    ],
+    [
+     -122.5763,
+     44.9009
+    ],
+    [
+     -122.4174,
+     45.5477
+    ],
+    [
+     -123.7593,
+     45.4559
+    ],
+    [
+     -123.0976,
+     45.5535
+    ],
+    [
+     -123.3164,
+     45.2478
+    ],
+    [
+     -122.486,
+     45.7717
+    ],
+    [
+     -122.6785,
+     46.1968
+    ],
+    [
+     -123.7824,
+     46.5566
+    ],
+    [
+     -121.9532,
+     46.0248
+    ],
+    [
+     -123.4245,
+     46.2946
+    ]
+   ],
+   "lon": -122.848,
+   "lat": 45.538,
    "countries": [
     "US"
    ]
