@@ -82,88 +82,6 @@
    ]
   },
   {
-   "id": "KBOU.FW.A.0045.2026",
-   "event": "Fire Weather Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Denver CO",
-   "areas": [
-    "North Douglas County Below 6000 Feet/Denver/West Adams and Arapahoe Counties/East Broomfield County",
-    "Central and East Adams and Arapahoe Counties",
-    "North and Northeast Elbert County Below 6000 Feet/North Lincoln County",
-    "Southeast Elbert County Below 6000 Feet/South Lincoln County",
-    "Washington County",
-    "Boulder And Jefferson Counties Below 6000 Feet/West Broomfield County"
-   ],
-   "counties": [
-    "08001",
-    "08005",
-    "08013",
-    "08014",
-    "08031",
-    "08035",
-    "08039",
-    "08059",
-    "08073",
-    "08121"
-   ],
-   "sent": "2026-12-20T05:26:00Z",
-   "first_sent": "2026-12-19T18:33:00Z",
-   "onset": "2026-12-21T16:00:00Z",
-   "ends": "2026-12-22T01:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d6cb532e0fa18f03f8038bec1352cc01ecbcbd6d.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -104.3319,
-     39.8743
-    ],
-    [
-     -104.3317,
-     39.6446
-    ],
-    [
-     -105.3977,
-     40.095
-    ],
-    [
-     -105.0509,
-     39.9539
-    ],
-    [
-     -104.8811,
-     39.7619
-    ],
-    [
-     -104.926,
-     39.3254
-    ],
-    [
-     -104.1141,
-     39.3152
-    ],
-    [
-     -105.2455,
-     39.5795
-    ],
-    [
-     -103.5076,
-     38.9937
-    ],
-    [
-     -103.2097,
-     39.9658
-    ]
-   ],
-   "lon": -104.5,
-   "lat": 39.651,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KGLD.FW.A.0029.2026",
    "event": "Fire Weather Watch",
    "severity": "Severe",
@@ -1554,6 +1472,71 @@
    ]
   },
   {
+   "id": "KTWC.FZ.W.0005.2026",
+   "event": "Freeze Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Tucson AZ",
+   "areas": [
+    "Upper Santa Cruz River and Altar Valleys including Nogales",
+    "Upper San Pedro River Valley including Sierra Vista/Benson",
+    "Eastern Cochise County Below 5000 Feet including Douglas/Willcox",
+    "Upper Gila River and Aravaipa Valleys including Clifton/Safford",
+    "Western Pima County Including Ajo/Organ Pipe Cactus National Monument",
+    "Tohono O'odham Nation including Sells",
+    "Tucson Metro Area including Tucson/Green Valley/Marana/Vail",
+    "South Central Pinal County including Eloy/Picacho Peak State Park",
+    "Southeast Pinal County including Kearny/Mammoth/Oracle"
+   ],
+   "counties": [
+    "04003",
+    "04009",
+    "04011",
+    "04019",
+    "04021",
+    "04023"
+   ],
+   "sent": "2026-12-20T18:26:00Z",
+   "first_sent": "2026-12-20T18:26:00Z",
+   "onset": "2026-12-23T06:00:00Z",
+   "ends": "2026-12-25T16:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.600db5dc85941ee18b0f058d4f141c16956af3db.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -109.7752,
+     31.8401
+    ],
+    [
+     -109.8783,
+     32.9318
+    ],
+    [
+     -109.2423,
+     33.2389
+    ],
+    [
+     -111.7837,
+     32.128
+    ],
+    [
+     -111.3663,
+     32.9185
+    ],
+    [
+     -110.8452,
+     31.5257
+    ]
+   ],
+   "lon": -110.482,
+   "lat": 32.431,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "PAFC.UP.W.4048.2026",
    "event": "Heavy Freezing Spray Warning",
    "severity": "Severe",
@@ -2767,10 +2750,10 @@
    "certainty": "Possible",
    "sender": "NWS El Paso Tx/Santa Teresa NM",
    "areas": [
-    "Sacramento Mountains Above 7500 Feet",
     "West Slopes Sacramento Mountains Below 7500 Feet",
     "East Slopes Sacramento Mountains Below 7500 Feet",
-    "West Central Tularosa Basin/White Sands"
+    "West Central Tularosa Basin/White Sands",
+    "Sacramento Mountains Above 7500 Feet"
    ],
    "counties": [
     "35013",
@@ -2781,7 +2764,7 @@
    "first_sent": "2026-12-20T17:41:00Z",
    "onset": "2026-12-22T06:00:00Z",
    "ends": "2026-12-23T03:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.73f160953abac783c06bf834bda3ada2a17de1aa.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.73f160953abac783c06bf834bda3ada2a17de1aa.003.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2812,6 +2795,9 @@
    "certainty": "Possible",
    "sender": "NWS Midland/Odessa TX",
    "areas": [
+    "Guadalupe Mountains of Eddy County",
+    "Guadalupe Mountains Above 7000 Feet",
+    "Guadalupe and Delaware Mountains",
     "Eddy County Plains",
     "Northern Lea County",
     "Central Lea County",
@@ -2821,10 +2807,7 @@
     "Eastern Culberson County",
     "Chinati Mountains",
     "Davis Mountains",
-    "Davis Mountains Foothills",
-    "Guadalupe Mountains of Eddy County",
-    "Guadalupe Mountains Above 7000 Feet",
-    "Guadalupe and Delaware Mountains"
+    "Davis Mountains Foothills"
    ],
    "counties": [
     "35015",
@@ -2841,7 +2824,7 @@
    "first_sent": "2026-12-20T16:20:00Z",
    "onset": "2026-12-21T20:00:00Z",
    "ends": "2026-12-24T01:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7f2f8e4b513744a2473bdcfd4721cbfafbd25794.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7f2f8e4b513744a2473bdcfd4721cbfafbd25794.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -3013,6 +2996,88 @@
    ],
    "lon": -119.479,
    "lat": 38.217,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KBOU.FW.W.0058.2026",
+   "event": "Red Flag Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Denver CO",
+   "areas": [
+    "Boulder And Jefferson Counties Below 6000 Feet/West Broomfield County",
+    "North Douglas County Below 6000 Feet/Denver/West Adams and Arapahoe Counties/East Broomfield County",
+    "Central and East Adams and Arapahoe Counties",
+    "North and Northeast Elbert County Below 6000 Feet/North Lincoln County",
+    "Southeast Elbert County Below 6000 Feet/South Lincoln County",
+    "Washington County"
+   ],
+   "counties": [
+    "08001",
+    "08005",
+    "08013",
+    "08014",
+    "08031",
+    "08035",
+    "08039",
+    "08059",
+    "08073",
+    "08121"
+   ],
+   "sent": "2026-12-20T18:29:00Z",
+   "first_sent": "2026-12-20T18:29:00Z",
+   "onset": "2026-12-21T17:00:00Z",
+   "ends": "2026-12-22T01:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8c5fe0f9382cf56c772e9926582eb9be57e0f07d.001.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -104.3319,
+     39.8743
+    ],
+    [
+     -104.3317,
+     39.6446
+    ],
+    [
+     -105.3977,
+     40.095
+    ],
+    [
+     -105.0509,
+     39.9539
+    ],
+    [
+     -104.8811,
+     39.7619
+    ],
+    [
+     -104.926,
+     39.3254
+    ],
+    [
+     -104.1141,
+     39.3152
+    ],
+    [
+     -105.2455,
+     39.5795
+    ],
+    [
+     -103.5076,
+     38.9937
+    ],
+    [
+     -103.2097,
+     39.9658
+    ]
+   ],
+   "lon": -104.5,
+   "lat": 39.651,
    "countries": [
     "US"
    ]
@@ -3537,124 +3602,6 @@
    ]
   },
   {
-   "id": "KOTX.WS.W.0009.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Spokane WA",
-   "areas": [
-    "Coeur d'Alene Area",
-    "Upper Columbia Basin",
-    "Spokane Area",
-    "Central Chelan County",
-    "Western Chelan County",
-    "Western Okanogan County",
-    "Wenatchee Area",
-    "Waterville Plateau",
-    "Northern Panhandle",
-    "Central Panhandle Mountains",
-    "Northeast Mountains",
-    "Okanogan Highlands"
-   ],
-   "counties": [
-    "16009",
-    "16017",
-    "16021",
-    "16055",
-    "16057",
-    "16079",
-    "53001",
-    "53007",
-    "53017",
-    "53019",
-    "53025",
-    "53043",
-    "53047",
-    "53051",
-    "53063",
-    "53065"
-   ],
-   "sent": "2026-12-20T08:35:00Z",
-   "first_sent": "2026-12-17T18:16:00Z",
-   "onset": "2026-12-18T00:00:00Z",
-   "ends": "2026-12-21T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.15e0a2cb696ee2d063440e2cd1582c48e4902251.004.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -116.6335,
-     47.2185
-    ],
-    [
-     -116.6274,
-     48.3246
-    ],
-    [
-     -116.5247,
-     48.7731
-    ],
-    [
-     -116.6959,
-     47.676
-    ],
-    [
-     -116.731,
-     46.8189
-    ],
-    [
-     -115.8851,
-     47.3477
-    ],
-    [
-     -118.5129,
-     47.0112
-    ],
-    [
-     -120.619,
-     47.861
-    ],
-    [
-     -119.6946,
-     47.7418
-    ],
-    [
-     -118.5336,
-     48.4733
-    ],
-    [
-     -119.4678,
-     47.2136
-    ],
-    [
-     -118.4177,
-     47.5827
-    ],
-    [
-     -119.7422,
-     48.5485
-    ],
-    [
-     -117.2322,
-     48.5438
-    ],
-    [
-     -117.4034,
-     47.6204
-    ],
-    [
-     -117.8545,
-     48.3887
-    ]
-   ],
-   "lon": -117.911,
-   "lat": 47.821,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KEKA.WS.W.0005.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -3715,9 +3662,9 @@
     "South Central Oregon Cascades",
     "Siskiyou Mountains and Southern Oregon Cascades",
     "Central Douglas County",
-    "Central Siskiyou County",
     "South Central Siskiyou County",
-    "North Central and Southeast Siskiyou County"
+    "North Central and Southeast Siskiyou County",
+    "Central Siskiyou County"
    ],
    "counties": [
     "06093",
@@ -4280,6 +4227,110 @@
    ],
    "lon": -112.554,
    "lat": 47.402,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KOTX.WS.W.0009.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Spokane WA",
+   "areas": [
+    "Central Chelan County",
+    "Western Chelan County",
+    "Northeast Mountains",
+    "Okanogan Highlands",
+    "Northern Panhandle",
+    "Central Panhandle Mountains",
+    "Wenatchee Area",
+    "Waterville Plateau"
+   ],
+   "counties": [
+    "16009",
+    "16017",
+    "16021",
+    "16055",
+    "16057",
+    "16079",
+    "53007",
+    "53017",
+    "53019",
+    "53025",
+    "53047",
+    "53051",
+    "53063",
+    "53065"
+   ],
+   "sent": "2026-12-20T18:13:00Z",
+   "first_sent": "2026-12-17T18:16:00Z",
+   "onset": "2026-12-18T00:00:00Z",
+   "ends": "2026-12-21T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.86d47afb47edf5f7b3e692d59d3727042361c22d.004.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -116.6335,
+     47.2185
+    ],
+    [
+     -116.6274,
+     48.3246
+    ],
+    [
+     -116.5247,
+     48.7731
+    ],
+    [
+     -116.6959,
+     47.676
+    ],
+    [
+     -116.731,
+     46.8189
+    ],
+    [
+     -115.8851,
+     47.3477
+    ],
+    [
+     -120.619,
+     47.861
+    ],
+    [
+     -119.6946,
+     47.7418
+    ],
+    [
+     -118.5336,
+     48.4733
+    ],
+    [
+     -119.4678,
+     47.2136
+    ],
+    [
+     -119.7422,
+     48.5485
+    ],
+    [
+     -117.2322,
+     48.5438
+    ],
+    [
+     -117.4034,
+     47.6204
+    ],
+    [
+     -117.8545,
+     48.3887
+    ]
+   ],
+   "lon": -117.832,
+   "lat": 47.896,
    "countries": [
     "US"
    ]

@@ -21,7 +21,12 @@
    "lat": 38.91,
    "countries": [
     "TR"
-   ]
+   ],
+   "exposure": {
+    "people": 53552,
+    "text": "50 thousand (in MMI>=VII)",
+    "band": "(in MMI>=VII)"
+   }
   },
   {
    "id": "FL-1104328",
@@ -175,7 +180,7 @@
    "severity_unit": "km/h",
    "from": "2026-12-11T18:00:00Z",
    "to": "2026-12-16T18:00:00Z",
-   "current": true,
+   "current": false,
    "country": "Cook Islands",
    "severity": "Tropical Storm (maximum wind speed of 157 km/h)",
    "report": "https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=11&eventtype=TC",
@@ -183,7 +188,12 @@
    "lat": -10.5,
    "countries": [
     "CK"
-   ]
+   ],
+   "exposure": {
+    "people": 609,
+    "text": "Population affected by Category 1 (120 km/h) wind speeds or higher is 609",
+    "band": "wind of Category 1 (120 km/h) or stronger"
+   }
   },
   {
    "id": "FL-1104323",
@@ -409,7 +419,13 @@
    "report": "https://www.gdacs.org/report.aspx?eventid=1001353&episodeid=56&eventtype=TC",
    "lon": 67.92,
    "lat": -21.4,
-   "countries": []
+   "countries": [],
+   "exposure": {
+    "people": 0,
+    "text": "Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (0 in Tropical Storm)",
+    "band": "wind of Category 1 (120 km/h) or stronger",
+    "tropical_storm_people": 0
+   }
   },
   {
    "id": "FL-1104313",
@@ -691,7 +707,7 @@
    "id": "FL-1104216",
    "type": "FL",
    "kind": "flood",
-   "episode": 29,
+   "episode": 27,
    "name": "Flood in Brazil",
    "alert": "green",
    "score": 1,
@@ -703,9 +719,9 @@
    "current": true,
    "country": "Brazil",
    "severity": "Magnitude 0 ",
-   "report": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=29&eventtype=FL",
-   "lon": -42.141,
-   "lat": -19.79,
+   "report": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=27&eventtype=FL",
+   "lon": -50.701,
+   "lat": -22.657,
    "countries": [
     "BR"
    ]
