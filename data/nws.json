@@ -1483,6 +1483,203 @@
    ]
   },
   {
+   "id": "KPQR.FL.A.0006.2026",
+   "event": "Flood Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Portland OR",
+   "areas": [
+    "Central Coast of Oregon",
+    "Central Oregon Coast Range Lowlands"
+   ],
+   "counties": [
+    "41003",
+    "41039",
+    "41041",
+    "41053"
+   ],
+   "sent": "2026-12-20T00:08:00Z",
+   "first_sent": "2026-12-20T00:08:00Z",
+   "onset": "2026-12-20T22:39:00Z",
+   "ends": "2026-12-20T20:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.70fc85ae10a50da8ec154cba57a1637eff533397.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -123.98,
+       44.89
+      ],
+      [
+       -123.9,
+       44.89
+      ],
+      [
+       -123.93,
+       44.85
+      ],
+      [
+       -123.9,
+       44.81
+      ],
+      [
+       -123.89,
+       44.8
+      ],
+      [
+       -123.89,
+       44.75
+      ],
+      [
+       -123.79,
+       44.75
+      ],
+      [
+       -123.79,
+       44.71
+      ],
+      [
+       -123.95,
+       44.71
+      ],
+      [
+       -123.95,
+       44.78
+      ],
+      [
+       -124.02,
+       44.8
+      ],
+      [
+       -123.98,
+       44.89
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -123.4247,
+     44.4939
+    ],
+    [
+     -122.8976,
+     43.9283
+    ],
+    [
+     -123.9112,
+     44.6411
+    ],
+    [
+     -123.3986,
+     44.9004
+    ]
+   ],
+   "lon": -123.914,
+   "lat": 44.803,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPQR.FL.A.0005.2026",
+   "event": "Flood Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Portland OR",
+   "areas": [
+    "Inner Portland Metro"
+   ],
+   "counties": [
+    "41005",
+    "41051"
+   ],
+   "sent": "2026-12-20T00:08:00Z",
+   "first_sent": "2026-12-20T00:08:00Z",
+   "onset": "2026-12-20T22:39:00Z",
+   "ends": "2026-12-20T20:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.70fc85ae10a50da8ec154cba57a1637eff533397.002.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.62,
+       45.46
+      ],
+      [
+       -122.62,
+       45.47
+      ],
+      [
+       -122.59,
+       45.46
+      ],
+      [
+       -122.56,
+       45.48
+      ],
+      [
+       -122.51,
+       45.48
+      ],
+      [
+       -122.48,
+       45.49
+      ],
+      [
+       -122.45,
+       45.49
+      ],
+      [
+       -122.45,
+       45.48
+      ],
+      [
+       -122.48,
+       45.48
+      ],
+      [
+       -122.51,
+       45.47
+      ],
+      [
+       -122.56,
+       45.47
+      ],
+      [
+       -122.59,
+       45.45
+      ],
+      [
+       -122.62,
+       45.46
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -122.1951,
+     45.1605
+    ],
+    [
+     -122.4174,
+     45.5477
+    ]
+   ],
+   "lon": -122.542,
+   "lat": 45.472,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KJAX.FZ.W.0025.2026",
    "event": "Freeze Warning",
    "severity": "Severe",
@@ -2160,11 +2357,11 @@
    "certainty": "Likely",
    "sender": "NWS Reno NV",
    "areas": [
+    "Greater Reno-Carson City-Minden Area",
     "Greater Lake Tahoe Area",
     "Greater Lake Tahoe Area",
     "Mineral and Southern Lyon Counties",
     "Western Nevada Basin and Range including Pyramid Lake",
-    "Greater Reno-Carson City-Minden Area",
     "Surprise Valley California",
     "Lassen-Eastern Plumas-Eastern Sierra Counties",
     "Northern Washoe County",
@@ -2193,7 +2390,7 @@
    "first_sent": "2026-12-18T09:35:00Z",
    "onset": "2026-12-20T12:00:00Z",
    "ends": "2026-12-21T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bfa247c734d25041157c12305c29a1e0966d20d5.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bfa247c734d25041157c12305c29a1e0966d20d5.003.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -3382,6 +3579,8 @@
    "certainty": "Likely",
    "sender": "NWS Sacramento CA",
    "areas": [
+    "Western Shasta County Mountains Above 3000 ft",
+    "Tehama County Coast Range Above 3000 ft",
     "Eastern Shasta County Mountains and Southern Cascades Above 3000 ft",
     "Burney Basin",
     "Lassen Volcanic National Park",
@@ -3391,9 +3590,7 @@
     "Sierra Nevada of El Dorado and Amador Counties Between 3000-5000 ft Including Highway 50",
     "Sierra Nevada of El Dorado-Amador-Northern Alpine Counties Above 5000 ft Including Highway 50",
     "Sierra Nevada of Calaveras and Tuolumne Counties Between 3000-5000 ft",
-    "Sierra Nevada of Calaveras-Tuolumne-Southern Alpine Counties Above 5000 ft",
-    "Western Shasta County Mountains Above 3000 ft",
-    "Tehama County Coast Range Above 3000 ft"
+    "Sierra Nevada of Calaveras-Tuolumne-Southern Alpine Counties Above 5000 ft"
    ],
    "counties": [
     "06003",
@@ -3414,7 +3611,7 @@
    "first_sent": "2026-12-18T19:38:00Z",
    "onset": "2026-12-20T18:00:00Z",
    "ends": "2026-12-22T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.89d962bd8284b0fdde35056bbcf588eff25620d3.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.89d962bd8284b0fdde35056bbcf588eff25620d3.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
