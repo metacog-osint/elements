@@ -2359,52 +2359,6 @@
    ]
   },
   {
-   "id": "KLKN.HW.W.0005.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Elko NV",
-   "areas": [
-    "Humboldt County",
-    "Northern Elko County",
-    "Southeastern Elko County",
-    "Ruby Mountains and East Humboldt Range",
-    "South Central Elko County"
-   ],
-   "counties": [
-    "32007",
-    "32013",
-    "32033"
-   ],
-   "sent": "2026-12-20T01:58:00Z",
-   "first_sent": "2026-12-19T19:53:00Z",
-   "onset": "2026-12-20T18:00:00Z",
-   "ends": "2026-12-21T17:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.878cbd2037a47b70de09f318c35cc8cfeb6a7571.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -115.3514,
-     41.1411
-    ],
-    [
-     -118.1276,
-     41.4079
-    ],
-    [
-     -114.9006,
-     39.4182
-    ]
-   ],
-   "lon": -116.127,
-   "lat": 40.656,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KLOX.HW.W.0014.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -2828,6 +2782,52 @@
    ],
    "lon": -119.778,
    "lat": 39.488,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLKN.HW.W.0005.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Elko NV",
+   "areas": [
+    "Humboldt County",
+    "Southeastern Elko County",
+    "Northern Elko County",
+    "Ruby Mountains and East Humboldt Range",
+    "South Central Elko County"
+   ],
+   "counties": [
+    "32007",
+    "32013",
+    "32033"
+   ],
+   "sent": "2026-12-20T10:19:00Z",
+   "first_sent": "2026-12-19T19:53:00Z",
+   "onset": "2026-12-20T18:00:00Z",
+   "ends": "2026-12-21T17:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.de482abae1ba9c8731db076930d7e50a594dd031.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -115.3514,
+     41.1411
+    ],
+    [
+     -118.1276,
+     41.4079
+    ],
+    [
+     -114.9006,
+     39.4182
+    ]
+   ],
+   "lon": -116.127,
+   "lat": 40.656,
    "countries": [
     "US"
    ]
@@ -3385,8 +3385,8 @@
    "sender": "NWS Eureka CA",
    "areas": [
     "Coastal waters from Pt. St. George to Cape Mendocino CA out 10 nm",
-    "Waters from Cape Mendocino to Pt. Arena CA from 10 to 60 nm",
     "Waters from Pt. St. George to Cape Mendocino CA from 10 to 60 nm",
+    "Waters from Cape Mendocino to Pt. Arena CA from 10 to 60 nm",
     "Coastal waters from Cape Mendocino to Pt. Arena CA out 10 nm"
    ],
    "counties": [
@@ -3704,146 +3704,6 @@
    ],
    "lon": -108.879,
    "lat": 43.756,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KREV.WS.W.0006.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Reno NV",
-   "areas": [
-    "Greater Lake Tahoe Area",
-    "Greater Lake Tahoe Area",
-    "Mono"
-   ],
-   "counties": [
-    "06003",
-    "06017",
-    "06051",
-    "06057",
-    "06061",
-    "32005",
-    "32031",
-    "32510"
-   ],
-   "sent": "2026-12-19T19:33:00Z",
-   "first_sent": "2026-12-18T18:27:00Z",
-   "onset": "2026-12-21T00:00:00Z",
-   "ends": "2026-12-21T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.98083d3b9ac2184c432f5a3bd8b8d7d614af10ae.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -119.7984,
-     38.6218
-    ],
-    [
-     -120.5342,
-     38.7856
-    ],
-    [
-     -118.8752,
-     37.9158
-    ],
-    [
-     -120.7713,
-     39.2975
-    ],
-    [
-     -120.7227,
-     39.062
-    ],
-    [
-     -119.609,
-     38.9051
-    ],
-    [
-     -119.6633,
-     40.7313
-    ],
-    [
-     -119.7474,
-     39.1531
-    ]
-   ],
-   "lon": -119.965,
-   "lat": 39.059,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KMFR.WS.W.0007.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Medford OR",
-   "areas": [
-    "Western Siskiyou County",
-    "Central Siskiyou County",
-    "Eastern Curry County and Josephine County",
-    "South Central Siskiyou County",
-    "North Central and Southeast Siskiyou County",
-    "Jackson County",
-    "Eastern Douglas County Foothills",
-    "South Central Oregon Cascades",
-    "Siskiyou Mountains and Southern Oregon Cascades",
-    "Central Douglas County"
-   ],
-   "counties": [
-    "06093",
-    "41011",
-    "41015",
-    "41019",
-    "41029",
-    "41033",
-    "41035"
-   ],
-   "sent": "2026-12-19T20:43:00Z",
-   "first_sent": "2026-12-18T18:22:00Z",
-   "onset": "2026-12-20T18:00:00Z",
-   "ends": "2026-12-22T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f9138551b1978da0c89dd533739f1e3f2348496d.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -122.5333,
-     41.588
-    ],
-    [
-     -124.0941,
-     43.1859
-    ],
-    [
-     -124.2109,
-     42.4664
-    ],
-    [
-     -123.1545,
-     43.2863
-    ],
-    [
-     -122.6756,
-     42.4116
-    ],
-    [
-     -123.5716,
-     42.387
-    ],
-    [
-     -121.6462,
-     42.6838
-    ]
-   ],
-   "lon": -123.127,
-   "lat": 42.573,
    "countries": [
     "US"
    ]
@@ -4442,6 +4302,146 @@
    ],
    "lon": -122.192,
    "lat": 47.223,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KMFR.WS.W.0007.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Medford OR",
+   "areas": [
+    "Jackson County",
+    "Western Siskiyou County",
+    "Eastern Curry County and Josephine County",
+    "Eastern Douglas County Foothills",
+    "South Central Oregon Cascades",
+    "Siskiyou Mountains and Southern Oregon Cascades",
+    "Central Douglas County",
+    "Central Siskiyou County",
+    "South Central Siskiyou County",
+    "North Central and Southeast Siskiyou County"
+   ],
+   "counties": [
+    "06093",
+    "41011",
+    "41015",
+    "41019",
+    "41029",
+    "41033",
+    "41035"
+   ],
+   "sent": "2026-12-20T10:13:00Z",
+   "first_sent": "2026-12-18T18:22:00Z",
+   "onset": "2026-12-20T18:00:00Z",
+   "ends": "2026-12-22T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8ae2eaf29548162e6e914b770fc934d4fd10f03f.004.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -122.5333,
+     41.588
+    ],
+    [
+     -124.0941,
+     43.1859
+    ],
+    [
+     -124.2109,
+     42.4664
+    ],
+    [
+     -123.1545,
+     43.2863
+    ],
+    [
+     -122.6756,
+     42.4116
+    ],
+    [
+     -123.5716,
+     42.387
+    ],
+    [
+     -121.6462,
+     42.6838
+    ]
+   ],
+   "lon": -123.127,
+   "lat": 42.573,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KREV.WS.W.0006.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Reno NV",
+   "areas": [
+    "Mono",
+    "Greater Lake Tahoe Area",
+    "Greater Lake Tahoe Area"
+   ],
+   "counties": [
+    "06003",
+    "06017",
+    "06051",
+    "06057",
+    "06061",
+    "32005",
+    "32031",
+    "32510"
+   ],
+   "sent": "2026-12-20T10:32:00Z",
+   "first_sent": "2026-12-18T18:27:00Z",
+   "onset": "2026-12-21T00:00:00Z",
+   "ends": "2026-12-21T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7b0921c990251b8e51dbb2a79947966b21fb4f69.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -119.7984,
+     38.6218
+    ],
+    [
+     -120.5342,
+     38.7856
+    ],
+    [
+     -118.8752,
+     37.9158
+    ],
+    [
+     -120.7713,
+     39.2975
+    ],
+    [
+     -120.7227,
+     39.062
+    ],
+    [
+     -119.609,
+     38.9051
+    ],
+    [
+     -119.6633,
+     40.7313
+    ],
+    [
+     -119.7474,
+     39.1531
+    ]
+   ],
+   "lon": -119.965,
+   "lat": 39.059,
    "countries": [
     "US"
    ]
