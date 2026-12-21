@@ -218,6 +218,17 @@
    "updates": "continuous, as volunteers upload",
    "automated": "yes",
    "read": "2026-11-25"
+  },
+  {
+   "id": "airnow-files",
+   "name": "EPA AirNow file products (hourly PM2.5, ozone and AQI; temporary wildfire monitors)",
+   "licence": "AirNow Data Exchange Guidelines (Aug 2025, read 21 Dec 2026): credit the reporting agencies and EPA AirNow, label the data preliminary, pass values on unaltered, use AQI colours, tell the agencies and AirNow of the use; current values only, not for trends",
+   "use": "ingest-after-ok: not collected yet; the use is notified to AirNow before any ingest",
+   "url": "https://files.airnowtech.org/?prefix=airnow/today/",
+   "format": "CSV, DAT, KML",
+   "updates": "several times an hour",
+   "automated": "yes, no key needed for the files",
+   "read": "2026-12-21"
   }
  ],
  "extra": {
