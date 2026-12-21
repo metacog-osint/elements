@@ -33,46 +33,6 @@
    ]
   },
   {
-   "id": "PAFG.BZ.W.0040.2026",
-   "event": "Blizzard Warning",
-   "severity": "Extreme",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Fairbanks AK",
-   "areas": [
-    "Yukon Delta Coast",
-    "St Lawrence Island",
-    "Shishmaref",
-    "Bering Strait Coast"
-   ],
-   "counties": [
-    "02158",
-    "02180"
-   ],
-   "sent": "2026-12-21T14:54:00Z",
-   "first_sent": "2026-12-20T20:44:00Z",
-   "onset": "2026-12-21T18:00:00Z",
-   "ends": "2026-12-24T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.300588dc0209c5194235bc1c3ae1cc03b8fd1c13.001.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -163.1902,
-     62.2836
-    ],
-    [
-     -164.1889,
-     64.7837
-    ]
-   ],
-   "lon": -163.69,
-   "lat": 63.534,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KEPZ.BZ.W.0001.2026",
    "event": "Blizzard Warning",
    "severity": "Extreme",
@@ -137,6 +97,46 @@
    ]
   },
   {
+   "id": "PAFG.BZ.W.0040.2026",
+   "event": "Blizzard Warning",
+   "severity": "Extreme",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Fairbanks AK",
+   "areas": [
+    "St Lawrence Island",
+    "Shishmaref",
+    "Bering Strait Coast",
+    "Yukon Delta Coast"
+   ],
+   "counties": [
+    "02158",
+    "02180"
+   ],
+   "sent": "2026-12-21T22:48:00Z",
+   "first_sent": "2026-12-20T20:44:00Z",
+   "onset": "2026-12-21T18:00:00Z",
+   "ends": "2026-12-24T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.40636b0dddfb62a1799ddf06f73f4ff01f7c495e.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -163.1902,
+     62.2836
+    ],
+    [
+     -164.1889,
+     64.7837
+    ]
+   ],
+   "lon": -163.69,
+   "lat": 63.534,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KMTR.CF.W.0003.2026",
    "event": "Coastal Flood Warning",
    "severity": "Severe",
@@ -160,11 +160,11 @@
     "06085",
     "06097"
    ],
-   "sent": "2026-12-21T19:02:00Z",
+   "sent": "2026-12-21T23:04:00Z",
    "first_sent": "2026-12-21T19:02:00Z",
    "onset": "2026-12-23T20:00:00Z",
    "ends": "2026-12-26T23:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d274d3accc5045000521b0bc7c6071da75846786.002.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.094fc7bc9d49e30b8b2461282d7cb6257e454f48.003.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -287,6 +287,38 @@
    ],
    "lon": -107.666,
    "lat": 33.947,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KSGX.EC.W.0001.2026",
+   "event": "Extreme Cold Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS San Diego CA",
+   "areas": [
+    "Apple and Lucerne Valleys"
+   ],
+   "counties": [
+    "06071"
+   ],
+   "sent": "2026-12-21T22:44:00Z",
+   "first_sent": "2026-12-21T22:44:00Z",
+   "onset": "2026-12-22T07:00:00Z",
+   "ends": "2026-12-22T17:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e58c748ac84d782a62f114e5a10495148b19de56.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -116.1816,
+     34.8567
+    ]
+   ],
+   "lon": -116.182,
+   "lat": 34.857,
    "countries": [
     "US"
    ]
@@ -1951,12 +1983,12 @@
    "sender": "NWS Phoenix AZ",
    "areas": [
     "Aguila Valley",
+    "Imperial Valley",
     "Northwest Valley",
     "Buckeye/Avondale",
     "East Valley",
     "South Mountain/Ahwatukee",
     "Southeast Valley/Queen Creek",
-    "Imperial Valley",
     "Southeast Yuma County",
     "Gila River Valley",
     "Tonopah Desert",
@@ -2521,6 +2553,9 @@
     "Northern El Paso County/Monument Ridge/Rampart Range Below 7500 Ft",
     "Colorado Springs Vicinity/Southern El Paso County/Rampart Range Below 7400 Ft",
     "Pueblo Vicinity/Pueblo County Below 6300 Feet",
+    "Del Norte Vicinity/Northern San Luis Valley Below 8500 Ft",
+    "Alamosa  Vicinity/Central San Luis Valley Below 8500 Ft",
+    "Southern San Luis Valley",
     "Northern Sangre de Cristo Mountains Between 8500 And 11000 Ft",
     "Northern Sangre de Cristo Mountains above 11000 Ft",
     "Southern Sangre De Cristo Mountains Between 7500 and 11000 Ft",
@@ -2529,9 +2564,6 @@
     "Wet Mountains above 10000 Ft",
     "Teller County/Rampart Range above 7500fT/Pike's Peak Between 7500 And 11000 Ft",
     "Pikes Peak above 11000 Ft",
-    "Del Norte Vicinity/Northern San Luis Valley Below 8500 Ft",
-    "Alamosa  Vicinity/Central San Luis Valley Below 8500 Ft",
-    "Southern San Luis Valley",
     "Western/Central Fremont County Below 8500 Ft",
     "Wet Mountain Valley Below 8500 Ft",
     "Canon City Vicinity/Eastern Fremont County",
@@ -2761,39 +2793,6 @@
    ]
   },
   {
-   "id": "KUNR.HW.W.0012.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Rapid City SD",
-   "areas": [
-    "Northern Campbell",
-    "Southern Campbell"
-   ],
-   "counties": [
-    "56005"
-   ],
-   "sent": "2026-12-21T20:55:00Z",
-   "first_sent": "2026-12-20T16:47:00Z",
-   "onset": "2026-12-21T12:00:00Z",
-   "ends": "2026-12-22T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f1879d22843d8c8dc16062e0a1292c98b3a06bd2.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -105.5261,
-     44.1897
-    ]
-   ],
-   "lon": -105.526,
-   "lat": 44.19,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KHNX.HW.W.0005.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -2833,9 +2832,9 @@
    "certainty": "Likely",
    "sender": "NWS Cheyenne WY",
    "areas": [
+    "East Platte County",
     "Central Laramie Range and Southwest Platte County",
     "South Laramie Range Foothills",
-    "East Platte County",
     "South Laramie Range"
    ],
    "counties": [
@@ -2847,7 +2846,7 @@
    "first_sent": "2026-12-20T08:15:00Z",
    "onset": "2026-12-21T03:00:00Z",
    "ends": "2026-12-22T07:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.02e0f313bc210767fda71b9d9a5f313321992ed9.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.02e0f313bc210767fda71b9d9a5f313321992ed9.003.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2866,6 +2865,39 @@
    ],
    "lon": -105.112,
    "lat": 41.697,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAJK.HW.W.0020.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Juneau AK",
+   "areas": [
+    "Prince of Wales Island",
+    "Annette Island"
+   ],
+   "counties": [
+    "02198"
+   ],
+   "sent": "2026-12-21T23:04:00Z",
+   "first_sent": "2026-12-21T23:04:00Z",
+   "onset": "2026-12-23T03:00:00Z",
+   "ends": "2026-12-23T21:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6c6965e50a1f6d21f1ef239ac25e4ce7b5386de2.001.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -133.1624,
+     55.6828
+    ]
+   ],
+   "lon": -133.162,
+   "lat": 55.683,
    "countries": [
     "US"
    ]
@@ -2898,85 +2930,6 @@
    ],
    "lon": -146.203,
    "lat": 60.489,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "PAJK.HW.A.0014.2026",
-   "event": "High Wind Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Juneau AK",
-   "areas": [
-    "City and Borough of Yakutat",
-    "Glacier Bay",
-    "Eastern Chichagof Island",
-    "Cape Fairweather to Lisianski Strait",
-    "City and Borough of Sitka",
-    "Admiralty Island",
-    "City and Borough of Juneau",
-    "Petersburg Borough",
-    "Western Kupreanof and Kuiu Island",
-    "Prince of Wales Island",
-    "City and Borough of Wrangell",
-    "Ketchikan Gateway Borough",
-    "Annette Island"
-   ],
-   "counties": [
-    "02105",
-    "02110",
-    "02130",
-    "02195",
-    "02198",
-    "02220",
-    "02275",
-    "02282"
-   ],
-   "sent": "2026-12-21T15:54:00Z",
-   "first_sent": "2026-12-20T22:39:00Z",
-   "onset": "2026-12-23T06:00:00Z",
-   "ends": "2026-12-24T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9ee3a37977c545a73a9ce18627cb2ecae8200e86.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -135.8849,
-     58.4033
-    ],
-    [
-     -134.1784,
-     58.3729
-    ],
-    [
-     -131.1067,
-     55.4499
-    ],
-    [
-     -133.0086,
-     57.1125
-    ],
-    [
-     -133.1624,
-     55.6828
-    ],
-    [
-     -135.3674,
-     57.1932
-    ],
-    [
-     -132.0268,
-     56.1808
-    ],
-    [
-     -140.4168,
-     60.0175
-    ]
-   ],
-   "lon": -134.394,
-   "lat": 57.302,
    "countries": [
     "US"
    ]
@@ -4845,8 +4798,8 @@
     "Siskiyou Mountains and Southern Oregon Cascades",
     "South Central Siskiyou County",
     "North Central and Southeast Siskiyou County",
-    "Jackson County",
     "Central Siskiyou County",
+    "Jackson County",
     "Western Siskiyou County",
     "Eastern Curry County and Josephine County"
    ],
@@ -5144,14 +5097,14 @@
    "certainty": "Possible",
    "sender": "NWS Duluth MN",
    "areas": [
-    "Ashland",
-    "Iron",
-    "Price",
     "Koochiching",
     "North Itasca",
     "South Itasca",
     "Northern Aitkin",
-    "South Aitkin"
+    "South Aitkin",
+    "Ashland",
+    "Iron",
+    "Price"
    ],
    "counties": [
     "27001",
@@ -5165,7 +5118,7 @@
    "first_sent": "2026-12-21T07:40:00Z",
    "onset": "2026-12-23T12:00:00Z",
    "ends": "2026-12-25T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d40e996d67f0fec61f67263ef0842a65b577a5cf.006.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d40e996d67f0fec61f67263ef0842a65b577a5cf.005.1",
    "geometry": null,
    "vtec": true,
    "points": [
