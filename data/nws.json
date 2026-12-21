@@ -111,38 +111,6 @@
    ]
   },
   {
-   "id": "KMTR.EC.A.0002.2026",
-   "event": "Extreme Cold Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Likely",
-   "sender": "NWS San Francisco CA",
-   "areas": [
-    "Southern Salinas Valley/Arroyo Seco and Lake San Antonio"
-   ],
-   "counties": [
-    "06053"
-   ],
-   "sent": "2026-12-20T19:33:00Z",
-   "first_sent": "2026-12-20T19:33:00Z",
-   "onset": "2026-12-22T07:00:00Z",
-   "ends": "2026-12-22T17:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3af6a7137dc22f8e9f162fd41319ab92ce4b4477.004.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -121.3156,
-     36.2401
-    ]
-   ],
-   "lon": -121.316,
-   "lat": 36.24,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KEPZ.EC.A.0001.2026",
    "event": "Extreme Cold Watch",
    "severity": "Severe",
@@ -181,6 +149,38 @@
    ],
    "lon": -107.107,
    "lat": 32.822,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KMTR.EC.A.0002.2026",
+   "event": "Extreme Cold Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Likely",
+   "sender": "NWS San Francisco CA",
+   "areas": [
+    "Southern Salinas Valley/Arroyo Seco and Lake San Antonio"
+   ],
+   "counties": [
+    "06053"
+   ],
+   "sent": "2026-12-21T05:32:00Z",
+   "first_sent": "2026-12-20T19:33:00Z",
+   "onset": "2026-12-22T07:00:00Z",
+   "ends": "2026-12-22T17:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.468484a7eb026317ecf18e7a1183ce32ee719cd3.002.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -121.3156,
+     36.2401
+    ]
+   ],
+   "lon": -121.316,
+   "lat": 36.24,
    "countries": [
     "US"
    ]
@@ -1456,9 +1456,9 @@
     "Central La Paz",
     "San Carlos",
     "Globe/Miami",
+    "Dripping Springs",
     "Superior",
-    "Apache Junction/Gold Canyon",
-    "Dripping Springs"
+    "Apache Junction/Gold Canyon"
    ],
    "counties": [
     "04007",
@@ -1510,14 +1510,14 @@
     "Globe/Miami",
     "Imperial Valley",
     "Aguila Valley",
-    "Parker Valley",
-    "Palo Verde Valley",
     "Southeast Yuma County",
     "Gila River Valley",
     "Tonopah Desert",
     "Gila Bend",
     "West Pinal County",
-    "Sonoran Desert Natl Monument"
+    "Sonoran Desert Natl Monument",
+    "Parker Valley",
+    "Palo Verde Valley"
    ],
    "counties": [
     "04007",
@@ -1607,9 +1607,9 @@
     "Gila Bend",
     "West Pinal County",
     "Sonoran Desert Natl Monument",
-    "Kofa",
     "Parker Valley",
-    "Palo Verde Valley"
+    "Palo Verde Valley",
+    "Kofa"
    ],
    "counties": [
     "04007",
@@ -1969,44 +1969,6 @@
    ],
    "lon": -110.484,
    "lat": 46.527,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KOTX.HW.W.0003.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Spokane WA",
-   "areas": [
-    "Northeast Blue Mountains",
-    "Lower Garfield and Asotin Counties"
-   ],
-   "counties": [
-    "53003",
-    "53023"
-   ],
-   "sent": "2026-12-20T20:54:00Z",
-   "first_sent": "2026-12-20T20:54:00Z",
-   "onset": "2026-12-21T06:00:00Z",
-   "ends": "2026-12-21T19:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d4e63eac0ba1900570cf57c4535417515593475d.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -117.2278,
-     46.1819
-    ],
-    [
-     -117.5367,
-     46.4293
-    ]
-   ],
-   "lon": -117.382,
-   "lat": 46.306,
    "countries": [
     "US"
    ]
@@ -2649,6 +2611,44 @@
    ]
   },
   {
+   "id": "KOTX.HW.W.0003.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Spokane WA",
+   "areas": [
+    "Lower Garfield and Asotin Counties",
+    "Northeast Blue Mountains"
+   ],
+   "counties": [
+    "53003",
+    "53023"
+   ],
+   "sent": "2026-12-21T05:25:00Z",
+   "first_sent": "2026-12-20T20:54:00Z",
+   "onset": "2026-12-21T06:00:00Z",
+   "ends": "2026-12-21T19:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.43bff1e166d9ad50ea320096f5b9ced2444f00ec.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -117.2278,
+     46.1819
+    ],
+    [
+     -117.5367,
+     46.4293
+    ]
+   ],
+   "lon": -117.382,
+   "lat": 46.306,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KABQ.HW.A.0010.2026",
    "event": "High Wind Watch",
    "severity": "Severe",
@@ -2694,9 +2694,6 @@
    "certainty": "Possible",
    "sender": "NWS Midland/Odessa TX",
    "areas": [
-    "Guadalupe Mountains of Eddy County",
-    "Guadalupe Mountains Above 7000 Feet",
-    "Guadalupe and Delaware Mountains",
     "Eddy County Plains",
     "Northern Lea County",
     "Central Lea County",
@@ -2706,7 +2703,10 @@
     "Eastern Culberson County",
     "Chinati Mountains",
     "Davis Mountains",
-    "Davis Mountains Foothills"
+    "Davis Mountains Foothills",
+    "Guadalupe Mountains of Eddy County",
+    "Guadalupe Mountains Above 7000 Feet",
+    "Guadalupe and Delaware Mountains"
    ],
    "counties": [
     "35015",
@@ -2723,7 +2723,7 @@
    "first_sent": "2026-12-20T16:20:00Z",
    "onset": "2026-12-21T20:00:00Z",
    "ends": "2026-12-24T01:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7f2f8e4b513744a2473bdcfd4721cbfafbd25794.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7f2f8e4b513744a2473bdcfd4721cbfafbd25794.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2892,9 +2892,9 @@
    "certainty": "Possible",
    "sender": "NWS Cheyenne WY",
    "areas": [
-    "South Laramie Range",
     "Central Laramie Range and Southwest Platte County",
     "South Laramie Range Foothills",
+    "South Laramie Range",
     "East Platte County",
     "Shirley Basin",
     "Laramie Valley"
@@ -2909,7 +2909,7 @@
    "first_sent": "2026-12-20T19:00:00Z",
    "onset": "2026-12-21T15:00:00Z",
    "ends": "2026-12-22T07:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.29e9feb200963d23ef02f26e57b7570220d5b58a.007.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.29e9feb200963d23ef02f26e57b7570220d5b58a.006.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -3183,88 +3183,6 @@
    ]
   },
   {
-   "id": "KBOU.FW.W.0058.2026",
-   "event": "Red Flag Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Denver CO",
-   "areas": [
-    "Boulder And Jefferson Counties Below 6000 Feet/West Broomfield County",
-    "North Douglas County Below 6000 Feet/Denver/West Adams and Arapahoe Counties/East Broomfield County",
-    "Central and East Adams and Arapahoe Counties",
-    "North and Northeast Elbert County Below 6000 Feet/North Lincoln County",
-    "Southeast Elbert County Below 6000 Feet/South Lincoln County",
-    "Washington County"
-   ],
-   "counties": [
-    "08001",
-    "08005",
-    "08013",
-    "08014",
-    "08031",
-    "08035",
-    "08039",
-    "08059",
-    "08073",
-    "08121"
-   ],
-   "sent": "2026-12-20T18:29:00Z",
-   "first_sent": "2026-12-20T18:29:00Z",
-   "onset": "2026-12-21T17:00:00Z",
-   "ends": "2026-12-22T01:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8c5fe0f9382cf56c772e9926582eb9be57e0f07d.001.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -104.3319,
-     39.8743
-    ],
-    [
-     -104.3317,
-     39.6446
-    ],
-    [
-     -105.3977,
-     40.095
-    ],
-    [
-     -105.0509,
-     39.9539
-    ],
-    [
-     -104.8811,
-     39.7619
-    ],
-    [
-     -104.926,
-     39.3254
-    ],
-    [
-     -104.1141,
-     39.3152
-    ],
-    [
-     -105.2455,
-     39.5795
-    ],
-    [
-     -103.5076,
-     38.9937
-    ],
-    [
-     -103.2097,
-     39.9658
-    ]
-   ],
-   "lon": -104.5,
-   "lat": 39.651,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KPUB.FW.W.0080.2026",
    "event": "Red Flag Warning",
    "severity": "Severe",
@@ -3321,6 +3239,94 @@
    ],
    "lon": -104.771,
    "lat": 38.221,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KBOU.FW.W.0058.2026",
+   "event": "Red Flag Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Denver CO",
+   "areas": [
+    "Morgan County",
+    "Boulder And Jefferson Counties Below 6000 Feet/West Broomfield County",
+    "North Douglas County Below 6000 Feet/Denver/West Adams and Arapahoe Counties/East Broomfield County",
+    "Central and East Adams and Arapahoe Counties",
+    "North and Northeast Elbert County Below 6000 Feet/North Lincoln County",
+    "Southeast Elbert County Below 6000 Feet/South Lincoln County",
+    "Washington County"
+   ],
+   "counties": [
+    "08001",
+    "08005",
+    "08013",
+    "08014",
+    "08031",
+    "08035",
+    "08039",
+    "08059",
+    "08073",
+    "08087",
+    "08121"
+   ],
+   "sent": "2026-12-21T05:28:00Z",
+   "first_sent": "2026-12-20T18:29:00Z",
+   "onset": "2026-12-21T17:00:00Z",
+   "ends": "2026-12-22T01:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7b796228fe68070253ef16a82cc1a2da0c41fedb.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -104.3319,
+     39.8743
+    ],
+    [
+     -104.3317,
+     39.6446
+    ],
+    [
+     -105.3977,
+     40.095
+    ],
+    [
+     -105.0509,
+     39.9539
+    ],
+    [
+     -104.8811,
+     39.7619
+    ],
+    [
+     -104.926,
+     39.3254
+    ],
+    [
+     -104.1141,
+     39.3152
+    ],
+    [
+     -105.2455,
+     39.5795
+    ],
+    [
+     -103.5076,
+     38.9937
+    ],
+    [
+     -103.8072,
+     40.2621
+    ],
+    [
+     -103.2097,
+     39.9658
+    ]
+   ],
+   "lon": -104.437,
+   "lat": 39.706,
    "countries": [
     "US"
    ]
@@ -4213,10 +4219,10 @@
    "sender": "NWS Medford OR",
    "areas": [
     "Central Siskiyou County",
-    "Eastern Curry County and Josephine County",
     "Eastern Douglas County Foothills",
     "South Central Oregon Cascades",
     "Siskiyou Mountains and Southern Oregon Cascades",
+    "Eastern Curry County and Josephine County",
     "Western Siskiyou County",
     "South Central Siskiyou County",
     "North Central and Southeast Siskiyou County",
