@@ -1692,6 +1692,38 @@
    ]
   },
   {
+   "id": "KVEF.FZ.W.0005.2026",
+   "event": "Freeze Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Las Vegas NV",
+   "areas": [
+    "Northwest Deserts"
+   ],
+   "counties": [
+    "04015"
+   ],
+   "sent": "2026-12-21T20:41:00Z",
+   "first_sent": "2026-12-21T20:41:00Z",
+   "onset": "2026-12-23T06:00:00Z",
+   "ends": "2026-12-24T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7e7d21a6acc8aaab4e3da79c101acc582ef6eca8.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -113.7497,
+     35.7177
+    ]
+   ],
+   "lon": -113.75,
+   "lat": 35.718,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KPSR.FZ.A.0006.2026",
    "event": "Freeze Watch",
    "severity": "Severe",
@@ -1716,9 +1748,9 @@
     "Fountain Hills/East Mesa",
     "Superior",
     "Apache Junction/Gold Canyon",
-    "Northwest Pinal County",
     "San Carlos",
     "Globe/Miami",
+    "Northwest Pinal County",
     "Northwest Valley",
     "Buckeye/Avondale",
     "East Valley",
@@ -2260,10 +2292,10 @@
     "Northern Sweet Grass",
     "Melville Foothills",
     "Southern Wheatland",
-    "Bighorn Canyon",
-    "Northeast Bighorn Mountains",
     "Southern Big Horn",
     "Sheridan Foothills",
+    "Bighorn Canyon",
+    "Northeast Bighorn Mountains",
     "Red Lodge Foothills"
    ],
    "counties": [
@@ -2619,6 +2651,9 @@
     "Northern El Paso County/Monument Ridge/Rampart Range Below 7500 Ft",
     "Colorado Springs Vicinity/Southern El Paso County/Rampart Range Below 7400 Ft",
     "Pueblo Vicinity/Pueblo County Below 6300 Feet",
+    "Del Norte Vicinity/Northern San Luis Valley Below 8500 Ft",
+    "Alamosa  Vicinity/Central San Luis Valley Below 8500 Ft",
+    "Southern San Luis Valley",
     "Northern Sangre de Cristo Mountains Between 8500 And 11000 Ft",
     "Northern Sangre de Cristo Mountains above 11000 Ft",
     "Southern Sangre De Cristo Mountains Between 7500 and 11000 Ft",
@@ -2627,9 +2662,6 @@
     "Wet Mountains above 10000 Ft",
     "Teller County/Rampart Range above 7500fT/Pike's Peak Between 7500 And 11000 Ft",
     "Pikes Peak above 11000 Ft",
-    "Del Norte Vicinity/Northern San Luis Valley Below 8500 Ft",
-    "Alamosa  Vicinity/Central San Luis Valley Below 8500 Ft",
-    "Southern San Luis Valley",
     "Western/Central Fremont County Below 8500 Ft",
     "Wet Mountain Valley Below 8500 Ft",
     "Canon City Vicinity/Eastern Fremont County",
@@ -2726,12 +2758,12 @@
    "certainty": "Likely",
    "sender": "NWS Cheyenne WY",
    "areas": [
+    "Central Laramie Range and Southwest Platte County",
+    "South Laramie Range Foothills",
+    "Converse County Lower Elevations",
     "Ferris/Seminoe/Shirley Mountains",
     "Central Carbon County",
     "North Snowy Range Foothills",
-    "Converse County Lower Elevations",
-    "Central Laramie Range and Southwest Platte County",
-    "South Laramie Range Foothills",
     "South Laramie Range",
     "East Platte County",
     "Shirley Basin",
@@ -2748,7 +2780,7 @@
    "first_sent": "2026-12-20T08:15:00Z",
    "onset": "2026-12-21T03:00:00Z",
    "ends": "2026-12-22T07:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.374066a6990dfd7b1664a3101f44c44058ac52c6.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.374066a6990dfd7b1664a3101f44c44058ac52c6.001.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2927,6 +2959,7 @@
    "certainty": "Possible",
    "sender": "NWS Juneau AK",
    "areas": [
+    "City and Borough of Yakutat",
     "Glacier Bay",
     "Eastern Chichagof Island",
     "Cape Fairweather to Lisianski Strait",
@@ -2938,8 +2971,7 @@
     "Prince of Wales Island",
     "City and Borough of Wrangell",
     "Ketchikan Gateway Borough",
-    "Annette Island",
-    "City and Borough of Yakutat"
+    "Annette Island"
    ],
    "counties": [
     "02105",
@@ -2955,7 +2987,7 @@
    "first_sent": "2026-12-20T22:39:00Z",
    "onset": "2026-12-23T06:00:00Z",
    "ends": "2026-12-24T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9ee3a37977c545a73a9ce18627cb2ecae8200e86.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9ee3a37977c545a73a9ce18627cb2ecae8200e86.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -4953,8 +4985,8 @@
    "certainty": "Likely",
    "sender": "NWS Eureka CA",
    "areas": [
-    "Southern Trinity",
     "Southeastern Interior Humboldt",
+    "Southern Trinity",
     "Northeastern Interior Humboldt",
     "Interior Del Norte"
    ],
@@ -4967,7 +4999,7 @@
    "first_sent": "2026-12-19T05:37:00Z",
    "onset": "2026-12-20T12:00:00Z",
    "ends": "2026-12-22T11:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b55f155828d987bc55f7165255e1ef146824091c.005.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b55f155828d987bc55f7165255e1ef146824091c.004.1",
    "geometry": null,
    "vtec": true,
    "points": [
