@@ -1418,9 +1418,9 @@
     "Central La Paz",
     "San Carlos",
     "Globe/Miami",
-    "Dripping Springs",
     "Superior",
-    "Apache Junction/Gold Canyon"
+    "Apache Junction/Gold Canyon",
+    "Dripping Springs"
    ],
    "counties": [
     "04007",
@@ -1472,14 +1472,14 @@
     "Globe/Miami",
     "Imperial Valley",
     "Aguila Valley",
+    "Parker Valley",
+    "Palo Verde Valley",
     "Southeast Yuma County",
     "Gila River Valley",
     "Tonopah Desert",
     "Gila Bend",
     "West Pinal County",
-    "Sonoran Desert Natl Monument",
-    "Parker Valley",
-    "Palo Verde Valley"
+    "Sonoran Desert Natl Monument"
    ],
    "counties": [
     "04007",
@@ -1936,51 +1936,6 @@
    ]
   },
   {
-   "id": "KCYS.HW.W.0052.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Cheyenne WY",
-   "areas": [
-    "Ferris/Seminoe/Shirley Mountains",
-    "Converse County Lower Elevations",
-    "Central Carbon County",
-    "North Snowy Range Foothills"
-   ],
-   "counties": [
-    "56001",
-    "56007",
-    "56009"
-   ],
-   "sent": "2026-12-20T21:02:00Z",
-   "first_sent": "2026-12-20T08:15:00Z",
-   "onset": "2026-12-21T03:00:00Z",
-   "ends": "2026-12-21T22:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.29e9feb200963d23ef02f26e57b7570220d5b58a.002.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -105.7219,
-     41.6655
-    ],
-    [
-     -106.9332,
-     41.7036
-    ],
-    [
-     -105.5248,
-     42.9846
-    ]
-   ],
-   "lon": -106.06,
-   "lat": 42.118,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KLOX.HW.W.0014.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -2076,52 +2031,6 @@
    ],
    "lon": -118.79,
    "lat": 39.649,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KLKN.HW.W.0005.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Elko NV",
-   "areas": [
-    "Southeastern Elko County",
-    "Northern Elko County",
-    "Ruby Mountains and East Humboldt Range",
-    "South Central Elko County",
-    "Humboldt County"
-   ],
-   "counties": [
-    "32007",
-    "32013",
-    "32033"
-   ],
-   "sent": "2026-12-21T03:14:00Z",
-   "first_sent": "2026-12-19T19:53:00Z",
-   "onset": "2026-12-20T18:00:00Z",
-   "ends": "2026-12-21T17:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e287ac91b95c4ef5938d69093548f2892101a47e.003.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -115.3514,
-     41.1411
-    ],
-    [
-     -118.1276,
-     41.4079
-    ],
-    [
-     -114.9006,
-     39.4182
-    ]
-   ],
-   "lon": -116.127,
-   "lat": 40.656,
    "countries": [
     "US"
    ]
@@ -2656,6 +2565,105 @@
    ]
   },
   {
+   "id": "KCYS.HW.W.0052.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Cheyenne WY",
+   "areas": [
+    "Converse County Lower Elevations",
+    "Ferris/Seminoe/Shirley Mountains",
+    "Central Carbon County",
+    "North Snowy Range Foothills",
+    "East Platte County",
+    "Shirley Basin",
+    "Laramie Valley"
+   ],
+   "counties": [
+    "56001",
+    "56007",
+    "56009",
+    "56031"
+   ],
+   "sent": "2026-12-21T07:38:00Z",
+   "first_sent": "2026-12-20T08:15:00Z",
+   "onset": "2026-12-21T03:00:00Z",
+   "ends": "2026-12-22T04:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.55b59184729288bdea837eacd833dba667cec320.003.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -105.7219,
+     41.6655
+    ],
+    [
+     -106.9332,
+     41.7036
+    ],
+    [
+     -105.5248,
+     42.9846
+    ],
+    [
+     -104.954,
+     42.1316
+    ]
+   ],
+   "lon": -105.783,
+   "lat": 42.121,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLKN.HW.W.0005.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Elko NV",
+   "areas": [
+    "Humboldt County",
+    "Southeastern Elko County",
+    "Northern Elko County",
+    "Ruby Mountains and East Humboldt Range",
+    "South Central Elko County"
+   ],
+   "counties": [
+    "32007",
+    "32013",
+    "32033"
+   ],
+   "sent": "2026-12-21T07:58:00Z",
+   "first_sent": "2026-12-19T19:53:00Z",
+   "onset": "2026-12-20T18:00:00Z",
+   "ends": "2026-12-21T17:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fbb991adc750e455a9ceb8c81505d2f7c24cccf2.002.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -115.3514,
+     41.1411
+    ],
+    [
+     -118.1276,
+     41.4079
+    ],
+    [
+     -114.9006,
+     39.4182
+    ]
+   ],
+   "lon": -116.127,
+   "lat": 40.656,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KABQ.HW.A.0010.2026",
    "event": "High Wind Watch",
    "severity": "Severe",
@@ -2771,58 +2779,6 @@
    ],
    "lon": -109.686,
    "lat": 48.042,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KCYS.HW.A.0055.2026",
-   "event": "High Wind Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Cheyenne WY",
-   "areas": [
-    "Central Laramie Range and Southwest Platte County",
-    "South Laramie Range Foothills",
-    "South Laramie Range",
-    "East Platte County",
-    "Shirley Basin",
-    "Laramie Valley"
-   ],
-   "counties": [
-    "56001",
-    "56007",
-    "56021",
-    "56031"
-   ],
-   "sent": "2026-12-20T21:02:00Z",
-   "first_sent": "2026-12-20T19:00:00Z",
-   "onset": "2026-12-21T15:00:00Z",
-   "ends": "2026-12-22T07:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.29e9feb200963d23ef02f26e57b7570220d5b58a.006.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -105.7219,
-     41.6655
-    ],
-    [
-     -106.9332,
-     41.7036
-    ],
-    [
-     -104.6604,
-     41.2928
-    ],
-    [
-     -104.954,
-     42.1316
-    ]
-   ],
-   "lon": -105.567,
-   "lat": 41.698,
    "countries": [
     "US"
    ]
@@ -3141,6 +3097,50 @@
    ],
    "lon": -103.952,
    "lat": 31.207,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KCYS.HW.A.0055.2026",
+   "event": "High Wind Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Cheyenne WY",
+   "areas": [
+    "Central Laramie Range and Southwest Platte County",
+    "South Laramie Range Foothills",
+    "South Laramie Range"
+   ],
+   "counties": [
+    "56001",
+    "56021",
+    "56031"
+   ],
+   "sent": "2026-12-21T07:38:00Z",
+   "first_sent": "2026-12-20T19:00:00Z",
+   "onset": "2026-12-21T15:00:00Z",
+   "ends": "2026-12-22T07:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.55b59184729288bdea837eacd833dba667cec320.005.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -105.7219,
+     41.6655
+    ],
+    [
+     -104.6604,
+     41.2928
+    ],
+    [
+     -104.954,
+     42.1316
+    ]
+   ],
+   "lon": -105.112,
+   "lat": 41.697,
    "countries": [
     "US"
    ]
@@ -3948,110 +3948,6 @@
    ]
   },
   {
-   "id": "KOTX.WS.W.0009.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Spokane WA",
-   "areas": [
-    "Central Chelan County",
-    "Western Chelan County",
-    "Northern Panhandle",
-    "Central Panhandle Mountains",
-    "Wenatchee Area",
-    "Waterville Plateau",
-    "Northeast Mountains",
-    "Okanogan Highlands"
-   ],
-   "counties": [
-    "16009",
-    "16017",
-    "16021",
-    "16055",
-    "16057",
-    "16079",
-    "53007",
-    "53017",
-    "53019",
-    "53025",
-    "53047",
-    "53051",
-    "53063",
-    "53065"
-   ],
-   "sent": "2026-12-20T21:09:00Z",
-   "first_sent": "2026-12-17T18:16:00Z",
-   "onset": "2026-12-18T00:00:00Z",
-   "ends": "2026-12-21T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.dcd12ba9e3796d85b461d5c466951b04bbc12bbd.004.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -116.6335,
-     47.2185
-    ],
-    [
-     -116.6274,
-     48.3246
-    ],
-    [
-     -116.5247,
-     48.7731
-    ],
-    [
-     -116.6959,
-     47.676
-    ],
-    [
-     -116.731,
-     46.8189
-    ],
-    [
-     -115.8851,
-     47.3477
-    ],
-    [
-     -120.619,
-     47.861
-    ],
-    [
-     -119.6946,
-     47.7418
-    ],
-    [
-     -118.5336,
-     48.4733
-    ],
-    [
-     -119.4678,
-     47.2136
-    ],
-    [
-     -119.7422,
-     48.5485
-    ],
-    [
-     -117.2322,
-     48.5438
-    ],
-    [
-     -117.4034,
-     47.6204
-    ],
-    [
-     -117.8545,
-     48.3887
-    ]
-   ],
-   "lon": -117.832,
-   "lat": 47.896,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KLOX.WS.W.0002.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -4657,6 +4553,110 @@
    ]
   },
   {
+   "id": "KOTX.WS.W.0009.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Spokane WA",
+   "areas": [
+    "Northern Panhandle",
+    "Central Panhandle Mountains",
+    "Northeast Mountains",
+    "Okanogan Highlands",
+    "Central Chelan County",
+    "Western Chelan County",
+    "Wenatchee Area",
+    "Waterville Plateau"
+   ],
+   "counties": [
+    "16009",
+    "16017",
+    "16021",
+    "16055",
+    "16057",
+    "16079",
+    "53007",
+    "53017",
+    "53019",
+    "53025",
+    "53047",
+    "53051",
+    "53063",
+    "53065"
+   ],
+   "sent": "2026-12-21T07:48:00Z",
+   "first_sent": "2026-12-17T18:16:00Z",
+   "onset": "2026-12-18T00:00:00Z",
+   "ends": "2026-12-21T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4edca7e0bdd9ea51a40514e6764815aba5ddd202.003.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -116.6335,
+     47.2185
+    ],
+    [
+     -116.6274,
+     48.3246
+    ],
+    [
+     -116.5247,
+     48.7731
+    ],
+    [
+     -116.6959,
+     47.676
+    ],
+    [
+     -116.731,
+     46.8189
+    ],
+    [
+     -115.8851,
+     47.3477
+    ],
+    [
+     -120.619,
+     47.861
+    ],
+    [
+     -119.6946,
+     47.7418
+    ],
+    [
+     -118.5336,
+     48.4733
+    ],
+    [
+     -119.4678,
+     47.2136
+    ],
+    [
+     -119.7422,
+     48.5485
+    ],
+    [
+     -117.2322,
+     48.5438
+    ],
+    [
+     -117.4034,
+     47.6204
+    ],
+    [
+     -117.8545,
+     48.3887
+    ]
+   ],
+   "lon": -117.832,
+   "lat": 47.896,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "PAJK.WS.A.0013.2026",
    "event": "Winter Storm Watch",
    "severity": "Severe",
@@ -5003,6 +5003,292 @@
    ],
    "lon": -93.199,
    "lat": 44.771,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KTOP.WS.A.0002.2026",
+   "event": "Winter Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Topeka KS",
+   "areas": [
+    "Marshall",
+    "Nemaha",
+    "Brown"
+   ],
+   "counties": [
+    "20013",
+    "20117",
+    "20131"
+   ],
+   "sent": "2026-12-21T07:35:00Z",
+   "first_sent": "2026-12-21T07:35:00Z",
+   "onset": "2026-12-23T03:00:00Z",
+   "ends": "2026-12-23T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e6700af27bb1b1e20dcab23065ff88e0d0fcaa38.003.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -95.5699,
+     39.8259
+    ],
+    [
+     -96.5212,
+     39.7827
+    ],
+    [
+     -96.0054,
+     39.791
+    ]
+   ],
+   "lon": -96.032,
+   "lat": 39.8,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KARX.WS.A.0003.2026",
+   "event": "Winter Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS La Crosse WI",
+   "areas": [
+    "Mitchell",
+    "Howard",
+    "Floyd",
+    "Chickasaw",
+    "Wabasha",
+    "Dodge",
+    "Olmsted",
+    "Winona",
+    "Mower",
+    "Fillmore",
+    "Taylor",
+    "Clark",
+    "Buffalo",
+    "Trempealeau",
+    "Jackson"
+   ],
+   "counties": [
+    "19037",
+    "19067",
+    "19089",
+    "19131",
+    "27039",
+    "27045",
+    "27099",
+    "27109",
+    "27157",
+    "27169",
+    "55011",
+    "55019",
+    "55053",
+    "55119",
+    "55121"
+   ],
+   "sent": "2026-12-21T07:39:00Z",
+   "first_sent": "2026-12-21T07:39:00Z",
+   "onset": "2026-12-23T00:00:00Z",
+   "ends": "2026-12-24T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b28fb8dac4ea0aa2de37e3bde2efa06e6a77a2e5.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -92.3172,
+     43.0597
+    ],
+    [
+     -92.7874,
+     43.0527
+    ],
+    [
+     -92.3219,
+     43.3653
+    ],
+    [
+     -92.7845,
+     43.3486
+    ],
+    [
+     -92.8694,
+     44.0207
+    ],
+    [
+     -92.0939,
+     43.6792
+    ],
+    [
+     -92.7595,
+     43.6662
+    ],
+    [
+     -92.4102,
+     43.9997
+    ],
+    [
+     -92.2335,
+     44.2896
+    ],
+    [
+     -91.777,
+     43.9814
+    ],
+    [
+     -91.7613,
+     44.3856
+    ],
+    [
+     -90.6099,
+     44.7392
+    ],
+    [
+     -90.7995,
+     44.3246
+    ],
+    [
+     -90.5049,
+     45.2117
+    ],
+    [
+     -91.3589,
+     44.303
+    ]
+   ],
+   "lon": -91.959,
+   "lat": 43.962,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KDLH.WS.A.0007.2026",
+   "event": "Winter Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Duluth MN",
+   "areas": [
+    "Douglas",
+    "Bayfield",
+    "Ashland",
+    "Iron",
+    "Koochiching",
+    "North Itasca",
+    "Southern Lake/North Shore",
+    "Southern Cook/North Shore",
+    "South Itasca",
+    "Northern Aitkin",
+    "South Aitkin",
+    "Carlton/South St. Louis",
+    "Pine",
+    "Burnett",
+    "Washburn",
+    "Sawyer",
+    "Price",
+    "North St. Louis",
+    "Northern Cook/Northern Lake",
+    "Central St. Louis"
+   ],
+   "counties": [
+    "27001",
+    "27017",
+    "27031",
+    "27061",
+    "27071",
+    "27075",
+    "27115",
+    "27137",
+    "55003",
+    "55007",
+    "55013",
+    "55031",
+    "55051",
+    "55099",
+    "55113",
+    "55129"
+   ],
+   "sent": "2026-12-21T07:40:00Z",
+   "first_sent": "2026-12-21T07:40:00Z",
+   "onset": "2026-12-23T00:00:00Z",
+   "ends": "2026-12-25T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6f115513b573f0a5be07880758f5ef3b5f5dd06a.003.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -93.4197,
+     46.6024
+    ],
+    [
+     -92.671,
+     46.6038
+    ],
+    [
+     -90.3443,
+     47.7586
+    ],
+    [
+     -93.6111,
+     47.4908
+    ],
+    [
+     -93.7829,
+     48.2454
+    ],
+    [
+     -91.4117,
+     47.5171
+    ],
+    [
+     -92.7631,
+     46.1009
+    ],
+    [
+     -92.5146,
+     47.5786
+    ],
+    [
+     -90.6797,
+     46.5444
+    ],
+    [
+     -91.1773,
+     46.6342
+    ],
+    [
+     -92.3757,
+     45.8669
+    ],
+    [
+     -91.8925,
+     46.4632
+    ],
+    [
+     -90.2613,
+     46.3265
+    ],
+    [
+     -90.3597,
+     45.6791
+    ],
+    [
+     -91.1471,
+     45.865
+    ],
+    [
+     -91.7964,
+     45.8925
+    ]
+   ],
+   "lon": -91.888,
+   "lat": 46.698,
    "countries": [
     "US"
    ]
