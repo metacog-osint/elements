@@ -1456,9 +1456,9 @@
     "Central La Paz",
     "San Carlos",
     "Globe/Miami",
-    "Dripping Springs",
     "Superior",
-    "Apache Junction/Gold Canyon"
+    "Apache Junction/Gold Canyon",
+    "Dripping Springs"
    ],
    "counties": [
     "04007",
@@ -1510,14 +1510,14 @@
     "Globe/Miami",
     "Imperial Valley",
     "Aguila Valley",
+    "Parker Valley",
+    "Palo Verde Valley",
     "Southeast Yuma County",
     "Gila River Valley",
     "Tonopah Desert",
     "Gila Bend",
     "West Pinal County",
-    "Sonoran Desert Natl Monument",
-    "Parker Valley",
-    "Palo Verde Valley"
+    "Sonoran Desert Natl Monument"
    ],
    "counties": [
     "04007",
@@ -1607,9 +1607,9 @@
     "Gila Bend",
     "West Pinal County",
     "Sonoran Desert Natl Monument",
+    "Kofa",
     "Parker Valley",
-    "Palo Verde Valley",
-    "Kofa"
+    "Palo Verde Valley"
    ],
    "counties": [
     "04007",
@@ -2322,57 +2322,6 @@
    ]
   },
   {
-   "id": "KEKA.HW.W.0004.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Eureka CA",
-   "areas": [
-    "Coastal Del Norte",
-    "Interior Del Norte",
-    "Northern Coastal Humboldt",
-    "Southwestern Humboldt",
-    "Northeastern Interior Humboldt",
-    "Southeastern Interior Humboldt",
-    "Coastal Mendocino",
-    "Northwestern Interior Mendocino",
-    "Southwestern Interior Mendocino",
-    "Southeastern Interior Mendocino"
-   ],
-   "counties": [
-    "06015",
-    "06023",
-    "06045"
-   ],
-   "sent": "2026-12-21T02:30:00Z",
-   "first_sent": "2026-12-18T23:34:00Z",
-   "onset": "2026-12-20T09:00:00Z",
-   "ends": "2026-12-21T05:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c460a473889e73bd898d18743482b28e3e5cdeea.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -123.981,
-     41.7499
-    ],
-    [
-     -123.9262,
-     40.7067
-    ],
-    [
-     -123.4429,
-     39.4324
-    ]
-   ],
-   "lon": -123.783,
-   "lat": 40.63,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KHNX.HW.W.0005.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -2745,6 +2694,9 @@
    "certainty": "Possible",
    "sender": "NWS Midland/Odessa TX",
    "areas": [
+    "Guadalupe Mountains of Eddy County",
+    "Guadalupe Mountains Above 7000 Feet",
+    "Guadalupe and Delaware Mountains",
     "Eddy County Plains",
     "Northern Lea County",
     "Central Lea County",
@@ -2754,10 +2706,7 @@
     "Eastern Culberson County",
     "Chinati Mountains",
     "Davis Mountains",
-    "Davis Mountains Foothills",
-    "Guadalupe Mountains of Eddy County",
-    "Guadalupe Mountains Above 7000 Feet",
-    "Guadalupe and Delaware Mountains"
+    "Davis Mountains Foothills"
    ],
    "counties": [
     "35015",
@@ -2774,7 +2723,7 @@
    "first_sent": "2026-12-20T16:20:00Z",
    "onset": "2026-12-21T20:00:00Z",
    "ends": "2026-12-24T01:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7f2f8e4b513744a2473bdcfd4721cbfafbd25794.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7f2f8e4b513744a2473bdcfd4721cbfafbd25794.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2943,9 +2892,9 @@
    "certainty": "Possible",
    "sender": "NWS Cheyenne WY",
    "areas": [
+    "South Laramie Range",
     "Central Laramie Range and Southwest Platte County",
     "South Laramie Range Foothills",
-    "South Laramie Range",
     "East Platte County",
     "Shirley Basin",
     "Laramie Valley"
@@ -2960,7 +2909,7 @@
    "first_sent": "2026-12-20T19:00:00Z",
    "onset": "2026-12-21T15:00:00Z",
    "ends": "2026-12-22T07:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.29e9feb200963d23ef02f26e57b7570220d5b58a.006.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.29e9feb200963d23ef02f26e57b7570220d5b58a.007.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -4264,10 +4213,10 @@
    "sender": "NWS Medford OR",
    "areas": [
     "Central Siskiyou County",
+    "Eastern Curry County and Josephine County",
     "Eastern Douglas County Foothills",
     "South Central Oregon Cascades",
     "Siskiyou Mountains and Southern Oregon Cascades",
-    "Eastern Curry County and Josephine County",
     "Western Siskiyou County",
     "South Central Siskiyou County",
     "North Central and Southeast Siskiyou County",
@@ -4767,38 +4716,6 @@
    ]
   },
   {
-   "id": "KEPZ.WS.A.0002.2026",
-   "event": "Winter Storm Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS El Paso Tx/Santa Teresa NM",
-   "areas": [
-    "Sacramento Mountains Above 7500 Feet"
-   ],
-   "counties": [
-    "35035"
-   ],
-   "sent": "2026-12-20T17:35:00Z",
-   "first_sent": "2026-12-20T17:35:00Z",
-   "onset": "2026-12-22T12:00:00Z",
-   "ends": "2026-12-23T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.950e865e0c621cff6481d8758c324b33e95c6500.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -105.7513,
-     32.6156
-    ]
-   ],
-   "lon": -105.751,
-   "lat": 32.616,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAJK.WS.A.0013.2026",
    "event": "Winter Storm Watch",
    "severity": "Severe",
@@ -4871,6 +4788,38 @@
    ],
    "lon": -159.21,
    "lat": 60.236,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KEPZ.WS.A.0002.2026",
+   "event": "Winter Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS El Paso Tx/Santa Teresa NM",
+   "areas": [
+    "Sacramento Mountains Above 7500 Feet"
+   ],
+   "counties": [
+    "35035"
+   ],
+   "sent": "2026-12-21T04:41:00Z",
+   "first_sent": "2026-12-20T17:35:00Z",
+   "onset": "2026-12-22T12:00:00Z",
+   "ends": "2026-12-23T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8636bed87624f22974fc9006d8350924fb8c25b4.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -105.7513,
+     32.6156
+    ]
+   ],
+   "lon": -105.751,
+   "lat": 32.616,
    "countries": [
     "US"
    ]
