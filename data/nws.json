@@ -117,11 +117,11 @@
    "counties": [
     "02050"
    ],
-   "sent": "2026-12-21T19:49:00Z",
+   "sent": "2026-12-21T22:29:00Z",
    "first_sent": "2026-12-21T09:40:00Z",
    "onset": "2026-12-21T15:00:00Z",
    "ends": "2026-12-22T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e1abf98a36e490b9af5b8ed36ff1593ed152a963.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.faa5c2acc4ebbb17db97a4775af1b985e1adbcdd.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -3785,77 +3785,6 @@
    ]
   },
   {
-   "id": "KMFR.WS.W.0007.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Medford OR",
-   "areas": [
-    "South Central Siskiyou County",
-    "North Central and Southeast Siskiyou County",
-    "Central Siskiyou County",
-    "Jackson County",
-    "Eastern Douglas County Foothills",
-    "South Central Oregon Cascades",
-    "Siskiyou Mountains and Southern Oregon Cascades",
-    "Central Douglas County",
-    "Western Siskiyou County",
-    "Eastern Curry County and Josephine County"
-   ],
-   "counties": [
-    "06093",
-    "41011",
-    "41015",
-    "41019",
-    "41029",
-    "41033",
-    "41035"
-   ],
-   "sent": "2026-12-21T11:32:00Z",
-   "first_sent": "2026-12-18T18:22:00Z",
-   "onset": "2026-12-20T18:00:00Z",
-   "ends": "2026-12-22T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.87033ec94fb3c62c1a4ad79854c94523e4850315.005.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -122.5333,
-     41.588
-    ],
-    [
-     -124.0941,
-     43.1859
-    ],
-    [
-     -124.2109,
-     42.4664
-    ],
-    [
-     -123.1545,
-     43.2863
-    ],
-    [
-     -122.6756,
-     42.4116
-    ],
-    [
-     -123.5716,
-     42.387
-    ],
-    [
-     -121.6462,
-     42.6838
-    ]
-   ],
-   "lon": -123.127,
-   "lat": 42.573,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KHNX.WS.W.0008.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -4011,48 +3940,6 @@
    ],
    "lon": -95.701,
    "lat": 40.827,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KPDT.WS.W.0008.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Pendleton OR",
-   "areas": [
-    "East Slopes of the Oregon Cascades"
-   ],
-   "counties": [
-    "41017",
-    "41031",
-    "41065"
-   ],
-   "sent": "2026-12-21T18:02:00Z",
-   "first_sent": "2026-12-17T17:42:00Z",
-   "onset": "2026-12-18T12:00:00Z",
-   "ends": "2026-12-22T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c9b62053525af18a5e9e18d4ce91f314fd6aa3fa.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -121.2256,
-     43.9151
-    ],
-    [
-     -121.1786,
-     44.6452
-    ],
-    [
-     -121.1651,
-     45.1645
-    ]
-   ],
-   "lon": -121.19,
-   "lat": 44.575,
    "countries": [
     "US"
    ]
@@ -4945,25 +4832,138 @@
    ]
   },
   {
-   "id": "PAJK.WS.A.0013.2026",
-   "event": "Winter Storm Watch",
+   "id": "KMFR.WS.W.0007.2026",
+   "event": "Winter Storm Warning",
    "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Medford OR",
+   "areas": [
+    "Central Douglas County",
+    "Eastern Douglas County Foothills",
+    "South Central Oregon Cascades",
+    "Siskiyou Mountains and Southern Oregon Cascades",
+    "South Central Siskiyou County",
+    "North Central and Southeast Siskiyou County",
+    "Jackson County",
+    "Central Siskiyou County",
+    "Western Siskiyou County",
+    "Eastern Curry County and Josephine County"
+   ],
+   "counties": [
+    "06093",
+    "41011",
+    "41015",
+    "41019",
+    "41029",
+    "41033",
+    "41035"
+   ],
+   "sent": "2026-12-21T22:22:00Z",
+   "first_sent": "2026-12-18T18:22:00Z",
+   "onset": "2026-12-20T18:00:00Z",
+   "ends": "2026-12-22T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9ea3b9e7741833ca74c1f3131963eefa4ff1b810.006.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -122.5333,
+     41.588
+    ],
+    [
+     -124.0941,
+     43.1859
+    ],
+    [
+     -124.2109,
+     42.4664
+    ],
+    [
+     -123.1545,
+     43.2863
+    ],
+    [
+     -122.6756,
+     42.4116
+    ],
+    [
+     -123.5716,
+     42.387
+    ],
+    [
+     -121.6462,
+     42.6838
+    ]
+   ],
+   "lon": -123.127,
+   "lat": 42.573,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPDT.WS.W.0008.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Pendleton OR",
+   "areas": [
+    "East Slopes of the Oregon Cascades"
+   ],
+   "counties": [
+    "41017",
+    "41031",
+    "41065"
+   ],
+   "sent": "2026-12-21T22:25:00Z",
+   "first_sent": "2026-12-17T17:42:00Z",
+   "onset": "2026-12-18T12:00:00Z",
+   "ends": "2026-12-22T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f8af4bf0f5c1d86df66b63014fa8ef4acfa2fab8.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -121.2256,
+     43.9151
+    ],
+    [
+     -121.1786,
+     44.6452
+    ],
+    [
+     -121.1651,
+     45.1645
+    ]
+   ],
+   "lon": -121.19,
+   "lat": 44.575,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAJK.WS.W.0022.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
    "sender": "NWS Juneau AK",
    "areas": [
     "Haines Borough and Klukwan",
-    "City of Hyder"
+    "Municipality of Skagway"
    ],
    "counties": [
     "02100",
-    "02198"
+    "02230"
    ],
-   "sent": "2026-12-21T15:55:00Z",
-   "first_sent": "2026-12-20T23:17:00Z",
+   "sent": "2026-12-21T22:32:00Z",
+   "first_sent": "2026-12-21T22:32:00Z",
    "onset": "2026-12-22T18:00:00Z",
-   "ends": "2026-12-23T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.344722b1212a068962fb8d0dff627ba7fcb90441.001.1",
+   "ends": "2026-12-24T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5f96a473427ede0f774660846102bce4a941458d.001.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -4972,12 +4972,12 @@
      59.0984
     ],
     [
-     -133.1624,
-     55.6828
+     -135.3383,
+     59.5604
     ]
    ],
-   "lon": -134.369,
-   "lat": 57.391,
+   "lon": -135.457,
+   "lat": 59.329,
    "countries": [
     "US"
    ]
