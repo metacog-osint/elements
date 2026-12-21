@@ -1456,9 +1456,9 @@
     "Central La Paz",
     "San Carlos",
     "Globe/Miami",
-    "Dripping Springs",
     "Superior",
-    "Apache Junction/Gold Canyon"
+    "Apache Junction/Gold Canyon",
+    "Dripping Springs"
    ],
    "counties": [
     "04007",
@@ -1510,14 +1510,14 @@
     "Globe/Miami",
     "Imperial Valley",
     "Aguila Valley",
+    "Parker Valley",
+    "Palo Verde Valley",
     "Southeast Yuma County",
     "Gila River Valley",
     "Tonopah Desert",
     "Gila Bend",
     "West Pinal County",
-    "Sonoran Desert Natl Monument",
-    "Parker Valley",
-    "Palo Verde Valley"
+    "Sonoran Desert Natl Monument"
    ],
    "counties": [
     "04007",
@@ -1607,9 +1607,9 @@
     "Gila Bend",
     "West Pinal County",
     "Sonoran Desert Natl Monument",
+    "Kofa",
     "Parker Valley",
-    "Palo Verde Valley",
-    "Kofa"
+    "Palo Verde Valley"
    ],
    "counties": [
     "04007",
@@ -2026,22 +2026,15 @@
    "certainty": "Likely",
    "sender": "NWS Medford OR",
    "areas": [
-    "Western Siskiyou County",
-    "Central Siskiyou County",
     "Northeast Siskiyou and Northwest Modoc Counties",
     "Modoc County",
     "Klamath Basin",
     "Northern and Eastern Klamath County and Western Lake County",
-    "Central and Eastern Lake County",
-    "South Central Oregon Coast",
-    "Curry County Coast"
+    "Central and Eastern Lake County"
    ],
    "counties": [
     "06049",
     "06093",
-    "41011",
-    "41015",
-    "41019",
     "41035",
     "41037"
    ],
@@ -2049,7 +2042,7 @@
    "first_sent": "2026-12-18T16:56:00Z",
    "onset": "2026-12-20T06:00:00Z",
    "ends": "2026-12-21T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ed2ac92a2681beab48ad33e57b238c618214debc.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ed2ac92a2681beab48ad33e57b238c618214debc.003.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2062,18 +2055,6 @@
      41.588
     ],
     [
-     -124.0941,
-     43.1859
-    ],
-    [
-     -124.2109,
-     42.4664
-    ],
-    [
-     -123.1545,
-     43.2863
-    ],
-    [
      -121.6462,
      42.6838
     ],
@@ -2082,8 +2063,8 @@
      42.7884
     ]
    ],
-   "lon": -122.392,
-   "lat": 42.513,
+   "lon": -121.322,
+   "lat": 42.163,
    "countries": [
     "US"
    ]
@@ -2279,38 +2260,6 @@
    ],
    "lon": -123.404,
    "lat": 44.285,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KHNX.HW.W.0005.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Hanford CA",
-   "areas": [
-    "Mojave Desert Slopes"
-   ],
-   "counties": [
-    "06029"
-   ],
-   "sent": "2026-12-21T02:41:00Z",
-   "first_sent": "2026-12-18T11:52:00Z",
-   "onset": "2026-12-21T00:00:00Z",
-   "ends": "2026-12-22T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.251d57eea20ebaa1e3b4dab3c3e983f8426b40a2.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -118.7295,
-     35.3466
-    ]
-   ],
-   "lon": -118.73,
-   "lat": 35.347,
    "countries": [
     "US"
    ]
@@ -2649,6 +2598,38 @@
    ]
   },
   {
+   "id": "KHNX.HW.W.0005.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Hanford CA",
+   "areas": [
+    "Mojave Desert Slopes"
+   ],
+   "counties": [
+    "06029"
+   ],
+   "sent": "2026-12-21T05:56:00Z",
+   "first_sent": "2026-12-18T11:52:00Z",
+   "onset": "2026-12-21T00:00:00Z",
+   "ends": "2026-12-22T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5aad640cffd8243075577706b2c3bf8692ac415b.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -118.7295,
+     35.3466
+    ]
+   ],
+   "lon": -118.73,
+   "lat": 35.347,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KABQ.HW.A.0010.2026",
    "event": "High Wind Watch",
    "severity": "Severe",
@@ -2694,6 +2675,9 @@
    "certainty": "Possible",
    "sender": "NWS Midland/Odessa TX",
    "areas": [
+    "Guadalupe Mountains of Eddy County",
+    "Guadalupe Mountains Above 7000 Feet",
+    "Guadalupe and Delaware Mountains",
     "Eddy County Plains",
     "Northern Lea County",
     "Central Lea County",
@@ -2703,10 +2687,7 @@
     "Eastern Culberson County",
     "Chinati Mountains",
     "Davis Mountains",
-    "Davis Mountains Foothills",
-    "Guadalupe Mountains of Eddy County",
-    "Guadalupe Mountains Above 7000 Feet",
-    "Guadalupe and Delaware Mountains"
+    "Davis Mountains Foothills"
    ],
    "counties": [
     "35015",
@@ -2723,7 +2704,7 @@
    "first_sent": "2026-12-20T16:20:00Z",
    "onset": "2026-12-21T20:00:00Z",
    "ends": "2026-12-24T01:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7f2f8e4b513744a2473bdcfd4721cbfafbd25794.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7f2f8e4b513744a2473bdcfd4721cbfafbd25794.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2892,9 +2873,9 @@
    "certainty": "Possible",
    "sender": "NWS Cheyenne WY",
    "areas": [
+    "South Laramie Range",
     "Central Laramie Range and Southwest Platte County",
     "South Laramie Range Foothills",
-    "South Laramie Range",
     "East Platte County",
     "Shirley Basin",
     "Laramie Valley"
@@ -2909,7 +2890,7 @@
    "first_sent": "2026-12-20T19:00:00Z",
    "onset": "2026-12-21T15:00:00Z",
    "ends": "2026-12-22T07:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.29e9feb200963d23ef02f26e57b7570220d5b58a.006.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.29e9feb200963d23ef02f26e57b7570220d5b58a.007.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -3602,39 +3583,6 @@
    ]
   },
   {
-   "id": "KMFR.SR.W.0007.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Medford OR",
-   "areas": [
-    "Coastal waters from Florence to Cape Blanco OR out 10 nm",
-    "Coastal waters from Cape Blanco OR to Pt. St. George CA out 10 nm",
-    "Waters from Florence to Cape Blanco OR from 10 to 60 nm",
-    "Waters from Cape Blanco OR to Pt. St. George CA from 10 to 60 nm"
-   ],
-   "counties": [
-    "57350",
-    "57356",
-    "57370",
-    "57376"
-   ],
-   "sent": "2026-12-20T21:30:00Z",
-   "first_sent": "2026-12-19T10:21:00Z",
-   "onset": "2026-12-20T09:00:00Z",
-   "ends": "2026-12-21T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f6b594bda109026e3b94a9dc6c8f340497d74d94.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFC.SR.W.6640.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -4155,62 +4103,6 @@
    ]
   },
   {
-   "id": "KSEW.WS.W.0007.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Seattle WA",
-   "areas": [
-    "Cascades of Snohomish and Northern King Counties",
-    "Cascades of Southern King County",
-    "Cascades of Pierce and Lewis Counties",
-    "Foothills and Valleys of Pierce and Southern King Counties",
-    "Foothills and Valleys of Thurston and Lewis Counties"
-   ],
-   "counties": [
-    "53033",
-    "53041",
-    "53053",
-    "53061",
-    "53067"
-   ],
-   "sent": "2026-12-20T23:48:00Z",
-   "first_sent": "2026-12-17T17:41:00Z",
-   "onset": "2026-12-18T00:00:00Z",
-   "ends": "2026-12-21T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.05231796255f0d75e14cf5f04cd8aa62a97f72f4.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -121.834,
-     47.4906
-    ],
-    [
-     -122.3774,
-     46.5801
-    ],
-    [
-     -122.1532,
-     47.0514
-    ],
-    [
-     -121.765,
-     48.0549
-    ],
-    [
-     -122.8302,
-     46.9358
-    ]
-   ],
-   "lon": -122.192,
-   "lat": 47.223,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KMFR.WS.W.0007.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -4219,10 +4111,10 @@
    "sender": "NWS Medford OR",
    "areas": [
     "Central Siskiyou County",
+    "Eastern Curry County and Josephine County",
     "Eastern Douglas County Foothills",
     "South Central Oregon Cascades",
     "Siskiyou Mountains and Southern Oregon Cascades",
-    "Eastern Curry County and Josephine County",
     "Western Siskiyou County",
     "South Central Siskiyou County",
     "North Central and Southeast Siskiyou County",
@@ -4717,6 +4609,62 @@
    ],
    "lon": -112.554,
    "lat": 47.402,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KSEW.WS.W.0007.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Seattle WA",
+   "areas": [
+    "Foothills and Valleys of Pierce and Southern King Counties",
+    "Foothills and Valleys of Thurston and Lewis Counties",
+    "Cascades of Snohomish and Northern King Counties",
+    "Cascades of Southern King County",
+    "Cascades of Pierce and Lewis Counties"
+   ],
+   "counties": [
+    "53033",
+    "53041",
+    "53053",
+    "53061",
+    "53067"
+   ],
+   "sent": "2026-12-21T05:58:00Z",
+   "first_sent": "2026-12-17T17:41:00Z",
+   "onset": "2026-12-18T00:00:00Z",
+   "ends": "2026-12-21T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d135f69e0c1556e317b0c3661bcc5565b92435db.003.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -121.834,
+     47.4906
+    ],
+    [
+     -122.3774,
+     46.5801
+    ],
+    [
+     -122.1532,
+     47.0514
+    ],
+    [
+     -121.765,
+     48.0549
+    ],
+    [
+     -122.8302,
+     46.9358
+    ]
+   ],
+   "lon": -122.192,
+   "lat": 47.223,
    "countries": [
     "US"
    ]
