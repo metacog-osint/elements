@@ -151,11 +151,11 @@
     "06079",
     "06083"
    ],
-   "sent": "2026-12-21T04:11:00Z",
+   "sent": "2026-12-21T17:10:00Z",
    "first_sent": "2026-12-19T18:32:00Z",
    "onset": "2026-12-21T11:00:00Z",
    "ends": "2026-12-21T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f51280a8eba720778664341f597aeb976dd26a08.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.363d2ad98f33f8c061d4aefbd0da2850f0645f59.003.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -175,10 +175,10 @@
    ]
   },
   {
-   "id": "KEPZ.EC.A.0001.2026",
-   "event": "Extreme Cold Watch",
+   "id": "KEPZ.EC.W.0001.2026",
+   "event": "Extreme Cold Warning",
    "severity": "Severe",
-   "urgency": "Future",
+   "urgency": "Expected",
    "certainty": "Likely",
    "sender": "NWS El Paso Tx/Santa Teresa NM",
    "areas": [
@@ -190,11 +190,11 @@
     "35035",
     "35051"
    ],
-   "sent": "2026-12-21T13:53:00Z",
-   "first_sent": "2026-12-20T17:41:00Z",
+   "sent": "2026-12-21T17:17:00Z",
+   "first_sent": "2026-12-21T17:17:00Z",
    "onset": "2026-12-23T07:00:00Z",
    "ends": "2026-12-24T15:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.971422b7afb3c907bf2ec9ac4a27a0c715ec82b9.001.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a45efa6b65a8abe8b3beb88cbc086f7583663846.001.4",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2464,6 +2464,69 @@
    ]
   },
   {
+   "id": "KEPZ.HW.W.0008.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS El Paso Tx/Santa Teresa NM",
+   "areas": [
+    "Sacramento Mountains Above 7500 Feet",
+    "Southern Gila Region Highlands/Black Range",
+    "Uplands of the Bootheel",
+    "West Slopes Sacramento Mountains Below 7500 Feet",
+    "East Slopes Sacramento Mountains Below 7500 Feet",
+    "West Central Tularosa Basin/White Sands",
+    "Eastern/Central El Paso County"
+   ],
+   "counties": [
+    "35013",
+    "35017",
+    "35023",
+    "35035",
+    "35051",
+    "48141"
+   ],
+   "sent": "2026-12-21T17:17:00Z",
+   "first_sent": "2026-12-21T17:17:00Z",
+   "onset": "2026-12-22T06:00:00Z",
+   "ends": "2026-12-23T03:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a45efa6b65a8abe8b3beb88cbc086f7583663846.001.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -106.835,
+     32.3499
+    ],
+    [
+     -108.3815,
+     32.7321
+    ],
+    [
+     -108.7519,
+     31.8981
+    ],
+    [
+     -105.7513,
+     32.6156
+    ],
+    [
+     -107.1882,
+     33.1195
+    ],
+    [
+     -106.2415,
+     31.7665
+    ]
+   ],
+   "lon": -107.192,
+   "lat": 32.414,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KLUB.HW.A.0004.2026",
    "event": "High Wind Watch",
    "severity": "Severe",
@@ -2569,63 +2632,6 @@
    ],
    "lon": -102.138,
    "lat": 33.748,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KEPZ.HW.A.0005.2026",
-   "event": "High Wind Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS El Paso Tx/Santa Teresa NM",
-   "areas": [
-    "Sacramento Mountains Above 7500 Feet",
-    "Southern Gila Region Highlands/Black Range",
-    "Uplands of the Bootheel",
-    "West Slopes Sacramento Mountains Below 7500 Feet",
-    "East Slopes Sacramento Mountains Below 7500 Feet",
-    "West Central Tularosa Basin/White Sands"
-   ],
-   "counties": [
-    "35013",
-    "35017",
-    "35023",
-    "35035",
-    "35051"
-   ],
-   "sent": "2026-12-21T13:53:00Z",
-   "first_sent": "2026-12-20T17:41:00Z",
-   "onset": "2026-12-22T06:00:00Z",
-   "ends": "2026-12-23T03:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.971422b7afb3c907bf2ec9ac4a27a0c715ec82b9.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -106.835,
-     32.3499
-    ],
-    [
-     -108.3815,
-     32.7321
-    ],
-    [
-     -108.7519,
-     31.8981
-    ],
-    [
-     -105.7513,
-     32.6156
-    ],
-    [
-     -107.1882,
-     33.1195
-    ]
-   ],
-   "lon": -107.382,
-   "lat": 32.543,
    "countries": [
     "US"
    ]
@@ -2967,100 +2973,6 @@
    ],
    "lon": -104.771,
    "lat": 38.221,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KTFX.SQ.W.0025.2026",
-   "event": "Snow Squall Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Great Falls MT",
-   "areas": [
-    "Chouteau, MT",
-    "Hill, MT",
-    "Liberty, MT"
-   ],
-   "counties": [
-    "30015",
-    "30041",
-    "30051"
-   ],
-   "sent": "2026-12-21T17:05:00Z",
-   "first_sent": "2026-12-21T17:05:00Z",
-   "onset": "2026-12-21T17:05:00Z",
-   "ends": "2026-12-21T17:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3a80dd4ea11640195707d3e054c1ec7d53958cbc.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -111.41,
-       48.17
-      ],
-      [
-       -111.31,
-       48.22
-      ],
-      [
-       -111.28,
-       48.22
-      ],
-      [
-       -111.27,
-       48.23
-      ],
-      [
-       -110.62,
-       48.52
-      ],
-      [
-       -110.49,
-       49
-      ],
-      [
-       -109.73,
-       49
-      ],
-      [
-       -109.89,
-       48.39
-      ],
-      [
-       -110.7,
-       47.89
-      ],
-      [
-       -111.41,
-       47.86
-      ],
-      [
-       -111.41,
-       48.17
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -110.4362,
-     47.8868
-    ],
-    [
-     -110.1063,
-     48.632
-    ],
-    [
-     -111.0369,
-     48.5597
-    ]
-   ],
-   "lon": -110.865,
-   "lat": 48.334,
    "countries": [
     "US"
    ]
