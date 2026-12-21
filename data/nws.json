@@ -1,38 +1,6 @@
 {
  "records": [
   {
-   "id": "PAFG.BZ.W.0041.2026",
-   "event": "Blizzard Warning",
-   "severity": "Extreme",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Fairbanks AK",
-   "areas": [
-    "Western Arctic Coast"
-   ],
-   "counties": [
-    "02185"
-   ],
-   "sent": "2026-12-21T14:43:00Z",
-   "first_sent": "2026-12-20T21:08:00Z",
-   "onset": "2026-12-22T06:00:00Z",
-   "ends": "2026-12-25T07:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.04e842b7a95bfae3e2212dd25261def8ac4784f0.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -153.4728,
-     69.4493
-    ]
-   ],
-   "lon": -153.473,
-   "lat": 69.449,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KEPZ.BZ.W.0001.2026",
    "event": "Blizzard Warning",
    "severity": "Extreme",
@@ -104,10 +72,10 @@
    "certainty": "Likely",
    "sender": "NWS Fairbanks AK",
    "areas": [
-    "St Lawrence Island",
     "Shishmaref",
     "Bering Strait Coast",
-    "Yukon Delta Coast"
+    "Yukon Delta Coast",
+    "St Lawrence Island"
    ],
    "counties": [
     "02158",
@@ -117,7 +85,7 @@
    "first_sent": "2026-12-20T20:44:00Z",
    "onset": "2026-12-21T18:00:00Z",
    "ends": "2026-12-24T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.40636b0dddfb62a1799ddf06f73f4ff01f7c495e.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.40636b0dddfb62a1799ddf06f73f4ff01f7c495e.003.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -132,6 +100,38 @@
    ],
    "lon": -163.69,
    "lat": 63.534,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFG.BZ.W.0041.2026",
+   "event": "Blizzard Warning",
+   "severity": "Extreme",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Fairbanks AK",
+   "areas": [
+    "Western Arctic Coast"
+   ],
+   "counties": [
+    "02185"
+   ],
+   "sent": "2026-12-21T23:15:00Z",
+   "first_sent": "2026-12-20T21:08:00Z",
+   "onset": "2026-12-22T06:00:00Z",
+   "ends": "2026-12-25T07:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c2f2d5c62e1645679a06506031fa496b8c6b456c.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -153.4728,
+     69.4493
+    ]
+   ],
+   "lon": -153.473,
+   "lat": 69.449,
    "countries": [
     "US"
    ]
@@ -1983,12 +1983,12 @@
    "sender": "NWS Phoenix AZ",
    "areas": [
     "Aguila Valley",
-    "Imperial Valley",
     "Northwest Valley",
     "Buckeye/Avondale",
     "East Valley",
     "South Mountain/Ahwatukee",
     "Southeast Valley/Queen Creek",
+    "Imperial Valley",
     "Southeast Yuma County",
     "Gila River Valley",
     "Tonopah Desert",
@@ -2553,9 +2553,6 @@
     "Northern El Paso County/Monument Ridge/Rampart Range Below 7500 Ft",
     "Colorado Springs Vicinity/Southern El Paso County/Rampart Range Below 7400 Ft",
     "Pueblo Vicinity/Pueblo County Below 6300 Feet",
-    "Del Norte Vicinity/Northern San Luis Valley Below 8500 Ft",
-    "Alamosa  Vicinity/Central San Luis Valley Below 8500 Ft",
-    "Southern San Luis Valley",
     "Northern Sangre de Cristo Mountains Between 8500 And 11000 Ft",
     "Northern Sangre de Cristo Mountains above 11000 Ft",
     "Southern Sangre De Cristo Mountains Between 7500 and 11000 Ft",
@@ -2564,6 +2561,9 @@
     "Wet Mountains above 10000 Ft",
     "Teller County/Rampart Range above 7500fT/Pike's Peak Between 7500 And 11000 Ft",
     "Pikes Peak above 11000 Ft",
+    "Del Norte Vicinity/Northern San Luis Valley Below 8500 Ft",
+    "Alamosa  Vicinity/Central San Luis Valley Below 8500 Ft",
+    "Southern San Luis Valley",
     "Western/Central Fremont County Below 8500 Ft",
     "Wet Mountain Valley Below 8500 Ft",
     "Canon City Vicinity/Eastern Fremont County",
@@ -2729,70 +2729,6 @@
    ]
   },
   {
-   "id": "KBYZ.HW.W.0023.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Billings MT",
-   "areas": [
-    "Judith Gap",
-    "Northern Sweet Grass",
-    "Melville Foothills",
-    "Southern Wheatland",
-    "Southern Big Horn",
-    "Bighorn Canyon",
-    "Northeast Bighorn Mountains",
-    "Sheridan Foothills"
-   ],
-   "counties": [
-    "30003",
-    "30009",
-    "30037",
-    "30097",
-    "30107",
-    "56033"
-   ],
-   "sent": "2026-12-21T20:54:00Z",
-   "first_sent": "2026-12-20T20:17:00Z",
-   "onset": "2026-12-21T06:00:00Z",
-   "ends": "2026-12-22T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fa9d9b2a119a05eb969d963b40f70515727ac923.004.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -107.5182,
-     45.4079
-    ],
-    [
-     -109.0286,
-     45.2245
-    ],
-    [
-     -109.1746,
-     46.3806
-    ],
-    [
-     -109.9448,
-     45.8113
-    ],
-    [
-     -109.8577,
-     46.497
-    ],
-    [
-     -106.8812,
-     44.7814
-    ]
-   ],
-   "lon": -108.734,
-   "lat": 45.684,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KHNX.HW.W.0005.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -2832,9 +2768,9 @@
    "certainty": "Likely",
    "sender": "NWS Cheyenne WY",
    "areas": [
-    "East Platte County",
     "Central Laramie Range and Southwest Platte County",
     "South Laramie Range Foothills",
+    "East Platte County",
     "South Laramie Range"
    ],
    "counties": [
@@ -2846,7 +2782,7 @@
    "first_sent": "2026-12-20T08:15:00Z",
    "onset": "2026-12-21T03:00:00Z",
    "ends": "2026-12-22T07:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.02e0f313bc210767fda71b9d9a5f313321992ed9.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.02e0f313bc210767fda71b9d9a5f313321992ed9.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2898,6 +2834,70 @@
    ],
    "lon": -133.162,
    "lat": 55.683,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KBYZ.HW.W.0023.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Billings MT",
+   "areas": [
+    "Judith Gap",
+    "Southern Big Horn",
+    "Northern Sweet Grass",
+    "Bighorn Canyon",
+    "Melville Foothills",
+    "Southern Wheatland",
+    "Northeast Bighorn Mountains",
+    "Sheridan Foothills"
+   ],
+   "counties": [
+    "30003",
+    "30009",
+    "30037",
+    "30097",
+    "30107",
+    "56033"
+   ],
+   "sent": "2026-12-21T23:34:00Z",
+   "first_sent": "2026-12-20T20:17:00Z",
+   "onset": "2026-12-21T06:00:00Z",
+   "ends": "2026-12-22T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bf82f0c28a81cb754890a5c79a88dbabb741967f.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -107.5182,
+     45.4079
+    ],
+    [
+     -109.0286,
+     45.2245
+    ],
+    [
+     -109.1746,
+     46.3806
+    ],
+    [
+     -109.9448,
+     45.8113
+    ],
+    [
+     -109.8577,
+     46.497
+    ],
+    [
+     -106.8812,
+     44.7814
+    ]
+   ],
+   "lon": -108.734,
+   "lat": 45.684,
    "countries": [
     "US"
    ]
@@ -3086,44 +3086,6 @@
    ],
    "lon": -104.437,
    "lat": 39.706,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KGLD.FW.W.0031.2026",
-   "event": "Red Flag Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Goodland KS",
-   "areas": [
-    "Yuma",
-    "Kit Carson County"
-   ],
-   "counties": [
-    "08063",
-    "08125"
-   ],
-   "sent": "2026-12-21T17:50:00Z",
-   "first_sent": "2026-12-21T06:51:00Z",
-   "onset": "2026-12-21T18:00:00Z",
-   "ends": "2026-12-22T01:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1996cd6462b0acd7abc3f8d3b8f64d03ea60298f.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -102.603,
-     39.3053
-    ],
-    [
-     -102.4216,
-     40.0008
-    ]
-   ],
-   "lon": -102.512,
-   "lat": 39.653,
    "countries": [
     "US"
    ]
@@ -3537,6 +3499,33 @@
    "onset": "2026-12-22T21:00:00Z",
    "ends": "2026-12-23T15:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cb0ebad3e5d7c8a21d152324c61cc1a612a7baf6.003.3",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.4078.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Cape Suckling to Cape Cleare from 15 to 75 NM"
+   ],
+   "counties": [
+    "58712"
+   ],
+   "sent": "2026-12-21T23:20:00Z",
+   "first_sent": "2026-12-21T23:20:00Z",
+   "onset": "2026-12-23T02:00:00Z",
+   "ends": "2026-12-23T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7b91c210b27eb6860c788b5c2374c25e0c4a9c13.004.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -4792,14 +4781,14 @@
    "certainty": "Likely",
    "sender": "NWS Medford OR",
    "areas": [
-    "Central Douglas County",
     "Eastern Douglas County Foothills",
     "South Central Oregon Cascades",
     "Siskiyou Mountains and Southern Oregon Cascades",
+    "Central Douglas County",
     "South Central Siskiyou County",
     "North Central and Southeast Siskiyou County",
-    "Central Siskiyou County",
     "Jackson County",
+    "Central Siskiyou County",
     "Western Siskiyou County",
     "Eastern Curry County and Josephine County"
    ],
@@ -4816,7 +4805,7 @@
    "first_sent": "2026-12-18T18:22:00Z",
    "onset": "2026-12-20T18:00:00Z",
    "ends": "2026-12-22T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9ea3b9e7741833ca74c1f3131963eefa4ff1b810.006.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9ea3b9e7741833ca74c1f3131963eefa4ff1b810.007.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -5097,14 +5086,14 @@
    "certainty": "Possible",
    "sender": "NWS Duluth MN",
    "areas": [
+    "Ashland",
+    "Iron",
+    "Price",
     "Koochiching",
     "North Itasca",
     "South Itasca",
     "Northern Aitkin",
-    "South Aitkin",
-    "Ashland",
-    "Iron",
-    "Price"
+    "South Aitkin"
    ],
    "counties": [
     "27001",
@@ -5118,7 +5107,7 @@
    "first_sent": "2026-12-21T07:40:00Z",
    "onset": "2026-12-23T12:00:00Z",
    "ends": "2026-12-25T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d40e996d67f0fec61f67263ef0842a65b577a5cf.005.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d40e996d67f0fec61f67263ef0842a65b577a5cf.006.1",
    "geometry": null,
    "vtec": true,
    "points": [
