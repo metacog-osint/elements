@@ -1380,15 +1380,15 @@
    "certainty": "Likely",
    "sender": "NWS Tucson AZ",
    "areas": [
-    "Upper Santa Cruz River and Altar Valleys including Nogales",
-    "Upper San Pedro River Valley including Sierra Vista/Benson",
-    "Eastern Cochise County Below 5000 Feet including Douglas/Willcox",
-    "Upper Gila River and Aravaipa Valleys including Clifton/Safford",
     "Western Pima County Including Ajo/Organ Pipe Cactus National Monument",
     "Tohono O'odham Nation including Sells",
     "Tucson Metro Area including Tucson/Green Valley/Marana/Vail",
     "South Central Pinal County including Eloy/Picacho Peak State Park",
-    "Southeast Pinal County including Kearny/Mammoth/Oracle"
+    "Southeast Pinal County including Kearny/Mammoth/Oracle",
+    "Upper Santa Cruz River and Altar Valleys including Nogales",
+    "Upper San Pedro River Valley including Sierra Vista/Benson",
+    "Eastern Cochise County Below 5000 Feet including Douglas/Willcox",
+    "Upper Gila River and Aravaipa Valleys including Clifton/Safford"
    ],
    "counties": [
     "04003",
@@ -1398,11 +1398,11 @@
     "04021",
     "04023"
    ],
-   "sent": "2026-12-20T18:26:00Z",
+   "sent": "2026-12-21T10:25:00Z",
    "first_sent": "2026-12-20T18:26:00Z",
    "onset": "2026-12-23T06:00:00Z",
    "ends": "2026-12-25T16:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.600db5dc85941ee18b0f058d4f141c16956af3db.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.272b5fae7fa2377e1cd4fc7e30fee6c1acee2703.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2306,11 +2306,11 @@
    "certainty": "Likely",
    "sender": "NWS Billings MT",
    "areas": [
-    "Red Lodge Foothills",
     "Judith Gap",
     "Northern Sweet Grass",
     "Melville Foothills",
     "Southern Wheatland",
+    "Red Lodge Foothills",
     "Southern Big Horn",
     "Sheridan Foothills",
     "Bighorn Canyon",
@@ -2328,7 +2328,7 @@
    "first_sent": "2026-12-20T20:17:00Z",
    "onset": "2026-12-21T06:00:00Z",
    "ends": "2026-12-22T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c065a09885cb60f8ee91f27d5da81c4a35fb547e.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c065a09885cb60f8ee91f27d5da81c4a35fb547e.001.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2753,85 +2753,6 @@
    ]
   },
   {
-   "id": "PAJK.HW.A.0014.2026",
-   "event": "High Wind Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Juneau AK",
-   "areas": [
-    "City and Borough of Yakutat",
-    "Glacier Bay",
-    "Eastern Chichagof Island",
-    "Cape Fairweather to Lisianski Strait",
-    "City and Borough of Sitka",
-    "Admiralty Island",
-    "City and Borough of Juneau",
-    "Petersburg Borough",
-    "Western Kupreanof and Kuiu Island",
-    "Prince of Wales Island",
-    "City and Borough of Wrangell",
-    "Ketchikan Gateway Borough",
-    "Annette Island"
-   ],
-   "counties": [
-    "02105",
-    "02110",
-    "02130",
-    "02195",
-    "02198",
-    "02220",
-    "02275",
-    "02282"
-   ],
-   "sent": "2026-12-20T22:39:00Z",
-   "first_sent": "2026-12-20T22:39:00Z",
-   "onset": "2026-12-23T06:00:00Z",
-   "ends": "2026-12-24T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ed4290b203fd85a6dfcc6fa627b33da5402201ae.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -135.8849,
-     58.4033
-    ],
-    [
-     -134.1784,
-     58.3729
-    ],
-    [
-     -131.1067,
-     55.4499
-    ],
-    [
-     -133.0086,
-     57.1125
-    ],
-    [
-     -133.1624,
-     55.6828
-    ],
-    [
-     -135.3674,
-     57.1932
-    ],
-    [
-     -132.0268,
-     56.1808
-    ],
-    [
-     -140.4168,
-     60.0175
-    ]
-   ],
-   "lon": -134.394,
-   "lat": 57.302,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KLUB.HW.A.0004.2026",
    "event": "High Wind Watch",
    "severity": "Severe",
@@ -3148,6 +3069,85 @@
    ],
    "lon": -104.96,
    "lat": 33.551,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAJK.HW.A.0014.2026",
+   "event": "High Wind Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Juneau AK",
+   "areas": [
+    "Glacier Bay",
+    "Eastern Chichagof Island",
+    "Cape Fairweather to Lisianski Strait",
+    "City and Borough of Sitka",
+    "Admiralty Island",
+    "City and Borough of Juneau",
+    "Petersburg Borough",
+    "Western Kupreanof and Kuiu Island",
+    "Prince of Wales Island",
+    "City and Borough of Wrangell",
+    "Ketchikan Gateway Borough",
+    "Annette Island",
+    "City and Borough of Yakutat"
+   ],
+   "counties": [
+    "02105",
+    "02110",
+    "02130",
+    "02195",
+    "02198",
+    "02220",
+    "02275",
+    "02282"
+   ],
+   "sent": "2026-12-21T10:22:00Z",
+   "first_sent": "2026-12-20T22:39:00Z",
+   "onset": "2026-12-23T06:00:00Z",
+   "ends": "2026-12-24T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3ce18fc207c157cf2e8f80a5f252455b993a73d4.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -135.8849,
+     58.4033
+    ],
+    [
+     -134.1784,
+     58.3729
+    ],
+    [
+     -131.1067,
+     55.4499
+    ],
+    [
+     -133.0086,
+     57.1125
+    ],
+    [
+     -133.1624,
+     55.6828
+    ],
+    [
+     -135.3674,
+     57.1932
+    ],
+    [
+     -132.0268,
+     56.1808
+    ],
+    [
+     -140.4168,
+     60.0175
+    ]
+   ],
+   "lon": -134.394,
+   "lat": 57.302,
    "countries": [
     "US"
    ]
@@ -3963,10 +3963,10 @@
    "sender": "NWS Medford OR",
    "areas": [
     "Central Siskiyou County",
+    "Eastern Curry County and Josephine County",
     "Eastern Douglas County Foothills",
     "South Central Oregon Cascades",
     "Siskiyou Mountains and Southern Oregon Cascades",
-    "Eastern Curry County and Josephine County",
     "Western Siskiyou County",
     "South Central Siskiyou County",
     "North Central and Southeast Siskiyou County",
@@ -4081,8 +4081,8 @@
    "areas": [
     "Southern Clearwater Mountains",
     "West Glacier Region",
-    "Bitterroot/Sapphire Mountains",
     "Lower Clark Fork Region",
+    "Bitterroot/Sapphire Mountains",
     "Kootenai/Cabinet Region",
     "Potomac/Seeley Lake Region",
     "Flathead/Mission Valleys"
@@ -4640,6 +4640,63 @@
    ],
    "lon": -122.192,
    "lat": 47.223,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KABQ.WS.W.0008.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Albuquerque NM",
+   "areas": [
+    "Southern Sangre de Cristo Mountains"
+   ],
+   "counties": [
+    "35007",
+    "35033",
+    "35039",
+    "35047",
+    "35049",
+    "35055"
+   ],
+   "sent": "2026-12-21T10:29:00Z",
+   "first_sent": "2026-12-21T10:29:00Z",
+   "onset": "2026-12-22T09:00:00Z",
+   "ends": "2026-12-24T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.036372680a6734e27b25e9c45378f70732e8521c.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -104.6401,
+     36.613
+    ],
+    [
+     -104.9219,
+     35.9828
+    ],
+    [
+     -106.694,
+     36.5097
+    ],
+    [
+     -104.8035,
+     35.4769
+    ],
+    [
+     -105.964,
+     35.5145
+    ],
+    [
+     -105.6389,
+     36.5772
+    ]
+   ],
+   "lon": -105.444,
+   "lat": 36.112,
    "countries": [
     "US"
    ]
