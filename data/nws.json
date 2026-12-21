@@ -3340,6 +3340,124 @@
    ]
   },
   {
+   "id": "KPIH.SQ.W.0005.2026",
+   "event": "Snow Squall Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Pocatello ID",
+   "areas": [
+    "Bannock, ID",
+    "Bingham, ID",
+    "Blaine, ID",
+    "Bonneville, ID",
+    "Butte, ID",
+    "Caribou, ID",
+    "Cassia, ID",
+    "Oneida, ID",
+    "Power, ID"
+   ],
+   "counties": [
+    "16005",
+    "16011",
+    "16013",
+    "16019",
+    "16023",
+    "16029",
+    "16031",
+    "16071",
+    "16077"
+   ],
+   "sent": "2026-12-21T10:43:00Z",
+   "first_sent": "2026-12-21T10:43:00Z",
+   "onset": "2026-12-21T10:43:00Z",
+   "ends": "2026-12-21T11:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f5d15ec70462a8c5230a382ecc0cc12176a32590.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -113.53,
+       42.59
+      ],
+      [
+       -113.47,
+       42.67
+      ],
+      [
+       -113.19,
+       43.07
+      ],
+      [
+       -113.04,
+       43.42
+      ],
+      [
+       -112.08,
+       43.45
+      ],
+      [
+       -112.04,
+       42.87
+      ],
+      [
+       -112.49,
+       42.39
+      ],
+      [
+       -113.53,
+       42.59
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -112.229,
+     42.6929
+    ],
+    [
+     -112.3992,
+     43.2164
+    ],
+    [
+     -113.9554,
+     43.3942
+    ],
+    [
+     -111.6219,
+     43.3952
+    ],
+    [
+     -113.1776,
+     43.6851
+    ],
+    [
+     -111.5443,
+     42.7861
+    ],
+    [
+     -113.6263,
+     42.2823
+    ],
+    [
+     -112.5204,
+     42.1839
+    ],
+    [
+     -112.8444,
+     42.6941
+    ]
+   ],
+   "lon": -112.921,
+   "lat": 42.881,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "PAFC.SR.W.8086.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -3963,10 +4081,10 @@
    "sender": "NWS Medford OR",
    "areas": [
     "Central Siskiyou County",
-    "Eastern Curry County and Josephine County",
     "Eastern Douglas County Foothills",
     "South Central Oregon Cascades",
     "Siskiyou Mountains and Southern Oregon Cascades",
+    "Eastern Curry County and Josephine County",
     "Western Siskiyou County",
     "South Central Siskiyou County",
     "North Central and Southeast Siskiyou County",
@@ -4021,52 +4139,6 @@
    ],
    "lon": -123.127,
    "lat": 42.573,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KEKA.WS.W.0005.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Eureka CA",
-   "areas": [
-    "Northeastern Trinity",
-    "Southern Trinity",
-    "Northeastern Interior Humboldt",
-    "Interior Del Norte",
-    "Southeastern Interior Humboldt"
-   ],
-   "counties": [
-    "06015",
-    "06023",
-    "06105"
-   ],
-   "sent": "2026-12-21T02:49:00Z",
-   "first_sent": "2026-12-19T05:37:00Z",
-   "onset": "2026-12-20T12:00:00Z",
-   "ends": "2026-12-22T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d1c32df5623433b9620a044d93a20e8ad3881833.005.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -123.981,
-     41.7499
-    ],
-    [
-     -123.9262,
-     40.7067
-    ],
-    [
-     -123.1147,
-     40.6479
-    ]
-   ],
-   "lon": -123.674,
-   "lat": 41.035,
    "countries": [
     "US"
    ]
@@ -4702,39 +4774,47 @@
    ]
   },
   {
-   "id": "PAJK.WS.A.0013.2026",
-   "event": "Winter Storm Watch",
+   "id": "KEKA.WS.W.0005.2026",
+   "event": "Winter Storm Warning",
    "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Juneau AK",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Eureka CA",
    "areas": [
-    "Haines Borough and Klukwan",
-    "City of Hyder"
+    "Northeastern Trinity",
+    "Interior Del Norte",
+    "Southeastern Interior Humboldt",
+    "Southern Trinity",
+    "Northeastern Interior Humboldt"
    ],
    "counties": [
-    "02100",
-    "02198"
+    "06015",
+    "06023",
+    "06105"
    ],
-   "sent": "2026-12-20T23:17:00Z",
-   "first_sent": "2026-12-20T23:17:00Z",
-   "onset": "2026-12-22T18:00:00Z",
-   "ends": "2026-12-23T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.38d10fe7c8ac8a281c2c9bf2a68308ee2e272d4a.001.1",
+   "sent": "2026-12-21T10:39:00Z",
+   "first_sent": "2026-12-19T05:37:00Z",
+   "onset": "2026-12-20T12:00:00Z",
+   "ends": "2026-12-22T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6aaa08ee4b191752976601e0cbf005066c5bf68e.005.1",
    "geometry": null,
    "vtec": true,
    "points": [
     [
-     -135.5758,
-     59.0984
+     -123.981,
+     41.7499
     ],
     [
-     -133.1624,
-     55.6828
+     -123.9262,
+     40.7067
+    ],
+    [
+     -123.1147,
+     40.6479
     ]
    ],
-   "lon": -134.369,
-   "lat": 57.391,
+   "lon": -123.674,
+   "lat": 41.035,
    "countries": [
     "US"
    ]
@@ -5697,6 +5777,44 @@
    ],
    "lon": -93.999,
    "lat": 42.154,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAJK.WS.A.0013.2026",
+   "event": "Winter Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Juneau AK",
+   "areas": [
+    "City of Hyder",
+    "Haines Borough and Klukwan"
+   ],
+   "counties": [
+    "02100",
+    "02198"
+   ],
+   "sent": "2026-12-21T11:03:00Z",
+   "first_sent": "2026-12-20T23:17:00Z",
+   "onset": "2026-12-22T18:00:00Z",
+   "ends": "2026-12-23T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.449cdbfdf47183080c3f4d457fc6a88153d152ad.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -135.5758,
+     59.0984
+    ],
+    [
+     -133.1624,
+     55.6828
+    ]
+   ],
+   "lon": -134.369,
+   "lat": 57.391,
    "countries": [
     "US"
    ]
