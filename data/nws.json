@@ -73,6 +73,38 @@
    ]
   },
   {
+   "id": "PAFC.BZ.W.0016.2026",
+   "event": "Blizzard Warning",
+   "severity": "Extreme",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Kuskokwim Delta Coast and Nunivak Island"
+   ],
+   "counties": [
+    "02050"
+   ],
+   "sent": "2026-12-21T09:40:00Z",
+   "first_sent": "2026-12-21T09:40:00Z",
+   "onset": "2026-12-21T15:00:00Z",
+   "ends": "2026-12-22T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.40b7fd3c74887d45e52da9ac5fc52ec2c74cb546.001.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -160.1526,
+     60.9291
+    ]
+   ],
+   "lon": -160.153,
+   "lat": 60.929,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KLOX.CF.W.0004.2026",
    "event": "Coastal Flood Warning",
    "severity": "Severe",
@@ -2274,11 +2306,11 @@
    "certainty": "Likely",
    "sender": "NWS Billings MT",
    "areas": [
+    "Red Lodge Foothills",
     "Judith Gap",
     "Northern Sweet Grass",
     "Melville Foothills",
     "Southern Wheatland",
-    "Red Lodge Foothills",
     "Southern Big Horn",
     "Sheridan Foothills",
     "Bighorn Canyon",
@@ -2296,7 +2328,7 @@
    "first_sent": "2026-12-20T20:17:00Z",
    "onset": "2026-12-21T06:00:00Z",
    "ends": "2026-12-22T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c065a09885cb60f8ee91f27d5da81c4a35fb547e.001.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c065a09885cb60f8ee91f27d5da81c4a35fb547e.003.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2684,39 +2716,38 @@
    ]
   },
   {
-   "id": "KABQ.HW.A.0010.2026",
-   "event": "High Wind Watch",
+   "id": "KBOU.HW.W.0012.2026",
+   "event": "High Wind Warning",
    "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Albuquerque NM",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Denver CO",
    "areas": [
-    "South Central Mountains",
-    "Southwest Chaves County"
+    "Larimer and Boulder Counties Between 6000 and 9000 Feet"
    ],
    "counties": [
-    "35005",
-    "35027"
+    "08013",
+    "08069"
    ],
-   "sent": "2026-12-20T17:26:00Z",
-   "first_sent": "2026-12-20T17:26:00Z",
-   "onset": "2026-12-22T06:00:00Z",
-   "ends": "2026-12-23T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.60ea0ed9e1f9747bce0e015aaf96c30233d8fc28.001.1",
+   "sent": "2026-12-21T09:53:00Z",
+   "first_sent": "2026-12-21T09:53:00Z",
+   "onset": "2026-12-21T13:00:00Z",
+   "ends": "2026-12-21T21:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c75ed453a98bb67b2bd2c7cbbfac4ebb3bddafa9.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
     [
-     -104.4698,
-     33.3616
+     -105.3977,
+     40.095
     ],
     [
-     -105.4498,
-     33.7408
+     -105.4868,
+     40.6581
     ]
    ],
-   "lon": -104.96,
-   "lat": 33.551,
+   "lon": -105.442,
+   "lat": 40.377,
    "countries": [
     "US"
    ]
@@ -3079,6 +3110,44 @@
    ],
    "lon": -105.112,
    "lat": 41.697,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KABQ.HW.A.0010.2026",
+   "event": "High Wind Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Albuquerque NM",
+   "areas": [
+    "South Central Mountains",
+    "Southwest Chaves County"
+   ],
+   "counties": [
+    "35005",
+    "35027"
+   ],
+   "sent": "2026-12-21T09:51:00Z",
+   "first_sent": "2026-12-20T17:26:00Z",
+   "onset": "2026-12-22T06:00:00Z",
+   "ends": "2026-12-23T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.69bf6793e4285840124fc4ca2d9c87f605ca4178.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -104.4698,
+     33.3616
+    ],
+    [
+     -105.4498,
+     33.7408
+    ]
+   ],
+   "lon": -104.96,
+   "lat": 33.551,
    "countries": [
     "US"
    ]
@@ -4012,8 +4081,8 @@
    "areas": [
     "Southern Clearwater Mountains",
     "West Glacier Region",
-    "Lower Clark Fork Region",
     "Bitterroot/Sapphire Mountains",
+    "Lower Clark Fork Region",
     "Kootenai/Cabinet Region",
     "Potomac/Seeley Lake Region",
     "Flathead/Mission Valleys"
@@ -4216,62 +4285,6 @@
    ],
    "lon": -120.27,
    "lat": 45.715,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KSEW.WS.W.0007.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Seattle WA",
-   "areas": [
-    "Foothills and Valleys of Pierce and Southern King Counties",
-    "Foothills and Valleys of Thurston and Lewis Counties",
-    "Cascades of Snohomish and Northern King Counties",
-    "Cascades of Southern King County",
-    "Cascades of Pierce and Lewis Counties"
-   ],
-   "counties": [
-    "53033",
-    "53041",
-    "53053",
-    "53061",
-    "53067"
-   ],
-   "sent": "2026-12-21T05:58:00Z",
-   "first_sent": "2026-12-17T17:41:00Z",
-   "onset": "2026-12-18T00:00:00Z",
-   "ends": "2026-12-21T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d135f69e0c1556e317b0c3661bcc5565b92435db.003.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -121.834,
-     47.4906
-    ],
-    [
-     -122.3774,
-     46.5801
-    ],
-    [
-     -122.1532,
-     47.0514
-    ],
-    [
-     -121.765,
-     48.0549
-    ],
-    [
-     -122.8302,
-     46.9358
-    ]
-   ],
-   "lon": -122.192,
-   "lat": 47.223,
    "countries": [
     "US"
    ]
@@ -4500,10 +4513,6 @@
    "areas": [
     "Northeast Mountains",
     "Okanogan Highlands",
-    "Wenatchee Area",
-    "Waterville Plateau",
-    "Central Chelan County",
-    "Western Chelan County",
     "Northern Panhandle",
     "Central Panhandle Mountains"
    ],
@@ -4514,10 +4523,7 @@
     "16055",
     "16057",
     "16079",
-    "53007",
-    "53017",
     "53019",
-    "53025",
     "53047",
     "53051",
     "53063",
@@ -4556,20 +4562,8 @@
      47.3477
     ],
     [
-     -120.619,
-     47.861
-    ],
-    [
-     -119.6946,
-     47.7418
-    ],
-    [
      -118.5336,
      48.4733
-    ],
-    [
-     -119.4678,
-     47.2136
     ],
     [
      -119.7422,
@@ -4588,8 +4582,64 @@
      48.3887
     ]
    ],
-   "lon": -117.832,
-   "lat": 47.896,
+   "lon": -117.26,
+   "lat": 47.976,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KSEW.WS.W.0007.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Seattle WA",
+   "areas": [
+    "Cascades of Snohomish and Northern King Counties",
+    "Cascades of Southern King County",
+    "Cascades of Pierce and Lewis Counties",
+    "Foothills and Valleys of Pierce and Southern King Counties",
+    "Foothills and Valleys of Thurston and Lewis Counties"
+   ],
+   "counties": [
+    "53033",
+    "53041",
+    "53053",
+    "53061",
+    "53067"
+   ],
+   "sent": "2026-12-21T09:37:00Z",
+   "first_sent": "2026-12-17T17:41:00Z",
+   "onset": "2026-12-18T00:00:00Z",
+   "ends": "2026-12-21T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bc25696af026e24e83f8670755438af22b533117.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -121.834,
+     47.4906
+    ],
+    [
+     -122.3774,
+     46.5801
+    ],
+    [
+     -122.1532,
+     47.0514
+    ],
+    [
+     -121.765,
+     48.0549
+    ],
+    [
+     -122.8302,
+     46.9358
+    ]
+   ],
+   "lon": -122.192,
+   "lat": 47.223,
    "countries": [
     "US"
    ]
@@ -4628,45 +4678,6 @@
    ],
    "lon": -134.369,
    "lat": 57.391,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "PAFC.WS.A.0020.2026",
-   "event": "Winter Storm Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "Kuskokwim Delta Coast and Nunivak Island",
-    "Western Capes",
-    "Northern Bristol Bay Coast"
-   ],
-   "counties": [
-    "02050",
-    "02070"
-   ],
-   "sent": "2026-12-21T00:39:00Z",
-   "first_sent": "2026-12-21T00:39:00Z",
-   "onset": "2026-12-21T20:00:00Z",
-   "ends": "2026-12-22T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ccd05d3c2be7572d4f7f7084e35ac38a6e585cf8.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -160.1526,
-     60.9291
-    ],
-    [
-     -158.2671,
-     59.5433
-    ]
-   ],
-   "lon": -159.21,
-   "lat": 60.236,
    "countries": [
     "US"
    ]
@@ -5369,6 +5380,266 @@
    ],
    "lon": -95.701,
    "lat": 40.827,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KDMX.WS.A.0002.2026",
+   "event": "Winter Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Des Moines IA",
+   "areas": [
+    "Emmet",
+    "Kossuth",
+    "Winnebago",
+    "Worth",
+    "Palo Alto",
+    "Hancock",
+    "Cerro Gordo",
+    "Pocahontas",
+    "Humboldt",
+    "Wright",
+    "Franklin",
+    "Butler",
+    "Bremer",
+    "Sac",
+    "Calhoun",
+    "Webster",
+    "Hamilton",
+    "Hardin",
+    "Grundy",
+    "Crawford",
+    "Carroll",
+    "Greene",
+    "Boone",
+    "Story",
+    "Marshall",
+    "Audubon",
+    "Guthrie",
+    "Dallas",
+    "Polk",
+    "Jasper",
+    "Cass",
+    "Adair",
+    "Madison",
+    "Warren",
+    "Adams",
+    "Union",
+    "Clarke",
+    "Taylor",
+    "Ringgold"
+   ],
+   "counties": [
+    "19001",
+    "19003",
+    "19009",
+    "19015",
+    "19017",
+    "19023",
+    "19025",
+    "19027",
+    "19029",
+    "19033",
+    "19039",
+    "19047",
+    "19049",
+    "19063",
+    "19069",
+    "19073",
+    "19075",
+    "19077",
+    "19079",
+    "19081",
+    "19083",
+    "19091",
+    "19099",
+    "19109",
+    "19121",
+    "19127",
+    "19147",
+    "19151",
+    "19153",
+    "19159",
+    "19161",
+    "19169",
+    "19173",
+    "19175",
+    "19181",
+    "19187",
+    "19189",
+    "19195",
+    "19197"
+   ],
+   "sent": "2026-12-21T09:47:00Z",
+   "first_sent": "2026-12-21T09:47:00Z",
+   "onset": "2026-12-23T00:00:00Z",
+   "ends": "2026-12-24T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c91795c2eb6c3287919cd8c656fed19cdb273a56.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -94.4782,
+     41.3285
+    ],
+    [
+     -94.6969,
+     41.0217
+    ],
+    [
+     -94.9043,
+     41.6792
+    ],
+    [
+     -93.9394,
+     42.0386
+    ],
+    [
+     -92.3274,
+     42.7809
+    ],
+    [
+     -92.7802,
+     42.7348
+    ],
+    [
+     -94.6436,
+     42.3861
+    ],
+    [
+     -94.8676,
+     42.0395
+    ],
+    [
+     -94.9333,
+     41.3338
+    ],
+    [
+     -93.251,
+     43.075
+    ],
+    [
+     -93.7853,
+     41.0297
+    ],
+    [
+     -95.3891,
+     42.0431
+    ],
+    [
+     -94.0407,
+     41.6853
+    ],
+    [
+     -94.6694,
+     43.378
+    ],
+    [
+     -93.2714,
+     42.7365
+    ],
+    [
+     -94.3887,
+     42.0425
+    ],
+    [
+     -92.7902,
+     42.4033
+    ],
+    [
+     -94.5013,
+     41.6836
+    ],
+    [
+     -93.7091,
+     42.3908
+    ],
+    [
+     -93.7437,
+     43.0754
+    ],
+    [
+     -93.2417,
+     42.3902
+    ],
+    [
+     -94.2028,
+     42.7822
+    ],
+    [
+     -93.0541,
+     41.6856
+    ],
+    [
+     -94.214,
+     43.2123
+    ],
+    [
+     -94.0152,
+     41.3306
+    ],
+    [
+     -92.9814,
+     42.0417
+    ],
+    [
+     -94.6691,
+     43.0753
+    ],
+    [
+     -94.6783,
+     42.734
+    ],
+    [
+     -93.569,
+     41.6848
+    ],
+    [
+     -94.2443,
+     40.7353
+    ],
+    [
+     -95.1052,
+     42.3875
+    ],
+    [
+     -93.4661,
+     42.0375
+    ],
+    [
+     -94.6971,
+     40.7379
+    ],
+    [
+     -94.2451,
+     41.0286
+    ],
+    [
+     -93.5688,
+     41.3324
+    ],
+    [
+     -94.1758,
+     42.4336
+    ],
+    [
+     -93.7435,
+     43.3781
+    ],
+    [
+     -93.2485,
+     43.3735
+    ],
+    [
+     -93.7347,
+     42.733
+    ]
+   ],
+   "lon": -93.999,
+   "lat": 42.154,
    "countries": [
     "US"
    ]
