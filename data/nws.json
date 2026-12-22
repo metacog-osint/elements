@@ -212,43 +212,6 @@
    ]
   },
   {
-   "id": "KCYS.EC.W.0003.2026",
-   "event": "Extreme Cold Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Cheyenne WY",
-   "areas": [
-    "Snowy Range"
-   ],
-   "counties": [
-    "56001",
-    "56007"
-   ],
-   "sent": "2026-12-22T10:12:00Z",
-   "first_sent": "2026-12-22T10:12:00Z",
-   "onset": "2026-12-23T03:00:00Z",
-   "ends": "2026-12-24T16:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.43b3fbfc08ef14f0548f00162c76897b10ca92ce.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -105.7219,
-     41.6655
-    ],
-    [
-     -106.9332,
-     41.7036
-    ]
-   ],
-   "lon": -106.328,
-   "lat": 41.685,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KEPZ.EC.W.0001.2026",
    "event": "Extreme Cold Warning",
    "severity": "Severe",
@@ -418,6 +381,43 @@
    ],
    "lon": -106.525,
    "lat": 34.721,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KCYS.EC.W.0003.2026",
+   "event": "Extreme Cold Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Cheyenne WY",
+   "areas": [
+    "Snowy Range"
+   ],
+   "counties": [
+    "56001",
+    "56007"
+   ],
+   "sent": "2026-12-22T18:09:00Z",
+   "first_sent": "2026-12-22T10:12:00Z",
+   "onset": "2026-12-23T03:00:00Z",
+   "ends": "2026-12-24T16:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1ccd1c9550d09f148f89aa2f57061e217649785d.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -105.7219,
+     41.6655
+    ],
+    [
+     -106.9332,
+     41.7036
+    ]
+   ],
+   "lon": -106.328,
+   "lat": 41.685,
    "countries": [
     "US"
    ]
@@ -4869,39 +4869,6 @@
    ]
   },
   {
-   "id": "PAJK.HW.W.0020.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Juneau AK",
-   "areas": [
-    "Prince of Wales Island",
-    "Annette Island"
-   ],
-   "counties": [
-    "02198"
-   ],
-   "sent": "2026-12-22T14:24:00Z",
-   "first_sent": "2026-12-21T23:04:00Z",
-   "onset": "2026-12-23T03:00:00Z",
-   "ends": "2026-12-23T21:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e9b1824ceb91eae4869819ad031e7624622dd870.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -133.1624,
-     55.6828
-    ]
-   ],
-   "lon": -133.162,
-   "lat": 55.683,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KMAF.HW.W.0028.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -4909,6 +4876,9 @@
    "certainty": "Likely",
    "sender": "NWS Midland/Odessa TX",
    "areas": [
+    "Guadalupe Mountains of Eddy County",
+    "Guadalupe Mountains Above 7000 Feet",
+    "Guadalupe and Delaware Mountains",
     "Eddy County Plains",
     "Northern Lea County",
     "Central Lea County",
@@ -4920,9 +4890,6 @@
     "Davis Mountains",
     "Davis Mountains Foothills",
     "Presidio Valley",
-    "Guadalupe Mountains of Eddy County",
-    "Guadalupe Mountains Above 7000 Feet",
-    "Guadalupe and Delaware Mountains",
     "Chisos Basin"
    ],
    "counties": [
@@ -4938,7 +4905,7 @@
    "first_sent": "2026-12-21T16:24:00Z",
    "onset": "2026-12-22T14:00:00Z",
    "ends": "2026-12-23T16:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.286372fa1668e4056314ba08ffb655bb26193b22.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.286372fa1668e4056314ba08ffb655bb26193b22.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -5164,6 +5131,57 @@
    ]
   },
   {
+   "id": "PAJK.HW.W.0020.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Juneau AK",
+   "areas": [
+    "City and Borough of Yakutat",
+    "Prince of Wales Island",
+    "Annette Island",
+    "City and Borough of Sitka",
+    "Ketchikan Gateway Borough"
+   ],
+   "counties": [
+    "02130",
+    "02198",
+    "02220",
+    "02282"
+   ],
+   "sent": "2026-12-22T18:23:00Z",
+   "first_sent": "2026-12-21T23:04:00Z",
+   "onset": "2026-12-23T03:00:00Z",
+   "ends": "2026-12-23T21:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8eaa3fdf29c3a4d80410e910ec5b4173f76d153d.001.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -131.1067,
+     55.4499
+    ],
+    [
+     -133.1624,
+     55.6828
+    ],
+    [
+     -135.3674,
+     57.1932
+    ],
+    [
+     -140.4168,
+     60.0175
+    ]
+   ],
+   "lon": -135.013,
+   "lat": 57.086,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "PAFC.HW.A.0013.2026",
    "event": "High Wind Watch",
    "severity": "Severe",
@@ -5344,6 +5362,285 @@
    ],
    "lon": -112.322,
    "lat": 48.104,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KCYS.HW.A.0056.2026",
+   "event": "High Wind Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Cheyenne WY",
+   "areas": [
+    "South Laramie Range",
+    "Central Laramie Range and Southwest Platte County",
+    "North Snowy Range Foothills",
+    "South Laramie Range Foothills"
+   ],
+   "counties": [
+    "56001",
+    "56007",
+    "56021",
+    "56031"
+   ],
+   "sent": "2026-12-22T18:09:00Z",
+   "first_sent": "2026-12-22T18:09:00Z",
+   "onset": "2026-12-24T07:00:00Z",
+   "ends": "2026-12-25T19:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1ccd1c9550d09f148f89aa2f57061e217649785d.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -105.7219,
+     41.6655
+    ],
+    [
+     -106.9332,
+     41.7036
+    ],
+    [
+     -104.6604,
+     41.2928
+    ],
+    [
+     -104.954,
+     42.1316
+    ]
+   ],
+   "lon": -105.567,
+   "lat": 41.698,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KCAR.HW.A.0002.2026",
+   "event": "High Wind Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Caribou ME",
+   "areas": [
+    "Coastal Hancock",
+    "Coastal Washington"
+   ],
+   "counties": [
+    "23009",
+    "23029"
+   ],
+   "sent": "2026-12-22T18:23:00Z",
+   "first_sent": "2026-12-22T18:23:00Z",
+   "onset": "2026-12-24T21:00:00Z",
+   "ends": "2026-12-25T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e7e6027937c132107ada7d3bf59829b18cba5f26.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -68.3707,
+     44.5649
+    ],
+    [
+     -67.6094,
+     44.967
+    ]
+   ],
+   "lon": -67.99,
+   "lat": 44.766,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLUB.SV.W.0299.2026",
+   "event": "Severe Thunderstorm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Lubbock TX",
+   "areas": [
+    "Bailey, TX",
+    "Cochran, TX",
+    "Hockley, TX",
+    "Lamb, TX",
+    "Parmer, TX",
+    "Terry, TX",
+    "Yoakum, TX"
+   ],
+   "counties": [
+    "48017",
+    "48079",
+    "48219",
+    "48279",
+    "48369",
+    "48445",
+    "48501"
+   ],
+   "sent": "2026-12-22T18:25:00Z",
+   "first_sent": "2026-12-22T18:25:00Z",
+   "onset": "2026-12-22T18:25:00Z",
+   "ends": "2026-12-22T19:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3c372134dcfac6402ede2255b47fcb5b9ddbf6d1.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -103.06,
+       32.96
+      ],
+      [
+       -103.05,
+       33.65
+      ],
+      [
+       -103.05,
+       33.92
+      ],
+      [
+       -103.04,
+       33.97
+      ],
+      [
+       -103.04,
+       34.31
+      ],
+      [
+       -102.53,
+       34.33
+      ],
+      [
+       -102.53,
+       34.31
+      ],
+      [
+       -102.38,
+       34.31
+      ],
+      [
+       -102.29,
+       34.08
+      ],
+      [
+       -102.37,
+       32.96
+      ],
+      [
+       -103.06,
+       32.96
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -102.8303,
+     34.0675
+    ],
+    [
+     -102.8304,
+     33.6084
+    ],
+    [
+     -102.3434,
+     33.6059
+    ],
+    [
+     -102.348,
+     34.0689
+    ],
+    [
+     -102.7849,
+     34.5322
+    ],
+    [
+     -102.3393,
+     33.1712
+    ],
+    [
+     -102.8322,
+     33.1623
+    ]
+   ],
+   "lon": -102.764,
+   "lat": 33.796,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLCH.MA.W.0116.2026",
+   "event": "Special Marine Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS Lake Charles LA",
+   "areas": [
+    "Waters from Lower Atchafalaya River to Intracoastal City LA from 20 to 60 NM"
+   ],
+   "counties": [
+    "77475"
+   ],
+   "sent": "2026-12-22T18:13:00Z",
+   "first_sent": "2026-12-22T18:13:00Z",
+   "onset": "2026-12-22T18:13:00Z",
+   "ends": "2026-12-22T19:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.01504eedb45e93e36874b88e3ecd80b851cb3258.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -91.27,
+       28.17
+      ],
+      [
+       -91.47,
+       28.16
+      ],
+      [
+       -91.53,
+       28.19
+      ],
+      [
+       -91.62,
+       28.24
+      ],
+      [
+       -91.75,
+       28.33
+      ],
+      [
+       -91.83,
+       28.37
+      ],
+      [
+       -91.88,
+       28.39
+      ],
+      [
+       -91.74,
+       28.59
+      ],
+      [
+       -91.27,
+       28.65
+      ],
+      [
+       -91.27,
+       28.17
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [],
+   "lon": -91.563,
+   "lat": 28.326,
    "countries": [
     "US"
    ]
@@ -7113,104 +7410,6 @@
    ]
   },
   {
-   "id": "KARX.WS.W.0005.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS La Crosse WI",
-   "areas": [
-    "Howard",
-    "Chickasaw",
-    "Winona",
-    "Fillmore",
-    "Trempealeau",
-    "Mitchell",
-    "Floyd",
-    "Wabasha",
-    "Dodge",
-    "Olmsted",
-    "Mower",
-    "Buffalo"
-   ],
-   "counties": [
-    "19037",
-    "19067",
-    "19089",
-    "19131",
-    "27039",
-    "27045",
-    "27099",
-    "27109",
-    "27157",
-    "27169",
-    "55011",
-    "55121"
-   ],
-   "sent": "2026-12-22T08:38:00Z",
-   "first_sent": "2026-12-21T18:36:00Z",
-   "onset": "2026-12-23T06:00:00Z",
-   "ends": "2026-12-24T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0d78779a98ab1d6d1df55a24ac111b1f5194a18e.001.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -92.3172,
-     43.0597
-    ],
-    [
-     -92.7874,
-     43.0527
-    ],
-    [
-     -92.3219,
-     43.3653
-    ],
-    [
-     -92.7845,
-     43.3486
-    ],
-    [
-     -92.8694,
-     44.0207
-    ],
-    [
-     -92.0939,
-     43.6792
-    ],
-    [
-     -92.7595,
-     43.6662
-    ],
-    [
-     -92.4102,
-     43.9997
-    ],
-    [
-     -92.2335,
-     44.2896
-    ],
-    [
-     -91.777,
-     43.9814
-    ],
-    [
-     -91.7613,
-     44.3856
-    ],
-    [
-     -91.3589,
-     44.303
-    ]
-   ],
-   "lon": -92.29,
-   "lat": 43.763,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KDMX.WS.W.0002.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -7894,6 +8093,104 @@
    ]
   },
   {
+   "id": "KARX.WS.W.0005.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS La Crosse WI",
+   "areas": [
+    "Mitchell",
+    "Floyd",
+    "Wabasha",
+    "Dodge",
+    "Olmsted",
+    "Mower",
+    "Buffalo",
+    "Howard",
+    "Chickasaw",
+    "Winona",
+    "Fillmore",
+    "Trempealeau"
+   ],
+   "counties": [
+    "19037",
+    "19067",
+    "19089",
+    "19131",
+    "27039",
+    "27045",
+    "27099",
+    "27109",
+    "27157",
+    "27169",
+    "55011",
+    "55121"
+   ],
+   "sent": "2026-12-22T18:29:00Z",
+   "first_sent": "2026-12-21T18:36:00Z",
+   "onset": "2026-12-23T06:00:00Z",
+   "ends": "2026-12-24T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eda431717e420bea6f0b63df6f5e9ce86ab485cf.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -92.3172,
+     43.0597
+    ],
+    [
+     -92.7874,
+     43.0527
+    ],
+    [
+     -92.3219,
+     43.3653
+    ],
+    [
+     -92.7845,
+     43.3486
+    ],
+    [
+     -92.8694,
+     44.0207
+    ],
+    [
+     -92.0939,
+     43.6792
+    ],
+    [
+     -92.7595,
+     43.6662
+    ],
+    [
+     -92.4102,
+     43.9997
+    ],
+    [
+     -92.2335,
+     44.2896
+    ],
+    [
+     -91.777,
+     43.9814
+    ],
+    [
+     -91.7613,
+     44.3856
+    ],
+    [
+     -91.3589,
+     44.303
+    ]
+   ],
+   "lon": -92.29,
+   "lat": 43.763,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KTFX.WS.A.0013.2026",
    "event": "Winter Storm Watch",
    "severity": "Severe",
@@ -7965,6 +8262,51 @@
    ],
    "lon": -145.063,
    "lat": 61.261,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KBUF.WS.A.0005.2026",
+   "event": "Winter Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Buffalo NY",
+   "areas": [
+    "Northern Erie",
+    "Genesee",
+    "Wyoming",
+    "Southern Erie"
+   ],
+   "counties": [
+    "36029",
+    "36037",
+    "36121"
+   ],
+   "sent": "2026-12-22T18:06:00Z",
+   "first_sent": "2026-12-22T18:06:00Z",
+   "onset": "2026-12-25T04:00:00Z",
+   "ends": "2026-12-26T03:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5deccb242b716ac3e8d36be606dcbd35959dc0f8.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -78.7782,
+     42.7528
+    ],
+    [
+     -78.1928,
+     43.0009
+    ],
+    [
+     -78.2286,
+     42.7014
+    ]
+   ],
+   "lon": -78.4,
+   "lat": 42.818,
    "countries": [
     "US"
    ]
