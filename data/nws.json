@@ -1215,64 +1215,6 @@
    ]
   },
   {
-   "id": "KTBW.FL.W.0023.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Tampa Bay Ruskin FL",
-   "areas": [
-    "DeSoto, FL"
-   ],
-   "counties": [
-    "12027"
-   ],
-   "sent": "2026-12-22T02:48:00Z",
-   "first_sent": "2026-12-15T15:28:00Z",
-   "onset": "2026-12-16T02:41:00Z",
-   "ends": "2026-12-22T08:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7626a9d7fbda6968e2fcbf4475a458467d15a645.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -81.94,
-       27.26
-      ],
-      [
-       -81.98,
-       27.08
-      ],
-      [
-       -82.02,
-       27.08
-      ],
-      [
-       -82.01,
-       27.26
-      ],
-      [
-       -81.94,
-       27.26
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -81.8063,
-     27.1906
-    ]
-   ],
-   "lon": -81.978,
-   "lat": 27.188,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KTBW.FL.W.0024.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -3194,9 +3136,9 @@
     "Aguila Valley",
     "Tonto Basin",
     "Dripping Springs",
-    "Northwest Pinal County",
     "Rio Verde/Salt River",
-    "Apache Junction/Gold Canyon"
+    "Apache Junction/Gold Canyon",
+    "Northwest Pinal County"
    ],
    "counties": [
     "04007",
@@ -3526,82 +3468,6 @@
    "points": [],
    "lon": null,
    "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KMAF.HW.W.0028.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Midland/Odessa TX",
-   "areas": [
-    "Guadalupe Mountains of Eddy County",
-    "Guadalupe Mountains Above 7000 Feet",
-    "Guadalupe and Delaware Mountains",
-    "Eddy County Plains",
-    "Northern Lea County",
-    "Central Lea County",
-    "Southern Lea County",
-    "Eastern Culberson County",
-    "Reeves County Plains",
-    "Chinati Mountains",
-    "Marfa Plateau",
-    "Davis Mountains",
-    "Davis Mountains Foothills",
-    "Chisos Basin",
-    "Presidio Valley"
-   ],
-   "counties": [
-    "35015",
-    "35025",
-    "48043",
-    "48109",
-    "48243",
-    "48377",
-    "48389"
-   ],
-   "sent": "2026-12-21T19:30:00Z",
-   "first_sent": "2026-12-21T16:24:00Z",
-   "onset": "2026-12-22T14:00:00Z",
-   "ends": "2026-12-23T16:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7f6bb5195efe4a278b6e3f904cb37d305ab50eb0.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -104.3064,
-     32.4578
-    ],
-    [
-     -103.4133,
-     32.7957
-    ],
-    [
-     -103.2525,
-     29.809
-    ],
-    [
-     -104.5269,
-     31.4459
-    ],
-    [
-     -104.1919,
-     30.6254
-    ],
-    [
-     -104.2616,
-     30.0059
-    ],
-    [
-     -103.7127,
-     31.3084
-    ]
-   ],
-   "lon": -103.952,
-   "lat": 31.207,
    "countries": [
     "US"
    ]
@@ -4005,6 +3871,82 @@
    ],
    "lon": -133.162,
    "lat": 55.683,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KMAF.HW.W.0028.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Midland/Odessa TX",
+   "areas": [
+    "Guadalupe Mountains of Eddy County",
+    "Guadalupe Mountains Above 7000 Feet",
+    "Guadalupe and Delaware Mountains",
+    "Chisos Basin",
+    "Eddy County Plains",
+    "Northern Lea County",
+    "Central Lea County",
+    "Southern Lea County",
+    "Eastern Culberson County",
+    "Reeves County Plains",
+    "Chinati Mountains",
+    "Marfa Plateau",
+    "Davis Mountains",
+    "Davis Mountains Foothills",
+    "Presidio Valley"
+   ],
+   "counties": [
+    "35015",
+    "35025",
+    "48043",
+    "48109",
+    "48243",
+    "48377",
+    "48389"
+   ],
+   "sent": "2026-12-22T08:07:00Z",
+   "first_sent": "2026-12-21T16:24:00Z",
+   "onset": "2026-12-22T14:00:00Z",
+   "ends": "2026-12-23T16:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3c998a1187450dc6c68b3ca37431a11a0a53b6a1.001.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -104.3064,
+     32.4578
+    ],
+    [
+     -103.4133,
+     32.7957
+    ],
+    [
+     -103.2525,
+     29.809
+    ],
+    [
+     -104.5269,
+     31.4459
+    ],
+    [
+     -104.1919,
+     30.6254
+    ],
+    [
+     -104.2616,
+     30.0059
+    ],
+    [
+     -103.7127,
+     31.3084
+    ]
+   ],
+   "lon": -103.952,
+   "lat": 31.207,
    "countries": [
     "US"
    ]
@@ -5542,48 +5484,6 @@
    ],
    "lon": -118.697,
    "lat": 34.278,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KPDT.WS.W.0008.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Pendleton OR",
-   "areas": [
-    "East Slopes of the Oregon Cascades"
-   ],
-   "counties": [
-    "41017",
-    "41031",
-    "41065"
-   ],
-   "sent": "2026-12-22T05:47:00Z",
-   "first_sent": "2026-12-17T17:42:00Z",
-   "onset": "2026-12-18T12:00:00Z",
-   "ends": "2026-12-22T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ad3d4606f50b8017ff53dcd3fbc1e06246d79f9e.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -121.2256,
-     43.9151
-    ],
-    [
-     -121.1786,
-     44.6452
-    ],
-    [
-     -121.1651,
-     45.1645
-    ]
-   ],
-   "lon": -121.19,
-   "lat": 44.575,
    "countries": [
     "US"
    ]
