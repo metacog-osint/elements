@@ -1,38 +1,6 @@
 {
  "records": [
   {
-   "id": "KEPZ.BZ.W.0001.2026",
-   "event": "Blizzard Warning",
-   "severity": "Extreme",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS El Paso Tx/Santa Teresa NM",
-   "areas": [
-    "Sacramento Mountains Above 7500 Feet"
-   ],
-   "counties": [
-    "35035"
-   ],
-   "sent": "2026-12-21T17:02:00Z",
-   "first_sent": "2026-12-21T17:02:00Z",
-   "onset": "2026-12-22T10:00:00Z",
-   "ends": "2026-12-23T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.700074ae8afdcd4035c506484670a8b2fc35645e.001.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -105.7513,
-     32.6156
-    ]
-   ],
-   "lon": -105.751,
-   "lat": 32.616,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFG.BZ.W.0040.2026",
    "event": "Blizzard Warning",
    "severity": "Extreme",
@@ -137,6 +105,92 @@
    ]
   },
   {
+   "id": "KEPZ.BZ.W.0001.2026",
+   "event": "Blizzard Warning",
+   "severity": "Extreme",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS El Paso Tx/Santa Teresa NM",
+   "areas": [
+    "Sacramento Mountains Above 7500 Feet"
+   ],
+   "counties": [
+    "35035"
+   ],
+   "sent": "2026-12-22T05:15:00Z",
+   "first_sent": "2026-12-21T17:02:00Z",
+   "onset": "2026-12-22T10:00:00Z",
+   "ends": "2026-12-23T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f6a41fbeb89589813b442e72bc0ee27937906739.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -105.7513,
+     32.6156
+    ]
+   ],
+   "lon": -105.751,
+   "lat": 32.616,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "AS-ID-2b8775dd-2db0-4088-a471-59a73c2d5e7c",
+   "event": "Local Area Emergency",
+   "severity": "Extreme",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "200033, Idaho State Communications Center,",
+   "areas": [
+    "Idaho Falls"
+   ],
+   "counties": [
+    "16019"
+   ],
+   "sent": "2026-12-22T05:32:44Z",
+   "first_sent": "2026-12-22T05:32:44Z",
+   "onset": null,
+   "ends": "2026-12-22T07:32:44Z",
+   "url": "https://api.weather.gov/alerts/AS-ID-2b8775dd-2db0-4088-a471-59a73c2d5e7c",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -112.079,
+       43.627
+      ],
+      [
+       -111.942,
+       43.626
+      ],
+      [
+       -112.057,
+       43.5
+      ],
+      [
+       -112.079,
+       43.627
+      ]
+     ]
+    ]
+   },
+   "vtec": false,
+   "points": [
+    [
+     -111.6219,
+     43.3952
+    ]
+   ],
+   "lon": -112.039,
+   "lat": 43.595,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KMTR.CF.W.0003.2026",
    "event": "Coastal Flood Warning",
    "severity": "Severe",
@@ -212,49 +266,6 @@
    ]
   },
   {
-   "id": "KEPZ.EC.W.0001.2026",
-   "event": "Extreme Cold Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS El Paso Tx/Santa Teresa NM",
-   "areas": [
-    "Sacramento Mountains Above 7500 Feet",
-    "Southern Gila Region Highlands/Black Range"
-   ],
-   "counties": [
-    "35017",
-    "35035",
-    "35051"
-   ],
-   "sent": "2026-12-21T17:17:00Z",
-   "first_sent": "2026-12-21T17:17:00Z",
-   "onset": "2026-12-23T07:00:00Z",
-   "ends": "2026-12-24T15:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a45efa6b65a8abe8b3beb88cbc086f7583663846.001.4",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -108.3815,
-     32.7321
-    ],
-    [
-     -105.7513,
-     32.6156
-    ],
-    [
-     -107.1882,
-     33.1195
-    ]
-   ],
-   "lon": -107.107,
-   "lat": 32.822,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KSGX.EC.W.0001.2026",
    "event": "Extreme Cold Warning",
    "severity": "Severe",
@@ -319,6 +330,49 @@
    ],
    "lon": -107.666,
    "lat": 33.947,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KEPZ.EC.W.0001.2026",
+   "event": "Extreme Cold Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS El Paso Tx/Santa Teresa NM",
+   "areas": [
+    "Sacramento Mountains Above 7500 Feet",
+    "Southern Gila Region Highlands/Black Range"
+   ],
+   "counties": [
+    "35017",
+    "35035",
+    "35051"
+   ],
+   "sent": "2026-12-22T05:15:00Z",
+   "first_sent": "2026-12-21T17:17:00Z",
+   "onset": "2026-12-23T07:00:00Z",
+   "ends": "2026-12-24T15:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7c68cade08904c713f0f3bb7b5057f000879df33.001.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -108.3815,
+     32.7321
+    ],
+    [
+     -105.7513,
+     32.6156
+    ],
+    [
+     -107.1882,
+     33.1195
+    ]
+   ],
+   "lon": -107.107,
+   "lat": 32.822,
    "countries": [
     "US"
    ]
@@ -402,84 +456,6 @@
    ],
    "lon": -115.893,
    "lat": 40.109,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KCHS.FL.W.0003.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Charleston SC",
-   "areas": [
-    "Berkeley, SC",
-    "Georgetown, SC",
-    "Williamsburg, SC"
-   ],
-   "counties": [
-    "45015",
-    "45043",
-    "45089"
-   ],
-   "sent": "2026-12-21T13:06:00Z",
-   "first_sent": "2026-12-16T14:29:00Z",
-   "onset": "2026-12-17T22:30:00Z",
-   "ends": "2026-12-22T13:15:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b05e30618d1ce073b4120b7f15930b43d4a68384.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -80.02,
-       33.47
-      ],
-      [
-       -79.98,
-       33.54
-      ],
-      [
-       -79.37,
-       33.25
-      ],
-      [
-       -79.38,
-       33.21
-      ],
-      [
-       -79.51,
-       33.2
-      ],
-      [
-       -79.76,
-       33.29
-      ],
-      [
-       -80.02,
-       33.47
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -79.9537,
-     33.2077
-    ],
-    [
-     -79.2963,
-     33.4175
-    ],
-    [
-     -79.7165,
-     33.6265
-    ]
-   ],
-   "lon": -79.72,
-   "lat": 33.347,
    "countries": [
     "US"
    ]
@@ -1383,6 +1359,84 @@
    ]
   },
   {
+   "id": "KCHS.FL.W.0003.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Charleston SC",
+   "areas": [
+    "Berkeley, SC",
+    "Georgetown, SC",
+    "Williamsburg, SC"
+   ],
+   "counties": [
+    "45015",
+    "45043",
+    "45089"
+   ],
+   "sent": "2026-12-22T05:07:00Z",
+   "first_sent": "2026-12-16T14:29:00Z",
+   "onset": "2026-12-17T22:30:00Z",
+   "ends": "2026-12-23T05:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5763e1283e930c1b28c4638b4ef09e3ea17298c3.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -80.02,
+       33.47
+      ],
+      [
+       -79.98,
+       33.54
+      ],
+      [
+       -79.37,
+       33.25
+      ],
+      [
+       -79.38,
+       33.21
+      ],
+      [
+       -79.51,
+       33.2
+      ],
+      [
+       -79.76,
+       33.29
+      ],
+      [
+       -80.02,
+       33.47
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -79.9537,
+     33.2077
+    ],
+    [
+     -79.2963,
+     33.4175
+    ],
+    [
+     -79.7165,
+     33.6265
+    ]
+   ],
+   "lon": -79.72,
+   "lat": 33.347,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KBOX.FA.A.0007.2026",
    "event": "Flood Watch",
    "severity": "Severe",
@@ -1601,6 +1655,186 @@
    ]
   },
   {
+   "id": "KMOB.FA.A.0006.2026",
+   "event": "Flood Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Mobile AL",
+   "areas": [
+    "Monroe",
+    "Conecuh",
+    "Butler",
+    "Crenshaw",
+    "Escambia",
+    "Covington",
+    "Mobile Inland",
+    "Baldwin Inland",
+    "Mobile Central",
+    "Baldwin Central",
+    "Mobile Coastal",
+    "Baldwin Coastal",
+    "Escambia Inland",
+    "Escambia Coastal",
+    "Santa Rosa Inland",
+    "Santa Rosa Coastal",
+    "Okaloosa Inland",
+    "Okaloosa Coastal"
+   ],
+   "counties": [
+    "01003",
+    "01013",
+    "01035",
+    "01039",
+    "01041",
+    "01053",
+    "01097",
+    "01099",
+    "12033",
+    "12091",
+    "12113"
+   ],
+   "sent": "2026-12-22T05:27:00Z",
+   "first_sent": "2026-12-22T05:27:00Z",
+   "onset": "2026-12-23T00:00:00Z",
+   "ends": "2026-12-24T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bf808d7532dcfd1de1d9de90f3ee06f8b7667085.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -87.7461,
+     30.6592
+    ],
+    [
+     -86.682,
+     31.7517
+    ],
+    [
+     -86.9887,
+     31.4309
+    ],
+    [
+     -86.4487,
+     31.244
+    ],
+    [
+     -86.32,
+     31.7303
+    ],
+    [
+     -87.1684,
+     31.1223
+    ],
+    [
+     -88.1966,
+     30.6846
+    ],
+    [
+     -87.3833,
+     31.5804
+    ],
+    [
+     -87.3203,
+     30.53
+    ],
+    [
+     -86.5911,
+     30.6143
+    ],
+    [
+     -87.0189,
+     30.6753
+    ]
+   ],
+   "lon": -87.079,
+   "lat": 31.093,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KBGM.FA.A.0007.2026",
+   "event": "Flood Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Binghamton NY",
+   "areas": [
+    "Delaware",
+    "Sullivan",
+    "Bradford",
+    "Susquehanna",
+    "Northern Wayne",
+    "Wyoming",
+    "Lackawanna",
+    "Luzerne",
+    "Pike",
+    "Southern Wayne"
+   ],
+   "counties": [
+    "36025",
+    "36105",
+    "42015",
+    "42069",
+    "42079",
+    "42103",
+    "42115",
+    "42127",
+    "42131"
+   ],
+   "sent": "2026-12-22T05:29:00Z",
+   "first_sent": "2026-12-22T05:29:00Z",
+   "onset": "2026-12-24T00:00:00Z",
+   "ends": "2026-12-25T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.80eee5c3d9e633e911d3bdcc4368ac8f9441f2cb.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -74.9667,
+     42.194
+    ],
+    [
+     -74.7716,
+     41.72
+    ],
+    [
+     -76.5021,
+     41.7915
+    ],
+    [
+     -75.6088,
+     41.4366
+    ],
+    [
+     -75.9761,
+     41.1731
+    ],
+    [
+     -75.0315,
+     41.3259
+    ],
+    [
+     -75.801,
+     41.8197
+    ],
+    [
+     -75.2925,
+     41.6466
+    ],
+    [
+     -76.0087,
+     41.5252
+    ]
+   ],
+   "lon": -75.551,
+   "lat": 41.626,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KTWC.FZ.W.0005.2026",
    "event": "Freeze Warning",
    "severity": "Severe",
@@ -1773,72 +2007,6 @@
    ]
   },
   {
-   "id": "KPSR.FZ.A.0005.2026",
-   "event": "Freeze Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Phoenix AZ",
-   "areas": [
-    "Aguila Valley",
-    "San Carlos",
-    "Globe/Miami",
-    "Parker Valley",
-    "Palo Verde Valley",
-    "Northwest Pinal County",
-    "Dripping Springs",
-    "Superior",
-    "Apache Junction/Gold Canyon",
-    "Central La Paz"
-   ],
-   "counties": [
-    "04007",
-    "04012",
-    "04013",
-    "04021",
-    "06025",
-    "06065"
-   ],
-   "sent": "2026-12-22T02:07:00Z",
-   "first_sent": "2026-12-20T21:48:00Z",
-   "onset": "2026-12-23T07:00:00Z",
-   "ends": "2026-12-23T16:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.03d0bfe4775c2ec13305a903cde79265801adf2a.005.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -110.8119,
-     33.7896
-    ],
-    [
-     -114.0388,
-     33.7276
-    ],
-    [
-     -112.4989,
-     33.3452
-    ],
-    [
-     -111.3663,
-     32.9185
-    ],
-    [
-     -115.3554,
-     33.0408
-    ],
-    [
-     -116.0022,
-     33.7298
-    ]
-   ],
-   "lon": -113.346,
-   "lat": 33.425,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KPSR.FZ.A.0006.2026",
    "event": "Freeze Watch",
    "severity": "Severe",
@@ -1846,16 +2014,16 @@
    "certainty": "Possible",
    "sender": "NWS Phoenix AZ",
    "areas": [
-    "Kofa",
-    "Deer Valley",
-    "Central Phoenix",
-    "North Phoenix/Glendale",
-    "Scottsdale/Paradise Valley",
     "Northwest Valley",
     "Buckeye/Avondale",
     "East Valley",
     "South Mountain/Ahwatukee",
     "Southeast Valley/Queen Creek",
+    "Deer Valley",
+    "Central Phoenix",
+    "North Phoenix/Glendale",
+    "Scottsdale/Paradise Valley",
+    "Kofa",
     "Central La Paz",
     "Southeast Yuma County",
     "Gila River Valley",
@@ -1891,7 +2059,7 @@
    "first_sent": "2026-12-20T21:48:00Z",
    "onset": "2026-12-24T07:00:00Z",
    "ends": "2026-12-24T16:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.03d0bfe4775c2ec13305a903cde79265801adf2a.012.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.03d0bfe4775c2ec13305a903cde79265801adf2a.011.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2006,6 +2174,72 @@
    ],
    "lon": -113.426,
    "lat": 33.332,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPSR.FZ.A.0005.2026",
+   "event": "Freeze Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Phoenix AZ",
+   "areas": [
+    "Aguila Valley",
+    "San Carlos",
+    "Globe/Miami",
+    "Parker Valley",
+    "Palo Verde Valley",
+    "Northwest Pinal County",
+    "Dripping Springs",
+    "Superior",
+    "Apache Junction/Gold Canyon",
+    "Central La Paz"
+   ],
+   "counties": [
+    "04007",
+    "04012",
+    "04013",
+    "04021",
+    "06025",
+    "06065"
+   ],
+   "sent": "2026-12-22T02:07:00Z",
+   "first_sent": "2026-12-20T21:48:00Z",
+   "onset": "2026-12-23T07:00:00Z",
+   "ends": "2026-12-23T16:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.03d0bfe4775c2ec13305a903cde79265801adf2a.005.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -110.8119,
+     33.7896
+    ],
+    [
+     -114.0388,
+     33.7276
+    ],
+    [
+     -112.4989,
+     33.3452
+    ],
+    [
+     -111.3663,
+     32.9185
+    ],
+    [
+     -115.3554,
+     33.0408
+    ],
+    [
+     -116.0022,
+     33.7298
+    ]
+   ],
+   "lon": -113.346,
+   "lat": 33.425,
    "countries": [
     "US"
    ]
@@ -2175,69 +2409,6 @@
    ],
    "lon": -107.929,
    "lat": 48.25,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KEPZ.HW.W.0008.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS El Paso Tx/Santa Teresa NM",
-   "areas": [
-    "Sacramento Mountains Above 7500 Feet",
-    "Southern Gila Region Highlands/Black Range",
-    "Uplands of the Bootheel",
-    "West Slopes Sacramento Mountains Below 7500 Feet",
-    "East Slopes Sacramento Mountains Below 7500 Feet",
-    "West Central Tularosa Basin/White Sands",
-    "Eastern/Central El Paso County"
-   ],
-   "counties": [
-    "35013",
-    "35017",
-    "35023",
-    "35035",
-    "35051",
-    "48141"
-   ],
-   "sent": "2026-12-21T17:17:00Z",
-   "first_sent": "2026-12-21T17:17:00Z",
-   "onset": "2026-12-22T06:00:00Z",
-   "ends": "2026-12-23T03:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a45efa6b65a8abe8b3beb88cbc086f7583663846.001.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -106.835,
-     32.3499
-    ],
-    [
-     -108.3815,
-     32.7321
-    ],
-    [
-     -108.7519,
-     31.8981
-    ],
-    [
-     -105.7513,
-     32.6156
-    ],
-    [
-     -107.1882,
-     33.1195
-    ],
-    [
-     -106.2415,
-     31.7665
-    ]
-   ],
-   "lon": -107.192,
-   "lat": 32.414,
    "countries": [
     "US"
    ]
@@ -2787,6 +2958,69 @@
    ],
    "lon": -118.73,
    "lat": 35.347,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KEPZ.HW.W.0008.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS El Paso Tx/Santa Teresa NM",
+   "areas": [
+    "Sacramento Mountains Above 7500 Feet",
+    "Southern Gila Region Highlands/Black Range",
+    "Eastern/Central El Paso County",
+    "Uplands of the Bootheel",
+    "West Slopes Sacramento Mountains Below 7500 Feet",
+    "East Slopes Sacramento Mountains Below 7500 Feet",
+    "West Central Tularosa Basin/White Sands"
+   ],
+   "counties": [
+    "35013",
+    "35017",
+    "35023",
+    "35035",
+    "35051",
+    "48141"
+   ],
+   "sent": "2026-12-22T05:15:00Z",
+   "first_sent": "2026-12-21T17:17:00Z",
+   "onset": "2026-12-22T06:00:00Z",
+   "ends": "2026-12-23T03:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7c68cade08904c713f0f3bb7b5057f000879df33.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -106.835,
+     32.3499
+    ],
+    [
+     -108.3815,
+     32.7321
+    ],
+    [
+     -108.7519,
+     31.8981
+    ],
+    [
+     -105.7513,
+     32.6156
+    ],
+    [
+     -107.1882,
+     33.1195
+    ],
+    [
+     -106.2415,
+     31.7665
+    ]
+   ],
+   "lon": -107.192,
+   "lat": 32.414,
    "countries": [
     "US"
    ]
