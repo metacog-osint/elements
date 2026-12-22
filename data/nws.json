@@ -137,78 +137,6 @@
    ]
   },
   {
-   "id": "KFGZ.SQ.W.0002.2026",
-   "event": "Snow Squall Warning",
-   "severity": "Extreme",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Flagstaff AZ",
-   "areas": [
-    "Coconino, AZ",
-    "Yavapai, AZ"
-   ],
-   "counties": [
-    "04005",
-    "04025"
-   ],
-   "sent": "2026-12-22T04:23:00Z",
-   "first_sent": "2026-12-22T04:23:00Z",
-   "onset": "2026-12-22T04:23:00Z",
-   "ends": "2026-12-22T05:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e05e18c91d608f5a390c2926368eed5162d69624.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -111.83,
-       34.96
-      ],
-      [
-       -111.82,
-       35.08
-      ],
-      [
-       -111.72,
-       35.16
-      ],
-      [
-       -111.55,
-       35.14
-      ],
-      [
-       -111.6,
-       35.01
-      ],
-      [
-       -111.66,
-       34.96
-      ],
-      [
-       -111.83,
-       34.96
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -111.7737,
-     35.8297
-    ],
-    [
-     -112.5772,
-     34.6311
-    ]
-   ],
-   "lon": -111.716,
-   "lat": 35.039,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KMTR.CF.W.0003.2026",
    "event": "Coastal Flood Warning",
    "severity": "Severe",
@@ -216,10 +144,10 @@
    "certainty": "Likely",
    "sender": "NWS San Francisco CA",
    "areas": [
-    "North Bay Interior Valleys",
-    "San Francisco Bay Shoreline",
     "Southern Monterey Bay and Big Sur Coast",
-    "San Francisco"
+    "San Francisco",
+    "North Bay Interior Valleys",
+    "San Francisco Bay Shoreline"
    ],
    "counties": [
     "06001",
@@ -232,11 +160,11 @@
     "06085",
     "06097"
    ],
-   "sent": "2026-12-21T23:04:00Z",
+   "sent": "2026-12-22T04:54:00Z",
    "first_sent": "2026-12-21T19:02:00Z",
    "onset": "2026-12-23T20:00:00Z",
    "ends": "2026-12-26T23:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.094fc7bc9d49e30b8b2461282d7cb6257e454f48.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.71a10afa3875a5a3b654e681fe343c6170575d78.002.3",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -1462,6 +1390,21 @@
    "certainty": "Possible",
    "sender": "NWS Boston/Norton MA",
    "areas": [
+    "Hartford",
+    "Tolland",
+    "Windham",
+    "Western Franklin",
+    "Eastern Franklin",
+    "Northern Worcester",
+    "Central Middlesex County",
+    "Western Essex",
+    "Eastern Essex",
+    "Western Hampshire",
+    "Western Hampden",
+    "Eastern Hampshire",
+    "Eastern Hampden",
+    "Southern Worcester",
+    "Northwest Middlesex County",
     "Western Norfolk",
     "Southeast Middlesex",
     "Suffolk",
@@ -1484,25 +1427,33 @@
     "Block Island"
    ],
    "counties": [
+    "09003",
+    "09013",
+    "09015",
     "25001",
     "25005",
     "25007",
+    "25009",
+    "25011",
+    "25013",
+    "25015",
     "25017",
     "25019",
     "25021",
     "25023",
     "25025",
+    "25027",
     "44001",
     "44003",
     "44005",
     "44007",
     "44009"
    ],
-   "sent": "2026-12-21T17:46:00Z",
+   "sent": "2026-12-22T04:51:00Z",
    "first_sent": "2026-12-21T17:46:00Z",
    "onset": "2026-12-24T06:00:00Z",
-   "ends": "2026-12-25T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e736f3c1011b1397f9ea1fcfb820a46d27ce7055.001.1",
+   "ends": "2026-12-25T15:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d1558bf327183989dd27a0e78133458d02287d89.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -1517,6 +1468,22 @@
     [
      -70.7015,
      41.381
+    ],
+    [
+     -70.8649,
+     42.6427
+    ],
+    [
+     -72.5918,
+     42.5845
+    ],
+    [
+     -72.6356,
+     42.1362
+    ],
+    [
+     -72.6637,
+     42.3395
     ],
     [
      -71.3949,
@@ -1539,6 +1506,10 @@
      42.3386
     ],
     [
+     -71.9403,
+     42.3117
+    ],
+    [
      -71.2867,
      41.7068
     ],
@@ -1559,83 +1530,72 @@
      41.3968
     ]
    ],
-   "lon": -71.057,
-   "lat": 41.789,
+   "lon": -71.358,
+   "lat": 41.96,
    "countries": [
     "US"
    ]
   },
   {
-   "id": "KHNX.FZ.W.0006.2026",
-   "event": "Freeze Warning",
+   "id": "KALY.FA.A.0007.2026",
+   "event": "Flood Watch",
    "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Hanford CA",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Albany NY",
    "areas": [
-    "Los Banos - Dos Palos",
-    "Merced - Madera - Mendota",
-    "Planada - Le Grand - Snelling",
-    "Coalinga - Avenal",
-    "West Side of Fresno and Kings Counties",
-    "Caruthers - San Joaquin - Selma",
-    "Fresno-Clovis",
-    "Buttonwillow - Lost Hills - I5",
-    "Delano-Wasco-Shafter",
-    "Hanford - Corcoran - Lemoore",
-    "Visalia - Porterville - Reedley",
-    "Bakersfield",
-    "Southeast San Joaquin Valley",
-    "South End San Joaquin Valley"
+    "Northern Litchfield",
+    "Southern Litchfield",
+    "Northern Berkshire",
+    "Southern Berkshire",
+    "Western Greene",
+    "Eastern Greene",
+    "Western Columbia",
+    "Eastern Columbia",
+    "Western Ulster",
+    "Eastern Ulster",
+    "Western Dutchess",
+    "Eastern Dutchess"
    ],
    "counties": [
-    "06019",
-    "06029",
-    "06031",
-    "06039",
-    "06043",
-    "06047",
-    "06107"
+    "09005",
+    "25003",
+    "36021",
+    "36027",
+    "36039",
+    "36111"
    ],
-   "sent": "2026-12-21T21:02:00Z",
-   "first_sent": "2026-12-21T21:02:00Z",
-   "onset": "2026-12-23T10:00:00Z",
-   "ends": "2026-12-23T17:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.241313bb32d21100a7529ca595d8fd34ada116db.001.1",
+   "sent": "2026-12-22T05:00:00Z",
+   "first_sent": "2026-12-22T05:00:00Z",
+   "onset": "2026-12-24T06:00:00Z",
+   "ends": "2026-12-25T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.de42ea5008acfaf28abd4ff985b85b7b88f553d9.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
     [
-     -119.655,
-     36.761
+     -73.2179,
+     42.3715
     ],
     [
-     -118.7295,
-     35.3466
+     -73.6267,
+     42.2477
     ],
     [
-     -119.8155,
-     36.0725
+     -73.74,
+     41.7548
     ],
     [
-     -119.7498,
-     37.2098
+     -74.1495,
+     42.287
     ],
     [
-     -119.9117,
-     37.5743
-    ],
-    [
-     -120.7228,
-     37.1948
-    ],
-    [
-     -118.7811,
-     36.2288
+     -74.2655,
+     41.9472
     ]
    ],
-   "lon": -119.624,
-   "lat": 36.627,
+   "lon": -73.8,
+   "lat": 42.122,
    "countries": [
     "US"
    ]
@@ -1738,6 +1698,147 @@
    ]
   },
   {
+   "id": "KHNX.FZ.W.0006.2026",
+   "event": "Freeze Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Hanford CA",
+   "areas": [
+    "Los Banos - Dos Palos",
+    "Merced - Madera - Mendota",
+    "Planada - Le Grand - Snelling",
+    "Coalinga - Avenal",
+    "West Side of Fresno and Kings Counties",
+    "Caruthers - San Joaquin - Selma",
+    "Fresno-Clovis",
+    "Buttonwillow - Lost Hills - I5",
+    "Delano-Wasco-Shafter",
+    "Hanford - Corcoran - Lemoore",
+    "Visalia - Porterville - Reedley",
+    "Bakersfield",
+    "Southeast San Joaquin Valley",
+    "South End San Joaquin Valley"
+   ],
+   "counties": [
+    "06019",
+    "06029",
+    "06031",
+    "06039",
+    "06043",
+    "06047",
+    "06107"
+   ],
+   "sent": "2026-12-22T04:47:00Z",
+   "first_sent": "2026-12-21T21:02:00Z",
+   "onset": "2026-12-23T10:00:00Z",
+   "ends": "2026-12-23T17:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.026d276b7bff568ce02ce0f524471177d5034a9b.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -119.655,
+     36.761
+    ],
+    [
+     -118.7295,
+     35.3466
+    ],
+    [
+     -119.8155,
+     36.0725
+    ],
+    [
+     -119.7498,
+     37.2098
+    ],
+    [
+     -119.9117,
+     37.5743
+    ],
+    [
+     -120.7228,
+     37.1948
+    ],
+    [
+     -118.7811,
+     36.2288
+    ]
+   ],
+   "lon": -119.624,
+   "lat": 36.627,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPSR.FZ.A.0005.2026",
+   "event": "Freeze Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Phoenix AZ",
+   "areas": [
+    "Aguila Valley",
+    "San Carlos",
+    "Globe/Miami",
+    "Parker Valley",
+    "Palo Verde Valley",
+    "Northwest Pinal County",
+    "Dripping Springs",
+    "Superior",
+    "Apache Junction/Gold Canyon",
+    "Central La Paz"
+   ],
+   "counties": [
+    "04007",
+    "04012",
+    "04013",
+    "04021",
+    "06025",
+    "06065"
+   ],
+   "sent": "2026-12-22T02:07:00Z",
+   "first_sent": "2026-12-20T21:48:00Z",
+   "onset": "2026-12-23T07:00:00Z",
+   "ends": "2026-12-23T16:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.03d0bfe4775c2ec13305a903cde79265801adf2a.005.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -110.8119,
+     33.7896
+    ],
+    [
+     -114.0388,
+     33.7276
+    ],
+    [
+     -112.4989,
+     33.3452
+    ],
+    [
+     -111.3663,
+     32.9185
+    ],
+    [
+     -115.3554,
+     33.0408
+    ],
+    [
+     -116.0022,
+     33.7298
+    ]
+   ],
+   "lon": -113.346,
+   "lat": 33.425,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KPSR.FZ.A.0006.2026",
    "event": "Freeze Watch",
    "severity": "Severe",
@@ -1745,16 +1846,16 @@
    "certainty": "Possible",
    "sender": "NWS Phoenix AZ",
    "areas": [
+    "Kofa",
+    "Deer Valley",
+    "Central Phoenix",
+    "North Phoenix/Glendale",
+    "Scottsdale/Paradise Valley",
     "Northwest Valley",
     "Buckeye/Avondale",
     "East Valley",
     "South Mountain/Ahwatukee",
     "Southeast Valley/Queen Creek",
-    "Deer Valley",
-    "Central Phoenix",
-    "North Phoenix/Glendale",
-    "Scottsdale/Paradise Valley",
-    "Kofa",
     "Central La Paz",
     "Southeast Yuma County",
     "Gila River Valley",
@@ -1790,7 +1891,7 @@
    "first_sent": "2026-12-20T21:48:00Z",
    "onset": "2026-12-24T07:00:00Z",
    "ends": "2026-12-24T16:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.03d0bfe4775c2ec13305a903cde79265801adf2a.011.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.03d0bfe4775c2ec13305a903cde79265801adf2a.012.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -1905,72 +2006,6 @@
    ],
    "lon": -113.426,
    "lat": 33.332,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KPSR.FZ.A.0005.2026",
-   "event": "Freeze Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Phoenix AZ",
-   "areas": [
-    "Aguila Valley",
-    "San Carlos",
-    "Globe/Miami",
-    "Parker Valley",
-    "Palo Verde Valley",
-    "Northwest Pinal County",
-    "Dripping Springs",
-    "Superior",
-    "Apache Junction/Gold Canyon",
-    "Central La Paz"
-   ],
-   "counties": [
-    "04007",
-    "04012",
-    "04013",
-    "04021",
-    "06025",
-    "06065"
-   ],
-   "sent": "2026-12-22T02:07:00Z",
-   "first_sent": "2026-12-20T21:48:00Z",
-   "onset": "2026-12-23T07:00:00Z",
-   "ends": "2026-12-23T16:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.03d0bfe4775c2ec13305a903cde79265801adf2a.005.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -110.8119,
-     33.7896
-    ],
-    [
-     -114.0388,
-     33.7276
-    ],
-    [
-     -112.4989,
-     33.3452
-    ],
-    [
-     -111.3663,
-     32.9185
-    ],
-    [
-     -115.3554,
-     33.0408
-    ],
-    [
-     -116.0022,
-     33.7298
-    ]
-   ],
-   "lon": -113.346,
-   "lat": 33.425,
    "countries": [
     "US"
    ]
@@ -2279,38 +2314,6 @@
    ],
    "lon": -103.952,
    "lat": 31.207,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KHNX.HW.W.0005.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Hanford CA",
-   "areas": [
-    "Mojave Desert Slopes"
-   ],
-   "counties": [
-    "06029"
-   ],
-   "sent": "2026-12-21T21:02:00Z",
-   "first_sent": "2026-12-18T11:52:00Z",
-   "onset": "2026-12-21T00:00:00Z",
-   "ends": "2026-12-22T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.241313bb32d21100a7529ca595d8fd34ada116db.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -118.7295,
-     35.3466
-    ]
-   ],
-   "lon": -118.73,
-   "lat": 35.347,
    "countries": [
     "US"
    ]
@@ -2757,6 +2760,38 @@
    ]
   },
   {
+   "id": "KHNX.HW.W.0005.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Hanford CA",
+   "areas": [
+    "Mojave Desert Slopes"
+   ],
+   "counties": [
+    "06029"
+   ],
+   "sent": "2026-12-22T04:47:00Z",
+   "first_sent": "2026-12-18T11:52:00Z",
+   "onset": "2026-12-21T00:00:00Z",
+   "ends": "2026-12-22T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.026d276b7bff568ce02ce0f524471177d5034a9b.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -118.7295,
+     35.3466
+    ]
+   ],
+   "lon": -118.73,
+   "lat": 35.347,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "PAFC.HW.A.0013.2026",
    "event": "High Wind Watch",
    "severity": "Severe",
@@ -2784,6 +2819,88 @@
    ],
    "lon": -146.203,
    "lat": 60.489,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KBOX.HW.A.0005.2026",
+   "event": "High Wind Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Boston/Norton MA",
+   "areas": [
+    "Southern Bristol",
+    "Southern Plymouth",
+    "Barnstable",
+    "Dukes",
+    "Nantucket",
+    "Western Kent",
+    "Eastern Kent",
+    "Bristol",
+    "Washington",
+    "Newport",
+    "Block Island"
+   ],
+   "counties": [
+    "25001",
+    "25005",
+    "25007",
+    "25019",
+    "25023",
+    "44001",
+    "44003",
+    "44005",
+    "44009"
+   ],
+   "sent": "2026-12-22T04:51:00Z",
+   "first_sent": "2026-12-22T04:51:00Z",
+   "onset": "2026-12-24T12:00:00Z",
+   "ends": "2026-12-25T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.790cb21cd0bf826009fd87834cc2f4d7317867c3.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -70.1648,
+     41.7061
+    ],
+    [
+     -71.0889,
+     41.7486
+    ],
+    [
+     -70.7015,
+     41.381
+    ],
+    [
+     -70.1022,
+     41.2934
+    ],
+    [
+     -70.7419,
+     41.9872
+    ],
+    [
+     -71.2867,
+     41.7068
+    ],
+    [
+     -71.5803,
+     41.6751
+    ],
+    [
+     -71.2831,
+     41.501
+    ],
+    [
+     -71.6203,
+     41.3968
+    ]
+   ],
+   "lon": -70.952,
+   "lat": 41.6,
    "countries": [
     "US"
    ]
@@ -3382,39 +3499,60 @@
    ]
   },
   {
-   "id": "KLOX.WS.W.0002.2026",
-   "event": "Winter Storm Warning",
+   "id": "KBOX.SR.A.0007.2026",
+   "event": "Storm Watch",
    "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Los Angeles/Oxnard CA",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Boston/Norton MA",
    "areas": [
-    "Northern Ventura County Mountains",
-    "Interstate 5 Corridor"
+    "Boston Harbor",
+    "Narragansett Bay",
+    "Cape Cod Bay",
+    "Nantucket Sound",
+    "Vineyard Sound",
+    "Buzzards Bay",
+    "Rhode Island Sound",
+    "Block Island Sound",
+    "Massachusetts Bay and Ipswich Bay",
+    "Ocean Waters from the Merrimack River to Plymouth from 40 to 60 NM",
+    "Ocean Waters from Provincetown to Nantucket from 20 to 60 NM",
+    "Ocean Waters from Marthas Vineyard to Nantucket from 25 to 60 NM",
+    "Ocean Waters from Montauk NY to Marthas Vineyard from 25 to 60 NM",
+    "Coastal waters east of Ipswich Bay and the Stellwagen Bank National Marine Sanctuary",
+    "Coastal waters from Provincetown MA to Chatham MA to Nantucket MA out 20 NM",
+    "Coastal Waters extending out to 25 NM South of Marthas Vineyard and Nantucket",
+    "Coastal Waters from Montauk NY to Marthas Vineyard extending out to 20 NM South of Block Island"
    ],
    "counties": [
-    "06037",
-    "06111"
+    "73230",
+    "73231",
+    "73232",
+    "73233",
+    "73234",
+    "73235",
+    "73236",
+    "73237",
+    "73250",
+    "73251",
+    "73254",
+    "73255",
+    "73256",
+    "73280",
+    "73281",
+    "73282",
+    "73283"
    ],
-   "sent": "2026-12-21T09:10:00Z",
-   "first_sent": "2026-12-19T04:48:00Z",
-   "onset": "2026-12-21T08:00:00Z",
-   "ends": "2026-12-22T17:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.72e9471c5e66b559983ad3f1b57f1b2ae4b10a58.001.1",
+   "sent": "2026-12-22T05:01:00Z",
+   "first_sent": "2026-12-22T05:01:00Z",
+   "onset": "2026-12-24T12:00:00Z",
+   "ends": "2026-12-25T09:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.635931a75fe39335e26c8dfb548016f37da33921.001.2",
    "geometry": null,
    "vtec": true,
-   "points": [
-    [
-     -118.2619,
-     34.1964
-    ],
-    [
-     -119.1331,
-     34.3587
-    ]
-   ],
-   "lon": -118.697,
-   "lat": 34.278,
+   "points": [],
+   "lon": null,
+   "lat": null,
    "countries": [
     "US"
    ]
@@ -4539,6 +4677,44 @@
    ],
    "lon": -95.69,
    "lat": 40.749,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLOX.WS.W.0002.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Los Angeles/Oxnard CA",
+   "areas": [
+    "Northern Ventura County Mountains",
+    "Interstate 5 Corridor"
+   ],
+   "counties": [
+    "06037",
+    "06111"
+   ],
+   "sent": "2026-12-22T04:49:00Z",
+   "first_sent": "2026-12-19T04:48:00Z",
+   "onset": "2026-12-21T08:00:00Z",
+   "ends": "2026-12-22T17:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.093a8373f743a1617c5af5aab209e269214c4a54.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -118.2619,
+     34.1964
+    ],
+    [
+     -119.1331,
+     34.3587
+    ]
+   ],
+   "lon": -118.697,
+   "lat": 34.278,
    "countries": [
     "US"
    ]
