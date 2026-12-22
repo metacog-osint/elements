@@ -137,6 +137,64 @@
    ]
   },
   {
+   "id": "KFGZ.SQ.W.0001.2026",
+   "event": "Snow Squall Warning",
+   "severity": "Extreme",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Flagstaff AZ",
+   "areas": [
+    "Coconino, AZ"
+   ],
+   "counties": [
+    "04005"
+   ],
+   "sent": "2026-12-22T03:51:00Z",
+   "first_sent": "2026-12-22T03:51:00Z",
+   "onset": "2026-12-22T03:51:00Z",
+   "ends": "2026-12-22T04:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ad286e694ca946ea9a1d770aac0652bf3eae2f87.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -111.81,
+       35.07
+      ],
+      [
+       -111.66,
+       35.29
+      ],
+      [
+       -111.49,
+       35.29
+      ],
+      [
+       -111.61,
+       35.06
+      ],
+      [
+       -111.81,
+       35.07
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -111.7737,
+     35.8297
+    ]
+   ],
+   "lon": -111.676,
+   "lat": 35.156,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KMTR.CF.W.0003.2026",
    "event": "Coastal Flood Warning",
    "severity": "Severe",
@@ -324,57 +382,6 @@
    ]
   },
   {
-   "id": "KLKN.EC.A.0001.2026",
-   "event": "Extreme Cold Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Likely",
-   "sender": "NWS Elko NV",
-   "areas": [
-    "Northern Elko County",
-    "Ruby Mountains and East Humboldt Range",
-    "White Pine County",
-    "Southern Lander County and Southern Eureka County",
-    "South Central Elko County"
-   ],
-   "counties": [
-    "32007",
-    "32011",
-    "32015",
-    "32033"
-   ],
-   "sent": "2026-12-21T19:45:00Z",
-   "first_sent": "2026-12-21T19:45:00Z",
-   "onset": "2026-12-23T06:00:00Z",
-   "ends": "2026-12-23T17:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.be1f66cc7b543c8eac4d26781bdf48cdb6c5e14f.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -115.3514,
-     41.1411
-    ],
-    [
-     -116.2722,
-     39.9778
-    ],
-    [
-     -117.0472,
-     39.9002
-    ],
-    [
-     -114.9006,
-     39.4182
-    ]
-   ],
-   "lon": -115.893,
-   "lat": 40.109,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KMTR.EC.A.0003.2026",
    "event": "Extreme Cold Watch",
    "severity": "Severe",
@@ -402,6 +409,57 @@
    ],
    "lon": -121.316,
    "lat": 36.24,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLKN.EC.A.0001.2026",
+   "event": "Extreme Cold Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Likely",
+   "sender": "NWS Elko NV",
+   "areas": [
+    "Northern Elko County",
+    "Ruby Mountains and East Humboldt Range",
+    "White Pine County",
+    "Southern Lander County and Southern Eureka County",
+    "South Central Elko County"
+   ],
+   "counties": [
+    "32007",
+    "32011",
+    "32015",
+    "32033"
+   ],
+   "sent": "2026-12-22T03:53:00Z",
+   "first_sent": "2026-12-21T19:45:00Z",
+   "onset": "2026-12-23T06:00:00Z",
+   "ends": "2026-12-23T17:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3bf7364d3877a0c928af345e9a2ca79c486c3bd5.001.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -115.3514,
+     41.1411
+    ],
+    [
+     -116.2722,
+     39.9778
+    ],
+    [
+     -117.0472,
+     39.9002
+    ],
+    [
+     -114.9006,
+     39.4182
+    ]
+   ],
+   "lon": -115.893,
+   "lat": 40.109,
    "countries": [
     "US"
    ]
@@ -1740,15 +1798,15 @@
    "sender": "NWS Phoenix AZ",
    "areas": [
     "Kofa",
+    "Deer Valley",
+    "Central Phoenix",
+    "North Phoenix/Glendale",
+    "Scottsdale/Paradise Valley",
     "Northwest Valley",
     "Buckeye/Avondale",
     "East Valley",
     "South Mountain/Ahwatukee",
     "Southeast Valley/Queen Creek",
-    "Deer Valley",
-    "Central Phoenix",
-    "North Phoenix/Glendale",
-    "Scottsdale/Paradise Valley",
     "Central La Paz",
     "Southeast Yuma County",
     "Gila River Valley",
@@ -2244,51 +2302,6 @@
    ]
   },
   {
-   "id": "KCYS.HW.W.0052.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Cheyenne WY",
-   "areas": [
-    "East Platte County",
-    "Central Laramie Range and Southwest Platte County",
-    "South Laramie Range Foothills",
-    "South Laramie Range"
-   ],
-   "counties": [
-    "56001",
-    "56021",
-    "56031"
-   ],
-   "sent": "2026-12-21T21:48:00Z",
-   "first_sent": "2026-12-20T08:15:00Z",
-   "onset": "2026-12-21T03:00:00Z",
-   "ends": "2026-12-22T07:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.02e0f313bc210767fda71b9d9a5f313321992ed9.003.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -105.7219,
-     41.6655
-    ],
-    [
-     -104.6604,
-     41.2928
-    ],
-    [
-     -104.954,
-     42.1316
-    ]
-   ],
-   "lon": -105.112,
-   "lat": 41.697,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAJK.HW.W.0020.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -2613,6 +2626,50 @@
    ],
    "lon": -102.055,
    "lat": 33.845,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KCYS.HW.W.0052.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Cheyenne WY",
+   "areas": [
+    "Central Laramie Range and Southwest Platte County",
+    "South Laramie Range Foothills",
+    "South Laramie Range"
+   ],
+   "counties": [
+    "56001",
+    "56021",
+    "56031"
+   ],
+   "sent": "2026-12-22T03:43:00Z",
+   "first_sent": "2026-12-20T08:15:00Z",
+   "onset": "2026-12-21T03:00:00Z",
+   "ends": "2026-12-22T07:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.64f1353f2422537af18d227d659b47b2b6df0dd2.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -105.7219,
+     41.6655
+    ],
+    [
+     -104.6604,
+     41.2928
+    ],
+    [
+     -104.954,
+     42.1316
+    ]
+   ],
+   "lon": -105.112,
+   "lat": 41.697,
    "countries": [
     "US"
    ]
@@ -4058,11 +4115,11 @@
    "certainty": "Likely",
    "sender": "NWS Portland OR",
    "areas": [
+    "North Oregon Coast Range",
+    "Willapa Hills",
     "North Oregon Cascades",
     "Cascades of Marion and Linn Counties",
     "Cascades of Lane County",
-    "North Oregon Coast Range",
-    "Willapa Hills",
     "West Columbia River Gorge of Oregon above 500 ft",
     "Clackamas County Cascade Foothills",
     "Cascade Foothills of Marion and Linn Counties",
@@ -4092,7 +4149,7 @@
    "first_sent": "2026-12-17T18:45:00Z",
    "onset": "2026-12-18T12:00:00Z",
    "ends": "2026-12-22T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d17d588ba096289fcaf3b66ee96c744950732b7b.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d17d588ba096289fcaf3b66ee96c744950732b7b.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
