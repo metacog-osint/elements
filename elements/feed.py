@@ -981,6 +981,14 @@ def build(d: dict, now: datetime | None = None, state: dict | None = None, since
                 p["measures"]["held_routine"] = held
         feats.append({"type": "Feature", "geometry": g, "properties": p})
 
+    # A source can stamp its message a little after the fetch that read it (NWS alerts on 21 and 22 Dec 2026: a
+    # "sent" 15 s to 4 min after the read), and data cannot be newer than the fetch. The kit's linter fails the
+    # feed at contract revision 2.2 on such an item, which stops the deploy, so every item is held to its fetch here.
+    # A day- or month-precision date keeps its midnight form, which the precision rules need.
+    for x in feats + (gone if ended is not None else []):
+        p = x["properties"]
+        if p.get("data_as_of") and p.get("published_at") and not p.get("data_as_of_precision"):
+            p["data_as_of"] = _not_after(p["data_as_of"], p["published_at"])
     subdivide(feats)
     rev21.finish(feats, state, since)
     if ended is not None and gone:
