@@ -108,6 +108,18 @@ class Feed(unittest.TestCase):
         self.assertEqual(by["elements:spc:day1:slgt"]["properties"]["title"], "SPC Day 1 convective outlook: Slight Risk (level 2 of 5)")
         self.assertEqual(by["elements:spc:day1:slgt"]["geometry"]["coordinates"][0][0][0], [-99.0, 35.5])
 
+    def test_an_alert_sent_after_the_fetch_is_held_to_the_fetch(self):
+        late = alert("Tornado Warning", "Extreme", "San Juan, PR", ["072127"], "/O.NEW.TJSJ.TO.W.0002.000000T0000Z-261101T0300Z/",
+                     aid="late", sent="2026-11-01T01:58:00Z", ends="2026-11-01T03:00:00Z")
+        d = {k: {"records": [], "fetched_at": FETCHED} for k in ("usgs", "gdacs", "nhc", "cems")}
+        d["nws"] = {"records": weather.parse_nws({"type": "FeatureCollection", "features": [late]}), "fetched_at": FETCHED}
+        fc = feed.build(d, NOW)
+        p = {f["properties"]["id"]: f["properties"] for f in fc["features"]}["elements:nws:TJSJ.TO.W.0002.2026"]
+        self.assertEqual(p["data_as_of"], FETCHED)
+        regs = registers.ids(ROOT / "doctrine")
+        later = [m for _, sev, m in contract.check(fc["features"][0], regs, rev="2.2") if "later than published_at" in m]
+        self.assertEqual(later, [])
+
     def test_long_area_lists_are_cut(self):
         self.assertEqual(feed._area_text(["A"] * 3), "A; A; A")
         long = feed._area_text([f"Zone number {i}" for i in range(20)])
