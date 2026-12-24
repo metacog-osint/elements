@@ -4582,38 +4582,6 @@
    ]
   },
   {
-   "id": "KBOX.FL.W.0026.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Boston/Norton MA",
-   "areas": [
-    "Dukes, MA"
-   ],
-   "counties": [
-    "25007"
-   ],
-   "sent": "2026-12-24T05:53:00Z",
-   "first_sent": "2026-12-24T05:53:00Z",
-   "onset": "2026-12-24T13:40:00Z",
-   "ends": "2026-12-27T01:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ebbedc71d0aef46d1c1aad2f0ebafea80f09b68c.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -70.7015,
-     41.381
-    ]
-   ],
-   "lon": -70.701,
-   "lat": 41.381,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KBOX.FL.W.0028.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -4671,6 +4639,38 @@
    ],
    "lon": -72.673,
    "lat": 42.592,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KBOX.FL.W.0026.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Boston/Norton MA",
+   "areas": [
+    "Dukes, MA"
+   ],
+   "counties": [
+    "25007"
+   ],
+   "sent": "2026-12-24T05:53:00Z",
+   "first_sent": "2026-12-24T05:53:00Z",
+   "onset": "2026-12-24T13:40:00Z",
+   "ends": "2026-12-27T01:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ebbedc71d0aef46d1c1aad2f0ebafea80f09b68c.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -70.7015,
+     41.381
+    ]
+   ],
+   "lon": -70.701,
+   "lat": 41.381,
    "countries": [
     "US"
    ]
@@ -4954,6 +4954,64 @@
    ]
   },
   {
+   "id": "KBOX.FL.W.0023.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Boston/Norton MA",
+   "areas": [
+    "Washington, RI"
+   ],
+   "counties": [
+    "44009"
+   ],
+   "sent": "2026-12-24T05:53:00Z",
+   "first_sent": "2026-12-23T17:33:00Z",
+   "onset": "2026-12-25T13:42:00Z",
+   "ends": "2026-12-24T20:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.26abd0a4b536c6e0df396b6170e20b7792a413a9.004.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -71.77,
+       41.37
+      ],
+      [
+       -71.79,
+       41.45
+      ],
+      [
+       -71.6,
+       41.48
+      ],
+      [
+       -71.58,
+       41.39
+      ],
+      [
+       -71.77,
+       41.37
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -71.6203,
+     41.3968
+    ]
+   ],
+   "lon": -71.702,
+   "lat": 41.412,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KBOX.FL.W.0019.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -5013,64 +5071,6 @@
    ],
    "lon": -72.616,
    "lat": 42.336,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KBOX.FL.W.0023.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Boston/Norton MA",
-   "areas": [
-    "Washington, RI"
-   ],
-   "counties": [
-    "44009"
-   ],
-   "sent": "2026-12-24T05:53:00Z",
-   "first_sent": "2026-12-23T17:33:00Z",
-   "onset": "2026-12-25T13:42:00Z",
-   "ends": "2026-12-24T20:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.26abd0a4b536c6e0df396b6170e20b7792a413a9.004.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -71.77,
-       41.37
-      ],
-      [
-       -71.79,
-       41.45
-      ],
-      [
-       -71.6,
-       41.48
-      ],
-      [
-       -71.58,
-       41.39
-      ],
-      [
-       -71.77,
-       41.37
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -71.6203,
-     41.3968
-    ]
-   ],
-   "lon": -71.702,
-   "lat": 41.412,
    "countries": [
     "US"
    ]
@@ -10971,13 +10971,13 @@
     "Superior",
     "Tonto Basin",
     "Dripping Springs",
-    "Palo Verde Valley",
     "Kofa",
     "Cave Creek/New River",
     "New River Mesa",
     "Rio Verde/Salt River",
     "Fountain Hills/East Mesa",
-    "Apache Junction/Gold Canyon"
+    "Apache Junction/Gold Canyon",
+    "Palo Verde Valley"
    ],
    "counties": [
     "04007",
@@ -13406,8 +13406,8 @@
    "sender": "NWS Great Falls MT",
    "areas": [
     "Southern High Plains",
-    "Madison River Valley",
     "Eastern Glacier, Western Toole, and Central Pondera",
+    "Madison River Valley",
     "Judith Basin County and Judith Gap"
    ],
    "counties": [
