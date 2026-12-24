@@ -289,9 +289,58 @@ class Collect(unittest.TestCase):
                 self.assertEqual((Path(td) / "swx.json").read_bytes(), before)
                 self.assertEqual(json.loads((Path(td) / "swx_read.json").read_text(encoding="utf-8"))["error"], "RuntimeError: boom")
 
-    def test_swx_is_no_feed_lane_yet(self):
-        self.assertNotIn("swx", cli.LANES)
-        self.assertFalse(any("swx" in k or "space" in k for k in feed.SRC))
+    def test_swx_is_not_collected_as_a_source_lane(self):
+        self.assertNotIn("swx", cli.LANES)     # read by collect_swx, never by sources.collect_all
+
+
+class FeedItems(unittest.TestCase):
+    F = "2026-12-24T07:00:00Z"
+    REC = {"noaa_updated": "2026-12-24T06:42:00Z", "generated": "2026-12-24T06:44:13Z", "events": [
+        {"id": "G-2026-12-24T03:00Z", "scale": "G", "level_max": 2, "value_max": 5.67, "start": "2026-12-24T03:00:00Z",
+         "peak": "2026-12-24T03:00:00Z", "end": None, "open": True, "basis": "NOAA planetary Kp", "estimated": True},
+        {"id": "G-2026-12-23T21:00Z", "scale": "G", "level_max": 1, "start": "2026-12-23T21:00:00Z",
+         "peak": "2026-12-23T21:00:00Z", "end": "2026-12-24T00:00:00Z", "open": False},
+        {"id": "R-2026-12-20T00:00Z", "scale": "R", "level_max": 1, "start": "2026-12-20T00:00:00Z", "open": True,
+         "start_truncated": True},
+        {"id": "S-2026-12-24T05:00Z", "scale": "S", "level_max": 0, "start": "2026-12-24T05:00:00Z", "open": True}]}
+
+    def items(self):
+        return feed._swx_items({"swx": {"records": self.REC, "fetched_at": self.F}},
+                               datetime(2026, 12, 24, 7, 5, tzinfo=timezone.utc))
+
+    def test_one_item_per_storm_in_progress_with_a_known_start(self):
+        got = self.items()
+        self.assertEqual([x["properties"]["id"] for x in got], ["elements:swx:G-2026-12-24T03:00Z"])
+        p = got[0]["properties"]
+        self.assertIsNone(got[0]["geometry"])
+        self.assertEqual((p["tier"], p["precision_class"], p["countries"], p["requirement_ids"]),
+                         ("routine", "none", [], ["EL-PIR-14"]))
+        self.assertEqual(p["title"], "Geomagnetic storm: NOAA scale level G2 (Moderate), in progress since "
+                         + feed._day("2026-12-24T03:00:00Z"))
+        self.assertEqual(p["data_as_of"], "2026-12-24T06:42:00Z")
+        self.assertNotIn("valid_until", p)
+        self.assertEqual(p["sources"][0]["id"], "noaa-swpc")
+        self.assertEqual(p["sources"][0]["lane"], "noisefloor-swx")
+        self.assertEqual(p["measures"]["noaa_effects"], words()["levels"]["G2"]["effects"])   # NOAA's words, unchanged
+
+    def test_the_item_passes_the_contract_and_gets_its_event_and_signal(self):
+        from elements import rev21
+        from tic_doctrine import contract, registers
+        x = self.items()[0]
+        rev21._lane_fields(x["properties"])
+        self.assertEqual(x["properties"]["event_start"], "2026-12-24T03:00:00Z")
+        self.assertNotIn("event_end", x["properties"])
+        self.assertEqual(x["properties"]["signal"]["value"], 2)
+        errs = [m for _, sev, m in contract.check(x, registers.ids(ROOT / "doctrine")) if sev == "error"]
+        self.assertEqual(errs, [])
+
+    def test_an_ended_storm_carries_its_end(self):
+        x = feed.swx_item(self.REC["events"][1], self.REC, self.F)
+        p = x["properties"]
+        self.assertEqual(p["valid_until"], "2026-12-24T00:00:00Z")
+        self.assertEqual(p["data_as_of"], "2026-12-24T00:00:00Z")
+        self.assertFalse(p["measures"]["in_progress"])
+        self.assertIn(" to ", p["title"])
 
 
 class Words(unittest.TestCase):
