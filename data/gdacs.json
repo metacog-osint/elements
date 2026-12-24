@@ -4,7 +4,7 @@
    "id": "TC-1001357",
    "type": "TC",
    "kind": "tropical cyclone",
-   "episode": 4,
+   "episode": 5,
    "name": "Tropical Cyclone ZITA-26",
    "alert": "green",
    "score": 1,
@@ -12,20 +12,21 @@
    "severity_value": 120.3696,
    "severity_unit": "km/h",
    "from": "2026-12-22T06:00:00Z",
-   "to": "2026-12-23T18:00:00Z",
+   "to": "2026-12-24T06:00:00Z",
    "current": true,
    "country": "French Polynesia",
-   "severity": "Hurricane/Typhoon > 74 mph (maximum wind speed of 120 km/h)",
-   "report": "https://www.gdacs.org/report.aspx?eventid=1001357&episodeid=4&eventtype=TC",
+   "severity": "Tropical Storm (maximum wind speed of 120 km/h)",
+   "report": "https://www.gdacs.org/report.aspx?eventid=1001357&episodeid=5&eventtype=TC",
    "lon": -149.0,
-   "lat": -13.6,
+   "lat": -14.6,
    "countries": [
     "PF"
    ],
    "exposure": {
     "people": 0,
-    "text": "Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (0.239 million in Tropical Storm)",
-    "band": "wind of Category 1 (120 km/h) or stronger"
+    "text": "Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (1366 in Tropical Storm)",
+    "band": "wind of Category 1 (120 km/h) or stronger",
+    "tropical_storm_people": 1366
    }
   },
   {
@@ -98,6 +99,29 @@
    ]
   },
   {
+   "id": "FL-1104326",
+   "type": "FL",
+   "kind": "flood",
+   "episode": 2,
+   "name": "Flood in Peru",
+   "alert": "green",
+   "score": 1,
+   "latest_alert": "green",
+   "severity_value": 0.0,
+   "severity_unit": "",
+   "from": "2026-12-16T01:00:00Z",
+   "to": "2026-12-23T01:00:00Z",
+   "current": true,
+   "country": "Peru",
+   "severity": "Magnitude 0 ",
+   "report": "https://www.gdacs.org/report.aspx?eventid=1104326&episodeid=2&eventtype=FL",
+   "lon": -70.03,
+   "lat": -15.822,
+   "countries": [
+    "PE"
+   ]
+  },
+  {
    "id": "FL-1104325",
    "type": "FL",
    "kind": "flood",
@@ -119,29 +143,6 @@
    "countries": [
     "ID",
     "EC"
-   ]
-  },
-  {
-   "id": "FL-1104326",
-   "type": "FL",
-   "kind": "flood",
-   "episode": 1,
-   "name": "Flood in Peru",
-   "alert": "green",
-   "score": 1,
-   "latest_alert": "green",
-   "severity_value": 0.0,
-   "severity_unit": "",
-   "from": "2026-12-16T01:00:00Z",
-   "to": "2026-12-18T01:00:00Z",
-   "current": false,
-   "country": "Peru",
-   "severity": "Magnitude 0 ",
-   "report": "https://www.gdacs.org/report.aspx?eventid=1104326&episodeid=1&eventtype=FL",
-   "lon": -75.0,
-   "lat": -13.0,
-   "countries": [
-    "PE"
    ]
   },
   {
@@ -171,7 +172,7 @@
    "id": "FL-1104324",
    "type": "FL",
    "kind": "flood",
-   "episode": 2,
+   "episode": 3,
    "name": "Flood in Bolivia",
    "alert": "green",
    "score": 1,
@@ -179,13 +180,13 @@
    "severity_value": 0.0,
    "severity_unit": "",
    "from": "2026-12-15T01:00:00Z",
-   "to": "2026-12-18T01:00:00Z",
-   "current": false,
+   "to": "2026-12-23T01:00:00Z",
+   "current": true,
    "country": "Bolivia",
    "severity": "Magnitude 0 ",
-   "report": "https://www.gdacs.org/report.aspx?eventid=1104324&episodeid=2&eventtype=FL",
-   "lon": -66.168,
-   "lat": -17.401,
+   "report": "https://www.gdacs.org/report.aspx?eventid=1104324&episodeid=3&eventtype=FL",
+   "lon": -66.816,
+   "lat": -10.969,
    "countries": [
     "BO"
    ]
@@ -466,7 +467,7 @@
    "id": "FL-1104253",
    "type": "FL",
    "kind": "flood",
-   "episode": 166,
+   "episode": 170,
    "name": "Flood in Indonesia",
    "alert": "green",
    "score": 1,
@@ -478,9 +479,9 @@
    "current": true,
    "country": "Indonesia",
    "severity": "Magnitude 0 ",
-   "report": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=166&eventtype=FL",
-   "lon": 110.004,
-   "lat": -7.303,
+   "report": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=170&eventtype=FL",
+   "lon": 104.018,
+   "lat": -3.193,
    "countries": [
     "ID"
    ]

@@ -6583,192 +6583,237 @@
    ]
   },
   {
-   "id": "KCTP.FA.A.0019.2026",
-   "event": "Flood Watch",
+   "id": "KMHX.FL.W.0005.2026",
+   "event": "Flood Warning",
    "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS State College PA",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Newport/Morehead City NC",
    "areas": [
-    "Potter",
-    "Cameron",
-    "Northern Clinton",
-    "Northern Centre",
-    "Southern Centre",
-    "Blair",
-    "Huntingdon",
-    "Mifflin",
-    "Juniata",
-    "Bedford",
-    "Fulton",
-    "Franklin",
-    "Tioga",
-    "Northern Lycoming",
-    "Sullivan",
-    "Southern Clinton",
-    "Southern Lycoming",
-    "Union",
-    "Snyder",
-    "Montour",
-    "Northumberland",
-    "Columbia",
-    "Perry",
-    "Dauphin",
-    "Schuylkill",
-    "Lebanon",
-    "Cumberland",
-    "Adams",
-    "York",
-    "Lancaster"
+    "Pitt, NC"
    ],
    "counties": [
-    "42001",
-    "42009",
-    "42013",
-    "42023",
-    "42027",
-    "42035",
-    "42037",
-    "42041",
-    "42043",
-    "42055",
-    "42057",
-    "42061",
-    "42067",
-    "42071",
-    "42075",
-    "42081",
-    "42087",
-    "42093",
-    "42097",
-    "42099",
-    "42105",
-    "42107",
-    "42109",
-    "42113",
-    "42117",
-    "42119",
-    "42133"
+    "37147"
    ],
-   "sent": "2026-12-23T19:20:00Z",
-   "first_sent": "2026-12-22T06:00:00Z",
-   "onset": "2026-12-24T00:00:00Z",
-   "ends": "2026-12-25T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8b62867c8c9ad27ac5ed33243ba34a9564787d1d.001.1",
-   "geometry": null,
+   "sent": "2026-12-24T07:42:00Z",
+   "first_sent": "2026-12-24T07:42:00Z",
+   "onset": "2026-12-24T07:42:00Z",
+   "ends": "2026-12-24T19:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3626524c05daa5ee091a723fb74d8244b7c64a03.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.4,
+       35.59
+      ],
+      [
+       -77.37,
+       35.61
+      ],
+      [
+       -77.34,
+       35.61
+      ],
+      [
+       -77.34,
+       35.6
+      ],
+      [
+       -77.37,
+       35.58
+      ],
+      [
+       -77.4,
+       35.58
+      ],
+      [
+       -77.4,
+       35.59
+      ]
+     ]
+    ]
+   },
    "vtec": true,
    "points": [
     [
-     -77.2177,
-     39.8694
-    ],
-    [
-     -78.4947,
-     39.9986
-    ],
-    [
-     -78.3096,
-     40.4987
-    ],
-    [
-     -78.1983,
-     41.4383
-    ],
-    [
-     -77.8477,
-     40.9093
-    ],
-    [
-     -77.629,
-     41.2395
-    ],
+     -77.3727,
+     35.5925
+    ]
+   ],
+   "lon": -77.374,
+   "lat": 35.594,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KCTP.FA.W.0032.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS State College PA",
+   "areas": [
+    "Columbia, PA",
+    "Sullivan, PA"
+   ],
+   "counties": [
+    "42037",
+    "42113"
+   ],
+   "sent": "2026-12-24T07:52:00Z",
+   "first_sent": "2026-12-24T07:52:00Z",
+   "onset": "2026-12-24T07:52:00Z",
+   "ends": "2026-12-24T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a37ae3d0cf1871f88fb925b4d49d863604a656cc.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -76.64,
+       41.34
+      ],
+      [
+       -76.67,
+       41.47
+      ],
+      [
+       -76.26,
+       41.46
+      ],
+      [
+       -76.26,
+       41.44
+      ],
+      [
+       -76.31,
+       41.31
+      ],
+      [
+       -76.32,
+       41.22
+      ],
+      [
+       -76.32,
+       41.19
+      ],
+      [
+       -76.49,
+       41.24
+      ],
+      [
+       -76.45,
+       41.28
+      ],
+      [
+       -76.52,
+       41.29
+      ],
+      [
+       -76.55,
+       41.29
+      ],
+      [
+       -76.55,
+       41.3
+      ],
+      [
+       -76.59,
+       41.3
+      ],
+      [
+       -76.61,
+       41.31
+      ],
+      [
+       -76.64,
+       41.34
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
     [
      -76.4043,
      41.0455
     ],
     [
-     -77.2634,
-     40.1648
-    ],
-    [
-     -76.7926,
-     40.4126
-    ],
-    [
-     -77.7245,
-     39.9268
-    ],
-    [
-     -78.1226,
-     39.9108
-    ],
-    [
-     -77.9686,
-     40.4223
-    ],
-    [
-     -77.4004,
-     40.5307
-    ],
-    [
-     -76.2502,
-     40.042
-    ],
-    [
-     -76.4648,
-     40.3714
-    ],
-    [
-     -77.0553,
-     41.3439
-    ],
-    [
-     -77.6518,
-     40.6016
-    ],
-    [
-     -76.6652,
-     41.0293
-    ],
-    [
-     -76.7099,
-     40.8515
-    ],
-    [
-     -77.2663,
-     40.3978
-    ],
-    [
-     -77.8944,
-     41.7486
-    ],
-    [
-     -76.2178,
-     40.7037
-    ],
-    [
-     -77.073,
-     40.7554
-    ],
-    [
      -76.5117,
      41.4393
-    ],
-    [
-     -77.2573,
-     41.7669
-    ],
-    [
-     -77.0555,
-     40.9622
-    ],
-    [
-     -76.7289,
-     39.9218
     ]
    ],
-   "lon": -77.266,
-   "lat": 40.678,
+   "lon": -76.479,
+   "lat": 41.319,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KMHX.FL.W.0006.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Newport/Morehead City NC",
+   "areas": [
+    "Pitt, NC"
+   ],
+   "counties": [
+    "37147"
+   ],
+   "sent": "2026-12-24T07:55:00Z",
+   "first_sent": "2026-12-24T07:55:00Z",
+   "onset": "2026-12-24T07:55:00Z",
+   "ends": "2026-12-24T19:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.51e8b1bdde728fc19dcb82455532eb7b46d62349.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.37,
+       35.62
+      ],
+      [
+       -77.37,
+       35.64
+      ],
+      [
+       -77.37,
+       35.66
+      ],
+      [
+       -77.35,
+       35.66
+      ],
+      [
+       -77.33,
+       35.64
+      ],
+      [
+       -77.34,
+       35.62
+      ],
+      [
+       -77.37,
+       35.62
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -77.3727,
+     35.5925
+    ]
+   ],
+   "lon": -77.357,
+   "lat": 35.637,
    "countries": [
     "US"
    ]
@@ -6890,147 +6935,6 @@
    ],
    "lon": -123.531,
    "lat": 47.731,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KRNK.FA.A.0012.2026",
-   "event": "Flood Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Blacksburg VA",
-   "areas": [
-    "Ashe",
-    "Alleghany",
-    "Surry",
-    "Watauga",
-    "Wilkes",
-    "Grayson",
-    "Carroll",
-    "Floyd",
-    "Patrick",
-    "Roanoke",
-    "Botetourt",
-    "Rockbridge",
-    "Franklin",
-    "Bedford",
-    "Amherst"
-   ],
-   "counties": [
-    "37005",
-    "37009",
-    "37171",
-    "37189",
-    "37193",
-    "51009",
-    "51019",
-    "51023",
-    "51035",
-    "51063",
-    "51067",
-    "51077",
-    "51141",
-    "51161",
-    "51163",
-    "51530",
-    "51640",
-    "51678",
-    "51770",
-    "51775"
-   ],
-   "sent": "2026-12-24T02:49:00Z",
-   "first_sent": "2026-12-22T18:43:00Z",
-   "onset": "2026-12-23T12:00:00Z",
-   "ends": "2026-12-24T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8d53948a1590895cf22d0f4b332503c7094a3186.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -81.1323,
-     36.4894
-    ],
-    [
-     -81.4993,
-     36.4435
-    ],
-    [
-     -80.6865,
-     36.4154
-    ],
-    [
-     -81.7099,
-     36.2354
-    ],
-    [
-     -81.1661,
-     36.2089
-    ],
-    [
-     -79.1548,
-     37.6293
-    ],
-    [
-     -79.5272,
-     37.3123
-    ],
-    [
-     -79.7975,
-     37.5655
-    ],
-    [
-     -80.7278,
-     36.732
-    ],
-    [
-     -80.3503,
-     36.9314
-    ],
-    [
-     -79.8827,
-     36.9912
-    ],
-    [
-     -81.2153,
-     36.6522
-    ],
-    [
-     -80.2864,
-     36.6671
-    ],
-    [
-     -80.1912,
-     37.3308
-    ],
-    [
-     -79.4478,
-     37.8145
-    ],
-    [
-     -79.3581,
-     37.7293
-    ],
-    [
-     -80.9143,
-     36.6656
-    ],
-    [
-     -79.4443,
-     37.7823
-    ],
-    [
-     -79.9582,
-     37.2785
-    ],
-    [
-     -80.0552,
-     37.2853
-    ]
-   ],
-   "lon": -80.325,
-   "lat": 37.008,
    "countries": [
     "US"
    ]
@@ -9043,6 +8947,282 @@
    ]
   },
   {
+   "id": "KRNK.FA.A.0012.2026",
+   "event": "Flood Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Blacksburg VA",
+   "areas": [
+    "Roanoke",
+    "Botetourt",
+    "Rockbridge",
+    "Franklin",
+    "Bedford",
+    "Amherst",
+    "Ashe",
+    "Alleghany",
+    "Surry",
+    "Watauga",
+    "Wilkes",
+    "Grayson",
+    "Carroll",
+    "Floyd",
+    "Patrick"
+   ],
+   "counties": [
+    "37005",
+    "37009",
+    "37171",
+    "37189",
+    "37193",
+    "51009",
+    "51019",
+    "51023",
+    "51035",
+    "51063",
+    "51067",
+    "51077",
+    "51141",
+    "51161",
+    "51163",
+    "51530",
+    "51640",
+    "51678",
+    "51770",
+    "51775"
+   ],
+   "sent": "2026-12-24T07:37:00Z",
+   "first_sent": "2026-12-22T18:43:00Z",
+   "onset": "2026-12-23T12:00:00Z",
+   "ends": "2026-12-24T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c15b2038cae98aa61194bcb7785dc829a358574f.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -81.1323,
+     36.4894
+    ],
+    [
+     -81.4993,
+     36.4435
+    ],
+    [
+     -80.6865,
+     36.4154
+    ],
+    [
+     -81.7099,
+     36.2354
+    ],
+    [
+     -81.1661,
+     36.2089
+    ],
+    [
+     -79.1548,
+     37.6293
+    ],
+    [
+     -79.5272,
+     37.3123
+    ],
+    [
+     -79.7975,
+     37.5655
+    ],
+    [
+     -80.7278,
+     36.732
+    ],
+    [
+     -80.3503,
+     36.9314
+    ],
+    [
+     -79.8827,
+     36.9912
+    ],
+    [
+     -81.2153,
+     36.6522
+    ],
+    [
+     -80.2864,
+     36.6671
+    ],
+    [
+     -80.1912,
+     37.3308
+    ],
+    [
+     -79.4478,
+     37.8145
+    ],
+    [
+     -79.3581,
+     37.7293
+    ],
+    [
+     -80.9143,
+     36.6656
+    ],
+    [
+     -79.4443,
+     37.7823
+    ],
+    [
+     -79.9582,
+     37.2785
+    ],
+    [
+     -80.0552,
+     37.2853
+    ]
+   ],
+   "lon": -80.325,
+   "lat": 37.008,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KCTP.FA.A.0019.2026",
+   "event": "Flood Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS State College PA",
+   "areas": [
+    "Juniata",
+    "Franklin",
+    "Tioga",
+    "Northern Lycoming",
+    "Sullivan",
+    "Southern Lycoming",
+    "Union",
+    "Snyder",
+    "Montour",
+    "Northumberland",
+    "Columbia",
+    "Perry",
+    "Dauphin",
+    "Schuylkill",
+    "Lebanon",
+    "Cumberland",
+    "Adams",
+    "York",
+    "Lancaster"
+   ],
+   "counties": [
+    "42001",
+    "42037",
+    "42041",
+    "42043",
+    "42055",
+    "42067",
+    "42071",
+    "42075",
+    "42081",
+    "42093",
+    "42097",
+    "42099",
+    "42107",
+    "42109",
+    "42113",
+    "42117",
+    "42119",
+    "42133"
+   ],
+   "sent": "2026-12-24T07:38:00Z",
+   "first_sent": "2026-12-22T06:00:00Z",
+   "onset": "2026-12-24T00:00:00Z",
+   "ends": "2026-12-25T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.89ebc7c3e57e52a9782bf37de94477779d0fda3f.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -77.2177,
+     39.8694
+    ],
+    [
+     -76.4043,
+     41.0455
+    ],
+    [
+     -77.2634,
+     40.1648
+    ],
+    [
+     -76.7926,
+     40.4126
+    ],
+    [
+     -77.7245,
+     39.9268
+    ],
+    [
+     -77.4004,
+     40.5307
+    ],
+    [
+     -76.2502,
+     40.042
+    ],
+    [
+     -76.4648,
+     40.3714
+    ],
+    [
+     -77.0553,
+     41.3439
+    ],
+    [
+     -76.6652,
+     41.0293
+    ],
+    [
+     -76.7099,
+     40.8515
+    ],
+    [
+     -77.2663,
+     40.3978
+    ],
+    [
+     -76.2178,
+     40.7037
+    ],
+    [
+     -77.073,
+     40.7554
+    ],
+    [
+     -76.5117,
+     41.4393
+    ],
+    [
+     -77.2573,
+     41.7669
+    ],
+    [
+     -77.0555,
+     40.9622
+    ],
+    [
+     -76.7289,
+     39.9218
+    ]
+   ],
+   "lon": -76.892,
+   "lat": 40.641,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KTWC.FZ.W.0005.2026",
    "event": "Freeze Warning",
    "severity": "Severe",
@@ -9513,13 +9693,13 @@
     "Superior",
     "Tonto Basin",
     "Dripping Springs",
-    "Palo Verde Valley",
     "Kofa",
     "Cave Creek/New River",
     "New River Mesa",
     "Rio Verde/Salt River",
     "Fountain Hills/East Mesa",
-    "Apache Junction/Gold Canyon"
+    "Apache Junction/Gold Canyon",
+    "Palo Verde Valley"
    ],
    "counties": [
     "04007",
@@ -11957,9 +12137,9 @@
    "areas": [
     "North Laramie Range",
     "Converse County Lower Elevations",
-    "East Platte County",
     "Shirley Basin",
     "Laramie Valley",
+    "East Platte County",
     "Ferris/Seminoe/Shirley Mountains",
     "Central Carbon County"
    ],
@@ -12420,33 +12600,6 @@
    ]
   },
   {
-   "id": "KEKA.SR.W.0009.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Eureka CA",
-   "areas": [
-    "Waters from Pt. St. George to Cape Mendocino CA from 10 to 60 nm"
-   ],
-   "counties": [
-    "57470"
-   ],
-   "sent": "2026-12-24T04:59:00Z",
-   "first_sent": "2026-12-23T10:49:00Z",
-   "onset": "2026-12-24T11:00:00Z",
-   "ends": "2026-12-25T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aa7d794d69c7e71a9ede4fd45661fb73ad537a22.001.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KBOX.SR.W.0008.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -12722,6 +12875,33 @@
    "onset": "2026-12-23T23:00:00Z",
    "ends": "2026-12-25T06:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.44404ced2facdfa9c2ae6307b2874b0944fbaf9b.004.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KEKA.SR.W.0009.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Eureka CA",
+   "areas": [
+    "Waters from Pt. St. George to Cape Mendocino CA from 10 to 60 nm"
+   ],
+   "counties": [
+    "57470"
+   ],
+   "sent": "2026-12-24T07:40:00Z",
+   "first_sent": "2026-12-23T10:49:00Z",
+   "onset": "2026-12-24T11:00:00Z",
+   "ends": "2026-12-25T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6a142b39e98cdbc19a002b16debe5498339bcae9.002.2",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -14022,9 +14202,9 @@
    "certainty": "Possible",
    "sender": "NWS Reno NV",
    "areas": [
+    "Greater Lake Tahoe Area",
+    "Greater Lake Tahoe Area",
     "Lassen-Eastern Plumas-Eastern Sierra Counties",
-    "Greater Lake Tahoe Area",
-    "Greater Lake Tahoe Area",
     "Mono"
    ],
    "counties": [
@@ -14044,7 +14224,7 @@
    "first_sent": "2026-12-23T18:31:00Z",
    "onset": "2026-12-26T12:00:00Z",
    "ends": "2026-12-27T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fac68b0bcbaf60983e76e505bb00be9e6d3e1178.001.3",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fac68b0bcbaf60983e76e505bb00be9e6d3e1178.002.3",
    "geometry": null,
    "vtec": true,
    "points": [
