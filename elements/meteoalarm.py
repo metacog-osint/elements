@@ -37,7 +37,7 @@ LEVELS = {2: "yellow", 3: "orange", 4: "red"}   # 1 is green: no particular awar
 TYPES = {1: "wind", 2: "snow or ice", 3: "thunderstorm", 4: "fog", 5: "high temperature", 6: "low temperature",
          7: "coastal event", 8: "forest fire", 9: "avalanche", 10: "rain", 12: "flooding", 13: "rain and flooding",
          14: "marine hazard", 15: "drought"}   # MeteoAlarm CAP profile v2.0 awareness types
-MAX_BYTES = 24 * 1024 * 1024   # Israel's file was 5.1 MB on 5 Nov 2026
+MAX_BYTES = 64 * 1024 * 1024   # Israel's file was 5.1 MB on 5 Nov 2026; the Netherlands' was over 24 MB on 23 Dec and 23 MB on 24 Dec
 WORKERS = 6
 
 
@@ -226,7 +226,7 @@ def collect(old, now: datetime | None = None, fetch=fetch_or_none, feeds=None):
     feeds = list(feeds or FEEDS)
 
     def one(feed):
-        body, err = fetch(URL.format(feed=feed), 60, MAX_BYTES)
+        body, err = fetch(URL.format(feed=feed), 120, MAX_BYTES)
         if body is None:
             return feed, None, err
         try:
