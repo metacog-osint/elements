@@ -270,14 +270,17 @@ class Collect(unittest.TestCase):
         self.assertIsNone(err)
         self.assertIn("G2, S1, R0; 2 events in progress", swx.summary(rec))
 
-    def test_collect_writes_its_own_files_and_leaves_health_alone(self):
+    def test_collect_writes_its_own_files_and_its_health_entry(self):
         with tempfile.TemporaryDirectory() as td:
             real, body = swx.collect, (FIX / "current_storm.json").read_bytes()
             with patch.object(common, "DATA", Path(td)):
                 with patch.object(cli.swx, "collect", lambda old, now=None: real(old, NOW, fetch=fetch_with(body))):
                     text = cli.collect_swx("2026-12-10T18:20:00Z")
                 self.assertIn("G2, S1, R0", text)
-                self.assertEqual(sorted(p.name for p in Path(td).iterdir()), ["swx.json", "swx_read.json"])
+                self.assertEqual(sorted(p.name for p in Path(td).iterdir()), ["health.json", "swx.json", "swx_read.json"])
+                lane = lambda: json.loads((Path(td) / "health.json").read_text(encoding="utf-8"))["noisefloor-swx"]
+                self.assertEqual((lane()["last_ok"], lane()["checked_at"], lane()["failures"]),
+                                 ("2026-12-10T18:20:00Z", "2026-12-10T18:20:00Z", 0))
                 self.assertEqual(json.loads((Path(td) / "swx_read.json").read_text(encoding="utf-8")),
                                  {"read_at": "2026-12-10T18:20:00Z", "error": None})
                 before = (Path(td) / "swx.json").read_bytes()
@@ -287,7 +290,17 @@ class Collect(unittest.TestCase):
                 with patch.object(cli.swx, "collect", side_effect=RuntimeError("boom")):
                     self.assertIn("RuntimeError: boom", cli.collect_swx("2026-12-10T19:20:00Z"))
                 self.assertEqual((Path(td) / "swx.json").read_bytes(), before)
+                # neither counts as read, so the history step ends no storm on them
+                self.assertEqual((lane()["last_ok"], lane()["checked_at"], lane()["failures"]),
+                                 ("2026-12-10T18:20:00Z", "2026-12-10T19:20:00Z", 2))
+                self.assertNotIn("noisefloor-swx", cli.history.lanes_ok({"noisefloor-swx": lane()}))
                 self.assertEqual(json.loads((Path(td) / "swx_read.json").read_text(encoding="utf-8"))["error"], "RuntimeError: boom")
+                # a file that answers but is older than it stands for, or marks its NOAA data stale, is not read
+                for rec in ({"current": False, "generated": "2026-12-10T12:00:00Z"},
+                            {"current": True, "noaa_stale": True, "generated": "2026-12-10T19:40:00Z"}):
+                    with patch.object(cli.swx, "collect", lambda old, now=None, rec=rec: (rec, None)):
+                        cli.collect_swx("2026-12-10T19:50:00Z")
+                    self.assertEqual(lane()["last_ok"], "2026-12-10T18:20:00Z")
 
     def test_swx_is_not_collected_as_a_source_lane(self):
         self.assertNotIn("swx", cli.LANES)     # read by collect_swx, never by sources.collect_all
@@ -341,6 +354,121 @@ class FeedItems(unittest.TestCase):
         self.assertEqual(p["data_as_of"], "2026-12-24T00:00:00Z")
         self.assertFalse(p["measures"]["in_progress"])
         self.assertIn(" to ", p["title"])
+        same_day = feed.swx_item(dict(self.REC["events"][1], end="2026-12-23T23:59:00Z"), self.REC, self.F)
+        self.assertTrue(same_day["properties"]["title"].endswith(", 21:00 to 23:59 UTC"))
+
+
+class FeedLane(unittest.TestCase):
+    """The storm lane in the feed build and the history log (tools/elements.py log_history, elements/history.py)."""
+    OPEN = {"id": "G-2026-12-24T03:00Z", "scale": "G", "level_max": 2, "value_max": 5.67, "start": "2026-12-24T03:00:00Z",
+            "peak": "2026-12-24T03:00:00Z", "end": None, "open": True, "basis": "NOAA planetary Kp", "estimated": True}
+    DONE = {"id": "G-2026-12-23T15:00Z", "scale": "G", "level_max": 1, "start": "2026-12-23T15:00:00Z",
+            "peak": "2026-12-23T15:00:00Z", "end": "2026-12-23T18:00:00Z", "open": False}
+    OLD = {"id": "G-2026-12-19T15:00Z", "scale": "G", "level_max": 1, "start": "2026-12-19T15:00:00Z",
+           "end": "2026-12-19T18:00:00Z", "open": False}
+    DROPPED = {"id": "G-2026-12-23T21:00Z", "scale": "G", "level_max": 1, "start": "2026-12-23T21:00:00Z",
+               "end": None, "open": False, "estimated": True, "end_unknown": True}
+
+    KEEP = {"id": "S-2026-12-20T00:00Z", "scale": "S", "level_max": 1, "start": "2026-12-20T00:00:00Z", "open": True}
+    KEEP_ID = "elements:swx:S-2026-12-20T00:00Z"   # in every step: a feed with no items ends nothing
+
+    @staticmethod
+    def when(s):
+        return datetime.fromisoformat(s.replace("Z", "+00:00"))
+
+    def data(self, at, events, read=True):
+        ok = {"last_ok": at, "checked_at": at, "failures": 0}
+        health = {src: dict(ok) for src in cli.LANES.values()}
+        health[cli.SWX_LANE] = dict(ok) if read else {"last_ok": "2026-12-24T05:00:00Z", "checked_at": at, "failures": 1}
+        d = {k: {"records": [], "fetched_at": at} for k in cli.LANES}
+        rec = {"noaa_updated": at, "generated": at, "current": read, "events": events}
+        return d | {"health": health, "firms_daily": {}, "firms_climatology": {},
+                    "swx": {"records": rec, "fetched_at": health[cli.SWX_LANE]["last_ok"]}}
+
+    def step(self, state, at, events, read=True):
+        """One history step as tools/elements.py log_history takes it, without the files."""
+        now, d, gone = self.when(at), self.data(at, events + [self.KEEP], read), []
+        fc = feed.build(d, now, ended=gone, open_ids=set(state.get("open") or {}))
+        cli.keep_ended_version(state, gone)
+        state, lines = cli.history.update(state, fc, d["health"], now, cli.caught_storms(d, gone, now), edits=True)
+        cli.history.end_reasons(lines, fc, now)
+        return state, [x for x in lines if x["id"] != self.KEEP_ID], fc
+
+    def ids(self, fc):
+        return [f["properties"]["id"] for f in fc["features"] if f["properties"]["id"] != self.KEEP_ID]
+
+    def test_a_storm_in_progress_is_in_the_feed_with_its_lane_in_the_health_block(self):
+        state, lines, fc = self.step({}, "2026-12-24T07:00:00Z", [self.OPEN])
+        self.assertEqual(fc["dropped"], [])
+        self.assertEqual(self.ids(fc), ["elements:swx:G-2026-12-24T03:00Z"])
+        p = next(f["properties"] for f in fc["features"] if f["properties"]["id"] != self.KEEP_ID)
+        self.assertEqual((p["event_start"], p["signal"]["value"], p["link"]),
+                         ("2026-12-24T03:00:00Z", 2, "https://elements.theintelligence.company/#sec-space"))
+        self.assertIn("provisional", p["measures"]["estimated_note"])
+        self.assertEqual(fc["health"]["noisefloor-swx"]["state"], "fresh")
+        self.assertEqual(fc["health"]["noisefloor-swx"]["data_as_of"], "2026-12-24T07:00:00Z")   # keyed by the lane
+        self.assertNotIn("noaa-swpc", fc["health"])
+        self.assertEqual(fc["generated_at"], "2026-12-24T07:00:00Z")
+        self.assertEqual([(x["change"], x["lane"]) for x in lines], [("new", "noisefloor-swx")])
+        self.assertIn("swx", cli.FEED_SOURCES)
+
+    def test_the_storm_ends_in_the_log_with_its_end_and_noaas_reason(self):
+        state, _, _ = self.step({}, "2026-12-24T07:00:00Z", [self.OPEN])
+        state, lines, _ = self.step(state, "2026-12-24T08:00:00Z", [dict(self.OPEN, level_max=3)])
+        self.assertEqual([x["change"] for x in lines], ["edited"])        # a higher peak is an edit, not a new item
+        over = dict(self.OPEN, level_max=3, end="2026-12-24T09:00:00Z", open=False, estimated=False)
+        state, lines, fc = self.step(state, "2026-12-24T10:30:00Z", [over])
+        self.assertEqual(self.ids(fc), [])
+        self.assertEqual([x["change"] for x in lines], ["ended"])
+        x = lines[0]
+        self.assertEqual(x["end_reason"], "NOAA's scale fell below level 1")
+        self.assertEqual(x["ended_at"], "2026-12-24T09:00:00Z")          # the storm's end, after its last sighting
+        p = x["item"]["properties"]
+        self.assertEqual((p["valid_until"], p["event_end"], p["measures"]["in_progress"], p["measures"]["level_max"]),
+                         ("2026-12-24T09:00:00Z", "2026-12-24T09:00:00Z", False, 3))
+        self.assertEqual(list(state["open"]), [self.KEEP_ID])
+        # the same ended storm on the next run is not logged again as one caught between runs
+        state, lines, _ = self.step(state, "2026-12-24T11:00:00Z", [over])
+        self.assertEqual(lines, [])
+
+    def test_an_end_before_the_last_sighting_is_dated_to_that_sighting(self):
+        state, _, _ = self.step({}, "2026-12-24T09:30:00Z", [self.OPEN])
+        over = dict(self.OPEN, end="2026-12-24T09:00:00Z", open=False)
+        _, lines, _ = self.step(state, "2026-12-24T10:30:00Z", [over])
+        self.assertEqual((lines[0]["ended_at"], lines[0]["item"]["properties"]["valid_until"]),
+                         ("2026-12-24T09:30:00Z", "2026-12-24T09:00:00Z"))
+
+    def test_a_storm_the_file_stops_listing_ends_without_an_end_time(self):
+        state, _, _ = self.step({}, "2026-12-23T22:00:00Z", [dict(self.DROPPED, open=True, end_unknown=False)])
+        state, lines, _ = self.step(state, "2026-12-24T01:00:00Z", [self.DROPPED])
+        x = lines[0]
+        self.assertEqual((x["change"], x["end_reason"], x["ended_at"]),
+                         ("ended", "Noisefloor's file no longer lists it", "2026-12-24T01:00:00Z"))
+        p = x["item"]["properties"]
+        self.assertNotIn("valid_until", p)
+        self.assertTrue(p["title"].endswith("end not given"))
+        self.assertIn("stopped listing", p["measures"]["end_note"])
+
+    def test_a_file_not_read_ends_nothing(self):
+        state, _, _ = self.step({}, "2026-12-24T07:00:00Z", [self.OPEN])
+        # the record kept from the last good read still shows the storm; a build without it must not end it either
+        for events in ([self.OPEN], []):
+            state2, lines, _ = self.step(copy.deepcopy(state), "2026-12-24T12:00:00Z", events, read=False)
+            self.assertEqual([x["change"] for x in lines if x["change"] == "ended"], [])
+            self.assertIn("elements:swx:G-2026-12-24T03:00Z", state2["open"])
+
+    def test_storms_that_began_and_ended_between_runs_are_logged_once(self):
+        events = [self.DONE, self.OLD, self.DROPPED, dict(self.DONE, id="G-x", start_truncated=True)]
+        state, lines, fc = self.step({"since": "2026-11-13T00:00:00Z"}, "2026-12-24T07:00:00Z", events)
+        self.assertEqual(self.ids(fc), [])
+        # only the storm with an end in the last 3 days: not the old one, the one with no end, or one with no start
+        self.assertEqual([(x["change"], x["id"], x.get("seen_live")) for x in lines],
+                         [("new", "elements:swx:G-2026-12-23T15:00Z", False), ("ended", "elements:swx:G-2026-12-23T15:00Z", False)])
+        self.assertEqual((lines[1]["end_reason"], lines[1]["ended_at"]), ("began and ended between runs", "2026-12-23T18:00:00Z"))
+        _, lines, _ = self.step(state, "2026-12-24T07:30:00Z", events)
+        self.assertEqual(lines, [])
+        _, lines, _ = self.step({"since": "2026-11-13T00:00:00Z"}, "2026-12-24T07:00:00Z", events, read=False)
+        self.assertEqual(lines, [])                                       # nothing is caught on a file not read
 
 
 class Words(unittest.TestCase):
