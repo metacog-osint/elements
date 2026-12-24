@@ -146,7 +146,7 @@
    "id": "noisefloor-swx",
    "name": "Noisefloor's space weather file (contract nf-swx/1): NOAA Space Weather Prediction Center scales, indices, forecasts, watches and warnings, collected once by Noisefloor for every program of The Intelligence Company",
    "licence": "NOAA content: \"The information on National Weather Service (NWS) Web pages are in the public domain, unless specifically noted otherwise, and may be used without charge for any lawful purpose so long as you do not: 1) claim it is your own (e.g., by claiming copyright for NWS information -- see below), 2) use it in a manner that implies an endorsement or affiliation with NOAA/NWS, or 3) modify its content and then present it as official government material.\" (weather.gov/disclaimer, the disclaimer NOAA's space weather pages link to, read 11 Dec 2026). The file names each source's own licence and credit under `sources`; Noisefloor's source register holds the terms of each product it reads.",
-   "use": "page only (events, levels and forecasts on the Space section and the map); not a feed lane. Elements reads this file and no space weather source itself",
+   "use": "events, levels and forecasts on the Space section and the map; one feed item per storm in progress (source id noaa-swpc, lane noisefloor-swx) and its lines in the history log. Forecasts are never items. Elements reads this file and no space weather source itself",
    "url": "https://noisefloor.theintelligence.company/data/swx/current.json",
    "format": "JSON (scales G, S and R with level now, the value measured, the highest level in 24 hours and NOAA's forecast; episodes; alerts; NOAA's wording per level; sources)",
    "updates": "at least hourly; a `generated` more than 3 hours old is treated as no reading",
@@ -368,6 +368,13 @@
    "ease_of_faking": "low",
    "cadence_s": 86400,
    "descriptor": "Daily power per US reactor unit, as the licensees report it; unevaluated"
+  },
+  "noisefloor-swx": {
+   "grade": "A2",
+   "independence_group": "noaa",
+   "ease_of_faking": "low",
+   "cadence_s": 3600,
+   "descriptor": "NOAA Space Weather Scales (G, S and R) as collected in Noisefloor's space weather file"
   }
  }
 }

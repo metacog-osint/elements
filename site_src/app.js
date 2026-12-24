@@ -503,7 +503,7 @@
 
   function lists(feats, health, generated, fires) {
     var by = { usgs: [], gdacs: [], nhc: [], cems: [], firms: [], "usgs-volcano": [], nws: [], spc: [], tsunami: [], usdm: [], meteoalarm: [],
-      emsc: [], nifc: [], "nrc-event": [], "nrc-reactor": [] };
+      emsc: [], nifc: [], "nrc-event": [], "nrc-reactor": [], swx: [] };
     feats.forEach(function (f) { (by[lane(f)] || []).push(f.properties); });
     var geomOf = {};
     feats.forEach(function (f) { geomOf[f.properties.id] = f.geometry; });
@@ -931,7 +931,7 @@
         + (s.episodes_from === "file" ? "was recorded" : "showed in a reading")
         + (since ? " since Elements began reading the file, " + when(since) + "." : " in the past " + (s.show_days || 7) + " days.")
         : "No space weather file has been read yet."));
-    // One more row in the Sources table: this lane's own read (it is not in data/health.json).
+    // One more row in the Sources table: this lane's own read, with the file's own time and what makes it no reading.
     var tb = document.querySelector("#health tbody");
     if (tb) tb.append(h("tr", null, [h("td", null, ["Space weather: NOAA scales, from Noisefloor’s file"]), h("td", { "class": "num" }, [when(s.generated)]),
       h("td", null, [h("span", { "class": s.error || !live ? "bad" : "ok" }, [s.error ? s.error : !s.generated ? "no data" : live ? "read " + when(s.read_at) : s.noaa_stale ? "the file marks its NOAA data as out of date" : "file more than " + swxHours(s) + " hours old"])])]));

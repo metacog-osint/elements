@@ -19,7 +19,8 @@ def ended_collection(root, state, now, days: int = ENDED_DAYS) -> dict:
     Elements' wording)."""
     coll = _kit.ended_collection(root, state, now, days, program="elements", name="Elements")
     coll["what"] = ("Elements items that ended in the last %d days: they left the feed while their source was read "
-                    "successfully, or were NWS alerts issued and ended between two runs. Not active: not drawn on the "
+                    "successfully, or were NWS alerts issued and ended between two runs, or space weather storms "
+                    "that began and ended between two runs. Not active: not drawn on the "
                     "map and not in the feed. Each keeps its last version; `history` gives first_seen, last_seen, "
                     "ended_at (the first run without it, the item's own end, or the end of its lane's 7-day window) "
                     "and end_reason (why: superseded by another item, aged out of the window, reached or left "
@@ -88,6 +89,8 @@ LEFT = "left the feed"                                  # the kit's reason, kept
 # Elements shows (tsunami.SHOW_DAYS).
 WINDOW_DAYS = {"usgs-earthquakes": 7, "emsc": 7, "noaa-tsunami": 7}
 USGS_ID, EMSC_ID = "elements:usgs:", "elements:emsc:"
+SWX_LANE = "noisefloor-swx"
+BETWEEN = "issued and ended between runs"             # the kit's reason for an item a catch-up found
 
 
 def _superseded_by(line: dict, feed: dict) -> str | None:
@@ -121,6 +124,11 @@ def end_reasons(lines: list, feed: dict, now) -> dict:
       list's magnitude, or replaced by a later message).
     - GDACS reports the event ended, or no GDACS report for 7 days (a current event Elements ended itself).
     - fewer than N detections in the past 24 hours: a FIRMS country below the floor that keeps an open item.
+    - NOAA's scale fell below level 1: a space weather storm whose end Noisefloor's file gives. ended_at is that
+      end, never before the item's last sighting or after this run.
+    - Noisefloor's file no longer lists it: a storm in progress that the file dropped without an end (a storm that
+      rested on a provisional NOAA value the settled value did not bear out). ended_at stays this run.
+    - began and ended between runs: a storm that was never an item in the feed (the kit's "issued and ended").
     - reached its stated end: valid_until fell between the last sighting and this run (the kit's ended_at).
     - left the feed before its stated end: valid_until is still ahead (cancelled, replaced or withdrawn early).
     Anything else keeps "left the feed". Lines with another reason (issued and ended between runs) are left alone."""
@@ -128,6 +136,8 @@ def end_reasons(lines: list, feed: dict, now) -> dict:
     from .feed import FIRE_KEEP, GDACS_GRACE_DAYS
     counts = {}
     for x in lines:
+        if x.get("lane") == SWX_LANE and x.get("end_reason") == BETWEEN:
+            x["end_reason"] = "began and ended between runs"   # a storm is not issued
         if x.get("change") != "ended" or x.get("end_reason") != LEFT:
             continue
         p = (x.get("item") or {}).get("properties") or {}
@@ -151,6 +161,12 @@ def end_reasons(lines: list, feed: dict, now) -> dict:
             reason = "GDACS reports the event ended" if own_end else f"no GDACS report for {GDACS_GRACE_DAYS} days"
         elif lane_ == FIRMS_LANE:
             reason = f"fewer than {FIRE_KEEP} detections in the past 24 hours"
+        elif lane_ == SWX_LANE and until:
+            last = _t(x.get("last_seen"))
+            reason = "NOAA's scale fell below level 1"
+            x["ended_at"] = _stamp(min(max(until, last) if last else until, now))
+        elif lane_ == SWX_LANE:
+            reason = "Noisefloor's file no longer lists it"
         elif until and x.get("ended_at") == _stamp(until):
             reason = "reached its stated end"
         elif until and until > now:

@@ -158,6 +158,9 @@ def _lane_fields(p: dict) -> None:
                 p["signal"]["exceedance"] = (m.get("baseline_at_or_below", 0) + 1) / (n + 1)
             if m["changed_on"] == m.get("report_date"):
                 stamp(p, "changed", _midnight(m["changed_on"]))
+    elif kind == "swx":
+        event(p, m.get("start"), m.get("end"))
+        signal(p, "NOAA scale level", m.get("level_max"), "level (1 minor to 5 extreme)")
     elif kind == "firms":
         event(p, m.get("window_start"), m.get("window_end"))
         signal(p, "VIIRS fire and heat detections, past 24 hours", m.get("detections"), "detections")

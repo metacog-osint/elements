@@ -138,8 +138,10 @@ class CollectWritesEveryRecord(unittest.TestCase):
         recs = lane_records(2)
         summary = self.run_collect(lambda prev: {k: (recs[k], None) for k in cli.LANES})
         h = json.loads((self.data / "health.json").read_text(encoding="utf-8"))
-        self.assertEqual(set(h), set(cli.LANES.values()))
-        # the space weather file has a summary line and no health entry: it is not a lane of the feed
+        # the space weather file is read outside LANES and has a health entry of its own; this test does not read it
+        self.assertEqual(set(h), set(cli.LANES.values()) | {cli.SWX_LANE})
+        self.assertEqual((h[cli.SWX_LANE]["failures"], h[cli.SWX_LANE]["last_ok"]), (1, None))
+        del h[cli.SWX_LANE]
         self.assertEqual(set(summary), set(cli.LANES) | {"nws catch-up", "space weather (Noisefloor's file)"})
         self.assertEqual(summary["usgs"], "2 records")
         for src, e in h.items():

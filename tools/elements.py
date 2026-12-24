@@ -10,7 +10,7 @@ import json
 import os
 import shutil
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -25,6 +25,7 @@ LANES = {"usgs": "usgs-earthquakes", "gdacs": "gdacs", "nhc": "nhc", "cems": "co
          "usgs_volcano": "usgs-volcanoes", "nws": "nws-alerts", "spc": "spc-outlook", "tsunami": "noaa-tsunami",
          "usdm": "us-drought-monitor", "meteoalarm": "meteoalarm", "emsc": "emsc", "nifc": "nifc-wfigs",
          "nrc_events": "nrc-events", "nrc_status": "nrc-reactor-status"}
+SWX_LANE = feed.SWX_LANE   # read by collect_swx from Noisefloor's file, never by sources.collect_all: not in LANES
 COMPACT = {"usdm", "firms", "meteoalarm"}   # mostly coordinates: indenting them would triple their size
 
 
@@ -116,10 +117,11 @@ def collect() -> dict:
 
 
 def collect_swx(when: str) -> str:
-    """Read Noisefloor's space weather file into data/swx.json (elements/swx.py). Its own files, not a health lane:
-    the feed and data/health.json are untouched. data/swx.json changes only when the file's content does;
-    this run's read (time, error) goes to data/swx_read.json, which is not committed. A failure here never stops
-    a run: the last record stays whole."""
+    """Read Noisefloor's space weather file into data/swx.json (elements/swx.py) and record the read in
+    data/health.json as the lane `noisefloor-swx`. Read: the file answered, is within the time it says it stands
+    for and does not mark its NOAA data stale. Anything else is not read, so the history step ends no storm on
+    it. data/swx.json changes only when the file's content does; this run's read (time, error) also goes to
+    data/swx_read.json, which is not committed. A failure here never stops a run: the last record stays whole."""
     old = (load("swx.json", {}) or {}).get("records")
     try:
         rec, err = swx.collect(old, datetime.now(timezone.utc))
@@ -128,13 +130,18 @@ def collect_swx(when: str) -> str:
     if rec is not old and rec != old:
         save("swx.json", {"records": rec})
     save("swx_read.json", {"read_at": when, "error": err})
-    return f"{swx.summary(rec)} ({err})" if err and rec else err or swx.summary(rec)
+    detail = f"{swx.summary(rec)} ({err})" if err and rec else err or swx.summary(rec)
+    health(SWX_LANE, bool(not err and rec and rec.get("current") and not rec.get("noaa_stale")), detail, when)
+    return detail
 
 
 def data() -> dict:
     h = load("health.json", {})
     return {k: {"records": (load(f"{k}.json", {}) or {}).get("records") or [], "fetched_at": (h.get(src) or {}).get("last_ok")}
-            for k, src in LANES.items()} | {"health": h, "firms_daily": load("firms_daily.json", {})}
+            for k, src in LANES.items()} | {
+        "health": h, "firms_daily": load("firms_daily.json", {}),
+        "swx": {"records": (load("swx.json", {}) or {}).get("records") or {},
+                "fetched_at": (h.get(SWX_LANE) or {}).get("last_ok")}}
 
 
 def caught_items(d: dict, now: datetime) -> list:
@@ -152,10 +159,24 @@ def caught_items(d: dict, now: datetime) -> list:
     return [x for x in items if not any(sev == "error" for _, sev, _ in contract.check(x, regs))]
 
 
+def caught_storms(d: dict, gone: list, now: datetime) -> list:
+    """Space weather storms that began and ended between two runs, so were never an item in the feed: the ended
+    versions in `gone` whose end the file gives and which ended in the last feed.SWX_CAUGHT_DAYS days, linted like
+    the feed. None unless the file was read this run. The history step skips the ones it has already logged.
+    A storm the file stopped listing with no end is left out: nothing says it lasted."""
+    if SWX_LANE not in history.lanes_ok(d["health"]):
+        return []
+    cut = (now - timedelta(days=feed.SWX_CAUGHT_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    regs = registers.ids(ROOT / "doctrine")
+    return [f for f in gone if history.lane(f) == SWX_LANE and (f["properties"].get("valid_until") or "") >= cut
+            and not any(sev == "error" for _, sev, _ in contract.check(f, regs))]
+
+
 def keep_ended_version(state: dict, gone: list) -> int:
-    """GDACS events that ended leave the feed, so the history step ends their open items. Give each open item the
-    version that says so (measures.current false, valid_until GDACS's `to`) first, so the log's ended line and
-    ended.geojson carry it rather than the last version that called the event current. Returns how many."""
+    """GDACS events and space weather storms that ended leave the feed, so the history step ends their open items.
+    Give each open item the version that says so (GDACS: measures.current false, valid_until GDACS's `to`; a
+    storm: its end as valid_until) first, so the log's ended line and ended.geojson carry it rather than the last
+    version that called the event current. Returns how many."""
     open_ = (state or {}).get("open") or {}
     n = 0
     for f in gone:
@@ -175,7 +196,8 @@ def log_history(now: datetime | None = None) -> list:
     fc = feed.build(d, now, ended=gone, open_ids=set(state.get("open") or {}), subjects=feed.usgs_subjects(state))
     keep_ended_version(state, gone)
     before = history.open_items(state)
-    state, lines = history.update(state, fc, d["health"], now, caught_items(d, now), edits=True)   # edited lines: kit 0.6.20
+    caught = caught_items(d, now) + caught_storms(d, gone, now)
+    state, lines = history.update(state, fc, d["health"], now, caught, edits=True)   # edited lines: kit 0.6.20
     lines, _ = history.drop_window_edits(before, lines)       # FIRMS edits that only move the 24-hour window
     history.end_reasons(lines, fc, now)                       # why each item ended, and when for the windowed lanes
     history.append_log(HIST, lines)
@@ -261,7 +283,7 @@ SITE = "https://elements.theintelligence.company"
 # The sources (the second part of an item id) that get a feed of their own even when none is in the feed this run,
 # so a subscription never breaks.
 FEED_SOURCES = ("usgs", "emsc", "tsunami", "usgs-volcano", "nws", "spc", "nhc", "meteoalarm", "gdacs", "cems", "firms",
-                "nifc", "usdm", "nrc-event", "nrc-reactor")
+                "nifc", "usdm", "nrc-event", "nrc-reactor", "swx")
 
 
 def warnings_map(src: dict, now: datetime | None = None) -> dict:

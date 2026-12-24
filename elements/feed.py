@@ -75,6 +75,16 @@ SRC["nrc_status"] = {"id": "nrc-reactor-status", "publisher": "US Nuclear Regula
                      "grade": "B2", "independence_group": "nrc", "source_type": "regulator's record of licensee reports",
                      "descriptor": "Power Reactor Status Report: each unit's power as a percentage of full, reported by "
                                    "the licensee between 4 and 8 a.m. Eastern (unevaluated)"}
+SRC["swx"] = {"id": "noaa-swpc", "lane": "noisefloor-swx",
+              "publisher": "NOAA Space Weather Prediction Center, as collected in Noisefloor's space weather file",
+              "url": "https://www.spaceweather.gov/", "licence": "US public domain", "grade": "A2",
+              "independence_group": "noaa", "source_type": "official measurement",
+              "descriptor": "NOAA Space Weather Scales (G geomagnetic storms, S solar radiation storms, R radio "
+                            "blackouts), read from Noisefloor's published file (contract nf-swx/1)"}
+SWX_PAGE = "https://elements.theintelligence.company/#sec-space"   # the page's Space section
+SWX_LANE = "noisefloor-swx"
+SWX_CAUGHT_DAYS = 3   # a storm that began and ended between two runs is logged when it ended this recently: the
+                      # history log forgets ended ids after 4 days, and data/swx.json keeps events for 30
 NEIC = "NEIC"        # USGS's National Earthquake Information Center: an EMSC event carrying its solution is not independent
 FIRE_ACRES_MIN = 100  # a wildfire needs this size to get a feed item (the map shows every one)
 FIRE_MIN = 10  # a country needs this many detections in 24 hours to get a feed item (the map shows every cell)
@@ -344,6 +354,71 @@ def _nrc_status_items(d: dict, now: datetime) -> list[dict]:
     if not lp:
         p.update({"precision_class": "none", "visual": {"type": "page", "url": page}})
     return out
+
+
+def swx_item(e: dict, rec: dict, fetched: str) -> dict:
+    """The feed item for one space weather event of data/swx.json (elements/swx.py): a storm on one of NOAA's three
+    scales, with its start, its peak level so far and NOAA's own words for that level. The level is NOAA's
+    classification, quoted. No geometry: these hazards have no point or outline the source gives (the page draws
+    what NOAA's scale names, elements/swx_draw.py). An event that has ended carries its end as valid_until."""
+    from . import swx
+    scale, level = e["scale"], e["level_max"]
+    words = swx.level_text(rec.get("scale_text") or swx.catalog_text(), scale, level) or {}
+    name = f"{scale}{level}" + (f" ({words['descriptor']})" if words.get("descriptor") else "")
+    as_of = min(x for x in (rec.get("noaa_updated") or rec.get("generated") or fetched, fetched) if x)
+    if e.get("end"):
+        as_of = min(as_of, e["end"]) if e["end"] >= e["start"] else as_of
+    title = (f"{swx.HAZARD[scale]}: NOAA scale level {name}, "
+             + (f"{_day(e['start'])}, {e['start'][11:16]} to {e['end'][11:16]} UTC"
+                if e.get("end") and e["end"][:10] == e["start"][:10]
+                else f"{_day(e['start'])} to {_day(e['end'])}" if e.get("end")
+                else f"in progress since {_day(e['start'])}" if e.get("open")
+                else f"from {_day(e['start'])}, end not given"))
+    m = {"scale": scale, "level_max": level, "value_max": e.get("value_max"), "start": e["start"], "peak": e.get("peak"),
+         "end": e.get("end"), "in_progress": bool(e.get("open")), "basis": e.get("basis"),
+         "estimated": bool(e.get("estimated")), "noaa_descriptor": words.get("descriptor"),
+         "noaa_measure": words.get("measure"), "noaa_effects": words.get("effects"),
+         "note": "The level is NOAA's classification on its Space Weather Scales and the effects are NOAA's wording "
+                 "for that level, not an Elements assessment. Start, peak and end are the times in Noisefloor's file"}
+    if e.get("flux_max") is not None:
+        m["flux_max"] = e["flux_max"]
+    if e.get("estimated"):
+        m["estimated_note"] = ("Noisefloor's file marks this storm as resting on a provisional NOAA value; the file "
+                               "can stop listing it when the settled value comes in")
+    if e.get("end_unknown"):
+        m["end_note"] = "Noisefloor's file stopped listing this storm while it was in progress, so it has no end time"
+    p = {**_base(fetched), "id": f"elements:swx:{e['id']}", "title": title, "tier": "routine", "data_as_of": as_of,
+         "countries": [], "precision_class": "none", "visual": {"type": "page", "url": SWX_PAGE},
+         "requirement_ids": ["EL-PIR-14"], "sources": [{**SRC["swx"], "accessed_at": fetched}], "link": SWX_PAGE,
+         "measures": {k: v for k, v in m.items() if v is not None}}
+    if e.get("end"):
+        p["valid_until"] = e["end"]
+    return {"type": "Feature", "geometry": None, "properties": p}
+
+
+def _swx_items(d: dict, now: datetime) -> list[dict]:
+    """One item per space weather storm in progress. A storm whose start the file's series does not reach
+    (`start_truncated`) gets none: its start, and so its id, is not known. Forecasts, watches and warnings never
+    become items. A finished storm leaves the feed; Noisefloor's own feed carries it from the next UTC day."""
+    rec = (d.get("swx") or {}).get("records") or {}
+    f = (d.get("swx") or {}).get("fetched_at") or now.strftime("%Y-%m-%dT%H:%M:%SZ")
+    return [swx_item(e, rec, f) for e in _swx_events(rec) if e.get("open")]
+
+
+def _swx_events(rec: dict) -> list[dict]:
+    """The events of data/swx.json that can be items: on one of the three scales, at level 1 or above, with a
+    start the file knows."""
+    return [e for e in (rec.get("events") or [])
+            if isinstance(e, dict) and not e.get("start_truncated") and e.get("id")
+            and e.get("scale") in ("G", "S", "R") and e.get("start") and e.get("level_max")]
+
+
+def _swx_ended(d: dict, now: datetime) -> list[dict]:
+    """The item of every storm in data/swx.json that is no longer in progress, for the history step: the last
+    version of an item that was open, and the storms that began and ended between two runs."""
+    rec = (d.get("swx") or {}).get("records") or {}
+    f = (d.get("swx") or {}).get("fetched_at") or now.strftime("%Y-%m-%dT%H:%M:%SZ")
+    return [swx_item(e, rec, f) for e in _swx_events(rec) if not e.get("open")]
 
 
 USDM_NEXT_DAYS = 9     # a map dated Tuesday is released that Thursday; the next one, nine days after its date
@@ -918,6 +993,7 @@ def build(d: dict, now: datetime | None = None, state: dict | None = None, since
     feats += _wildfire_items(d, now)
     feats += _nrc_event_items(d, now)
     feats += _nrc_status_items(d, now)
+    feats += _swx_items(d, now)
 
     fp = (d.get("firms") or {}).get("records") or {}
     f = (d.get("firms") or {}).get("fetched_at") or now.strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -983,6 +1059,8 @@ def build(d: dict, now: datetime | None = None, state: dict | None = None, since
 
     subdivide(feats)
     rev21.finish(feats, state, since)
+    if ended is not None:
+        gone += _swx_ended(d, now)
     if ended is not None and gone:
         subdivide(gone)
         rev21.finish(gone, state, since)
@@ -992,12 +1070,13 @@ def build(d: dict, now: datetime | None = None, state: dict | None = None, since
     for x in feats:
         errs = [m for _, sev, m in contract.check(x, regs) if sev == "error"]
         (dropped.append({"id": x["properties"]["id"], "errors": errs}) if errs else kept.append(x))
-    stamp = max([(d.get(k) or {}).get("fetched_at") or "" for k in ("usgs", "gdacs", "nhc", "cems", "firms", "usgs_volcano", "nws", "spc", "tsunami", "usdm", "meteoalarm", "emsc", "nifc", "nrc_events", "nrc_status")] + [""]) \
+    stamp = max([(d.get(k) or {}).get("fetched_at") or "" for k in ("usgs", "gdacs", "nhc", "cems", "firms", "usgs_volcano", "nws", "spc", "tsunami", "usdm", "meteoalarm", "emsc", "nifc", "nrc_events", "nrc_status", "swx")] + [""]) \
         or now.strftime("%Y-%m-%dT%H:%M:%SZ")
     newest = {}
     for x in kept:
         p = x["properties"]
-        k = (p.get("sources") or [{}])[0].get("id")
+        first = (p.get("sources") or [{}])[0]
+        k = first.get("lane") or first.get("id")   # the lane is the key of the health record
         if k and p.get("data_as_of") and p["data_as_of"] > newest.get(k, ""):
             newest[k] = p["data_as_of"]
     return {"type": "FeatureCollection", "contract": CONTRACT, "contract_rev": "2.2", "kit": KIT,
@@ -1007,7 +1086,8 @@ def build(d: dict, now: datetime | None = None, state: dict | None = None, since
                        "subject to copyright; US Drought Monitor, NIFC WFIGS and FEMA's reactor locations state no "
                        "licence and are credited",
             "attribution": "Elements, The Intelligence Company. Sources: USGS, EMSC (European-Mediterranean Seismological Centre), "
-                           "GDACS, NOAA NHC, Copernicus EMS (© European Union), "
+                           "GDACS, NOAA NHC, NOAA Space Weather Prediction Center (as collected in Noisefloor's space weather "
+                           "file), Copernicus EMS (© European Union), "
                            "NASA FIRMS (LANCE, operated by NASA's Earth Science Data and Information System), "
                            "MeteoAlarm (EUMETNET) and the national weather services that issue its warnings, the US Drought "
                            "Monitor (NDMC University of Nebraska-Lincoln, USDA, NOAA), the National Interagency Fire "

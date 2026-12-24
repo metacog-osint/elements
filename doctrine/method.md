@@ -257,8 +257,8 @@ level, and a shutdown's reason, when an event notification gives it, is in that 
 ## Space weather storms
 Geomagnetic storms, solar radiation storms and radio blackouts are natural hazards with a start, a peak and an end,
 and NOAA's Space Weather Prediction Center rates each on its own scale from 1 to 5 (G, S and R). Elements treats
-them as events beside the others. On the page only, for now: they are not yet items in the feed or lines in the
-history log.
+them as events beside the others: on the page, as items in the feed while a storm is in progress, and as lines in
+the history log (EL-PIR-14).
 
 **One reader, one file.** Elements fetches no space weather source. Noisefloor collects NOAA's products once for
 every program and publishes them as `data/swx/current.json` (contract `nf-swx/1`); `elements/swx.py` reads that file
@@ -307,6 +307,26 @@ each one only in words. The shapes go as far as the words and no further (`eleme
   is drawn: a mark sits on each geomagnetic pole.
 The shapes take no pointer and are never used to place an event in a country or a state; the Area menu does not dim
 them.
+
+**In the feed and the history log.** A storm in progress is one feed item, `elements:swx:<event id>`, from the
+first run that reads it until the run that reads its end. It is always routine: the level is NOAA's
+classification, quoted with NOAA's words for it, and Elements adds no judgment of its own. It has no geometry and
+no country (the shapes above are for the page), and it links to the page's Space section. Its source is NOAA's
+Space Weather Prediction Center as collected in Noisefloor's file (graded A2: one independence group), on the
+lane `noisefloor-swx` in `data/health.json`. That lane counts as read only when the file answered, is within the
+time it stands for and does not mark its NOAA data stale; on any other run no storm ends. A storm whose start
+the file's series does not reach gets no item, since its start, and so its id, is not known. Forecasts, watches
+and warnings never become items. Noisefloor's own feed carries a finished storm from the next UTC day, so the two
+feeds do not carry the same storm at the same time.
+
+When a storm ends, its item leaves the feed and the history log ends it with the last version, which carries the
+end as `valid_until`. The reason is "NOAA's scale fell below level 1" and the end is the storm's own (the end of
+the last 3-hour Kp window for a geomagnetic storm), or the item's last sighting when that is later. A geomagnetic
+storm's newest window rests on NOAA's provisional Kp, and the item says so; when the settled value comes in below
+the threshold, Noisefloor's file stops listing the storm. Such an item ends with the reason "Noisefloor's file no
+longer lists it", at the run that found it gone, with no end time claimed. A storm that began and ended between
+two runs was never in the feed: the log takes it as new and ended in one run ("began and ended between runs"),
+when the file gives its end and that end is less than 3 days old. One dropped with no end is not logged.
 
 **Kept.** `data/swx.json` holds the levels of the last file read, the time of the first reading kept (`since`) and
 every event for 30 days after it ends; the page lists the last 7 days, and an empty list speaks only for the
