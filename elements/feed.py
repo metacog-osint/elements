@@ -75,6 +75,13 @@ SRC["nrc_status"] = {"id": "nrc-reactor-status", "publisher": "US Nuclear Regula
                      "grade": "B2", "independence_group": "nrc", "source_type": "regulator's record of licensee reports",
                      "descriptor": "Power Reactor Status Report: each unit's power as a percentage of full, reported by "
                                    "the licensee between 4 and 8 a.m. Eastern (unevaluated)"}
+SRC["swx"] = {"id": "noaa-swpc", "lane": "noisefloor-swx",
+              "publisher": "NOAA Space Weather Prediction Center, as collected in Noisefloor's space weather file",
+              "url": "https://www.spaceweather.gov/", "licence": "US public domain", "grade": "A2",
+              "independence_group": "noaa", "source_type": "official measurement",
+              "descriptor": "NOAA Space Weather Scales (G geomagnetic storms, S solar radiation storms, R radio "
+                            "blackouts), read from Noisefloor's published file (contract nf-swx/1)"}
+SWX_PAGE = "https://elements.theintelligence.company/"
 NEIC = "NEIC"        # USGS's National Earthquake Information Center: an EMSC event carrying its solution is not independent
 FIRE_ACRES_MIN = 100  # a wildfire needs this size to get a feed item (the map shows every one)
 FIRE_MIN = 10  # a country needs this many detections in 24 hours to get a feed item (the map shows every cell)
@@ -344,6 +351,48 @@ def _nrc_status_items(d: dict, now: datetime) -> list[dict]:
     if not lp:
         p.update({"precision_class": "none", "visual": {"type": "page", "url": page}})
     return out
+
+
+def swx_item(e: dict, rec: dict, fetched: str) -> dict:
+    """The feed item for one space weather event of data/swx.json (elements/swx.py): a storm on one of NOAA's three
+    scales, with its start, its peak level so far and NOAA's own words for that level. The level is NOAA's
+    classification, quoted. No geometry: these hazards have no point or outline the source gives (the page draws
+    what NOAA's scale names, elements/swx_draw.py). An event that has ended carries its end as valid_until."""
+    from . import swx
+    scale, level = e["scale"], e["level_max"]
+    words = swx.level_text(rec.get("scale_text") or swx.catalog_text(), scale, level) or {}
+    name = f"{scale}{level}" + (f" ({words['descriptor']})" if words.get("descriptor") else "")
+    as_of = min(x for x in (rec.get("noaa_updated") or rec.get("generated") or fetched, fetched) if x)
+    if e.get("end"):
+        as_of = min(as_of, e["end"]) if e["end"] >= e["start"] else as_of
+    title = (f"{swx.HAZARD[scale]}: NOAA scale level {name}, "
+             + (f"{_day(e['start'])} to {_day(e['end'])}" if e.get("end") else f"in progress since {_day(e['start'])}"))
+    m = {"scale": scale, "level_max": level, "value_max": e.get("value_max"), "start": e["start"], "peak": e.get("peak"),
+         "end": e.get("end"), "in_progress": bool(e.get("open")), "basis": e.get("basis"),
+         "estimated": bool(e.get("estimated")), "noaa_descriptor": words.get("descriptor"),
+         "noaa_measure": words.get("measure"), "noaa_effects": words.get("effects"),
+         "note": "The level is NOAA's classification on its Space Weather Scales and the effects are NOAA's wording "
+                 "for that level, not an Elements assessment. Start, peak and end are the times in Noisefloor's file"}
+    if e.get("flux_max") is not None:
+        m["flux_max"] = e["flux_max"]
+    p = {**_base(fetched), "id": f"elements:swx:{e['id']}", "title": title, "tier": "routine", "data_as_of": as_of,
+         "countries": [], "precision_class": "none", "visual": {"type": "page", "url": SWX_PAGE},
+         "requirement_ids": ["EL-PIR-14"], "sources": [{**SRC["swx"], "accessed_at": fetched}], "link": SWX_PAGE,
+         "measures": {k: v for k, v in m.items() if v is not None}}
+    if e.get("end"):
+        p["valid_until"] = e["end"]
+    return {"type": "Feature", "geometry": None, "properties": p}
+
+
+def _swx_items(d: dict, now: datetime) -> list[dict]:
+    """One item per space weather storm in progress. A storm whose start the file's series does not reach
+    (`start_truncated`) gets none: its start, and so its id, is not known. Forecasts, watches and warnings never
+    become items. A finished storm leaves the feed; Noisefloor's own feed carries it from the next UTC day."""
+    rec = (d.get("swx") or {}).get("records") or {}
+    f = (d.get("swx") or {}).get("fetched_at") or now.strftime("%Y-%m-%dT%H:%M:%SZ")
+    return [swx_item(e, rec, f) for e in (rec.get("events") or [])
+            if isinstance(e, dict) and e.get("open") and not e.get("start_truncated")
+            and e.get("scale") in ("G", "S", "R") and e.get("start") and e.get("level_max")]
 
 
 USDM_NEXT_DAYS = 9     # a map dated Tuesday is released that Thursday; the next one, nine days after its date
