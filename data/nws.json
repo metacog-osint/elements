@@ -246,6 +246,38 @@
    ]
   },
   {
+   "id": "KEKA.CF.W.0011.2026",
+   "event": "Coastal Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Eureka CA",
+   "areas": [
+    "Northern Coastal Humboldt"
+   ],
+   "counties": [
+    "06023"
+   ],
+   "sent": "2026-12-25T23:16:00Z",
+   "first_sent": "2026-12-25T23:16:00Z",
+   "onset": "2026-12-26T19:00:00Z",
+   "ends": "2026-12-26T23:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.71873fd08650b142151388cf8e07ea1189946fbb.001.3",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -123.9262,
+     40.7067
+    ]
+   ],
+   "lon": -123.926,
+   "lat": 40.707,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KPHI.FL.W.0024.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -383,140 +415,6 @@
    ],
    "lon": -77.5,
    "lat": 34.847,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KCAE.FL.W.0008.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Columbia SC",
-   "areas": [
-    "Calhoun, SC",
-    "Richland, SC"
-   ],
-   "counties": [
-    "45017",
-    "45079"
-   ],
-   "sent": "2026-12-25T12:53:00Z",
-   "first_sent": "2026-12-23T16:18:00Z",
-   "onset": "2026-12-24T19:05:00Z",
-   "ends": "2026-12-30T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bd8473fb0c62dbc1a33dd06e6e418130e69ffbb2.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -80.9,
-       33.84
-      ],
-      [
-       -80.83,
-       33.8
-      ],
-      [
-       -80.85,
-       33.77
-      ],
-      [
-       -80.91,
-       33.8
-      ],
-      [
-       -80.9,
-       33.84
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -80.7803,
-     33.6748
-    ],
-    [
-     -80.898,
-     34.0291
-    ]
-   ],
-   "lon": -80.878,
-   "lat": 33.81,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KCAE.FL.W.0007.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Columbia SC",
-   "areas": [
-    "Calhoun, SC",
-    "Lexington, SC",
-    "Richland, SC"
-   ],
-   "counties": [
-    "45017",
-    "45063",
-    "45079"
-   ],
-   "sent": "2026-12-25T12:53:00Z",
-   "first_sent": "2026-12-23T16:18:00Z",
-   "onset": "2026-12-25T06:19:00Z",
-   "ends": "2026-12-29T06:45:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bd8473fb0c62dbc1a33dd06e6e418130e69ffbb2.002.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -81,
-       33.96
-      ],
-      [
-       -80.92,
-       33.87
-      ],
-      [
-       -80.97,
-       33.79
-      ],
-      [
-       -81.06,
-       33.94
-      ],
-      [
-       -81,
-       33.96
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -80.7803,
-     33.6748
-    ],
-    [
-     -81.273,
-     33.8923
-    ],
-    [
-     -80.898,
-     34.0291
-    ]
-   ],
-   "lon": -80.99,
-   "lat": 33.904,
    "countries": [
     "US"
    ]
@@ -9165,6 +9063,140 @@
    ]
   },
   {
+   "id": "KCAE.FL.W.0007.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Columbia SC",
+   "areas": [
+    "Calhoun, SC",
+    "Lexington, SC",
+    "Richland, SC"
+   ],
+   "counties": [
+    "45017",
+    "45063",
+    "45079"
+   ],
+   "sent": "2026-12-25T23:21:00Z",
+   "first_sent": "2026-12-23T16:18:00Z",
+   "onset": "2026-12-25T06:19:00Z",
+   "ends": "2026-12-28T23:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.65c35a3c648d4c0a35948c346ff666c7274f2879.002.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -81,
+       33.96
+      ],
+      [
+       -80.92,
+       33.87
+      ],
+      [
+       -80.97,
+       33.79
+      ],
+      [
+       -81.06,
+       33.94
+      ],
+      [
+       -81,
+       33.96
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -80.7803,
+     33.6748
+    ],
+    [
+     -81.273,
+     33.8923
+    ],
+    [
+     -80.898,
+     34.0291
+    ]
+   ],
+   "lon": -80.99,
+   "lat": 33.904,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KCAE.FL.W.0008.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Columbia SC",
+   "areas": [
+    "Calhoun, SC",
+    "Richland, SC"
+   ],
+   "counties": [
+    "45017",
+    "45079"
+   ],
+   "sent": "2026-12-25T23:21:00Z",
+   "first_sent": "2026-12-23T16:18:00Z",
+   "onset": "2026-12-24T19:05:00Z",
+   "ends": "2026-12-29T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.65c35a3c648d4c0a35948c346ff666c7274f2879.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -80.9,
+       33.84
+      ],
+      [
+       -80.83,
+       33.8
+      ],
+      [
+       -80.85,
+       33.77
+      ],
+      [
+       -80.91,
+       33.8
+      ],
+      [
+       -80.9,
+       33.84
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -80.7803,
+     33.6748
+    ],
+    [
+     -80.898,
+     34.0291
+    ]
+   ],
+   "lon": -80.878,
+   "lat": 33.81,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KJAX.FZ.W.0027.2026",
    "event": "Freeze Warning",
    "severity": "Severe",
@@ -10773,38 +10805,6 @@
    ]
   },
   {
-   "id": "KEKA.WS.W.0007.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Eureka CA",
-   "areas": [
-    "Northeastern Trinity"
-   ],
-   "counties": [
-    "06105"
-   ],
-   "sent": "2026-12-25T15:34:00Z",
-   "first_sent": "2026-12-25T15:34:00Z",
-   "onset": "2026-12-26T06:00:00Z",
-   "ends": "2026-12-27T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c5e4f8bd7f27a9d31a522f2b4137846f0dd10639.001.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -123.1147,
-     40.6479
-    ]
-   ],
-   "lon": -123.115,
-   "lat": 40.648,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KREV.WS.W.0007.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -11051,6 +11051,38 @@
    ],
    "lon": -122.716,
    "lat": 42.471,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KEKA.WS.W.0007.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Eureka CA",
+   "areas": [
+    "Northeastern Trinity"
+   ],
+   "counties": [
+    "06105"
+   ],
+   "sent": "2026-12-25T23:20:00Z",
+   "first_sent": "2026-12-25T15:34:00Z",
+   "onset": "2026-12-26T06:00:00Z",
+   "ends": "2026-12-27T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.be5b3fa1ecb534ba4850f8c98b5a352b828044d0.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -123.1147,
+     40.6479
+    ]
+   ],
+   "lon": -123.115,
+   "lat": 40.648,
    "countries": [
     "US"
    ]
