@@ -1,15 +1,16 @@
 {
  "records": {
   "contract": "nf-swx/1",
-  "generated": "2026-12-25T12:00:48Z",
+  "generated": "2026-12-25T12:25:27Z",
   "current": true,
   "since": "2026-12-11T02:03:00Z",
   "valid_for_s": 10800,
   "noaa_stale": false,
   "stale_sources": [
+   "usgs-dst",
    "dtu-pc"
   ],
-  "noaa_updated": "2026-12-25T11:59:00Z",
+  "noaa_updated": "2026-12-25T12:23:00Z",
   "episodes_from": "file",
   "now": {
    "G": {
@@ -41,8 +42,8 @@
    "S": {
     "level": 0,
     "max_24h": 0,
-    "pfu_10mev": 0.281,
-    "pfu_time": "2026-12-25T11:50:00Z",
+    "pfu_10mev": 0.377,
+    "pfu_time": "2026-12-25T12:15:00Z",
     "pfu_max_24h": 0.555,
     "forecast": [
      {
@@ -62,8 +63,8 @@
    "R": {
     "level": 0,
     "max_24h": 0,
-    "flare": "B2.8",
-    "flare_time": "2026-12-25T11:56:00Z",
+    "flare": "B3.0",
+    "flare_time": "2026-12-25T12:22:00Z",
     "forecast": [
      {
       "day": "2026-12-25",
@@ -261,7 +262,7 @@
     "rules": []
    },
    "spacecraft": {
-    "text": "Ground control may need to correct satellite orientation, and drag changes affect orbit predictions (NOAA G2, reached in the last 24 hours); electron flux at 2 MeV and above is 1,193 pfu at geostationary orbit, over NOAA's alert level of 1,000 pfu, at which NOAA warns of satellite charging.",
+    "text": "Ground control may need to correct satellite orientation, and drag changes affect orbit predictions (NOAA G2, reached in the last 24 hours); electron flux at 2 MeV and above is 1,084 pfu at geostationary orbit, over NOAA's alert level of 1,000 pfu, at which NOAA warns of satellite charging.",
     "level": "noaa",
     "rules": [
      "g2",
@@ -279,7 +280,7 @@
     "licence": "US Government work, public domain",
     "credit": "NOAA Space Weather Prediction Center",
     "url": "https://www.swpc.noaa.gov/",
-    "fetched": "2026-12-25T12:00:48Z",
+    "fetched": "2026-12-25T12:25:27Z",
     "stale": false,
     "feeds": [
      {
@@ -417,8 +418,8 @@
      {
       "name": "geo_differential",
       "url": "https://services.swpc.noaa.gov/json/goes/primary/differential-electrons-1-day.json",
-      "stale": false,
-      "error": null
+      "stale": true,
+      "error": "Extra data: line 1 column 288188 (char 288187)"
      },
      {
       "name": "geo_longitudes",
@@ -456,7 +457,7 @@
     "licence": "CC BY 4.0",
     "credit": "Matzka, J., Stolle, C., Yamazaki, Y., Bronkalla, O. and Morschhauser, A., 2021. The geomagnetic Kp index and derived indices of geomagnetic activity. Space Weather, https://doi.org/10.1029/2020SW002641. F10.7: Dominion Radio Astrophysical Observatory and Natural Resources Canada, as distributed in GFZ's file.",
     "url": "https://kp.gfz.de/en/data",
-    "fetched": "2026-12-24T16:14:04Z",
+    "fetched": "2026-12-25T12:25:27Z",
     "stale": false,
     "error": null
    },
@@ -466,7 +467,7 @@
     "licence": "SWPC: US Government work, public domain. PECASUS, ACFJ and CRC: no terms stated for the advisories; facts credited to the issuing centre",
     "credit": "NOAA Space Weather Prediction Center (SWPC), ICAO space weather centre; PECASUS consortium, led by the Finnish Meteorological Institute, ICAO space weather centre; ACFJ consortium (Australia, Canada, France and Japan), ICAO space weather centre; CRC consortium (China and Russia), ICAO space weather centre",
     "url": "https://tgftp.nws.noaa.gov/data/raw/fn/",
-    "fetched": "2026-12-25T12:00:48Z",
+    "fetched": "2026-12-25T12:25:27Z",
     "stale": false,
     "error": null
    },
@@ -476,7 +477,7 @@
     "licence": "Research, educational and public non-commercial services, with acknowledgement (cosmicrays.oulu.fi/readme.html)",
     "credit": "Oulu neutron monitor data: cosmicrays.oulu.fi and the Sodankyla Geophysical Observatory, University of Oulu, Finland. Dome C neutron monitor data: cosmicrays.oulu.fi and the Sodankyla Geophysical Observatory, University of Oulu; obtained due to support of the French-Italian Concordia Station (IPEV program n903 and PNRA Project LTCPAA PNRA14_00091)",
     "url": "https://cosmicrays.oulu.fi/",
-    "fetched": "2026-12-25T12:00:48Z",
+    "fetched": "2026-12-25T12:25:27Z",
     "stale": false,
     "error": null
    },
@@ -486,7 +487,7 @@
     "licence": "NASA model output, free to use with the credit CCMC asks for; research quality",
     "credit": "Simulation results have been provided by the Community Coordinated Modeling Center (CCMC) at Goddard Space Flight Center through their publicly available simulation services (https://ccmc.gsfc.nasa.gov). The NAIRAS Model was developed by the NAIRAS team at NASA Langley Research Center.",
     "url": "https://ccmc.gsfc.nasa.gov/tools/ISWA/",
-    "fetched": "2026-12-25T12:00:48Z",
+    "fetched": "2026-12-25T12:25:27Z",
     "stale": false,
     "error": null
    },
@@ -496,7 +497,7 @@
     "licence": "Government of Canada terms: reproduction for non-commercial purposes with title, author and source",
     "credit": "10.7 cm solar radio flux (daily flux values), Solar Radio Monitoring Program, National Research Council Canada and Natural Resources Canada; a copy of the version available at https://www.spaceweather.gc.ca/solar_flux_data/daily_flux_values/fluxtable.txt",
     "url": "https://www.spaceweather.gc.ca/forecast-prevision/solar-solaire/solarflux/sx-5-en.php",
-    "fetched": "2026-12-25T12:00:48Z",
+    "fetched": "2026-12-25T12:25:27Z",
     "stale": false,
     "error": null
    },
@@ -506,7 +507,7 @@
     "licence": "CC BY 4.0",
     "credit": "The results presented in this document rely on data collected by the Solar Radio Monitoring Program (https://www.spaceweather.gc.ca/forecast-prevision/solar-solaire/solarflux/sx-en.php) with additional processing described in Kuester et al. 2026 (https://doi.org/10.1029/2025EA004854).",
     "url": "https://lasp.colorado.edu/lisird/data/lasp_filtered_drao_f107",
-    "fetched": "2026-12-25T12:00:48Z",
+    "fetched": "2026-12-25T12:25:27Z",
     "stale": false,
     "error": null
    },
@@ -516,7 +517,7 @@
     "licence": "US Government work, public domain",
     "credit": "NOAA Space Weather Prediction Center",
     "url": "https://services.swpc.noaa.gov/text/45-day-forecast.txt",
-    "fetched": "2026-12-25T12:00:48Z",
+    "fetched": "2026-12-25T12:25:27Z",
     "stale": false,
     "error": null
    },
@@ -527,7 +528,7 @@
     "credit": "Upper atmosphere physics and radiopropagation Working Group; Cesaroni, C.; De Franceschi, G.; Marcocci, C.; Pica, E.; Romano, V.; Spogli, L. Electronic Space Weather Upper Atmosphere Database (eSWua) - GNSS Scintillation Data, Version 1.0. Istituto Nazionale di Geofisica e Vulcanologia (INGV), 1 August 2020. https://doi.org/10.13127/ESWUA/GNSS (CC BY 4.0). Receivers owned by: INGV; Italian Space Agency (ASI); Kenya Space Agency; KNMI (Netherlands); KL University (India); NAVIS Centre, Hanoi University of Science and Technology; Institute of Atmospheric Physics of the Czech Academy of Sciences.",
     "url": "http://www.eswua.ingv.it/ewphp/landing.php?doi=gnss",
     "kind": "measurement",
-    "fetched": "2026-12-25T12:00:48Z",
+    "fetched": "2026-12-25T12:25:27Z",
     "stale": false,
     "error": null
    },
@@ -538,7 +539,7 @@
     "credit": "NOAA Space Weather Prediction Center",
     "url": "https://www.swpc.noaa.gov/products/d-region-absorption-predictions-d-rap",
     "kind": "model",
-    "fetched": "2026-12-25T12:00:48Z",
+    "fetched": "2026-12-25T12:25:27Z",
     "stale": false,
     "error": null
    },
@@ -549,7 +550,7 @@
     "credit": "WSPR spots reported to WSPRnet.org by their operators, queried through wspr.live",
     "url": "https://wspr.live/",
     "kind": "measurement",
-    "fetched": "2026-12-25T12:00:48Z",
+    "fetched": "2026-12-25T12:25:27Z",
     "stale": false,
     "error": null
    },
@@ -560,7 +561,7 @@
     "credit": "Reverse Beacon Network; NCDXF/IARU International Beacon Project",
     "url": "https://www.reversebeacon.net/raw_data/",
     "kind": "measurement",
-    "fetched": "2026-12-25T12:00:48Z",
+    "fetched": "2026-12-25T12:25:27Z",
     "data_day": "2026-12-24",
     "stale": false,
     "error": null
@@ -571,7 +572,7 @@
     "licence": "No licence stated. CCMC asks for acknowledgement and says real-time outputs are of prototyping quality, for research context",
     "credit": "We acknowledge the Community Coordinated Modeling Center (CCMC) at Goddard Space Flight Center for the use of ISWA, https://ccmc.gsfc.nasa.gov/tools/ISWA/. Model: Space Weather Modeling Framework (SWMF), University of Michigan, real-time run SWMF2023.",
     "url": "https://ccmc.gsfc.nasa.gov/tools/ISWA/",
-    "fetched": "2026-12-25T12:00:48Z",
+    "fetched": "2026-12-25T12:25:27Z",
     "stale": false,
     "error": null
    },
@@ -582,7 +583,7 @@
     "licence": "US Government work, public domain",
     "credit": "NOAA Space Weather Prediction Center",
     "url": "https://www.swpc.noaa.gov/products/aurora-30-minute-forecast",
-    "fetched": "2026-12-25T12:00:48Z",
+    "fetched": "2026-12-25T12:25:27Z",
     "stale": false,
     "error": null
    },
@@ -593,7 +594,7 @@
     "licence": "US Government work, public domain; inputs credited as NOAA credits them",
     "credit": "NOAA Space Weather Prediction Center, with Natural Resources Canada, the U.S. Geological Survey and NASA CCMC. Magnetic observatories: U.S. Geological Survey and Natural Resources Canada. 1-D conductivity models for the United States: Electric Power Research Institute (EPRI Product ID 3002019425). Interpolation method (Spherical Elementary Current Systems): Finnish Meteorological Institute",
     "url": "https://www.swpc.noaa.gov/products/geoelectric-field-models-1-minute",
-    "fetched": "2026-12-25T12:00:48Z",
+    "fetched": "2026-12-25T12:25:27Z",
     "stale": false,
     "error": null
    },
@@ -607,7 +608,7 @@
      "hp30",
      "hp60"
     ],
-    "fetched": "2026-12-25T12:00:48Z",
+    "fetched": "2026-12-25T12:25:27Z",
     "stale": false,
     "error": null
    },
@@ -620,9 +621,9 @@
     "members": [
      "dst_usgs"
     ],
-    "fetched": "2026-12-25T12:00:48Z",
-    "stale": false,
-    "error": null
+    "fetched": null,
+    "stale": true,
+    "error": "dst_usgs: The read operation timed out"
    },
    {
     "id": "usgs-obs",
@@ -633,7 +634,7 @@
     "members": [
      "usgs_observatories"
     ],
-    "fetched": "2026-12-25T12:00:48Z",
+    "fetched": "2026-12-25T12:25:27Z",
     "stale": false,
     "error": null
    },
@@ -646,7 +647,7 @@
     "members": [
      "zones_canada"
     ],
-    "fetched": "2026-12-25T12:00:48Z",
+    "fetched": "2026-12-25T12:25:27Z",
     "stale": false,
     "error": null
    },
@@ -659,7 +660,7 @@
     "members": [
      "fmi_r"
     ],
-    "fetched": "2026-12-25T12:00:48Z",
+    "fetched": "2026-12-25T12:25:27Z",
     "stale": false,
     "error": null
    },
@@ -672,7 +673,7 @@
     "members": [
      "image_iu_il"
     ],
-    "fetched": "2026-12-25T12:00:48Z",
+    "fetched": "2026-12-25T12:25:27Z",
     "stale": false,
     "error": null
    },
@@ -695,7 +696,7 @@
     "licence": "US Government work; no licence stated; CCMC asks for acknowledgement",
     "credit": "We acknowledge the Community Coordinated Modeling Center (CCMC) at Goddard Space Flight Center for the use of the DONKI, https://ccmc.gsfc.nasa.gov/tools/DONKI/. WSA-ENLIL+Cone runs and shock records are by the NASA Moon to Mars Space Weather Analysis Office.",
     "url": "https://ccmc.gsfc.nasa.gov/tools/DONKI/",
-    "fetched": "2026-12-25T12:00:48Z",
+    "fetched": "2026-12-25T12:25:27Z",
     "stale": false,
     "error": null
    },
@@ -705,7 +706,7 @@
     "licence": "US Government work; no licence stated; CCMC asks for acknowledgement",
     "credit": "We acknowledge the Community Coordinated Modeling Center (CCMC) at Goddard Space Flight Center for the use of the DONKI, https://ccmc.gsfc.nasa.gov/tools/DONKI/. WSA-ENLIL+Cone runs and shock records are by the NASA Moon to Mars Space Weather Analysis Office.",
     "url": "https://ccmc.gsfc.nasa.gov/tools/DONKI/",
-    "fetched": "2026-12-25T12:00:48Z",
+    "fetched": "2026-12-25T12:25:27Z",
     "stale": false,
     "error": null
    },
@@ -715,7 +716,7 @@
     "licence": "US Government work, public domain",
     "credit": "NOAA Space Weather Prediction Center",
     "url": "https://www.swpc.noaa.gov/products/wsa-enlil-solar-wind-prediction",
-    "fetched": "2026-12-25T12:00:48Z",
+    "fetched": "2026-12-25T12:25:27Z",
     "stale": false,
     "error": null
    },
@@ -726,7 +727,7 @@
     "credit": "\"Space Weather Alerts\", Space Weather Canada, Natural Resources Canada. This is a copy of the version available at https://www.spaceweather.gc.ca/atom/feed-en.xml",
     "url": "https://www.spaceweather.gc.ca/atom/feed-en.xml",
     "terms": "https://www.canada.ca/en/transparency/terms.html",
-    "fetched": "2026-12-25T12:00:48Z",
+    "fetched": "2026-12-25T12:25:27Z",
     "stale": false,
     "error": null
    },
@@ -737,7 +738,7 @@
     "credit": "Source: SIDC, Royal Observatory of Belgium (RWC Belgium), https://www.sidc.be/ (each notice gives its own address)",
     "url": "https://www.sidc.be/",
     "terms": "https://www.astro.oma.be/en/information/data-policy/",
-    "fetched": "2026-12-25T12:00:48Z",
+    "fetched": "2026-12-25T12:25:27Z",
     "stale": false,
     "error": null
    }
