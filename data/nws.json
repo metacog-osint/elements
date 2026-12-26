@@ -1,50 +1,6 @@
 {
  "records": [
   {
-   "id": "KBUF.LE.W.0004.2026",
-   "event": "Lake Effect Snow Warning",
-   "severity": "Extreme",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Buffalo NY",
-   "areas": [
-    "Oswego",
-    "Jefferson",
-    "Lewis"
-   ],
-   "counties": [
-    "36045",
-    "36049",
-    "36075"
-   ],
-   "sent": "2026-12-25T23:56:00Z",
-   "first_sent": "2026-12-23T07:00:00Z",
-   "onset": "2026-12-25T00:00:00Z",
-   "ends": "2026-12-26T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2bfd21b29967867f2b4c00dceb546e328b9d59ee.003.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -76.053,
-     43.9964
-    ],
-    [
-     -75.4441,
-     43.7827
-    ],
-    [
-     -76.2093,
-     43.4614
-    ]
-   ],
-   "lon": -75.902,
-   "lat": 43.747,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KMTR.CF.W.0003.2026",
    "event": "Coastal Flood Warning",
    "severity": "Severe",
@@ -2219,78 +2175,6 @@
    ]
   },
   {
-   "id": "KJAX.FL.W.0020.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Jacksonville FL",
-   "areas": [
-    "Pierce, GA",
-    "Ware, GA"
-   ],
-   "counties": [
-    "13229",
-    "13299"
-   ],
-   "sent": "2026-12-26T00:34:00Z",
-   "first_sent": "2026-12-23T15:19:00Z",
-   "onset": "2026-12-26T09:00:00Z",
-   "ends": "2026-12-27T00:45:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.721d1ab5517782efbe0032326434e01e16976ef3.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -82.37,
-       31.32
-      ],
-      [
-       -82.34,
-       31.27
-      ],
-      [
-       -82.29,
-       31.24
-      ],
-      [
-       -82.28,
-       31.2
-      ],
-      [
-       -82.33,
-       31.21
-      ],
-      [
-       -82.41,
-       31.28
-      ],
-      [
-       -82.37,
-       31.32
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -82.2104,
-     31.354
-    ],
-    [
-     -82.4215,
-     31.0509
-    ]
-   ],
-   "lon": -82.341,
-   "lat": 31.263,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KBTV.FL.W.0014.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -2348,64 +2232,6 @@
    ],
    "lon": -72.193,
    "lat": 44.845,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KJAX.FL.W.0019.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Jacksonville FL",
-   "areas": [
-    "Brantley, GA"
-   ],
-   "counties": [
-    "13025"
-   ],
-   "sent": "2026-12-26T00:39:00Z",
-   "first_sent": "2026-12-17T13:56:00Z",
-   "onset": "2026-12-19T15:00:00Z",
-   "ends": "2026-12-27T00:45:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.80cbc4bf2b636512ff0b40de1d9cc062b6e4e75e.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -81.84,
-       31.29
-      ],
-      [
-       -81.83,
-       31.14
-      ],
-      [
-       -81.9,
-       31.14
-      ],
-      [
-       -81.91,
-       31.28
-      ],
-      [
-       -81.84,
-       31.29
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -81.983,
-     31.1973
-    ]
-   ],
-   "lon": -81.864,
-   "lat": 31.228,
    "countries": [
     "US"
    ]
@@ -8230,6 +8056,136 @@
    ]
   },
   {
+   "id": "KJAX.FL.W.0019.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Jacksonville FL",
+   "areas": [
+    "Brantley, GA"
+   ],
+   "counties": [
+    "13025"
+   ],
+   "sent": "2026-12-26T03:28:00Z",
+   "first_sent": "2026-12-17T13:56:00Z",
+   "onset": "2026-12-19T15:00:00Z",
+   "ends": "2026-12-27T03:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5f080b216383ed9409cc0bca106ee2561c321917.002.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -81.84,
+       31.29
+      ],
+      [
+       -81.83,
+       31.14
+      ],
+      [
+       -81.9,
+       31.14
+      ],
+      [
+       -81.91,
+       31.28
+      ],
+      [
+       -81.84,
+       31.29
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -81.983,
+     31.1973
+    ]
+   ],
+   "lon": -81.864,
+   "lat": 31.228,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KJAX.FL.W.0020.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Jacksonville FL",
+   "areas": [
+    "Pierce, GA",
+    "Ware, GA"
+   ],
+   "counties": [
+    "13229",
+    "13299"
+   ],
+   "sent": "2026-12-26T03:28:00Z",
+   "first_sent": "2026-12-23T15:19:00Z",
+   "onset": "2026-12-26T06:45:00Z",
+   "ends": "2026-12-27T03:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5f080b216383ed9409cc0bca106ee2561c321917.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -82.37,
+       31.32
+      ],
+      [
+       -82.34,
+       31.27
+      ],
+      [
+       -82.29,
+       31.24
+      ],
+      [
+       -82.28,
+       31.2
+      ],
+      [
+       -82.33,
+       31.21
+      ],
+      [
+       -82.41,
+       31.28
+      ],
+      [
+       -82.37,
+       31.32
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -82.2104,
+     31.354
+    ],
+    [
+     -82.4215,
+     31.0509
+    ]
+   ],
+   "lon": -82.341,
+   "lat": 31.263,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KJAX.FZ.W.0027.2026",
    "event": "Freeze Warning",
    "severity": "Severe",
@@ -9766,37 +9722,6 @@
    ]
   },
   {
-   "id": "KPQR.SR.W.0007.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Portland OR",
-   "areas": [
-    "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
-    "Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm",
-    "Waters from Cape Foulweather to Florence OR from 10 to 60 nm"
-   ],
-   "counties": [
-    "57271",
-    "57272",
-    "57273"
-   ],
-   "sent": "2026-12-25T21:12:00Z",
-   "first_sent": "2026-12-25T10:06:00Z",
-   "onset": "2026-12-26T03:00:00Z",
-   "ends": "2026-12-26T15:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0bd0801a37def198296e0477ca4e96965d4d1310.001.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KMFR.SR.W.0009.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -9820,35 +9745,6 @@
    "onset": "2026-12-26T03:00:00Z",
    "ends": "2026-12-26T15:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7cd7151dd568131bd1e7a2e219c11168be93be9c.001.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KEKA.SR.W.0010.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Eureka CA",
-   "areas": [
-    "Waters from Cape Mendocino to Pt. Arena CA from 10 to 60 nm",
-    "Waters from Pt. St. George to Cape Mendocino CA from 10 to 60 nm"
-   ],
-   "counties": [
-    "57470",
-    "57475"
-   ],
-   "sent": "2026-12-25T22:44:00Z",
-   "first_sent": "2026-12-25T17:35:00Z",
-   "onset": "2026-12-26T03:00:00Z",
-   "ends": "2026-12-26T15:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.115bbb8ccebfe81ba3ba773623928772f1606b59.004.2",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -9903,6 +9799,66 @@
    "onset": "2026-12-26T14:00:00Z",
    "ends": "2026-12-27T14:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c6d19b386f2278179c5d43a8489db2ed0e941e94.028.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KEKA.SR.W.0010.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Eureka CA",
+   "areas": [
+    "Waters from Pt. St. George to Cape Mendocino CA from 10 to 60 nm",
+    "Waters from Cape Mendocino to Pt. Arena CA from 10 to 60 nm"
+   ],
+   "counties": [
+    "57470",
+    "57475"
+   ],
+   "sent": "2026-12-26T03:10:00Z",
+   "first_sent": "2026-12-25T17:35:00Z",
+   "onset": "2026-12-26T03:00:00Z",
+   "ends": "2026-12-26T15:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b682324a48409c4cb861efa0223455780aed429f.002.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPQR.SR.W.0007.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Portland OR",
+   "areas": [
+    "Waters from Cape Shoalwater WA to Cape Falcon OR from 10 to 60 nm",
+    "Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm",
+    "Waters from Cape Foulweather to Florence OR from 10 to 60 nm"
+   ],
+   "counties": [
+    "57271",
+    "57272",
+    "57273"
+   ],
+   "sent": "2026-12-26T03:29:00Z",
+   "first_sent": "2026-12-25T10:06:00Z",
+   "onset": "2026-12-26T03:00:00Z",
+   "ends": "2026-12-26T15:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7d599c9e9324b84cfa22cd266d95aa09d26fa543.001.2",
    "geometry": null,
    "vtec": true,
    "points": [],
