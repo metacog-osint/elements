@@ -115,8 +115,6 @@
    "certainty": "Likely",
    "sender": "NWS Seattle WA",
    "areas": [
-    "Northern Washington Coast",
-    "Lower Chehalis River Valley",
     "Lowlands of Western Skagit and Northwestern Snohomish Counties",
     "Downtown Everett / Marysville Area",
     "Shoreline / Lynnwood / South Everett Area",
@@ -127,10 +125,12 @@
     "Northern Hood Canal",
     "Eastern Kitsap County",
     "Island County",
-    "San Juan County",
-    "Lowlands of Western Whatcom County",
+    "Northern Washington Coast",
+    "Port Townsend Area",
     "Grays Harbor County Coast",
-    "Port Townsend Area"
+    "Lower Chehalis River Valley",
+    "San Juan County",
+    "Lowlands of Western Whatcom County"
    ],
    "counties": [
     "53009",
@@ -147,11 +147,11 @@
     "53067",
     "53073"
    ],
-   "sent": "2026-12-26T00:05:00Z",
+   "sent": "2026-12-26T09:26:00Z",
    "first_sent": "2026-12-25T18:12:00Z",
    "onset": "2026-12-26T12:00:00Z",
    "ends": "2026-12-27T01:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b511e7e21aab3c55af18ff764676f94648e50140.001.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f52d09e5c7f3b1775e3a64732a61670aa4266a8e.006.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2579,58 +2579,56 @@
    ]
   },
   {
-   "id": "KTAE.FL.W.0028.2026",
+   "id": "KTAE.FL.W.0029.2026",
    "event": "Flood Warning",
    "severity": "Severe",
    "urgency": "Immediate",
    "certainty": "Observed",
    "sender": "NWS Tallahassee FL",
    "areas": [
-    "Leon, FL",
-    "Liberty, FL",
-    "Wakulla, FL"
+    "Gadsden, FL",
+    "Leon, FL"
    ],
    "counties": [
-    "12073",
-    "12077",
-    "12129"
+    "12039",
+    "12073"
    ],
    "sent": "2026-12-26T02:06:00Z",
    "first_sent": "2026-12-24T15:59:00Z",
-   "onset": "2026-12-25T06:00:00Z",
-   "ends": "2026-12-31T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5a8921860ea0b1043c1aa6c0d57f04f048bcc965.001.1",
+   "onset": "2026-12-26T00:45:00Z",
+   "ends": "2026-12-26T15:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5a8921860ea0b1043c1aa6c0d57f04f048bcc965.003.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -84.62,
-       30.39
+       -84.36,
+       30.56
       ],
       [
-       -84.65,
-       30.25
+       -84.38,
+       30.47
       ],
       [
-       -84.54,
-       30.01
+       -84.47,
+       30.43
       ],
       [
-       -84.66,
-       30.01
+       -84.48,
+       30.47
       ],
       [
-       -84.78,
-       30.3
+       -84.43,
+       30.49
       ],
       [
-       -84.7,
-       30.39
+       -84.39,
+       30.58
       ],
       [
-       -84.62,
-       30.39
+       -84.36,
+       30.56
       ]
      ]
     ]
@@ -2638,20 +2636,16 @@
    "vtec": true,
    "points": [
     [
+     -84.6126,
+     30.5787
+    ],
+    [
      -84.2778,
      30.4593
-    ],
-    [
-     -84.8686,
-     30.2598
-    ],
-    [
-     -84.3591,
-     30.0913
     ]
    ],
-   "lon": -84.653,
-   "lat": 30.249,
+   "lon": -84.41,
+   "lat": 30.509,
    "countries": [
     "US"
    ]
@@ -2725,56 +2719,58 @@
    ]
   },
   {
-   "id": "KTAE.FL.W.0029.2026",
+   "id": "KTAE.FL.W.0028.2026",
    "event": "Flood Warning",
    "severity": "Severe",
    "urgency": "Immediate",
    "certainty": "Observed",
    "sender": "NWS Tallahassee FL",
    "areas": [
-    "Gadsden, FL",
-    "Leon, FL"
+    "Leon, FL",
+    "Liberty, FL",
+    "Wakulla, FL"
    ],
    "counties": [
-    "12039",
-    "12073"
+    "12073",
+    "12077",
+    "12129"
    ],
    "sent": "2026-12-26T02:06:00Z",
    "first_sent": "2026-12-24T15:59:00Z",
-   "onset": "2026-12-26T00:45:00Z",
-   "ends": "2026-12-26T15:15:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5a8921860ea0b1043c1aa6c0d57f04f048bcc965.003.1",
+   "onset": "2026-12-25T06:00:00Z",
+   "ends": "2026-12-31T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5a8921860ea0b1043c1aa6c0d57f04f048bcc965.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -84.36,
-       30.56
+       -84.62,
+       30.39
       ],
       [
-       -84.38,
-       30.47
+       -84.65,
+       30.25
       ],
       [
-       -84.47,
-       30.43
+       -84.54,
+       30.01
       ],
       [
-       -84.48,
-       30.47
+       -84.66,
+       30.01
       ],
       [
-       -84.43,
-       30.49
+       -84.78,
+       30.3
       ],
       [
-       -84.39,
-       30.58
+       -84.7,
+       30.39
       ],
       [
-       -84.36,
-       30.56
+       -84.62,
+       30.39
       ]
      ]
     ]
@@ -2782,16 +2778,20 @@
    "vtec": true,
    "points": [
     [
-     -84.6126,
-     30.5787
-    ],
-    [
      -84.2778,
      30.4593
+    ],
+    [
+     -84.8686,
+     30.2598
+    ],
+    [
+     -84.3591,
+     30.0913
     ]
    ],
-   "lon": -84.41,
-   "lat": 30.509,
+   "lon": -84.653,
+   "lat": 30.249,
    "countries": [
     "US"
    ]
@@ -5398,6 +5398,64 @@
    ]
   },
   {
+   "id": "KAKQ.FL.W.0009.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Wakefield VA",
+   "areas": [
+    "Bertie, NC"
+   ],
+   "counties": [
+    "37015"
+   ],
+   "sent": "2026-12-26T03:39:00Z",
+   "first_sent": "2026-12-25T01:10:00Z",
+   "onset": "2026-12-25T06:00:00Z",
+   "ends": "2026-12-27T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2b57e31c396687dd0888c244024878cfae5b3abe.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.12,
+       36.1
+      ],
+      [
+       -76.95,
+       36.1
+      ],
+      [
+       -76.84,
+       35.95
+      ],
+      [
+       -76.93,
+       35.93
+      ],
+      [
+       -77.12,
+       36.1
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -76.9624,
+     36.059
+    ]
+   ],
+   "lon": -76.992,
+   "lat": 36.036,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KAKQ.FL.W.0008.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -5533,133 +5591,6 @@
    ],
    "lon": -75.45,
    "lat": 38.234,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KAKQ.FL.W.0009.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Wakefield VA",
-   "areas": [
-    "Bertie, NC"
-   ],
-   "counties": [
-    "37015"
-   ],
-   "sent": "2026-12-26T03:39:00Z",
-   "first_sent": "2026-12-25T01:10:00Z",
-   "onset": "2026-12-25T06:00:00Z",
-   "ends": "2026-12-27T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2b57e31c396687dd0888c244024878cfae5b3abe.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -77.12,
-       36.1
-      ],
-      [
-       -76.95,
-       36.1
-      ],
-      [
-       -76.84,
-       35.95
-      ],
-      [
-       -76.93,
-       35.93
-      ],
-      [
-       -77.12,
-       36.1
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -76.9624,
-     36.059
-    ]
-   ],
-   "lon": -76.992,
-   "lat": 36.036,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KOKX.FA.W.0006.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Upton NY",
-   "areas": [
-    "Fairfield, CT"
-   ],
-   "counties": [
-    "09001"
-   ],
-   "sent": "2026-12-26T03:41:00Z",
-   "first_sent": "2026-12-25T19:08:00Z",
-   "onset": "2026-12-25T19:08:00Z",
-   "ends": "2026-12-26T10:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6c6146226f62e428b3065c4eb95e901b0973434e.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -73.53,
-       41.43
-      ],
-      [
-       -73.54,
-       41.38
-      ],
-      [
-       -73.4,
-       41.37
-      ],
-      [
-       -73.38,
-       41.43
-      ],
-      [
-       -73.4,
-       41.49
-      ],
-      [
-       -73.44,
-       41.48
-      ],
-      [
-       -73.44,
-       41.43
-      ],
-      [
-       -73.45,
-       41.42
-      ],
-      [
-       -73.53,
-       41.43
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [],
-   "lon": -73.457,
-   "lat": 41.429,
    "countries": [
     "US"
    ]
@@ -7618,6 +7549,75 @@
    "points": [],
    "lon": -72.003,
    "lat": 41.567,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KOKX.FA.W.0006.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Upton NY",
+   "areas": [
+    "Fairfield, CT"
+   ],
+   "counties": [
+    "09001"
+   ],
+   "sent": "2026-12-26T09:32:00Z",
+   "first_sent": "2026-12-25T19:08:00Z",
+   "onset": "2026-12-25T19:08:00Z",
+   "ends": "2026-12-26T13:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.82b1c89a19dca1c3c5413ecbfd414a00182a1248.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -73.53,
+       41.43
+      ],
+      [
+       -73.54,
+       41.38
+      ],
+      [
+       -73.4,
+       41.37
+      ],
+      [
+       -73.38,
+       41.43
+      ],
+      [
+       -73.4,
+       41.49
+      ],
+      [
+       -73.44,
+       41.48
+      ],
+      [
+       -73.44,
+       41.43
+      ],
+      [
+       -73.45,
+       41.42
+      ],
+      [
+       -73.53,
+       41.43
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [],
+   "lon": -73.457,
+   "lat": 41.429,
    "countries": [
     "US"
    ]
@@ -9816,9 +9816,9 @@
    "sender": "NWS Great Falls MT",
    "areas": [
     "Madison River Valley",
+    "Eastern Glacier, Western Toole, and Central Pondera",
     "Northern High Plains",
-    "Southern High Plains",
-    "Eastern Glacier, Western Toole, and Central Pondera"
+    "Southern High Plains"
    ],
    "counties": [
     "30035",
@@ -10072,20 +10072,20 @@
    "certainty": "Possible",
    "sender": "NWS Cheyenne WY",
    "areas": [
+    "North Snowy Range Foothills",
     "South Laramie Range",
-    "South Laramie Range Foothills",
-    "North Snowy Range Foothills"
+    "South Laramie Range Foothills"
    ],
    "counties": [
     "56001",
     "56007",
     "56021"
    ],
-   "sent": "2026-12-26T08:47:00Z",
+   "sent": "2026-12-26T09:18:00Z",
    "first_sent": "2026-12-25T20:43:00Z",
    "onset": "2026-12-26T03:00:00Z",
    "ends": "2026-12-26T19:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.83c7c2a992ab91c95ab3feb9e3f3e2cfcf4fb60d.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8b4ba6ff731a0701241558badb964401be65a876.001.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -10104,6 +10104,56 @@
    ],
    "lon": -105.772,
    "lat": 41.554,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KCYS.HW.A.0060.2026",
+   "event": "High Wind Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Cheyenne WY",
+   "areas": [
+    "Central Laramie Range and Southwest Platte County",
+    "South Laramie Range",
+    "South Laramie Range Foothills",
+    "North Snowy Range Foothills"
+   ],
+   "counties": [
+    "56001",
+    "56007",
+    "56021",
+    "56031"
+   ],
+   "sent": "2026-12-26T09:18:00Z",
+   "first_sent": "2026-12-26T09:18:00Z",
+   "onset": "2026-12-27T09:00:00Z",
+   "ends": "2026-12-28T03:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8b4ba6ff731a0701241558badb964401be65a876.003.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -105.7219,
+     41.6655
+    ],
+    [
+     -106.9332,
+     41.7036
+    ],
+    [
+     -104.6604,
+     41.2928
+    ],
+    [
+     -104.954,
+     42.1316
+    ]
+   ],
+   "lon": -105.567,
+   "lat": 41.698,
    "countries": [
     "US"
    ]
