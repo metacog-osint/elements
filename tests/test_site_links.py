@@ -43,7 +43,10 @@ class Policy(unittest.TestCase):
             self.assertEqual(pol["script-src"], ["'self'"], name)
             self.assertNotIn("unsafe-eval", m.group(1))
             self.assertNotIn("'unsafe-inline'", " ".join(pol["script-src"]))
-            self.assertEqual(pol["connect-src"], ["'self'", "https://cop.theintelligence.company"], name)
+            want = ["'self'", "https://cop.theintelligence.company"]
+            if name == "index.html":      # the space weather line reads Noisefloor's file
+                want.append("https://noisefloor.theintelligence.company")
+            self.assertEqual(pol["connect-src"], want, name)
             self.assertEqual(pol["base-uri"], ["'none'"], name)
             self.assertEqual(pol["form-action"], ["'none'"], name)
             self.assertLess(html.index(m.group(0)), html.index("<script"), f"{name}: the policy comes before any script")
@@ -57,6 +60,18 @@ class Policy(unittest.TestCase):
                 self.assertNotRegex(src.group(1), r"^(https?:)?//", f"{name}: a script from another site")
             self.assertNotRegex(html, r"<[^>]+\son[a-z]+\s*=", f"{name}: an inline event handler")
             self.assertNotIn("javascript:", html.lower())
+
+
+class SpaceWeatherLine(unittest.TestCase):
+    def test_overview_carries_the_shared_line_after_tic_time(self):
+        html = (SRC / "index.html").read_text(encoding="utf-8")
+        self.assertIn("data-tic-swx hidden", html)
+        self.assertNotIn('data-link="off"', html, "the link to Noisefloor stays on")
+        self.assertIn('href="tic-swx.css"', html)
+        self.assertLess(html.index('src="tic-time.js"'), html.index('src="tic-swx.js"'))
+        self.assertLess(html.index("data-tic-swx"), html.index('id="alerts"'), "above the hazard list")
+        self.assertRegex((SRC / "tic-swx.js").read_text(encoding="utf-8"), r"^/\*! tic-swx\.js v\d+\.\d+")
+        self.assertRegex((SRC / "tic-swx.css").read_text(encoding="utf-8"), r"^/\*! tic-swx\.css v\d+\.\d+")
 
 
 if __name__ == "__main__":

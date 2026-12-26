@@ -2,7 +2,7 @@
 <html lang="en" data-tic-layer="land">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://cop.theintelligence.company; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://cop.theintelligence.company https://noisefloor.theintelligence.company; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Elements: natural hazards as the authorities report them</title>
 <meta name="description" content="USGS earthquakes with PAGER impact alerts, GDACS multi-hazard alerts, NOAA hurricane center storms, European weather warnings from MeteoAlarm, Copernicus EMS disaster-mapping activations and NASA FIRMS fire detections on one map. A project of The Intelligence Company.">
@@ -11,9 +11,11 @@
 <link rel="stylesheet" href="tic-time.css">
 <link rel="stylesheet" href="tic-tabs.css">
 <link rel="stylesheet" href="tic-related.css">
+<link rel="stylesheet" href="tic-swx.css">
 <link rel="stylesheet" href="tic-shell.css">
 <link rel="stylesheet" href="tic-fold.css">
 <script src="tic-time.js"></script>
+<script src="tic-swx.js"></script>
 <script src="tic-area.js"></script>
 <script src="tic-tabs.js" defer></script>
 <script src="tic-fold.js" defer></script>
@@ -46,6 +48,7 @@
     <h1>Earthquakes, cyclones, weather warnings, floods, droughts, fires, disaster mapping and US nuclear reactor reports, as the issuing authorities report them.</h1>
     <p class="tic-reading" id="reading" aria-live="polite"></p>
     <div class="tiles tic-tiles" id="tiles" aria-live="polite"></div>
+    <p class="small" data-tic-swx hidden></p>
     <p class="lede">USGS earthquakes with their PAGER impact alert, checked against EMSC's catalogue, USGS volcano alerts,
       GDACS multi-hazard alerts, NOAA hurricane, weather-warning, severe-storm and tsunami products, European national
       weather services' warnings through MeteoAlarm, the US Drought Monitor, US wildfire incidents from NIFC, Copernicus
