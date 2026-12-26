@@ -5246,7 +5246,7 @@
    "id": "KMTR.FA.W.0003.2026",
    "event": "Flood Warning",
    "severity": "Severe",
-   "urgency": "Immediate",
+   "urgency": "Expected",
    "certainty": "Likely",
    "sender": "NWS San Francisco CA",
    "areas": [
@@ -5255,11 +5255,11 @@
    "counties": [
     "06097"
    ],
-   "sent": "2026-12-26T21:23:00Z",
+   "sent": "2026-12-26T22:10:00Z",
    "first_sent": "2026-12-26T19:40:00Z",
    "onset": "2026-12-26T19:40:00Z",
-   "ends": "2026-12-26T22:45:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e44707aa8c5eb9d459ed19b55141ac4e816f298d.001.1",
+   "ends": "2026-12-27T01:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0a4b0a907e6979233c7790eb34d2e192b49ebb99.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
@@ -8531,6 +8531,38 @@
    ]
   },
   {
+   "id": "KMFR.HW.A.0006.2026",
+   "event": "High Wind Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Medford OR",
+   "areas": [
+    "Central Siskiyou County"
+   ],
+   "counties": [
+    "06093"
+   ],
+   "sent": "2026-12-26T22:09:00Z",
+   "first_sent": "2026-12-26T22:09:00Z",
+   "onset": "2026-12-28T00:00:00Z",
+   "ends": "2026-12-28T21:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f7d2c62f7b1efb853b374cf162848810df48bd44.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -122.5333,
+     41.588
+    ]
+   ],
+   "lon": -122.533,
+   "lat": 41.588,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KSJT.FW.W.0003.2026",
    "event": "Red Flag Warning",
    "severity": "Severe",
@@ -8618,6 +8650,73 @@
    ],
    "lon": -100.071,
    "lat": 30.962,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KMFR.MA.W.0003.2026",
+   "event": "Special Marine Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS Medford OR",
+   "areas": [
+    "Coastal waters from Florence to Cape Blanco OR out 10 nm",
+    "Waters from Florence to Cape Blanco OR from 10 to 60 nm"
+   ],
+   "counties": [
+    "57350",
+    "57370"
+   ],
+   "sent": "2026-12-26T22:09:00Z",
+   "first_sent": "2026-12-26T22:09:00Z",
+   "onset": "2026-12-26T22:09:00Z",
+   "ends": "2026-12-26T22:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f8cba07f685147a6fdcc34de64f919df8a1e55f8.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -124.13,
+       43.54
+      ],
+      [
+       -124.23,
+       43.35
+      ],
+      [
+       -124.3,
+       43.28
+      ],
+      [
+       -124.31,
+       43.15
+      ],
+      [
+       -124.82,
+       42.85
+      ],
+      [
+       -124.21,
+       43.74
+      ],
+      [
+       -124.08,
+       43.83
+      ],
+      [
+       -124.13,
+       43.54
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [],
+   "lon": -124.276,
+   "lat": 43.41,
    "countries": [
     "US"
    ]
