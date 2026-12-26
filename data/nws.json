@@ -116,8 +116,8 @@
    "sender": "NWS Seattle WA",
    "areas": [
     "Lower Chehalis River Valley",
-    "Grays Harbor County Coast",
-    "Northern Washington Coast"
+    "Northern Washington Coast",
+    "Grays Harbor County Coast"
    ],
    "counties": [
     "53009",
@@ -1746,74 +1746,6 @@
    ]
   },
   {
-   "id": "KTAE.FL.W.0022.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Tallahassee FL",
-   "areas": [
-    "Gadsden, FL",
-    "Leon, FL"
-   ],
-   "counties": [
-    "12039",
-    "12073"
-   ],
-   "sent": "2026-12-26T14:34:00Z",
-   "first_sent": "2026-12-24T15:59:00Z",
-   "onset": "2026-12-25T01:12:00Z",
-   "ends": "2026-12-31T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.74b32e69ab29ca3c1748fc6f6996cc7d6e651449.002.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -84.22,
-       30.68
-      ],
-      [
-       -84.36,
-       30.56
-      ],
-      [
-       -84.39,
-       30.58
-      ],
-      [
-       -84.33,
-       30.64
-      ],
-      [
-       -84.32,
-       30.69
-      ],
-      [
-       -84.22,
-       30.68
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -84.6126,
-     30.5787
-    ],
-    [
-     -84.2778,
-     30.4593
-    ]
-   ],
-   "lon": -84.307,
-   "lat": 30.638,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KTAE.FL.W.0028.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -1887,6 +1819,74 @@
    ],
    "lon": -84.653,
    "lat": 30.249,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KTAE.FL.W.0022.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Tallahassee FL",
+   "areas": [
+    "Gadsden, FL",
+    "Leon, FL"
+   ],
+   "counties": [
+    "12039",
+    "12073"
+   ],
+   "sent": "2026-12-26T14:34:00Z",
+   "first_sent": "2026-12-24T15:59:00Z",
+   "onset": "2026-12-25T01:12:00Z",
+   "ends": "2026-12-31T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.74b32e69ab29ca3c1748fc6f6996cc7d6e651449.002.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -84.22,
+       30.68
+      ],
+      [
+       -84.36,
+       30.56
+      ],
+      [
+       -84.39,
+       30.58
+      ],
+      [
+       -84.33,
+       30.64
+      ],
+      [
+       -84.32,
+       30.69
+      ],
+      [
+       -84.22,
+       30.68
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -84.6126,
+     30.5787
+    ],
+    [
+     -84.2778,
+     30.4593
+    ]
+   ],
+   "lon": -84.307,
+   "lat": 30.638,
    "countries": [
     "US"
    ]
@@ -3817,66 +3817,6 @@
    ]
   },
   {
-   "id": "KBOX.FL.W.0020.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Boston/Norton MA",
-   "areas": [
-    "Hartford, CT",
-    "Hampden, MA"
-   ],
-   "counties": [
-    "09003",
-    "25013"
-   ],
-   "sent": "2026-12-26T17:06:00Z",
-   "first_sent": "2026-12-23T17:31:00Z",
-   "onset": "2026-12-29T11:00:00Z",
-   "ends": "2026-12-27T06:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.83d7865aa5b88ad483b8684b8f8c0b65ab2c00ac.002.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -72.73,
-       41.8
-      ],
-      [
-       -72.7,
-       42.04
-      ],
-      [
-       -72.61,
-       42.03
-      ],
-      [
-       -72.51,
-       42.04
-      ],
-      [
-       -72.73,
-       41.8
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -72.6356,
-     42.1362
-    ]
-   ],
-   "lon": -72.656,
-   "lat": 41.942,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KBOX.FL.W.0024.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -3936,6 +3876,66 @@
    ],
    "lon": -71.064,
    "lat": 41.874,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KBOX.FL.W.0020.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Boston/Norton MA",
+   "areas": [
+    "Hartford, CT",
+    "Hampden, MA"
+   ],
+   "counties": [
+    "09003",
+    "25013"
+   ],
+   "sent": "2026-12-26T17:06:00Z",
+   "first_sent": "2026-12-23T17:31:00Z",
+   "onset": "2026-12-29T11:00:00Z",
+   "ends": "2026-12-27T06:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.83d7865aa5b88ad483b8684b8f8c0b65ab2c00ac.002.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -72.73,
+       41.8
+      ],
+      [
+       -72.7,
+       42.04
+      ],
+      [
+       -72.61,
+       42.03
+      ],
+      [
+       -72.51,
+       42.04
+      ],
+      [
+       -72.73,
+       41.8
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -72.6356,
+     42.1362
+    ]
+   ],
+   "lon": -72.656,
+   "lat": 41.942,
    "countries": [
     "US"
    ]
@@ -5043,120 +5043,6 @@
    ]
   },
   {
-   "id": "KMTR.FA.W.0003.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS San Francisco CA",
-   "areas": [
-    "Sonoma, CA"
-   ],
-   "counties": [
-    "06097"
-   ],
-   "sent": "2026-12-26T19:40:00Z",
-   "first_sent": "2026-12-26T19:40:00Z",
-   "onset": "2026-12-26T19:40:00Z",
-   "ends": "2026-12-26T22:45:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b63ba95029a333261e4e6897aa2bf6711b3608b0.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -122.84,
-       38.58
-      ],
-      [
-       -122.8,
-       38.56
-      ],
-      [
-       -122.73,
-       38.5
-      ],
-      [
-       -122.78,
-       38.45
-      ],
-      [
-       -122.71,
-       38.37
-      ],
-      [
-       -122.69,
-       38.32
-      ],
-      [
-       -122.7,
-       38.32
-      ],
-      [
-       -122.78,
-       38.36
-      ],
-      [
-       -122.81,
-       38.39
-      ],
-      [
-       -122.82,
-       38.41
-      ],
-      [
-       -122.85,
-       38.43
-      ],
-      [
-       -122.87,
-       38.43
-      ],
-      [
-       -122.92,
-       38.48
-      ],
-      [
-       -122.93,
-       38.51
-      ],
-      [
-       -122.9,
-       38.51
-      ],
-      [
-       -122.88,
-       38.52
-      ],
-      [
-       -122.87,
-       38.52
-      ],
-      [
-       -122.87,
-       38.58
-      ],
-      [
-       -122.84,
-       38.58
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -122.9261,
-     38.5252
-    ]
-   ],
-   "lon": -122.821,
-   "lat": 38.464,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KPHI.FL.W.0015.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -5540,6 +5426,120 @@
    ],
    "lon": -75.45,
    "lat": 38.234,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KMTR.FA.W.0003.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS San Francisco CA",
+   "areas": [
+    "Sonoma, CA"
+   ],
+   "counties": [
+    "06097"
+   ],
+   "sent": "2026-12-26T20:22:00Z",
+   "first_sent": "2026-12-26T19:40:00Z",
+   "onset": "2026-12-26T19:40:00Z",
+   "ends": "2026-12-26T22:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cb95d691604af326909ec0f5f3a4c82318d8b20e.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.84,
+       38.58
+      ],
+      [
+       -122.8,
+       38.56
+      ],
+      [
+       -122.73,
+       38.5
+      ],
+      [
+       -122.78,
+       38.45
+      ],
+      [
+       -122.71,
+       38.37
+      ],
+      [
+       -122.69,
+       38.32
+      ],
+      [
+       -122.7,
+       38.32
+      ],
+      [
+       -122.78,
+       38.36
+      ],
+      [
+       -122.81,
+       38.39
+      ],
+      [
+       -122.82,
+       38.41
+      ],
+      [
+       -122.85,
+       38.43
+      ],
+      [
+       -122.87,
+       38.43
+      ],
+      [
+       -122.92,
+       38.48
+      ],
+      [
+       -122.93,
+       38.51
+      ],
+      [
+       -122.9,
+       38.51
+      ],
+      [
+       -122.88,
+       38.52
+      ],
+      [
+       -122.87,
+       38.52
+      ],
+      [
+       -122.87,
+       38.58
+      ],
+      [
+       -122.84,
+       38.58
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -122.9261,
+     38.5252
+    ]
+   ],
+   "lon": -122.821,
+   "lat": 38.464,
    "countries": [
     "US"
    ]
@@ -7845,6 +7845,56 @@
    ]
   },
   {
+   "id": "KCYS.HW.W.0054.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Cheyenne WY",
+   "areas": [
+    "Central Laramie Range and Southwest Platte County",
+    "North Snowy Range Foothills",
+    "South Laramie Range",
+    "South Laramie Range Foothills"
+   ],
+   "counties": [
+    "56001",
+    "56007",
+    "56021",
+    "56031"
+   ],
+   "sent": "2026-12-26T20:13:00Z",
+   "first_sent": "2026-12-26T20:13:00Z",
+   "onset": "2026-12-27T09:00:00Z",
+   "ends": "2026-12-28T08:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.148ed8251bd608752d10dc043b0b1e938654e262.001.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -105.7219,
+     41.6655
+    ],
+    [
+     -106.9332,
+     41.7036
+    ],
+    [
+     -104.6604,
+     41.2928
+    ],
+    [
+     -104.954,
+     42.1316
+    ]
+   ],
+   "lon": -105.567,
+   "lat": 41.698,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KLWX.HW.A.0003.2026",
    "event": "High Wind Watch",
    "severity": "Severe",
@@ -8669,51 +8719,106 @@
    ]
   },
   {
-   "id": "KCYS.HW.A.0060.2026",
-   "event": "High Wind Watch",
+   "id": "KMTR.MA.W.0038.2026",
+   "event": "Special Marine Warning",
    "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Cheyenne WY",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS San Francisco CA",
    "areas": [
-    "Central Laramie Range and Southwest Platte County",
-    "North Snowy Range Foothills",
-    "South Laramie Range",
-    "South Laramie Range Foothills"
+    "Coastal Waters from Point Reyes to Pigeon Point California out to 10 nm",
+    "Coastal Waters from Pigeon Point to Point Pinos California out to 10 nm",
+    "Waters from Pigeon Point to Point Pinos 10-60 NM"
    ],
    "counties": [
-    "56001",
-    "56007",
-    "56021",
-    "56031"
+    "57545",
+    "57560",
+    "57575"
    ],
-   "sent": "2026-12-26T19:03:00Z",
-   "first_sent": "2026-12-26T09:18:00Z",
-   "onset": "2026-12-27T09:00:00Z",
-   "ends": "2026-12-28T03:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7688f66f832060af0c145e2883bbf986bdc968ca.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -105.7219,
-     41.6655
-    ],
-    [
-     -106.9332,
-     41.7036
-    ],
-    [
-     -104.6604,
-     41.2928
-    ],
-    [
-     -104.954,
-     42.1316
+   "sent": "2026-12-26T20:08:00Z",
+   "first_sent": "2026-12-26T20:08:00Z",
+   "onset": "2026-12-26T20:08:00Z",
+   "ends": "2026-12-26T20:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b7e57161b58f6d366c45bad65776ece36fb883ba.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.85,
+       36.62
+      ],
+      [
+       -122.89,
+       36.97
+      ],
+      [
+       -122.69,
+       37.2
+      ],
+      [
+       -122.63,
+       37.2
+      ],
+      [
+       -122.64,
+       37.26
+      ],
+      [
+       -122.46,
+       37.46
+      ],
+      [
+       -122.4,
+       37.35
+      ],
+      [
+       -122.41,
+       37.27
+      ],
+      [
+       -122.4,
+       37.25
+      ],
+      [
+       -122.42,
+       37.24
+      ],
+      [
+       -122.41,
+       37.2
+      ],
+      [
+       -122.35,
+       37.18
+      ],
+      [
+       -122.32,
+       37.12
+      ],
+      [
+       -122.29,
+       37.12
+      ],
+      [
+       -122.26,
+       37.08
+      ],
+      [
+       -122.76,
+       36.62
+      ],
+      [
+       -122.85,
+       36.62
+      ]
+     ]
     ]
-   ],
-   "lon": -105.567,
-   "lat": 41.698,
+   },
+   "vtec": true,
+   "points": [],
+   "lon": -122.531,
+   "lat": 37.104,
    "countries": [
     "US"
    ]
@@ -8985,8 +9090,8 @@
     "Vineyard Sound",
     "Buzzards Bay",
     "Coastal Waters extending out to 25 NM South of Marthas Vineyard and Nantucket",
-    "Massachusetts Bay and Ipswich Bay",
     "Narragansett Bay",
+    "Massachusetts Bay and Ipswich Bay",
     "Rhode Island Sound",
     "Coastal waters from Provincetown MA to Chatham MA to Nantucket MA out 20 NM",
     "Block Island Sound",
@@ -9128,11 +9233,11 @@
    "certainty": "Possible",
    "sender": "NWS Caribou ME",
    "areas": [
-    "Waters from Eastport ME to Schoodic Point ME from 25 to 60 NM or the Hague Line",
-    "Waters from Schoodic Point ME to Stonington ME from 25 to 60 NM",
     "Coastal Waters from Eastport, ME to Schoodic Point, ME out 25 NM",
     "Coastal Waters from Schoodic Point, ME to Stonington, ME out 25 NM",
-    "Intra Coastal Waters from Schoodic Point, ME to Stonington, ME"
+    "Intra Coastal Waters from Schoodic Point, ME to Stonington, ME",
+    "Waters from Eastport ME to Schoodic Point ME from 25 to 60 NM or the Hague Line",
+    "Waters from Schoodic Point ME to Stonington ME from 25 to 60 NM"
    ],
    "counties": [
     "73050",
@@ -9145,7 +9250,7 @@
    "first_sent": "2026-12-26T19:25:00Z",
    "onset": "2026-12-28T18:00:00Z",
    "ends": "2026-12-29T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e8bb3718d65eccc73c3ba9319f9f69a408f90579.002.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e8bb3718d65eccc73c3ba9319f9f69a408f90579.001.3",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -9675,10 +9780,10 @@
    "certainty": "Possible",
    "sender": "NWS Binghamton NY",
    "areas": [
-    "Otsego",
-    "Delaware",
     "Bradford",
-    "Wyoming"
+    "Wyoming",
+    "Otsego",
+    "Delaware"
    ],
    "counties": [
     "36025",
@@ -9690,7 +9795,7 @@
    "first_sent": "2026-12-26T07:02:00Z",
    "onset": "2026-12-28T06:00:00Z",
    "ends": "2026-12-29T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.edcf2607981826673c870c7ec9bdab1fe8b3ba2d.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.edcf2607981826673c870c7ec9bdab1fe8b3ba2d.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -9933,6 +10038,44 @@
    ],
    "lon": -79.427,
    "lat": 37.805,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAJK.WS.A.0015.2026",
+   "event": "Winter Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Juneau AK",
+   "areas": [
+    "Municipality of Skagway",
+    "Haines Borough and Klukwan"
+   ],
+   "counties": [
+    "02100",
+    "02230"
+   ],
+   "sent": "2026-12-26T20:24:00Z",
+   "first_sent": "2026-12-26T20:24:00Z",
+   "onset": "2026-12-28T06:00:00Z",
+   "ends": "2026-12-29T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.786e9755409fd3d6186f9e9c676ae7e725157040.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -135.5758,
+     59.0984
+    ],
+    [
+     -135.3383,
+     59.5604
+    ]
+   ],
+   "lon": -135.457,
+   "lat": 59.329,
    "countries": [
     "US"
    ]
