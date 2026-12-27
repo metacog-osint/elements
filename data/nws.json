@@ -152,6 +152,85 @@
    ]
   },
   {
+   "id": "KPHI.CF.W.0006.2026",
+   "event": "Coastal Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Mount Holly NJ",
+   "areas": [
+    "Middlesex",
+    "Western Monmouth",
+    "Eastern Monmouth",
+    "Ocean",
+    "Coastal Ocean",
+    "Atlantic",
+    "Cape May",
+    "Atlantic Coastal Cape May",
+    "Coastal Atlantic",
+    "Southeastern Burlington",
+    "Kent",
+    "Inland Sussex",
+    "Delaware Beaches"
+   ],
+   "counties": [
+    "10001",
+    "10005",
+    "34001",
+    "34005",
+    "34009",
+    "34023",
+    "34025",
+    "34029"
+   ],
+   "sent": "2026-12-27T19:57:00Z",
+   "first_sent": "2026-12-27T19:57:00Z",
+   "onset": "2026-12-28T14:00:00Z",
+   "ends": "2026-12-28T22:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e6c633aaa71bff8daaba05254fc723a4c1c8eeda.001.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -75.503,
+     39.0971
+    ],
+    [
+     -75.337,
+     38.6732
+    ],
+    [
+     -74.6338,
+     39.4694
+    ],
+    [
+     -74.663,
+     39.8758
+    ],
+    [
+     -74.8464,
+     39.0858
+    ],
+    [
+     -74.4074,
+     40.4396
+    ],
+    [
+     -74.1524,
+     40.287
+    ],
+    [
+     -74.2589,
+     39.8657
+    ]
+   ],
+   "lon": -74.725,
+   "lat": 39.599,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KSEW.FL.W.0044.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -3340,74 +3419,6 @@
    ]
   },
   {
-   "id": "KCHS.FL.W.0004.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Charleston SC",
-   "areas": [
-    "Tattnall, GA",
-    "Toombs, GA"
-   ],
-   "counties": [
-    "13267",
-    "13279"
-   ],
-   "sent": "2026-12-27T16:33:00Z",
-   "first_sent": "2026-12-23T14:59:00Z",
-   "onset": "2026-12-24T11:33:00Z",
-   "ends": "2026-12-28T16:45:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2fe2733eb02e668a8303bcd252f018fcc63561da.002.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -82.25,
-       32.16
-      ],
-      [
-       -82.17,
-       32.17
-      ],
-      [
-       -82.12,
-       32.05
-      ],
-      [
-       -82.07,
-       31.9
-      ],
-      [
-       -82.17,
-       31.92
-      ],
-      [
-       -82.25,
-       32.16
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -82.0592,
-     32.0438
-    ],
-    [
-     -82.3306,
-     32.1178
-    ]
-   ],
-   "lon": -82.172,
-   "lat": 32.06,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KCHS.FL.W.0006.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -3481,6 +3492,74 @@
    ],
    "lon": -82.147,
    "lat": 32.8,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KCHS.FL.W.0004.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Charleston SC",
+   "areas": [
+    "Tattnall, GA",
+    "Toombs, GA"
+   ],
+   "counties": [
+    "13267",
+    "13279"
+   ],
+   "sent": "2026-12-27T16:33:00Z",
+   "first_sent": "2026-12-23T14:59:00Z",
+   "onset": "2026-12-24T11:33:00Z",
+   "ends": "2026-12-28T16:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2fe2733eb02e668a8303bcd252f018fcc63561da.002.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -82.25,
+       32.16
+      ],
+      [
+       -82.17,
+       32.17
+      ],
+      [
+       -82.12,
+       32.05
+      ],
+      [
+       -82.07,
+       31.9
+      ],
+      [
+       -82.17,
+       31.92
+      ],
+      [
+       -82.25,
+       32.16
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -82.0592,
+     32.0438
+    ],
+    [
+     -82.3306,
+     32.1178
+    ]
+   ],
+   "lon": -82.172,
+   "lat": 32.06,
    "countries": [
     "US"
    ]
@@ -3564,72 +3643,6 @@
    ]
   },
   {
-   "id": "KILM.FL.W.0002.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Wilmington NC",
-   "areas": [
-    "Robeson, NC"
-   ],
-   "counties": [
-    "37155"
-   ],
-   "sent": "2026-12-27T16:37:00Z",
-   "first_sent": "2026-12-27T16:37:00Z",
-   "onset": "2026-12-27T16:37:00Z",
-   "ends": "2026-12-28T03:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a273f0852081c3a09c2745f1184d85e1d1c79930.003.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -79.16,
-       34.67
-      ],
-      [
-       -79.03,
-       34.68
-      ],
-      [
-       -78.91,
-       34.57
-      ],
-      [
-       -78.99,
-       34.52
-      ],
-      [
-       -79.08,
-       34.59
-      ],
-      [
-       -79.15,
-       34.58
-      ],
-      [
-       -79.16,
-       34.67
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -79.1009,
-     34.6392
-    ]
-   ],
-   "lon": -79.069,
-   "lat": 34.611,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KILM.FL.W.0004.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -3691,6 +3704,72 @@
    ],
    "lon": -77.876,
    "lat": 34.603,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KILM.FL.W.0002.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Wilmington NC",
+   "areas": [
+    "Robeson, NC"
+   ],
+   "counties": [
+    "37155"
+   ],
+   "sent": "2026-12-27T16:37:00Z",
+   "first_sent": "2026-12-27T16:37:00Z",
+   "onset": "2026-12-27T16:37:00Z",
+   "ends": "2026-12-28T03:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a273f0852081c3a09c2745f1184d85e1d1c79930.003.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -79.16,
+       34.67
+      ],
+      [
+       -79.03,
+       34.68
+      ],
+      [
+       -78.91,
+       34.57
+      ],
+      [
+       -78.99,
+       34.52
+      ],
+      [
+       -79.08,
+       34.59
+      ],
+      [
+       -79.15,
+       34.58
+      ],
+      [
+       -79.16,
+       34.67
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -79.1009,
+     34.6392
+    ]
+   ],
+   "lon": -79.069,
+   "lat": 34.611,
    "countries": [
     "US"
    ]
@@ -7831,70 +7910,6 @@
    ]
   },
   {
-   "id": "KHNX.HW.A.0004.2026",
-   "event": "High Wind Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Hanford CA",
-   "areas": [
-    "Los Banos - Dos Palos",
-    "Merced - Madera - Mendota",
-    "Planada - Le Grand - Snelling",
-    "West Side of Fresno and Kings Counties",
-    "West Side Mountains north of 198",
-    "Coalinga - Avenal",
-    "West Side Mountains South of 198",
-    "Mariposa Madera Foothills"
-   ],
-   "counties": [
-    "06019",
-    "06029",
-    "06031",
-    "06039",
-    "06043",
-    "06047"
-   ],
-   "sent": "2026-12-27T17:42:00Z",
-   "first_sent": "2026-12-27T09:21:00Z",
-   "onset": "2026-12-29T21:00:00Z",
-   "ends": "2026-12-31T03:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.de2c81bc19e29a7017bc72f75bd3350e2856b5bc.001.3",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -119.655,
-     36.761
-    ],
-    [
-     -118.7295,
-     35.3466
-    ],
-    [
-     -119.8155,
-     36.0725
-    ],
-    [
-     -119.7498,
-     37.2098
-    ],
-    [
-     -119.9117,
-     37.5743
-    ],
-    [
-     -120.7228,
-     37.1948
-    ]
-   ],
-   "lon": -119.764,
-   "lat": 36.693,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KCAR.HW.A.0003.2026",
    "event": "High Wind Watch",
    "severity": "Severe",
@@ -8041,6 +8056,70 @@
    ]
   },
   {
+   "id": "KHNX.HW.A.0004.2026",
+   "event": "High Wind Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Hanford CA",
+   "areas": [
+    "Los Banos - Dos Palos",
+    "Merced - Madera - Mendota",
+    "Planada - Le Grand - Snelling",
+    "West Side of Fresno and Kings Counties",
+    "West Side Mountains north of 198",
+    "Coalinga - Avenal",
+    "West Side Mountains South of 198",
+    "Mariposa Madera Foothills"
+   ],
+   "counties": [
+    "06019",
+    "06029",
+    "06031",
+    "06039",
+    "06043",
+    "06047"
+   ],
+   "sent": "2026-12-27T19:55:00Z",
+   "first_sent": "2026-12-27T09:21:00Z",
+   "onset": "2026-12-29T21:00:00Z",
+   "ends": "2026-12-31T03:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d062c4c281fa2b29fced6553c5965c7a3ed76e3c.001.3",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -119.655,
+     36.761
+    ],
+    [
+     -118.7295,
+     35.3466
+    ],
+    [
+     -119.8155,
+     36.0725
+    ],
+    [
+     -119.7498,
+     37.2098
+    ],
+    [
+     -119.9117,
+     37.5743
+    ],
+    [
+     -120.7228,
+     37.1948
+    ]
+   ],
+   "lon": -119.764,
+   "lat": 36.693,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "PHFO.FW.W.0003.2026",
    "event": "Red Flag Warning",
    "severity": "Severe",
@@ -8176,6 +8255,59 @@
    "points": [],
    "lon": -79.32,
    "lat": 32.105,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KKEY.MA.W.0442.2026",
+   "event": "Special Marine Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS Key West FL",
+   "areas": [
+    "Straits of Florida from west end of Seven Mile Bridge to south of Halfmoon Shoal 20 to 60 NM out"
+   ],
+   "counties": [
+    "77074"
+   ],
+   "sent": "2026-12-27T19:51:00Z",
+   "first_sent": "2026-12-27T19:51:00Z",
+   "onset": "2026-12-27T19:51:00Z",
+   "ends": "2026-12-27T20:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4fcd21f20d41655db60ad76eebf345d330bb32a2.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -82.41,
+       23.62
+      ],
+      [
+       -82.41,
+       23.85
+      ],
+      [
+       -82.08,
+       23.91
+      ],
+      [
+       -82.06,
+       23.6
+      ],
+      [
+       -82.41,
+       23.62
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [],
+   "lon": -82.274,
+   "lat": 23.72,
    "countries": [
     "US"
    ]
@@ -8493,12 +8625,12 @@
    "certainty": "Observed",
    "sender": "NWS Mount Holly NJ",
    "areas": [
+    "Delaware Bay waters north of East Point NJ to Slaughter Beach DE",
+    "Delaware Bay waters south of East Point NJ to Slaughter Beach DE",
     "Coastal waters from Sandy Hook to Manasquan Inlet NJ out 20 NM",
     "Coastal waters from Manasquan Inlet to Little Egg Inlet NJ out 20 NM",
     "Coastal waters from Little Egg Inlet to Great Egg Inlet NJ out 20 NM",
     "Coastal waters from Great Egg Inlet to Cape May NJ out 20 NM",
-    "Delaware Bay waters north of East Point NJ to Slaughter Beach DE",
-    "Delaware Bay waters south of East Point NJ to Slaughter Beach DE",
     "Coastal waters from Cape May NJ to Cape Henlopen DE out 20 NM",
     "Coastal waters from Cape Henlopen to Fenwick Island DE out 20 NM",
     "Waters from Sandy Hook NJ to Manasquan Inlet NJ from 20 to 40 NM",
@@ -8526,7 +8658,7 @@
    "first_sent": "2026-12-27T07:28:00Z",
    "onset": "2026-12-28T06:00:00Z",
    "ends": "2026-12-29T05:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.27ef5ddb8f5f3b1bc641f9ae783ec6ca020490b0.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.27ef5ddb8f5f3b1bc641f9ae783ec6ca020490b0.003.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -9287,10 +9419,10 @@
    "certainty": "Possible",
    "sender": "NWS Sacramento CA",
    "areas": [
+    "Lassen Volcanic National Park",
     "Burney Basin",
     "Tehama County Coast Range Above 3000 ft",
     "Glenn and Colusa County Coast Range Above 3000 ft",
-    "Lassen Volcanic National Park",
     "Western Shasta County Mountains Above 3000 ft",
     "Eastern Shasta County Mountains and Southern Cascades Above 3000 ft",
     "Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft",
@@ -9319,7 +9451,7 @@
    "first_sent": "2026-12-27T17:32:00Z",
    "onset": "2026-12-29T12:00:00Z",
    "ends": "2027-01-02T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8550788df3e09e41ae0d4d366ae69c9548af0be1.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8550788df3e09e41ae0d4d366ae69c9548af0be1.004.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -9525,6 +9657,109 @@
    ],
    "lon": -119.465,
    "lat": 36.857,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KREV.WS.A.0010.2026",
+   "event": "Winter Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Reno NV",
+   "areas": [
+    "Greater Lake Tahoe Area",
+    "Greater Lake Tahoe Area",
+    "Mono",
+    "Greater Reno-Carson City-Minden Area",
+    "Surprise Valley California",
+    "Northern Washoe County",
+    "Lassen-Eastern Plumas-Eastern Sierra Counties"
+   ],
+   "counties": [
+    "06003",
+    "06017",
+    "06035",
+    "06049",
+    "06051",
+    "06057",
+    "06061",
+    "06063",
+    "06091",
+    "32005",
+    "32019",
+    "32029",
+    "32031",
+    "32510"
+   ],
+   "sent": "2026-12-27T19:55:00Z",
+   "first_sent": "2026-12-27T19:55:00Z",
+   "onset": "2026-12-29T18:00:00Z",
+   "ends": "2027-01-02T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b8022292b1e7df18ede9d121950503ccebe526c2.001.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -119.7984,
+     38.6218
+    ],
+    [
+     -120.5342,
+     38.7856
+    ],
+    [
+     -120.6212,
+     40.7153
+    ],
+    [
+     -120.7184,
+     41.5929
+    ],
+    [
+     -118.8752,
+     37.9158
+    ],
+    [
+     -120.7713,
+     39.2975
+    ],
+    [
+     -120.7227,
+     39.062
+    ],
+    [
+     -120.8244,
+     39.9923
+    ],
+    [
+     -120.522,
+     39.5769
+    ],
+    [
+     -119.609,
+     38.9051
+    ],
+    [
+     -119.1974,
+     39.0222
+    ],
+    [
+     -119.5246,
+     39.4384
+    ],
+    [
+     -119.6633,
+     40.7313
+    ],
+    [
+     -119.7474,
+     39.1531
+    ]
+   ],
+   "lon": -120.081,
+   "lat": 39.486,
    "countries": [
     "US"
    ]
