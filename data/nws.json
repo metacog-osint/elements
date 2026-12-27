@@ -589,6 +589,64 @@
    ]
   },
   {
+   "id": "KBOX.FL.W.0025.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Boston/Norton MA",
+   "areas": [
+    "Washington, RI"
+   ],
+   "counties": [
+    "44009"
+   ],
+   "sent": "2026-12-26T23:40:00Z",
+   "first_sent": "2026-12-23T17:34:00Z",
+   "onset": "2026-12-25T03:16:00Z",
+   "ends": "2026-12-27T11:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.652df9586e3140dc6e24aae38940af314ae1f699.003.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -71.76,
+       41.43
+      ],
+      [
+       -71.74,
+       41.6
+      ],
+      [
+       -71.63,
+       41.6
+      ],
+      [
+       -71.64,
+       41.44
+      ],
+      [
+       -71.76,
+       41.43
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -71.6203,
+     41.3968
+    ]
+   ],
+   "lon": -71.706,
+   "lat": 41.5,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KBOX.FL.W.0020.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -644,64 +702,6 @@
    ],
    "lon": -72.656,
    "lat": 41.942,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KBOX.FL.W.0025.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Boston/Norton MA",
-   "areas": [
-    "Washington, RI"
-   ],
-   "counties": [
-    "44009"
-   ],
-   "sent": "2026-12-26T23:40:00Z",
-   "first_sent": "2026-12-23T17:34:00Z",
-   "onset": "2026-12-25T03:16:00Z",
-   "ends": "2026-12-27T11:45:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.652df9586e3140dc6e24aae38940af314ae1f699.003.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -71.76,
-       41.43
-      ],
-      [
-       -71.74,
-       41.6
-      ],
-      [
-       -71.63,
-       41.6
-      ],
-      [
-       -71.64,
-       41.44
-      ],
-      [
-       -71.76,
-       41.43
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -71.6203,
-     41.3968
-    ]
-   ],
-   "lon": -71.706,
-   "lat": 41.5,
    "countries": [
     "US"
    ]
@@ -6109,160 +6109,6 @@
    ]
   },
   {
-   "id": "KBOX.FA.A.0008.2026",
-   "event": "Flood Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Boston/Norton MA",
-   "areas": [
-    "Bristol",
-    "Hartford",
-    "Tolland",
-    "Windham",
-    "Western Franklin",
-    "Eastern Franklin",
-    "Northern Worcester",
-    "Central Middlesex County",
-    "Western Essex",
-    "Eastern Essex",
-    "Western Hampshire",
-    "Western Hampden",
-    "Eastern Hampshire",
-    "Eastern Hampden",
-    "Southern Worcester",
-    "Western Norfolk",
-    "Southeast Middlesex",
-    "Suffolk",
-    "Eastern Norfolk",
-    "Northern Bristol",
-    "Western Plymouth",
-    "Eastern Plymouth",
-    "Southern Bristol",
-    "Southern Plymouth",
-    "Barnstable",
-    "Dukes",
-    "Nantucket",
-    "Northwest Middlesex County",
-    "Northwest Providence",
-    "Southeast Providence",
-    "Western Kent",
-    "Eastern Kent",
-    "Washington",
-    "Newport",
-    "Block Island"
-   ],
-   "counties": [
-    "09003",
-    "09013",
-    "09015",
-    "25001",
-    "25005",
-    "25007",
-    "25009",
-    "25011",
-    "25013",
-    "25015",
-    "25017",
-    "25019",
-    "25021",
-    "25023",
-    "25025",
-    "25027",
-    "44001",
-    "44003",
-    "44005",
-    "44007",
-    "44009"
-   ],
-   "sent": "2026-12-27T00:54:00Z",
-   "first_sent": "2026-12-26T05:25:00Z",
-   "onset": "2026-12-28T11:00:00Z",
-   "ends": "2026-12-29T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f732dfc2a37b4951465ae51a177579aa9d714cec.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -70.1648,
-     41.7061
-    ],
-    [
-     -71.0889,
-     41.7486
-    ],
-    [
-     -70.7015,
-     41.381
-    ],
-    [
-     -70.8649,
-     42.6427
-    ],
-    [
-     -72.5918,
-     42.5845
-    ],
-    [
-     -72.6356,
-     42.1362
-    ],
-    [
-     -72.6637,
-     42.3395
-    ],
-    [
-     -71.3949,
-     42.4817
-    ],
-    [
-     -70.1022,
-     41.2934
-    ],
-    [
-     -71.1811,
-     42.1717
-    ],
-    [
-     -70.7419,
-     41.9872
-    ],
-    [
-     -71.0183,
-     42.3386
-    ],
-    [
-     -71.9403,
-     42.3117
-    ],
-    [
-     -71.2867,
-     41.7068
-    ],
-    [
-     -71.5803,
-     41.6751
-    ],
-    [
-     -71.2831,
-     41.501
-    ],
-    [
-     -71.5786,
-     41.8698
-    ],
-    [
-     -71.6203,
-     41.3968
-    ]
-   ],
-   "lon": -71.358,
-   "lat": 41.96,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KLWX.FA.A.0020.2026",
    "event": "Flood Watch",
    "severity": "Severe",
@@ -6843,6 +6689,160 @@
    ]
   },
   {
+   "id": "KBOX.FA.A.0008.2026",
+   "event": "Flood Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Boston/Norton MA",
+   "areas": [
+    "Hartford",
+    "Tolland",
+    "Windham",
+    "Western Franklin",
+    "Eastern Franklin",
+    "Northern Worcester",
+    "Central Middlesex County",
+    "Western Essex",
+    "Eastern Essex",
+    "Western Hampshire",
+    "Western Hampden",
+    "Eastern Hampshire",
+    "Eastern Hampden",
+    "Southern Worcester",
+    "Western Norfolk",
+    "Southeast Middlesex",
+    "Suffolk",
+    "Eastern Norfolk",
+    "Northern Bristol",
+    "Western Plymouth",
+    "Eastern Plymouth",
+    "Southern Bristol",
+    "Southern Plymouth",
+    "Barnstable",
+    "Dukes",
+    "Nantucket",
+    "Northwest Middlesex County",
+    "Northwest Providence",
+    "Southeast Providence",
+    "Western Kent",
+    "Eastern Kent",
+    "Washington",
+    "Newport",
+    "Block Island",
+    "Bristol"
+   ],
+   "counties": [
+    "09003",
+    "09013",
+    "09015",
+    "25001",
+    "25005",
+    "25007",
+    "25009",
+    "25011",
+    "25013",
+    "25015",
+    "25017",
+    "25019",
+    "25021",
+    "25023",
+    "25025",
+    "25027",
+    "44001",
+    "44003",
+    "44005",
+    "44007",
+    "44009"
+   ],
+   "sent": "2026-12-27T05:01:00Z",
+   "first_sent": "2026-12-26T05:25:00Z",
+   "onset": "2026-12-28T11:00:00Z",
+   "ends": "2026-12-29T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.24d088b2d7452b058e3123fd4fcec31b1d663384.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -70.1648,
+     41.7061
+    ],
+    [
+     -71.0889,
+     41.7486
+    ],
+    [
+     -70.7015,
+     41.381
+    ],
+    [
+     -70.8649,
+     42.6427
+    ],
+    [
+     -72.5918,
+     42.5845
+    ],
+    [
+     -72.6356,
+     42.1362
+    ],
+    [
+     -72.6637,
+     42.3395
+    ],
+    [
+     -71.3949,
+     42.4817
+    ],
+    [
+     -70.1022,
+     41.2934
+    ],
+    [
+     -71.1811,
+     42.1717
+    ],
+    [
+     -70.7419,
+     41.9872
+    ],
+    [
+     -71.0183,
+     42.3386
+    ],
+    [
+     -71.9403,
+     42.3117
+    ],
+    [
+     -71.2867,
+     41.7068
+    ],
+    [
+     -71.5803,
+     41.6751
+    ],
+    [
+     -71.2831,
+     41.501
+    ],
+    [
+     -71.5786,
+     41.8698
+    ],
+    [
+     -71.6203,
+     41.3968
+    ]
+   ],
+   "lon": -71.358,
+   "lat": 41.96,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "PAFC.UP.W.8422.2026",
    "event": "Heavy Freezing Spray Warning",
    "severity": "Severe",
@@ -7115,11 +7115,11 @@
    ]
   },
   {
-   "id": "KBOX.HW.A.0006.2026",
-   "event": "High Wind Watch",
+   "id": "KBOX.HW.W.0009.2026",
+   "event": "High Wind Warning",
    "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
+   "urgency": "Expected",
+   "certainty": "Likely",
    "sender": "NWS Boston/Norton MA",
    "areas": [
     "Eastern Essex",
@@ -7130,62 +7130,24 @@
     "Barnstable",
     "Dukes",
     "Nantucket",
-    "Block Island",
-    "Hartford",
-    "Tolland",
-    "Windham",
-    "Western Franklin",
-    "Eastern Franklin",
-    "Northern Worcester",
-    "Central Middlesex County",
-    "Western Essex",
-    "Western Hampshire",
-    "Western Hampden",
-    "Eastern Hampshire",
-    "Eastern Hampden",
-    "Southern Worcester",
-    "Western Norfolk",
-    "Northern Bristol",
-    "Western Plymouth",
-    "Southern Bristol",
-    "Southern Plymouth",
-    "Northwest Middlesex County",
-    "Northwest Providence",
-    "Southeast Providence",
-    "Western Kent",
-    "Eastern Kent",
-    "Bristol",
-    "Washington",
-    "Newport"
+    "Block Island"
    ],
    "counties": [
-    "09003",
-    "09013",
-    "09015",
     "25001",
-    "25005",
     "25007",
     "25009",
-    "25011",
-    "25013",
-    "25015",
     "25017",
     "25019",
     "25021",
     "25023",
     "25025",
-    "25027",
-    "44001",
-    "44003",
-    "44005",
-    "44007",
     "44009"
    ],
-   "sent": "2026-12-26T17:55:00Z",
-   "first_sent": "2026-12-26T05:25:00Z",
+   "sent": "2026-12-27T05:01:00Z",
+   "first_sent": "2026-12-27T05:01:00Z",
    "onset": "2026-12-28T15:00:00Z",
    "ends": "2026-12-29T03:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5e65cec077e89aaf72f31641924372785335899e.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eb2c16fcf6337d7dfb035c233fe0bb92150b1383.001.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -7194,28 +7156,12 @@
      41.7061
     ],
     [
-     -71.0889,
-     41.7486
-    ],
-    [
      -70.7015,
      41.381
     ],
     [
      -70.8649,
      42.6427
-    ],
-    [
-     -72.5918,
-     42.5845
-    ],
-    [
-     -72.6356,
-     42.1362
-    ],
-    [
-     -72.6637,
-     42.3395
     ],
     [
      -71.3949,
@@ -7238,32 +7184,12 @@
      42.3386
     ],
     [
-     -71.9403,
-     42.3117
-    ],
-    [
-     -71.2867,
-     41.7068
-    ],
-    [
-     -71.5803,
-     41.6751
-    ],
-    [
-     -71.2831,
-     41.501
-    ],
-    [
-     -71.5786,
-     41.8698
-    ],
-    [
      -71.6203,
      41.3968
     ]
    ],
-   "lon": -71.358,
-   "lat": 41.96,
+   "lon": -70.866,
+   "lat": 41.933,
    "countries": [
     "US"
    ]
@@ -8010,6 +7936,131 @@
    ]
   },
   {
+   "id": "KBOX.HW.A.0006.2026",
+   "event": "High Wind Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Boston/Norton MA",
+   "areas": [
+    "Hartford",
+    "Tolland",
+    "Windham",
+    "Western Franklin",
+    "Eastern Franklin",
+    "Northern Worcester",
+    "Central Middlesex County",
+    "Western Essex",
+    "Western Hampshire",
+    "Western Hampden",
+    "Eastern Hampshire",
+    "Eastern Hampden",
+    "Southern Worcester",
+    "Western Norfolk",
+    "Northern Bristol",
+    "Western Plymouth",
+    "Southern Bristol",
+    "Southern Plymouth",
+    "Northwest Middlesex County",
+    "Northwest Providence",
+    "Southeast Providence",
+    "Western Kent",
+    "Eastern Kent",
+    "Bristol",
+    "Washington",
+    "Newport"
+   ],
+   "counties": [
+    "09003",
+    "09013",
+    "09015",
+    "25005",
+    "25009",
+    "25011",
+    "25013",
+    "25015",
+    "25017",
+    "25021",
+    "25023",
+    "25027",
+    "44001",
+    "44003",
+    "44005",
+    "44007",
+    "44009"
+   ],
+   "sent": "2026-12-27T05:01:00Z",
+   "first_sent": "2026-12-26T05:25:00Z",
+   "onset": "2026-12-28T15:00:00Z",
+   "ends": "2026-12-29T03:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eb2c16fcf6337d7dfb035c233fe0bb92150b1383.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -71.0889,
+     41.7486
+    ],
+    [
+     -70.8649,
+     42.6427
+    ],
+    [
+     -72.5918,
+     42.5845
+    ],
+    [
+     -72.6356,
+     42.1362
+    ],
+    [
+     -72.6637,
+     42.3395
+    ],
+    [
+     -71.3949,
+     42.4817
+    ],
+    [
+     -71.1811,
+     42.1717
+    ],
+    [
+     -70.7419,
+     41.9872
+    ],
+    [
+     -71.9403,
+     42.3117
+    ],
+    [
+     -71.2867,
+     41.7068
+    ],
+    [
+     -71.5803,
+     41.6751
+    ],
+    [
+     -71.2831,
+     41.501
+    ],
+    [
+     -71.5786,
+     41.8698
+    ],
+    [
+     -71.6203,
+     41.3968
+    ]
+   ],
+   "lon": -71.604,
+   "lat": 42.04,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "PHFO.FW.W.0003.2026",
    "event": "Red Flag Warning",
    "severity": "Severe",
@@ -8232,33 +8283,6 @@
    ]
   },
   {
-   "id": "PAJK.SR.W.0026.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Juneau AK",
-   "areas": [
-    "Clarence Strait"
-   ],
-   "counties": [
-    "58036"
-   ],
-   "sent": "2026-12-27T02:55:00Z",
-   "first_sent": "2026-12-26T23:23:00Z",
-   "onset": "2026-12-28T06:00:00Z",
-   "ends": "2026-12-28T15:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.223fe7264d6c9d5c78341ea4bdddc6b40c7ac7cb.002.4",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAJK.SR.W.7809.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -8276,6 +8300,92 @@
    "onset": "2026-12-28T02:00:00Z",
    "ends": "2026-12-28T14:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ddc88151781fa5f0edf01d10fbc47074818ba9b1.012.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAJK.SR.W.0026.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Juneau AK",
+   "areas": [
+    "Clarence Strait"
+   ],
+   "counties": [
+    "58036"
+   ],
+   "sent": "2026-12-27T04:54:00Z",
+   "first_sent": "2026-12-26T23:23:00Z",
+   "onset": "2026-12-28T06:00:00Z",
+   "ends": "2026-12-28T15:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.73652b7b5853a42fe3c7386cf08fdd139eced192.001.4",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KBOX.SR.W.0009.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Boston/Norton MA",
+   "areas": [
+    "Nantucket Sound",
+    "Vineyard Sound",
+    "Buzzards Bay",
+    "Block Island Sound",
+    "Coastal Waters from Montauk NY to Marthas Vineyard extending out to 20 NM South of Block Island",
+    "Rhode Island Sound",
+    "Coastal waters from Provincetown MA to Chatham MA to Nantucket MA out 20 NM",
+    "Coastal Waters extending out to 25 NM South of Marthas Vineyard and Nantucket",
+    "Ocean Waters from Montauk NY to Marthas Vineyard from 25 to 60 NM",
+    "Boston Harbor",
+    "Massachusetts Bay and Ipswich Bay",
+    "Ocean Waters from the Merrimack River to Plymouth from 40 to 60 NM",
+    "Ocean Waters from Provincetown to Nantucket from 20 to 60 NM",
+    "Cape Cod Bay",
+    "Narragansett Bay",
+    "Ocean Waters from Marthas Vineyard to Nantucket from 25 to 60 NM",
+    "Coastal waters east of Ipswich Bay and the Stellwagen Bank National Marine Sanctuary"
+   ],
+   "counties": [
+    "73230",
+    "73231",
+    "73232",
+    "73233",
+    "73234",
+    "73235",
+    "73236",
+    "73237",
+    "73250",
+    "73251",
+    "73254",
+    "73255",
+    "73256",
+    "73280",
+    "73281",
+    "73282",
+    "73283"
+   ],
+   "sent": "2026-12-27T04:59:00Z",
+   "first_sent": "2026-12-27T04:59:00Z",
+   "onset": "2026-12-28T13:00:00Z",
+   "ends": "2026-12-29T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.43e90b106ac28f5bbf9b9fafc873668def406c19.001.3",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -8413,65 +8523,6 @@
    ]
   },
   {
-   "id": "KBOX.SR.A.0008.2026",
-   "event": "Storm Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Boston/Norton MA",
-   "areas": [
-    "Cape Cod Bay",
-    "Boston Harbor",
-    "Massachusetts Bay and Ipswich Bay",
-    "Ocean Waters from Montauk NY to Marthas Vineyard from 25 to 60 NM",
-    "Coastal Waters extending out to 25 NM South of Marthas Vineyard and Nantucket",
-    "Block Island Sound",
-    "Narragansett Bay",
-    "Ocean Waters from Marthas Vineyard to Nantucket from 25 to 60 NM",
-    "Coastal Waters from Montauk NY to Marthas Vineyard extending out to 20 NM South of Block Island",
-    "Nantucket Sound",
-    "Vineyard Sound",
-    "Buzzards Bay",
-    "Rhode Island Sound",
-    "Coastal waters from Provincetown MA to Chatham MA to Nantucket MA out 20 NM",
-    "Ocean Waters from the Merrimack River to Plymouth from 40 to 60 NM",
-    "Ocean Waters from Provincetown to Nantucket from 20 to 60 NM",
-    "Coastal waters east of Ipswich Bay and the Stellwagen Bank National Marine Sanctuary"
-   ],
-   "counties": [
-    "73230",
-    "73231",
-    "73232",
-    "73233",
-    "73234",
-    "73235",
-    "73236",
-    "73237",
-    "73250",
-    "73251",
-    "73254",
-    "73255",
-    "73256",
-    "73280",
-    "73281",
-    "73282",
-    "73283"
-   ],
-   "sent": "2026-12-26T21:04:00Z",
-   "first_sent": "2026-12-26T18:28:00Z",
-   "onset": "2026-12-28T13:00:00Z",
-   "ends": "2026-12-29T02:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4df88ab2a25caa72b17e920ea3e54e59269e2b64.002.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KOKX.SR.A.0006.2026",
    "event": "Storm Watch",
    "severity": "Severe",
@@ -8569,12 +8620,6 @@
    "certainty": "Possible",
    "sender": "NWS Baltimore MD/Washington DC",
    "areas": [
-    "Chesapeake Bay north of Pooles Island MD",
-    "Chesapeake Bay from Pooles Island to Sandy Point MD",
-    "Tidal Potomac from Key Bridge to Indian Head MD",
-    "Tidal Potomac from Indian Head to Cobb Island MD",
-    "Patapsco River including Baltimore Harbor",
-    "Chester River to Queenstown MD",
     "Chesapeake Bay from Sandy Point to North Beach MD",
     "Chesapeake Bay from North Beach to Drum Point MD",
     "Chesapeake Bay from Drum Point MD to Smith Point VA",
@@ -8582,7 +8627,13 @@
     "Eastern Bay",
     "Choptank River to Cambridge MD and the Little Choptank River",
     "Patuxent River to Broomes Island MD",
-    "Tangier Sound and the inland waters surrounding Bloodsworth Island"
+    "Tangier Sound and the inland waters surrounding Bloodsworth Island",
+    "Chesapeake Bay north of Pooles Island MD",
+    "Chesapeake Bay from Pooles Island to Sandy Point MD",
+    "Tidal Potomac from Key Bridge to Indian Head MD",
+    "Tidal Potomac from Indian Head to Cobb Island MD",
+    "Patapsco River including Baltimore Harbor",
+    "Chester River to Queenstown MD"
    ],
    "counties": [
     "73530",
@@ -8604,7 +8655,7 @@
    "first_sent": "2026-12-26T18:02:00Z",
    "onset": "2026-12-28T06:00:00Z",
    "ends": "2026-12-29T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ddaa028b4a58e3dd1caef4fef657c3241d50e8ad.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ddaa028b4a58e3dd1caef4fef657c3241d50e8ad.001.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -8709,69 +8760,6 @@
    ],
    "lon": -120.834,
    "lat": 39.328,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KREV.WS.W.0007.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Reno NV",
-   "areas": [
-    "Greater Lake Tahoe Area",
-    "Greater Lake Tahoe Area"
-   ],
-   "counties": [
-    "06003",
-    "06017",
-    "06057",
-    "06061",
-    "32005",
-    "32031",
-    "32510"
-   ],
-   "sent": "2026-12-27T03:32:00Z",
-   "first_sent": "2026-12-24T18:54:00Z",
-   "onset": "2026-12-26T12:00:00Z",
-   "ends": "2026-12-27T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.007df7e5444c73215a665974220715a6ca1b0a2c.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -119.7984,
-     38.6218
-    ],
-    [
-     -120.5342,
-     38.7856
-    ],
-    [
-     -120.7713,
-     39.2975
-    ],
-    [
-     -120.7227,
-     39.062
-    ],
-    [
-     -119.609,
-     38.9051
-    ],
-    [
-     -119.6633,
-     40.7313
-    ],
-    [
-     -119.7474,
-     39.1531
-    ]
-   ],
-   "lon": -120.121,
-   "lat": 39.222,
    "countries": [
     "US"
    ]
@@ -9172,6 +9160,8 @@
    "certainty": "Possible",
    "sender": "NWS Baltimore MD/Washington DC",
    "areas": [
+    "Northern Virginia Blue Ridge",
+    "Central Virginia Blue Ridge",
     "Augusta",
     "Rockingham",
     "Shenandoah",
@@ -9182,9 +9172,7 @@
     "Eastern Highland",
     "Hampshire",
     "Hardy",
-    "Eastern Pendleton",
-    "Northern Virginia Blue Ridge",
-    "Central Virginia Blue Ridge"
+    "Eastern Pendleton"
    ],
    "counties": [
     "51003",
@@ -9214,7 +9202,7 @@
    "first_sent": "2026-12-26T06:58:00Z",
    "onset": "2026-12-27T23:00:00Z",
    "ends": "2026-12-28T17:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c772878ab46ac2c9ce622181e1d855d1608c896c.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c772878ab46ac2c9ce622181e1d855d1608c896c.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
