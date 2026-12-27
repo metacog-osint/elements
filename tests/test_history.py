@@ -317,12 +317,12 @@ class Workflow(unittest.TestCase):
 
     def test_deploy_is_retried_after_a_transient_pages_failure(self):
         wf = (ROOT / ".github/workflows/update.yml").read_text(encoding="utf-8")
-        self.assertEqual(wf.count("uses: actions/deploy-pages@v4"), 3)
+        self.assertEqual(wf.count("uses: actions/deploy-pages@v5"), 3)
         first, retry, last = (wf.index(f"- id: {i}\n") for i in ("deployment", "deployment_retry", "deployment_last"))
-        self.assertLess(wf.index("actions/upload-pages-artifact@v3"), first)
+        self.assertLess(wf.index("actions/upload-pages-artifact@v5"), first)
         # a pause between the upload and the first attempt, so the artifact list has caught up
         pause = wf.index("Let GitHub list the uploaded artifact before deploying")
-        self.assertLess(wf.index("actions/upload-pages-artifact@v3"), pause)
+        self.assertLess(wf.index("actions/upload-pages-artifact@v5"), pause)
         self.assertLess(pause, first)
         self.assertIn("sleep 10", wf[pause:first])
         self.assertLess(first, retry)

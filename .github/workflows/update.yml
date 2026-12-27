@@ -56,9 +56,9 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url || steps.deployment_last.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with: { ref: main }
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with: { python-version: "3.12" }
       # The same offline tests ci.yml and tests-extra.yml run, before anything is collected, committed or deployed.
       # A failure never stops the collection, so the hour is still read and kept in the private archive, but nothing
@@ -132,9 +132,9 @@ jobs:
       - name: Lint the feed
         if: steps.tests.outcome == 'success'
         run: python doctrine/kit/tic.py lint site/data/feed.geojson --doctrine doctrine
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
         if: steps.tests.outcome == 'success'
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         if: steps.tests.outcome == 'success'
         with: { path: site }
       # GitHub's Pages side fails now and then with nothing wrong in the run: deploy-pages reads the artifact list
@@ -148,20 +148,20 @@ jobs:
       - id: deployment
         if: steps.tests.outcome == 'success'
         continue-on-error: true
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
       - name: Wait before the second deploy attempt
         if: steps.deployment.outcome == 'failure'
         run: sleep 20
       - id: deployment_retry
         if: steps.deployment.outcome == 'failure'
         continue-on-error: true
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
       - name: Wait before the last deploy attempt
         if: steps.deployment.outcome == 'failure' && steps.deployment_retry.outcome == 'failure'
         run: sleep 60
       - id: deployment_last
         if: steps.deployment.outcome == 'failure' && steps.deployment_retry.outcome == 'failure'
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
       # After the deploy, so a failure above never blocks the live site, but the run still ends red.
       - name: Fail the run if history or the push failed
         if: always() && (steps.history.outcome == 'failure' || steps.commit.outputs.unpushed == 'yes')
