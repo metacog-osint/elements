@@ -234,7 +234,7 @@ class TestWorkflowLanes(unittest.TestCase):
         self.assertIn('ROOT / ".firms-cells"', (ROOT / "tools" / "elements.py").read_text(encoding="utf-8"))
         # What the workflow commits and deploys.
         self.assertIn("git add data history\n", STEPS["Commit data and history when their content changed"])
-        self.assertIn("with: { path: site }", STEPS["actions/upload-pages-artifact@v3"])
+        self.assertIn("with: { path: site }", STEPS["actions/upload-pages-artifact@v5"])
         # The files git never keeps: each one is a run output inside an archived folder. A new ignored output
         # outside them fails here.
         folders = [v.rstrip("/") + "/" for v in LANES.values()]
