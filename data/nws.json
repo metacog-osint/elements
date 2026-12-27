@@ -3270,70 +3270,6 @@
    ]
   },
   {
-   "id": "KJAX.FL.W.0026.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Jacksonville FL",
-   "areas": [
-    "Long, GA",
-    "Wayne, GA"
-   ],
-   "counties": [
-    "13183",
-    "13305"
-   ],
-   "sent": "2026-12-27T01:52:00Z",
-   "first_sent": "2026-12-27T01:52:00Z",
-   "onset": "2026-12-27T18:00:00Z",
-   "ends": "2026-12-28T02:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cd016778d5b3bbe801177de7a3637cd67c17d15e.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -81.95,
-       31.83
-      ],
-      [
-       -81.62,
-       31.55
-      ],
-      [
-       -81.72,
-       31.52
-      ],
-      [
-       -81.99,
-       31.76
-      ],
-      [
-       -81.95,
-       31.83
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -81.7429,
-     31.7496
-    ],
-    [
-     -81.9124,
-     31.5478
-    ]
-   ],
-   "lon": -81.846,
-   "lat": 31.698,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KJAX.FL.W.0027.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -3407,6 +3343,70 @@
    ],
    "lon": -82.796,
    "lat": 29.92,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KJAX.FL.W.0026.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Jacksonville FL",
+   "areas": [
+    "Long, GA",
+    "Wayne, GA"
+   ],
+   "counties": [
+    "13183",
+    "13305"
+   ],
+   "sent": "2026-12-27T01:52:00Z",
+   "first_sent": "2026-12-27T01:52:00Z",
+   "onset": "2026-12-27T18:00:00Z",
+   "ends": "2026-12-28T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cd016778d5b3bbe801177de7a3637cd67c17d15e.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -81.95,
+       31.83
+      ],
+      [
+       -81.62,
+       31.55
+      ],
+      [
+       -81.72,
+       31.52
+      ],
+      [
+       -81.99,
+       31.76
+      ],
+      [
+       -81.95,
+       31.83
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -81.7429,
+     31.7496
+    ],
+    [
+     -81.9124,
+     31.5478
+    ]
+   ],
+   "lon": -81.846,
+   "lat": 31.698,
    "countries": [
     "US"
    ]
@@ -4999,49 +4999,6 @@
    ],
    "lon": -122.821,
    "lat": 38.464,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KALY.FA.A.0008.2026",
-   "event": "Flood Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Albany NY",
-   "areas": [
-    "Northern Litchfield",
-    "Southern Litchfield",
-    "Northern Berkshire",
-    "Southern Berkshire",
-    "Western Dutchess",
-    "Eastern Dutchess"
-   ],
-   "counties": [
-    "09005",
-    "25003",
-    "36027"
-   ],
-   "sent": "2026-12-26T17:29:00Z",
-   "first_sent": "2026-12-26T05:37:00Z",
-   "onset": "2026-12-28T12:00:00Z",
-   "ends": "2026-12-29T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e2cde4d52abf687d736ccd74b41fa8fac37d8cdf.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -73.2179,
-     42.3715
-    ],
-    [
-     -73.74,
-     41.7548
-    ]
-   ],
-   "lon": -73.479,
-   "lat": 42.063,
    "countries": [
     "US"
    ]
@@ -6843,6 +6800,49 @@
    ]
   },
   {
+   "id": "KALY.FA.A.0008.2026",
+   "event": "Flood Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Albany NY",
+   "areas": [
+    "Northern Litchfield",
+    "Southern Litchfield",
+    "Northern Berkshire",
+    "Southern Berkshire",
+    "Western Dutchess",
+    "Eastern Dutchess"
+   ],
+   "counties": [
+    "09005",
+    "25003",
+    "36027"
+   ],
+   "sent": "2026-12-27T05:31:00Z",
+   "first_sent": "2026-12-26T05:37:00Z",
+   "onset": "2026-12-28T12:00:00Z",
+   "ends": "2026-12-29T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3ba575b8009a6a3a2792b066e8c6628cbe736b0d.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -73.2179,
+     42.3715
+    ],
+    [
+     -73.74,
+     41.7548
+    ]
+   ],
+   "lon": -73.479,
+   "lat": 42.063,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "PAFC.UP.W.8422.2026",
    "event": "Heavy Freezing Spray Warning",
    "severity": "Severe",
@@ -7253,42 +7253,6 @@
    ],
    "lon": -75.754,
    "lat": 38.027,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KALY.HW.A.0001.2026",
-   "event": "High Wind Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Albany NY",
-   "areas": [
-    "Northern Litchfield",
-    "Southern Litchfield",
-    "Northern Berkshire",
-    "Southern Berkshire"
-   ],
-   "counties": [
-    "09005",
-    "25003"
-   ],
-   "sent": "2026-12-26T18:07:00Z",
-   "first_sent": "2026-12-26T18:07:00Z",
-   "onset": "2026-12-28T12:00:00Z",
-   "ends": "2026-12-29T03:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.204bfa2af1fc4c11b695356888dcafb473ebf805.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -73.2179,
-     42.3715
-    ]
-   ],
-   "lon": -73.218,
-   "lat": 42.371,
    "countries": [
     "US"
    ]
@@ -8061,6 +8025,42 @@
    ]
   },
   {
+   "id": "KALY.HW.A.0001.2026",
+   "event": "High Wind Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Albany NY",
+   "areas": [
+    "Northern Litchfield",
+    "Southern Litchfield",
+    "Northern Berkshire",
+    "Southern Berkshire"
+   ],
+   "counties": [
+    "09005",
+    "25003"
+   ],
+   "sent": "2026-12-27T05:30:00Z",
+   "first_sent": "2026-12-26T18:07:00Z",
+   "onset": "2026-12-28T12:00:00Z",
+   "ends": "2026-12-29T03:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0c6dae7f108409765ed3f3a5ffcbbbecf00a6dc8.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -73.2179,
+     42.3715
+    ]
+   ],
+   "lon": -73.218,
+   "lat": 42.371,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "PHFO.FW.W.0003.2026",
    "event": "Red Flag Warning",
    "severity": "Severe",
@@ -8396,6 +8396,33 @@
    ]
   },
   {
+   "id": "KEKA.SR.W.0011.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Eureka CA",
+   "areas": [
+    "Waters from Pt. St. George to Cape Mendocino CA from 10 to 60 nm"
+   ],
+   "counties": [
+    "57470"
+   ],
+   "sent": "2026-12-27T05:07:00Z",
+   "first_sent": "2026-12-27T05:07:00Z",
+   "onset": "2026-12-28T09:00:00Z",
+   "ends": "2026-12-28T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cd1792722a45f0ae389fca942be5fd8688a04a5d.001.4",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KPHI.SR.A.0007.2026",
    "event": "Storm Watch",
    "severity": "Severe",
@@ -8530,6 +8557,9 @@
    "certainty": "Possible",
    "sender": "NWS Upton NY",
    "areas": [
+    "Moriches Inlet NY to Montauk Point NY out 20 NM",
+    "Fire Island Inlet NY to Moriches Inlet NY out 20 NM",
+    "Sandy Hook NJ to Fire Island Inlet NY out 20 NM",
     "Long Island Sound East of New Haven CT/Port Jefferson NY to the Mouth of the Connecticut River",
     "Long Island Sound East of the Mouth of the Connecticut River",
     "Long Island Sound West of New Haven CT/Port Jefferson NY",
@@ -8538,10 +8568,7 @@
     "South Shore Bays from Jones Inlet through Shinnecock Bay",
     "Waters from Moriches Inlet NY to Montauk Point NY from 20 to 60 NM",
     "Waters from Fire Island Inlet NY to Moriches Inlet NY from 20 to 60 NM",
-    "Waters from Sandy Hook NJ to Fire Island Inlet NY out 20 to 60 NM",
-    "Moriches Inlet NY to Montauk Point NY out 20 NM",
-    "Fire Island Inlet NY to Moriches Inlet NY out 20 NM",
-    "Sandy Hook NJ to Fire Island Inlet NY out 20 NM"
+    "Waters from Sandy Hook NJ to Fire Island Inlet NY out 20 to 60 NM"
    ],
    "counties": [
     "73331",
@@ -8561,7 +8588,7 @@
    "first_sent": "2026-12-26T18:28:00Z",
    "onset": "2026-12-28T06:00:00Z",
    "ends": "2026-12-29T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0a4329eef09f26005da36df425e2aa4b9cc190c3.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0a4329eef09f26005da36df425e2aa4b9cc190c3.001.2",
    "geometry": null,
    "vtec": true,
    "points": [],
