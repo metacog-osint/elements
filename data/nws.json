@@ -247,6 +247,64 @@
    ]
   },
   {
+   "id": "KBOX.FL.W.0025.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Boston/Norton MA",
+   "areas": [
+    "Washington, RI"
+   ],
+   "counties": [
+    "44009"
+   ],
+   "sent": "2026-12-26T23:40:00Z",
+   "first_sent": "2026-12-23T17:34:00Z",
+   "onset": "2026-12-25T03:16:00Z",
+   "ends": "2026-12-27T11:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.652df9586e3140dc6e24aae38940af314ae1f699.003.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -71.76,
+       41.43
+      ],
+      [
+       -71.74,
+       41.6
+      ],
+      [
+       -71.63,
+       41.6
+      ],
+      [
+       -71.64,
+       41.44
+      ],
+      [
+       -71.76,
+       41.43
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -71.6203,
+     41.3968
+    ]
+   ],
+   "lon": -71.706,
+   "lat": 41.5,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KBOX.FL.W.0020.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -302,64 +360,6 @@
    ],
    "lon": -72.656,
    "lat": 41.942,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KBOX.FL.W.0025.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Boston/Norton MA",
-   "areas": [
-    "Washington, RI"
-   ],
-   "counties": [
-    "44009"
-   ],
-   "sent": "2026-12-26T23:40:00Z",
-   "first_sent": "2026-12-23T17:34:00Z",
-   "onset": "2026-12-25T03:16:00Z",
-   "ends": "2026-12-27T11:45:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.652df9586e3140dc6e24aae38940af314ae1f699.003.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -71.76,
-       41.43
-      ],
-      [
-       -71.74,
-       41.6
-      ],
-      [
-       -71.63,
-       41.6
-      ],
-      [
-       -71.64,
-       41.44
-      ],
-      [
-       -71.76,
-       41.43
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -71.6203,
-     41.3968
-    ]
-   ],
-   "lon": -71.706,
-   "lat": 41.5,
    "countries": [
     "US"
    ]
@@ -7903,6 +7903,11 @@
     "North Bay Interior Valleys",
     "East Bay Interior Valleys",
     "Santa Clara Valley Including San Jose",
+    "San Francisco",
+    "San Francisco Bay Shoreline",
+    "Southern Salinas Valley/Arroyo Seco and Lake San Antonio",
+    "Northern Salinas Valley/Hollister Valley and Carmel Valley",
+    "Southern Monterey Bay and Big Sur Coast",
     "Marin Coastal Range",
     "Sonoma Coastal Range",
     "North Bay Interior Mountains",
@@ -7913,12 +7918,7 @@
     "East Bay Hills",
     "Santa Lucia Mountains and Los Padres National Forest",
     "Mountains Of San Benito County And Interior Monterey County Including Pinnacles National Park",
-    "Northern Monterey Bay",
-    "San Francisco",
-    "San Francisco Bay Shoreline",
-    "Southern Salinas Valley/Arroyo Seco and Lake San Antonio",
-    "Northern Salinas Valley/Hollister Valley and Carmel Valley",
-    "Southern Monterey Bay and Big Sur Coast"
+    "Northern Monterey Bay"
    ],
    "counties": [
     "06001",
