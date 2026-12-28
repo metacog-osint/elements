@@ -404,58 +404,122 @@
    ]
   },
   {
-   "id": "KMHX.FL.W.0012.2026",
-   "event": "Flood Warning",
+   "id": "KAKQ.FF.W.0108.2026",
+   "event": "Flash Flood Warning",
    "severity": "Severe",
-   "urgency": "Expected",
+   "urgency": "Immediate",
    "certainty": "Likely",
-   "sender": "NWS Newport/Morehead City NC",
+   "sender": "NWS Wakefield VA",
    "areas": [
-    "Jones, NC"
+    "James City, VA",
+    "Surry, VA",
+    "York, VA",
+    "City of Hampton, VA",
+    "City of Newport News, VA",
+    "City of Poquoson, VA",
+    "City of Williamsburg, VA"
    ],
    "counties": [
-    "37103"
+    "51095",
+    "51181",
+    "51199",
+    "51650",
+    "51700",
+    "51735",
+    "51830"
    ],
-   "sent": "2026-12-27T19:10:00Z",
-   "first_sent": "2026-12-27T19:10:00Z",
-   "onset": "2026-12-28T00:00:00Z",
-   "ends": "2026-12-28T10:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d68cf0162abe2328c9a675fd03cbb81857512093.001.1",
+   "sent": "2026-12-28T08:11:00Z",
+   "first_sent": "2026-12-28T08:11:00Z",
+   "onset": "2026-12-28T08:11:00Z",
+   "ends": "2026-12-28T11:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ce67267f6434a12d0813536657f7104383e58dd1.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -77.38,
-       35.11
+       -76.81,
+       37.22
       ],
       [
-       -77.34,
-       35.1
+       -76.77,
+       37.28
       ],
       [
-       -77.26,
-       35.07
+       -76.65,
+       37.36
       ],
       [
-       -77.25,
-       35.03
+       -76.5,
+       37.24
       ],
       [
-       -77.28,
-       35.03
+       -76.37,
+       37.22
       ],
       [
-       -77.37,
-       35.05
+       -76.37,
+       37.18
       ],
       [
-       -77.4,
-       35.08
+       -76.35,
+       37.19
       ],
       [
-       -77.38,
-       35.11
+       -76.28,
+       37.14
+      ],
+      [
+       -76.26,
+       37.08
+      ],
+      [
+       -76.29,
+       37
+      ],
+      [
+       -76.33,
+       36.98
+      ],
+      [
+       -76.35,
+       36.99
+      ],
+      [
+       -76.41,
+       36.94
+      ],
+      [
+       -76.54,
+       37.05
+      ],
+      [
+       -76.61,
+       37.09
+      ],
+      [
+       -76.65,
+       37.16
+      ],
+      [
+       -76.66,
+       37.13
+      ],
+      [
+       -76.66,
+       37.12
+      ],
+      [
+       -76.67,
+       37.14
+      ],
+      [
+       -76.68,
+       37.12
+      ],
+      [
+       -76.81,
+       37.22
       ]
      ]
     ]
@@ -463,12 +527,36 @@
    "vtec": true,
    "points": [
     [
-     -77.3562,
-     35.0323
+     -76.7779,
+     37.3248
+    ],
+    [
+     -76.8802,
+     37.1198
+    ],
+    [
+     -76.3955,
+     37.2209
+    ],
+    [
+     -76.2973,
+     37.048
+    ],
+    [
+     -76.522,
+     37.0761
+    ],
+    [
+     -76.3035,
+     37.1284
+    ],
+    [
+     -76.7082,
+     37.2695
     ]
    ],
-   "lon": -77.332,
-   "lat": 35.072,
+   "lon": -76.525,
+   "lat": 37.136,
    "countries": [
     "US"
    ]
@@ -4035,6 +4123,64 @@
    ]
   },
   {
+   "id": "KBOX.FL.W.0025.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Boston/Norton MA",
+   "areas": [
+    "Washington, RI"
+   ],
+   "counties": [
+    "44009"
+   ],
+   "sent": "2026-12-28T03:01:00Z",
+   "first_sent": "2026-12-27T17:36:00Z",
+   "onset": "2026-12-27T17:36:00Z",
+   "ends": "2026-12-28T15:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.17f160a228b86f33e9d21ae4b8c0fb4a36524dd0.005.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -71.76,
+       41.43
+      ],
+      [
+       -71.74,
+       41.6
+      ],
+      [
+       -71.63,
+       41.6
+      ],
+      [
+       -71.64,
+       41.44
+      ],
+      [
+       -71.76,
+       41.43
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -71.6203,
+     41.3968
+    ]
+   ],
+   "lon": -71.706,
+   "lat": 41.5,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KBOX.FL.W.0022.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -4090,64 +4236,6 @@
    ],
    "lon": -71.834,
    "lat": 41.386,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KBOX.FL.W.0025.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Boston/Norton MA",
-   "areas": [
-    "Washington, RI"
-   ],
-   "counties": [
-    "44009"
-   ],
-   "sent": "2026-12-28T03:01:00Z",
-   "first_sent": "2026-12-27T17:36:00Z",
-   "onset": "2026-12-27T17:36:00Z",
-   "ends": "2026-12-28T15:15:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.17f160a228b86f33e9d21ae4b8c0fb4a36524dd0.005.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -71.76,
-       41.43
-      ],
-      [
-       -71.74,
-       41.6
-      ],
-      [
-       -71.63,
-       41.6
-      ],
-      [
-       -71.64,
-       41.44
-      ],
-      [
-       -71.76,
-       41.43
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -71.6203,
-     41.3968
-    ]
-   ],
-   "lon": -71.706,
-   "lat": 41.5,
    "countries": [
     "US"
    ]
@@ -5166,6 +5254,76 @@
    ],
    "lon": -76.992,
    "lat": 36.036,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KMHX.FL.W.0012.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Newport/Morehead City NC",
+   "areas": [
+    "Jones, NC"
+   ],
+   "counties": [
+    "37103"
+   ],
+   "sent": "2026-12-28T08:20:00Z",
+   "first_sent": "2026-12-27T19:10:00Z",
+   "onset": "2026-12-28T00:00:00Z",
+   "ends": "2026-12-28T21:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7e16a74a92ef0c36b0034a486a09a80b7e98f94c.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.38,
+       35.11
+      ],
+      [
+       -77.34,
+       35.1
+      ],
+      [
+       -77.26,
+       35.07
+      ],
+      [
+       -77.25,
+       35.03
+      ],
+      [
+       -77.28,
+       35.03
+      ],
+      [
+       -77.37,
+       35.05
+      ],
+      [
+       -77.4,
+       35.08
+      ],
+      [
+       -77.38,
+       35.11
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -77.3562,
+     35.0323
+    ]
+   ],
+   "lon": -77.332,
+   "lat": 35.072,
    "countries": [
     "US"
    ]
@@ -6975,81 +7133,6 @@
    ],
    "lon": -77.324,
    "lat": 38.762,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KMHX.FA.A.0008.2026",
-   "event": "Flood Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Newport/Morehead City NC",
-   "areas": [
-    "Martin",
-    "Pitt",
-    "Washington",
-    "Tyrrell",
-    "Mainland Dare",
-    "Greene",
-    "Beaufort",
-    "Mainland Hyde",
-    "Northern Outer Banks"
-   ],
-   "counties": [
-    "37013",
-    "37055",
-    "37079",
-    "37095",
-    "37117",
-    "37147",
-    "37177",
-    "37187"
-   ],
-   "sent": "2026-12-28T07:07:00Z",
-   "first_sent": "2026-12-26T18:31:00Z",
-   "onset": "2026-12-27T21:00:00Z",
-   "ends": "2026-12-28T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1f6c453410ad9aae20ac12adbb9993dc69e6a290.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -76.842,
-     35.4823
-    ],
-    [
-     -75.7675,
-     35.6063
-    ],
-    [
-     -77.6817,
-     35.482
-    ],
-    [
-     -76.1537,
-     35.4082
-    ],
-    [
-     -77.1196,
-     35.8473
-    ],
-    [
-     -77.3727,
-     35.5925
-    ],
-    [
-     -76.1653,
-     35.8704
-    ],
-    [
-     -76.5723,
-     35.8447
-    ]
-   ],
-   "lon": -76.709,
-   "lat": 35.642,
    "countries": [
     "US"
    ]
@@ -9248,44 +9331,6 @@
    ]
   },
   {
-   "id": "PAJK.WS.W.0023.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Juneau AK",
-   "areas": [
-    "Municipality of Skagway",
-    "Haines Borough and Klukwan"
-   ],
-   "counties": [
-    "02100",
-    "02230"
-   ],
-   "sent": "2026-12-28T03:59:00Z",
-   "first_sent": "2026-12-27T18:39:00Z",
-   "onset": "2026-12-28T06:00:00Z",
-   "ends": "2026-12-29T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ca573a26fe175e5dbafe17a4b3d5cc7a28c08a79.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -135.5758,
-     59.0984
-    ],
-    [
-     -135.3383,
-     59.5604
-    ]
-   ],
-   "lon": -135.457,
-   "lat": 59.329,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KRNK.WS.W.0006.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -9927,6 +9972,44 @@
    ]
   },
   {
+   "id": "PAJK.WS.W.0023.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Juneau AK",
+   "areas": [
+    "Municipality of Skagway",
+    "Haines Borough and Klukwan"
+   ],
+   "counties": [
+    "02100",
+    "02230"
+   ],
+   "sent": "2026-12-28T08:26:00Z",
+   "first_sent": "2026-12-27T18:39:00Z",
+   "onset": "2026-12-28T06:00:00Z",
+   "ends": "2026-12-29T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bc6a3d6f1273f2b48cb236c0b50b6157e92c414f.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -135.5758,
+     59.0984
+    ],
+    [
+     -135.3383,
+     59.5604
+    ]
+   ],
+   "lon": -135.457,
+   "lat": 59.329,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KBGM.WS.A.0006.2026",
    "event": "Winter Storm Watch",
    "severity": "Severe",
@@ -10127,9 +10210,9 @@
    "certainty": "Possible",
    "sender": "NWS San Diego CA",
    "areas": [
+    "San Diego County Mountains",
     "San Bernardino County Mountains",
-    "Riverside County Mountains",
-    "San Diego County Mountains"
+    "Riverside County Mountains"
    ],
    "counties": [
     "06065",
@@ -10140,7 +10223,7 @@
    "first_sent": "2026-12-27T19:27:00Z",
    "onset": "2027-01-01T00:00:00Z",
    "ends": "2027-01-02T21:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aeccef18b4ed148e6197fe234c81391dbe91f2f7.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aeccef18b4ed148e6197fe234c81391dbe91f2f7.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -10262,39 +10345,6 @@
    ],
    "lon": -120.081,
    "lat": 39.486,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KVEF.WS.A.0007.2026",
-   "event": "Winter Storm Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Las Vegas NV",
-   "areas": [
-    "Eastern Sierra Slopes of Inyo County",
-    "White Mountains of Inyo County"
-   ],
-   "counties": [
-    "06027"
-   ],
-   "sent": "2026-12-27T20:24:00Z",
-   "first_sent": "2026-12-27T20:24:00Z",
-   "onset": "2026-12-30T06:00:00Z",
-   "ends": "2027-01-02T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.82941aa16088fee269291c2f157e8bf2dca3dcc4.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -117.4042,
-     36.5622
-    ]
-   ],
-   "lon": -117.404,
-   "lat": 36.562,
    "countries": [
     "US"
    ]
@@ -10454,6 +10504,39 @@
    ],
    "lon": -123.279,
    "lat": 40.04,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KVEF.WS.A.0007.2026",
+   "event": "Winter Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Las Vegas NV",
+   "areas": [
+    "Eastern Sierra Slopes of Inyo County",
+    "White Mountains of Inyo County"
+   ],
+   "counties": [
+    "06027"
+   ],
+   "sent": "2026-12-28T08:28:00Z",
+   "first_sent": "2026-12-27T20:24:00Z",
+   "onset": "2026-12-30T06:00:00Z",
+   "ends": "2027-01-02T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2040abf677f458d7ff1d7ecce3ecb6fa2d1916fe.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -117.4042,
+     36.5622
+    ]
+   ],
+   "lon": -117.404,
+   "lat": 36.562,
    "countries": [
     "US"
    ]
