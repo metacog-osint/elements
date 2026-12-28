@@ -136,6 +136,43 @@
    ]
   },
   {
+   "id": "AS-ID-7704c036-222c-4c4e-b680-c682e2126bb5",
+   "event": "Local Area Emergency",
+   "severity": "Extreme",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "200033, Idaho State Communications Center,",
+   "areas": [
+    "Canyon County, Ada County"
+   ],
+   "counties": [
+    "16001",
+    "16027"
+   ],
+   "sent": "2026-12-28T08:46:48Z",
+   "first_sent": "2026-12-28T08:46:48Z",
+   "onset": null,
+   "ends": "2026-12-28T10:46:48Z",
+   "url": "https://api.weather.gov/alerts/AS-ID-7704c036-222c-4c4e-b680-c682e2126bb5",
+   "geometry": null,
+   "vtec": false,
+   "points": [
+    [
+     -116.2444,
+     43.4515
+    ],
+    [
+     -116.7091,
+     43.6258
+    ]
+   ],
+   "lon": -116.477,
+   "lat": 43.539,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KOKX.CF.W.0005.2026",
    "event": "Coastal Flood Warning",
    "severity": "Severe",
@@ -4123,64 +4160,6 @@
    ]
   },
   {
-   "id": "KBOX.FL.W.0025.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Boston/Norton MA",
-   "areas": [
-    "Washington, RI"
-   ],
-   "counties": [
-    "44009"
-   ],
-   "sent": "2026-12-28T03:01:00Z",
-   "first_sent": "2026-12-27T17:36:00Z",
-   "onset": "2026-12-27T17:36:00Z",
-   "ends": "2026-12-28T15:15:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.17f160a228b86f33e9d21ae4b8c0fb4a36524dd0.005.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -71.76,
-       41.43
-      ],
-      [
-       -71.74,
-       41.6
-      ],
-      [
-       -71.63,
-       41.6
-      ],
-      [
-       -71.64,
-       41.44
-      ],
-      [
-       -71.76,
-       41.43
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -71.6203,
-     41.3968
-    ]
-   ],
-   "lon": -71.706,
-   "lat": 41.5,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KBOX.FL.W.0022.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -4236,6 +4215,64 @@
    ],
    "lon": -71.834,
    "lat": 41.386,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KBOX.FL.W.0025.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Boston/Norton MA",
+   "areas": [
+    "Washington, RI"
+   ],
+   "counties": [
+    "44009"
+   ],
+   "sent": "2026-12-28T03:01:00Z",
+   "first_sent": "2026-12-27T17:36:00Z",
+   "onset": "2026-12-27T17:36:00Z",
+   "ends": "2026-12-28T15:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.17f160a228b86f33e9d21ae4b8c0fb4a36524dd0.005.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -71.76,
+       41.43
+      ],
+      [
+       -71.74,
+       41.6
+      ],
+      [
+       -71.63,
+       41.6
+      ],
+      [
+       -71.64,
+       41.44
+      ],
+      [
+       -71.76,
+       41.43
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -71.6203,
+     41.3968
+    ]
+   ],
+   "lon": -71.706,
+   "lat": 41.5,
    "countries": [
     "US"
    ]
@@ -7138,92 +7175,6 @@
    ]
   },
   {
-   "id": "KEKA.FA.A.0002.2026",
-   "event": "Flood Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Eureka CA",
-   "areas": [
-    "Coastal Mendocino",
-    "Northeastern Interior Mendocino",
-    "Southwestern Interior Mendocino",
-    "Northwestern Interior Mendocino",
-    "Southeastern Interior Mendocino",
-    "Northern Lake",
-    "Western Lake",
-    "Southwestern Lake",
-    "Eastern Lake"
-   ],
-   "counties": [
-    "06033",
-    "06045"
-   ],
-   "sent": "2026-12-28T07:09:00Z",
-   "first_sent": "2026-12-27T17:45:00Z",
-   "onset": "2026-12-29T21:00:00Z",
-   "ends": "2027-01-01T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6a30df7f67334884ec1eb246bea7d11411e94cf4.003.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -122.7452,
-     39.108
-    ],
-    [
-     -123.4429,
-     39.4324
-    ]
-   ],
-   "lon": -123.094,
-   "lat": 39.27,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KEKA.FA.A.0003.2026",
-   "event": "Flood Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Eureka CA",
-   "areas": [
-    "Northwestern Interior Mendocino",
-    "Southeastern Interior Mendocino",
-    "Northern Coastal Humboldt",
-    "Southwestern Humboldt",
-    "Southeastern Interior Humboldt"
-   ],
-   "counties": [
-    "06023",
-    "06045"
-   ],
-   "sent": "2026-12-28T07:09:00Z",
-   "first_sent": "2026-12-27T22:47:00Z",
-   "onset": "2026-12-28T15:00:00Z",
-   "ends": "2026-12-29T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6a30df7f67334884ec1eb246bea7d11411e94cf4.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -123.9262,
-     40.7067
-    ],
-    [
-     -123.4429,
-     39.4324
-    ]
-   ],
-   "lon": -123.685,
-   "lat": 40.07,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KRAH.FA.A.0004.2026",
    "event": "Flood Watch",
    "severity": "Severe",
@@ -7499,6 +7450,92 @@
    ],
    "lon": -123.173,
    "lat": 47.351,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KEKA.FA.A.0003.2026",
+   "event": "Flood Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Eureka CA",
+   "areas": [
+    "Northwestern Interior Mendocino",
+    "Southeastern Interior Mendocino",
+    "Northern Coastal Humboldt",
+    "Southwestern Humboldt",
+    "Southeastern Interior Humboldt"
+   ],
+   "counties": [
+    "06023",
+    "06045"
+   ],
+   "sent": "2026-12-28T08:56:00Z",
+   "first_sent": "2026-12-27T22:47:00Z",
+   "onset": "2026-12-28T15:00:00Z",
+   "ends": "2026-12-29T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1567f3b2198d411aaa76a60b196562bcf3450359.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -123.9262,
+     40.7067
+    ],
+    [
+     -123.4429,
+     39.4324
+    ]
+   ],
+   "lon": -123.685,
+   "lat": 40.07,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KEKA.FA.A.0002.2026",
+   "event": "Flood Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Eureka CA",
+   "areas": [
+    "Northern Lake",
+    "Western Lake",
+    "Southwestern Lake",
+    "Eastern Lake",
+    "Northwestern Interior Mendocino",
+    "Southeastern Interior Mendocino",
+    "Coastal Mendocino",
+    "Northeastern Interior Mendocino",
+    "Southwestern Interior Mendocino"
+   ],
+   "counties": [
+    "06033",
+    "06045"
+   ],
+   "sent": "2026-12-28T08:56:00Z",
+   "first_sent": "2026-12-27T17:45:00Z",
+   "onset": "2026-12-29T21:00:00Z",
+   "ends": "2027-01-01T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1567f3b2198d411aaa76a60b196562bcf3450359.004.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -122.7452,
+     39.108
+    ],
+    [
+     -123.4429,
+     39.4324
+    ]
+   ],
+   "lon": -123.094,
+   "lat": 39.27,
    "countries": [
     "US"
    ]
@@ -8872,57 +8909,6 @@
    ]
   },
   {
-   "id": "KAKQ.SR.W.0006.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Wakefield VA",
-   "areas": [
-    "Coastal waters from Fenwick Island DE to Chincoteague VA out 20 NM",
-    "Coastal waters from Chincoteague to Parramore Island VA out 20 NM",
-    "Coastal waters from Parramore Island to Cape Charles Light VA out 20 NM",
-    "Coastal Waters from Cape Charles Light to Virginia-North Carolina border out 20 NM",
-    "Chesapeake Bay from Smith Point to Windmill Point VA",
-    "Chesapeake Bay from Windmill Point to New Point Comfort VA",
-    "Chesapeake Bay from New Point Comfort to Little Creek VA",
-    "Chesapeake Bay from Little Creek VA to Cape Henry VA including the Chesapeake Bay Bridge Tunnel",
-    "Waters from Fenwick Island DE to Chintoteague VA from 20 to 60 NM",
-    "Waters from Chincoteague VA to Parramore Island VA from 20 to 60 NM",
-    "Waters from Parramore Island VA to Cape Charles Light VA from 20 to 60 NM",
-    "Waters from Cape Charles Light to Virginia - North Carolina Border from 20 to 60 NM",
-    "Waters from NC VA border to Currituck Beach Light NC from 20 to 60 NM"
-   ],
-   "counties": [
-    "73630",
-    "73631",
-    "73632",
-    "73634",
-    "73650",
-    "73652",
-    "73654",
-    "73656",
-    "73680",
-    "73682",
-    "73684",
-    "73686",
-    "73688"
-   ],
-   "sent": "2026-12-28T02:55:00Z",
-   "first_sent": "2026-12-27T18:40:00Z",
-   "onset": "2026-12-28T09:00:00Z",
-   "ends": "2026-12-29T03:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d8939d6b61a962b96ac3b5f3dbd8d0cc6769ffb2.004.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KBOX.SR.W.0009.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -8972,33 +8958,6 @@
    "onset": "2026-12-28T13:00:00Z",
    "ends": "2026-12-29T03:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f32651cbc4cdf41150414ce7139b2e5c855dd9ea.004.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "PAJK.SR.W.0026.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Juneau AK",
-   "areas": [
-    "Clarence Strait"
-   ],
-   "counties": [
-    "58036"
-   ],
-   "sent": "2026-12-28T05:53:00Z",
-   "first_sent": "2026-12-26T23:23:00Z",
-   "onset": "2026-12-28T03:00:00Z",
-   "ends": "2026-12-28T15:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f380c776ce965fd1f6f10a6837f18c28680e7d1d.008.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -9148,33 +9107,6 @@
    ]
   },
   {
-   "id": "KEKA.SR.W.0011.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Eureka CA",
-   "areas": [
-    "Waters from Pt. St. George to Cape Mendocino CA from 10 to 60 nm"
-   ],
-   "counties": [
-    "57470"
-   ],
-   "sent": "2026-12-28T06:54:00Z",
-   "first_sent": "2026-12-27T05:07:00Z",
-   "onset": "2026-12-28T09:00:00Z",
-   "ends": "2026-12-28T15:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.802c65836905838caa29e72b731b840d52b787f0.001.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KOKX.SR.W.0006.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -9288,6 +9220,111 @@
    "onset": "2026-12-28T18:00:00Z",
    "ends": "2026-12-29T06:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2a0b1cb3f14dd6ff3937986985372bb1f3727b14.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KAKQ.SR.W.0006.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Wakefield VA",
+   "areas": [
+    "Coastal waters from Fenwick Island DE to Chincoteague VA out 20 NM",
+    "Coastal waters from Chincoteague to Parramore Island VA out 20 NM",
+    "Coastal waters from Parramore Island to Cape Charles Light VA out 20 NM",
+    "Coastal Waters from Cape Charles Light to Virginia-North Carolina border out 20 NM",
+    "Waters from Fenwick Island DE to Chintoteague VA from 20 to 60 NM",
+    "Waters from Chincoteague VA to Parramore Island VA from 20 to 60 NM",
+    "Waters from Parramore Island VA to Cape Charles Light VA from 20 to 60 NM",
+    "Waters from Cape Charles Light to Virginia - North Carolina Border from 20 to 60 NM",
+    "Waters from NC VA border to Currituck Beach Light NC from 20 to 60 NM",
+    "Chesapeake Bay from Smith Point to Windmill Point VA",
+    "Chesapeake Bay from Windmill Point to New Point Comfort VA",
+    "Chesapeake Bay from New Point Comfort to Little Creek VA",
+    "Chesapeake Bay from Little Creek VA to Cape Henry VA including the Chesapeake Bay Bridge Tunnel"
+   ],
+   "counties": [
+    "73630",
+    "73631",
+    "73632",
+    "73634",
+    "73650",
+    "73652",
+    "73654",
+    "73656",
+    "73680",
+    "73682",
+    "73684",
+    "73686",
+    "73688"
+   ],
+   "sent": "2026-12-28T08:38:00Z",
+   "first_sent": "2026-12-27T18:40:00Z",
+   "onset": "2026-12-28T09:00:00Z",
+   "ends": "2026-12-29T03:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eac9c69b39a468d9e19fb4e9a7cddf57484e2b31.001.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KEKA.SR.W.0011.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Eureka CA",
+   "areas": [
+    "Waters from Pt. St. George to Cape Mendocino CA from 10 to 60 nm"
+   ],
+   "counties": [
+    "57470"
+   ],
+   "sent": "2026-12-28T08:50:00Z",
+   "first_sent": "2026-12-27T05:07:00Z",
+   "onset": "2026-12-28T09:00:00Z",
+   "ends": "2026-12-28T15:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e1b1bd545c02fd48911c7fae70e4e44ec42390a3.001.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAJK.SR.W.0026.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Juneau AK",
+   "areas": [
+    "Clarence Strait"
+   ],
+   "counties": [
+    "58036"
+   ],
+   "sent": "2026-12-28T08:50:00Z",
+   "first_sent": "2026-12-26T23:23:00Z",
+   "onset": "2026-12-28T03:00:00Z",
+   "ends": "2026-12-28T15:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.758503e3b85ed988948f67be40d3c047d0b2c215.007.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -10210,9 +10247,9 @@
    "certainty": "Possible",
    "sender": "NWS San Diego CA",
    "areas": [
-    "San Diego County Mountains",
     "San Bernardino County Mountains",
-    "Riverside County Mountains"
+    "Riverside County Mountains",
+    "San Diego County Mountains"
    ],
    "counties": [
     "06065",
@@ -10223,7 +10260,7 @@
    "first_sent": "2026-12-27T19:27:00Z",
    "onset": "2027-01-01T00:00:00Z",
    "ends": "2027-01-02T21:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aeccef18b4ed148e6197fe234c81391dbe91f2f7.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aeccef18b4ed148e6197fe234c81391dbe91f2f7.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
