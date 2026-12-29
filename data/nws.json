@@ -242,6 +242,10 @@
    "certainty": "Likely",
    "sender": "NWS Seattle WA",
    "areas": [
+    "San Juan County",
+    "Lowlands of Western Whatcom County",
+    "Lowlands of Western Skagit and Northwestern Snohomish Counties",
+    "Island County",
     "Downtown Everett / Marysville Area",
     "Shoreline / Lynnwood / South Everett Area",
     "City of Seattle",
@@ -249,11 +253,7 @@
     "Olympia and Southern Puget Sound",
     "Southern Hood Canal",
     "Northern Hood Canal",
-    "Eastern Kitsap County",
-    "San Juan County",
-    "Lowlands of Western Whatcom County",
-    "Lowlands of Western Skagit and Northwestern Snohomish Counties",
-    "Island County"
+    "Eastern Kitsap County"
    ],
    "counties": [
     "53029",
@@ -268,11 +268,11 @@
     "53067",
     "53073"
    ],
-   "sent": "2026-12-28T22:23:00Z",
+   "sent": "2026-12-29T06:05:00Z",
    "first_sent": "2026-12-28T22:15:00Z",
    "onset": "2026-12-29T14:00:00Z",
    "ends": "2026-12-29T21:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.98495995a94d19e4d7ac7048edcffa9817d2cb08.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6c3e01011a72c27564596a1cd588bc99fb423e9f.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -1090,78 +1090,6 @@
    ]
   },
   {
-   "id": "KILM.FL.W.0005.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Wilmington NC",
-   "areas": [
-    "Florence, SC",
-    "Marion, SC"
-   ],
-   "counties": [
-    "45041",
-    "45067"
-   ],
-   "sent": "2026-12-29T01:33:00Z",
-   "first_sent": "2026-12-28T15:01:00Z",
-   "onset": "2026-12-28T15:01:00Z",
-   "ends": "2026-12-29T13:45:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a2db27f7d60e8ebd3e1f30f1ea0bbec5b7a9d17c.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -79.62,
-       34.24
-      ],
-      [
-       -79.5,
-       34.24
-      ],
-      [
-       -79.45,
-       34
-      ],
-      [
-       -79.32,
-       33.85
-      ],
-      [
-       -79.44,
-       33.85
-      ],
-      [
-       -79.57,
-       33.98
-      ],
-      [
-       -79.62,
-       34.24
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -79.7102,
-     34.0285
-    ],
-    [
-     -79.354,
-     34.0836
-    ]
-   ],
-   "lon": -79.503,
-   "lat": 34.057,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KILM.FL.W.0002.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -1289,6 +1217,78 @@
    ],
    "lon": -77.876,
    "lat": 34.603,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KILM.FL.W.0005.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Wilmington NC",
+   "areas": [
+    "Florence, SC",
+    "Marion, SC"
+   ],
+   "counties": [
+    "45041",
+    "45067"
+   ],
+   "sent": "2026-12-29T01:33:00Z",
+   "first_sent": "2026-12-28T15:01:00Z",
+   "onset": "2026-12-28T15:01:00Z",
+   "ends": "2026-12-29T13:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a2db27f7d60e8ebd3e1f30f1ea0bbec5b7a9d17c.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -79.62,
+       34.24
+      ],
+      [
+       -79.5,
+       34.24
+      ],
+      [
+       -79.45,
+       34
+      ],
+      [
+       -79.32,
+       33.85
+      ],
+      [
+       -79.44,
+       33.85
+      ],
+      [
+       -79.57,
+       33.98
+      ],
+      [
+       -79.62,
+       34.24
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -79.7102,
+     34.0285
+    ],
+    [
+     -79.354,
+     34.0836
+    ]
+   ],
+   "lon": -79.503,
+   "lat": 34.057,
    "countries": [
     "US"
    ]
@@ -1900,6 +1900,80 @@
    ]
   },
   {
+   "id": "KAKQ.FL.W.0020.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Wakefield VA",
+   "areas": [
+    "Chesterfield, VA",
+    "Henrico, VA",
+    "City of Richmond, VA"
+   ],
+   "counties": [
+    "51041",
+    "51087",
+    "51760"
+   ],
+   "sent": "2026-12-29T01:56:00Z",
+   "first_sent": "2026-12-28T14:36:00Z",
+   "onset": "2026-12-29T00:00:00Z",
+   "ends": "2026-12-30T23:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0f19a6d19ef97e0e1ac783d30ecb346b98358baf.003.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.8,
+       37.7
+      ],
+      [
+       -77.44,
+       37.56
+      ],
+      [
+       -77.49,
+       37.47
+      ],
+      [
+       -77.7,
+       37.53
+      ],
+      [
+       -77.85,
+       37.6
+      ],
+      [
+       -77.8,
+       37.7
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -77.5858,
+     37.3784
+    ],
+    [
+     -77.3003,
+     37.4375
+    ],
+    [
+     -77.476,
+     37.5314
+    ]
+   ],
+   "lon": -77.68,
+   "lat": 37.593,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KAKQ.FL.W.0015.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -1973,80 +2047,6 @@
    ],
    "lon": -78.341,
    "lat": 37.357,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KAKQ.FL.W.0020.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Wakefield VA",
-   "areas": [
-    "Chesterfield, VA",
-    "Henrico, VA",
-    "City of Richmond, VA"
-   ],
-   "counties": [
-    "51041",
-    "51087",
-    "51760"
-   ],
-   "sent": "2026-12-29T01:56:00Z",
-   "first_sent": "2026-12-28T14:36:00Z",
-   "onset": "2026-12-29T00:00:00Z",
-   "ends": "2026-12-30T23:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0f19a6d19ef97e0e1ac783d30ecb346b98358baf.003.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -77.8,
-       37.7
-      ],
-      [
-       -77.44,
-       37.56
-      ],
-      [
-       -77.49,
-       37.47
-      ],
-      [
-       -77.7,
-       37.53
-      ],
-      [
-       -77.85,
-       37.6
-      ],
-      [
-       -77.8,
-       37.7
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -77.5858,
-     37.3784
-    ],
-    [
-     -77.3003,
-     37.4375
-    ],
-    [
-     -77.476,
-     37.5314
-    ]
-   ],
-   "lon": -77.68,
-   "lat": 37.593,
    "countries": [
     "US"
    ]
@@ -3162,6 +3162,72 @@
    ]
   },
   {
+   "id": "KJAX.FL.W.0024.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Jacksonville FL",
+   "areas": [
+    "Echols, GA"
+   ],
+   "counties": [
+    "13101"
+   ],
+   "sent": "2026-12-29T02:32:00Z",
+   "first_sent": "2026-12-24T15:54:00Z",
+   "onset": "2026-12-29T02:32:00Z",
+   "ends": "2026-12-30T02:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.14fde9a2cdce8deb7fbb519e095d0b211cef04dc.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -83.02,
+       30.74
+      ],
+      [
+       -83.03,
+       30.71
+      ],
+      [
+       -83.03,
+       30.62
+      ],
+      [
+       -83.07,
+       30.62
+      ],
+      [
+       -83.07,
+       30.69
+      ],
+      [
+       -83.06,
+       30.74
+      ],
+      [
+       -83.02,
+       30.74
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -82.8974,
+     30.714
+    ]
+   ],
+   "lon": -83.043,
+   "lat": 30.694,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KJAX.FL.W.0027.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -3235,72 +3301,6 @@
    ],
    "lon": -82.796,
    "lat": 29.92,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KJAX.FL.W.0024.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Jacksonville FL",
-   "areas": [
-    "Echols, GA"
-   ],
-   "counties": [
-    "13101"
-   ],
-   "sent": "2026-12-29T02:32:00Z",
-   "first_sent": "2026-12-24T15:54:00Z",
-   "onset": "2026-12-29T02:32:00Z",
-   "ends": "2026-12-30T02:45:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.14fde9a2cdce8deb7fbb519e095d0b211cef04dc.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -83.02,
-       30.74
-      ],
-      [
-       -83.03,
-       30.71
-      ],
-      [
-       -83.03,
-       30.62
-      ],
-      [
-       -83.07,
-       30.62
-      ],
-      [
-       -83.07,
-       30.69
-      ],
-      [
-       -83.06,
-       30.74
-      ],
-      [
-       -83.02,
-       30.74
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -82.8974,
-     30.714
-    ]
-   ],
-   "lon": -83.043,
-   "lat": 30.694,
    "countries": [
     "US"
    ]
@@ -5654,6 +5654,70 @@
    ]
   },
   {
+   "id": "KBOX.FL.W.0035.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Boston/Norton MA",
+   "areas": [
+    "Norfolk, MA",
+    "Suffolk, MA"
+   ],
+   "counties": [
+    "25021",
+    "25025"
+   ],
+   "sent": "2026-12-29T03:45:00Z",
+   "first_sent": "2026-12-27T21:29:00Z",
+   "onset": "2026-12-28T22:25:00Z",
+   "ends": "2026-12-31T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0a51d7c1a072bdf3f1ff272e67e58f217cf2660a.004.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -71.22,
+       42.12
+      ],
+      [
+       -71.27,
+       42.14
+      ],
+      [
+       -71.15,
+       42.28
+      ],
+      [
+       -71.09,
+       42.24
+      ],
+      [
+       -71.22,
+       42.12
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -71.1811,
+     42.1717
+    ],
+    [
+     -71.0183,
+     42.3386
+    ]
+   ],
+   "lon": -71.19,
+   "lat": 42.18,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KBOX.FL.W.0034.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -5846,70 +5910,6 @@
    ]
   },
   {
-   "id": "KBOX.FL.W.0035.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Boston/Norton MA",
-   "areas": [
-    "Norfolk, MA",
-    "Suffolk, MA"
-   ],
-   "counties": [
-    "25021",
-    "25025"
-   ],
-   "sent": "2026-12-29T03:45:00Z",
-   "first_sent": "2026-12-27T21:29:00Z",
-   "onset": "2026-12-28T22:25:00Z",
-   "ends": "2026-12-31T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0a51d7c1a072bdf3f1ff272e67e58f217cf2660a.004.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -71.22,
-       42.12
-      ],
-      [
-       -71.27,
-       42.14
-      ],
-      [
-       -71.15,
-       42.28
-      ],
-      [
-       -71.09,
-       42.24
-      ],
-      [
-       -71.22,
-       42.12
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -71.1811,
-     42.1717
-    ],
-    [
-     -71.0183,
-     42.3386
-    ]
-   ],
-   "lon": -71.19,
-   "lat": 42.18,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KBOX.FL.W.0039.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -5968,64 +5968,6 @@
    ]
   },
   {
-   "id": "KBOX.FL.W.0036.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Boston/Norton MA",
-   "areas": [
-    "Middlesex, MA"
-   ],
-   "counties": [
-    "25017"
-   ],
-   "sent": "2026-12-29T03:45:00Z",
-   "first_sent": "2026-12-27T21:29:00Z",
-   "onset": "2026-12-28T21:51:00Z",
-   "ends": "2026-12-29T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0a51d7c1a072bdf3f1ff272e67e58f217cf2660a.003.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -71.4,
-       42.27
-      ],
-      [
-       -71.45,
-       42.3
-      ],
-      [
-       -71.39,
-       42.48
-      ],
-      [
-       -71.29,
-       42.45
-      ],
-      [
-       -71.4,
-       42.27
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -71.3949,
-     42.4817
-    ]
-   ],
-   "lon": -71.386,
-   "lat": 42.354,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KBOX.FL.W.0043.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -6079,6 +6021,64 @@
    ],
    "lon": -71.682,
    "lat": 42.64,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KBOX.FL.W.0036.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Boston/Norton MA",
+   "areas": [
+    "Middlesex, MA"
+   ],
+   "counties": [
+    "25017"
+   ],
+   "sent": "2026-12-29T03:45:00Z",
+   "first_sent": "2026-12-27T21:29:00Z",
+   "onset": "2026-12-28T21:51:00Z",
+   "ends": "2026-12-29T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0a51d7c1a072bdf3f1ff272e67e58f217cf2660a.003.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -71.4,
+       42.27
+      ],
+      [
+       -71.45,
+       42.3
+      ],
+      [
+       -71.39,
+       42.48
+      ],
+      [
+       -71.29,
+       42.45
+      ],
+      [
+       -71.4,
+       42.27
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -71.3949,
+     42.4817
+    ]
+   ],
+   "lon": -71.386,
+   "lat": 42.354,
    "countries": [
     "US"
    ]
@@ -7419,40 +7419,6 @@
    ]
   },
   {
-   "id": "KVEF.FA.A.0009.2026",
-   "event": "Flood Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Las Vegas NV",
-   "areas": [
-    "Death Valley National Park",
-    "Owens Valley South",
-    "Owens Valley North"
-   ],
-   "counties": [
-    "06027"
-   ],
-   "sent": "2026-12-28T18:44:00Z",
-   "first_sent": "2026-12-28T18:44:00Z",
-   "onset": "2026-12-30T12:00:00Z",
-   "ends": "2027-01-02T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d6715b853661f518ee05aef240fc22995d7e57cd.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -117.4042,
-     36.5622
-    ]
-   ],
-   "lon": -117.404,
-   "lat": 36.562,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KREV.FA.A.0006.2026",
    "event": "Flood Watch",
    "severity": "Severe",
@@ -7986,383 +7952,6 @@
    ]
   },
   {
-   "id": "KPHI.FA.A.0012.2026",
-   "event": "Flood Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Mount Holly NJ",
-   "areas": [
-    "New Castle",
-    "Kent",
-    "Inland Sussex",
-    "Delaware Beaches",
-    "Kent",
-    "Queen Anne's",
-    "Talbot",
-    "Caroline",
-    "Sussex",
-    "Warren",
-    "Morris",
-    "Hunterdon",
-    "Somerset",
-    "Middlesex",
-    "Western Monmouth",
-    "Eastern Monmouth",
-    "Mercer",
-    "Salem",
-    "Gloucester",
-    "Camden",
-    "Northwestern Burlington",
-    "Ocean",
-    "Cumberland",
-    "Atlantic",
-    "Cape May",
-    "Atlantic Coastal Cape May",
-    "Coastal Atlantic",
-    "Coastal Ocean",
-    "Southeastern Burlington",
-    "Carbon",
-    "Monroe",
-    "Berks",
-    "Lehigh",
-    "Northampton",
-    "Delaware",
-    "Philadelphia",
-    "Western Chester",
-    "Eastern Chester",
-    "Western Montgomery",
-    "Eastern Montgomery",
-    "Upper Bucks",
-    "Lower Bucks"
-   ],
-   "counties": [
-    "10001",
-    "10003",
-    "10005",
-    "24011",
-    "24029",
-    "24035",
-    "24041",
-    "34001",
-    "34005",
-    "34007",
-    "34009",
-    "34011",
-    "34015",
-    "34019",
-    "34021",
-    "34023",
-    "34025",
-    "34027",
-    "34029",
-    "34033",
-    "34035",
-    "34037",
-    "34041",
-    "42011",
-    "42017",
-    "42025",
-    "42029",
-    "42045",
-    "42077",
-    "42089",
-    "42091",
-    "42095",
-    "42101"
-   ],
-   "sent": "2026-12-29T00:31:00Z",
-   "first_sent": "2026-12-26T06:34:00Z",
-   "onset": "2026-12-28T00:00:00Z",
-   "ends": "2026-12-29T11:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ac1c22cce2d95e25cb44c2904499fc8ed9b0ada1.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -75.503,
-     39.0971
-    ],
-    [
-     -75.6441,
-     39.5759
-    ],
-    [
-     -75.337,
-     38.6732
-    ],
-    [
-     -75.8317,
-     38.8715
-    ],
-    [
-     -76.126,
-     39.2413
-    ],
-    [
-     -76.0858,
-     39.047
-    ],
-    [
-     -76.1785,
-     38.7483
-    ],
-    [
-     -74.6338,
-     39.4694
-    ],
-    [
-     -74.663,
-     39.8758
-    ],
-    [
-     -74.9612,
-     39.8024
-    ],
-    [
-     -74.8464,
-     39.0858
-    ],
-    [
-     -75.1216,
-     39.3284
-    ],
-    [
-     -75.1457,
-     39.7229
-    ],
-    [
-     -74.912,
-     40.5653
-    ],
-    [
-     -74.7037,
-     40.2825
-    ],
-    [
-     -74.4074,
-     40.4396
-    ],
-    [
-     -74.1524,
-     40.287
-    ],
-    [
-     -74.5473,
-     40.8589
-    ],
-    [
-     -74.2589,
-     39.8657
-    ],
-    [
-     -75.3574,
-     39.5738
-    ],
-    [
-     -74.6199,
-     40.5655
-    ],
-    [
-     -74.6919,
-     41.1375
-    ],
-    [
-     -75.0095,
-     40.8535
-    ],
-    [
-     -75.9269,
-     40.414
-    ],
-    [
-     -75.1071,
-     40.3369
-    ],
-    [
-     -75.705,
-     40.9184
-    ],
-    [
-     -75.7498,
-     39.974
-    ],
-    [
-     -75.3988,
-     39.9167
-    ],
-    [
-     -75.5906,
-     40.6142
-    ],
-    [
-     -75.3291,
-     41.0562
-    ],
-    [
-     -75.3702,
-     40.21
-    ],
-    [
-     -75.3074,
-     40.7528
-    ],
-    [
-     -75.1333,
-     40.0094
-    ]
-   ],
-   "lon": -75.193,
-   "lat": 39.975,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KOKX.FA.A.0012.2026",
-   "event": "Flood Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Upton NY",
-   "areas": [
-    "Northern Fairfield",
-    "Northern New Haven",
-    "Northern Middlesex",
-    "Northern New London",
-    "Southern Fairfield",
-    "Southern New Haven",
-    "Southern Middlesex",
-    "Southern New London",
-    "Western Passaic",
-    "Eastern Passaic",
-    "Hudson",
-    "Western Bergen",
-    "Eastern Bergen",
-    "Western Essex",
-    "Eastern Essex",
-    "Western Union",
-    "Eastern Union",
-    "Orange",
-    "Putnam",
-    "Rockland",
-    "Northern Westchester",
-    "Southern Westchester",
-    "New York (Manhattan)",
-    "Bronx",
-    "Richmond (Staten Is.)",
-    "Kings (Brooklyn)",
-    "Northwest Suffolk",
-    "Northeast Suffolk",
-    "Southwest Suffolk",
-    "Southeast Suffolk",
-    "Northern Queens",
-    "Northern Nassau",
-    "Southern Queens",
-    "Southern Nassau"
-   ],
-   "counties": [
-    "09001",
-    "09007",
-    "09009",
-    "09011",
-    "34003",
-    "34013",
-    "34017",
-    "34031",
-    "34039",
-    "36005",
-    "36047",
-    "36059",
-    "36061",
-    "36071",
-    "36079",
-    "36081",
-    "36085",
-    "36087",
-    "36103",
-    "36119"
-   ],
-   "sent": "2026-12-29T01:09:00Z",
-   "first_sent": "2026-12-26T06:53:00Z",
-   "onset": "2026-12-28T06:00:00Z",
-   "ends": "2026-12-29T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b08c1e744a45af5b8bdad03dfbed28d8770349c4.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -74.0747,
-     40.9597
-    ],
-    [
-     -74.2463,
-     40.7874
-    ],
-    [
-     -74.0786,
-     40.7314
-    ],
-    [
-     -74.2994,
-     41.0367
-    ],
-    [
-     -74.3087,
-     40.6599
-    ],
-    [
-     -73.8529,
-     40.8487
-    ],
-    [
-     -73.9506,
-     40.635
-    ],
-    [
-     -73.5894,
-     40.7296
-    ],
-    [
-     -73.9702,
-     40.7766
-    ],
-    [
-     -74.3063,
-     41.4024
-    ],
-    [
-     -73.7439,
-     41.4279
-    ],
-    [
-     -73.8412,
-     40.6547
-    ],
-    [
-     -74.1399,
-     40.5613
-    ],
-    [
-     -74.0247,
-     41.1546
-    ],
-    [
-     -72.6922,
-     40.9436
-    ],
-    [
-     -73.7458,
-     41.1527
-    ]
-   ],
-   "lon": -73.929,
-   "lat": 40.904,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KHNX.FA.A.0005.2026",
    "event": "Flood Watch",
    "severity": "Severe",
@@ -8452,60 +8041,6 @@
    ],
    "lon": -119.624,
    "lat": 36.627,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KCAR.FA.A.0005.2026",
-   "event": "Flood Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Caribou ME",
-   "areas": [
-    "Central Penobscot",
-    "Southern Penobscot",
-    "Interior Hancock",
-    "Central Washington",
-    "Coastal Hancock",
-    "Coastal Washington",
-    "Southern Piscataquis",
-    "Northern Washington"
-   ],
-   "counties": [
-    "23009",
-    "23019",
-    "23021",
-    "23029"
-   ],
-   "sent": "2026-12-29T02:46:00Z",
-   "first_sent": "2026-12-26T19:37:00Z",
-   "onset": "2026-12-28T18:00:00Z",
-   "ends": "2026-12-30T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ecb68ed9c1dcae14f7b0978c3b050719315f7ec3.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -68.3707,
-     44.5649
-    ],
-    [
-     -68.6666,
-     45.4093
-    ],
-    [
-     -69.1022,
-     45.9156
-    ],
-    [
-     -67.6094,
-     44.967
-    ]
-   ],
-   "lon": -68.437,
-   "lat": 45.214,
    "countries": [
     "US"
    ]
@@ -8601,160 +8136,6 @@
    ]
   },
   {
-   "id": "KBOX.FA.A.0008.2026",
-   "event": "Flood Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Boston/Norton MA",
-   "areas": [
-    "Hartford",
-    "Tolland",
-    "Windham",
-    "Western Franklin",
-    "Eastern Franklin",
-    "Northern Worcester",
-    "Central Middlesex County",
-    "Western Essex",
-    "Eastern Essex",
-    "Western Hampshire",
-    "Western Hampden",
-    "Eastern Hampshire",
-    "Eastern Hampden",
-    "Southern Worcester",
-    "Western Norfolk",
-    "Southeast Middlesex",
-    "Suffolk",
-    "Eastern Norfolk",
-    "Northern Bristol",
-    "Western Plymouth",
-    "Eastern Plymouth",
-    "Southern Bristol",
-    "Southern Plymouth",
-    "Barnstable",
-    "Dukes",
-    "Nantucket",
-    "Northwest Middlesex County",
-    "Northwest Providence",
-    "Southeast Providence",
-    "Western Kent",
-    "Eastern Kent",
-    "Bristol",
-    "Washington",
-    "Newport",
-    "Block Island"
-   ],
-   "counties": [
-    "09003",
-    "09013",
-    "09015",
-    "25001",
-    "25005",
-    "25007",
-    "25009",
-    "25011",
-    "25013",
-    "25015",
-    "25017",
-    "25019",
-    "25021",
-    "25023",
-    "25025",
-    "25027",
-    "44001",
-    "44003",
-    "44005",
-    "44007",
-    "44009"
-   ],
-   "sent": "2026-12-29T03:28:00Z",
-   "first_sent": "2026-12-26T05:25:00Z",
-   "onset": "2026-12-28T11:00:00Z",
-   "ends": "2026-12-29T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.490a3b61333b05bfd8725c0f4db985f7562305fa.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -70.1648,
-     41.7061
-    ],
-    [
-     -71.0889,
-     41.7486
-    ],
-    [
-     -70.7015,
-     41.381
-    ],
-    [
-     -70.8649,
-     42.6427
-    ],
-    [
-     -72.5918,
-     42.5845
-    ],
-    [
-     -72.6356,
-     42.1362
-    ],
-    [
-     -72.6637,
-     42.3395
-    ],
-    [
-     -71.3949,
-     42.4817
-    ],
-    [
-     -70.1022,
-     41.2934
-    ],
-    [
-     -71.1811,
-     42.1717
-    ],
-    [
-     -70.7419,
-     41.9872
-    ],
-    [
-     -71.0183,
-     42.3386
-    ],
-    [
-     -71.9403,
-     42.3117
-    ],
-    [
-     -71.2867,
-     41.7068
-    ],
-    [
-     -71.5803,
-     41.6751
-    ],
-    [
-     -71.2831,
-     41.501
-    ],
-    [
-     -71.5786,
-     41.8698
-    ],
-    [
-     -71.6203,
-     41.3968
-    ]
-   ],
-   "lon": -71.358,
-   "lat": 41.96,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KSGX.FA.A.0003.2026",
    "event": "Flood Watch",
    "severity": "Severe",
@@ -8806,44 +8187,216 @@
    ]
   },
   {
-   "id": "KALY.FA.A.0008.2026",
+   "id": "KBOX.FA.A.0008.2026",
    "event": "Flood Watch",
    "severity": "Severe",
    "urgency": "Future",
    "certainty": "Possible",
-   "sender": "NWS Albany NY",
+   "sender": "NWS Boston/Norton MA",
    "areas": [
-    "Northern Litchfield",
-    "Southern Litchfield",
-    "Northern Berkshire",
-    "Southern Berkshire",
-    "Western Dutchess",
-    "Eastern Dutchess"
+    "Northern Worcester",
+    "Central Middlesex County",
+    "Western Essex",
+    "Eastern Essex",
+    "Southern Worcester",
+    "Western Norfolk",
+    "Southeast Middlesex",
+    "Suffolk",
+    "Eastern Norfolk",
+    "Northern Bristol",
+    "Western Plymouth",
+    "Eastern Plymouth",
+    "Southern Bristol",
+    "Southern Plymouth",
+    "Barnstable",
+    "Dukes",
+    "Nantucket",
+    "Northwest Middlesex County",
+    "Northwest Providence",
+    "Southeast Providence",
+    "Western Kent",
+    "Eastern Kent",
+    "Bristol",
+    "Washington",
+    "Newport",
+    "Block Island"
    ],
    "counties": [
-    "09005",
-    "25003",
-    "36027"
+    "25001",
+    "25005",
+    "25007",
+    "25009",
+    "25017",
+    "25019",
+    "25021",
+    "25023",
+    "25025",
+    "25027",
+    "44001",
+    "44003",
+    "44005",
+    "44007",
+    "44009"
    ],
-   "sent": "2026-12-29T05:31:00Z",
-   "first_sent": "2026-12-26T05:37:00Z",
-   "onset": "2026-12-28T12:00:00Z",
+   "sent": "2026-12-29T06:17:00Z",
+   "first_sent": "2026-12-26T05:25:00Z",
+   "onset": "2026-12-28T11:00:00Z",
    "ends": "2026-12-29T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1d74bd65d82449fba6c93b3e30407bfc5e9cd156.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9de3290d090d10f3622ffbc6c374f2c6cd0b11ff.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
     [
-     -73.2179,
-     42.3715
+     -70.1648,
+     41.7061
     ],
     [
-     -73.74,
-     41.7548
+     -71.0889,
+     41.7486
+    ],
+    [
+     -70.7015,
+     41.381
+    ],
+    [
+     -70.8649,
+     42.6427
+    ],
+    [
+     -71.3949,
+     42.4817
+    ],
+    [
+     -70.1022,
+     41.2934
+    ],
+    [
+     -71.1811,
+     42.1717
+    ],
+    [
+     -70.7419,
+     41.9872
+    ],
+    [
+     -71.0183,
+     42.3386
+    ],
+    [
+     -71.9403,
+     42.3117
+    ],
+    [
+     -71.2867,
+     41.7068
+    ],
+    [
+     -71.5803,
+     41.6751
+    ],
+    [
+     -71.2831,
+     41.501
+    ],
+    [
+     -71.5786,
+     41.8698
+    ],
+    [
+     -71.6203,
+     41.3968
     ]
    ],
-   "lon": -73.479,
-   "lat": 42.063,
+   "lon": -71.103,
+   "lat": 41.881,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KVEF.FA.A.0009.2026",
+   "event": "Flood Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Las Vegas NV",
+   "areas": [
+    "Death Valley National Park",
+    "Owens Valley South",
+    "Owens Valley North"
+   ],
+   "counties": [
+    "06027"
+   ],
+   "sent": "2026-12-29T06:19:00Z",
+   "first_sent": "2026-12-28T18:44:00Z",
+   "onset": "2026-12-30T12:00:00Z",
+   "ends": "2027-01-02T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a7e32739f2d56ad8934716046c61ec0eb763a0d3.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -117.4042,
+     36.5622
+    ]
+   ],
+   "lon": -117.404,
+   "lat": 36.562,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KCAR.FA.A.0005.2026",
+   "event": "Flood Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Caribou ME",
+   "areas": [
+    "Central Penobscot",
+    "Southern Penobscot",
+    "Interior Hancock",
+    "Central Washington",
+    "Coastal Hancock",
+    "Coastal Washington",
+    "Southern Piscataquis",
+    "Northern Washington"
+   ],
+   "counties": [
+    "23009",
+    "23019",
+    "23021",
+    "23029"
+   ],
+   "sent": "2026-12-29T06:21:00Z",
+   "first_sent": "2026-12-26T19:37:00Z",
+   "onset": "2026-12-28T18:00:00Z",
+   "ends": "2026-12-30T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0f6d0ed4421c1be059c985150a43073e36078abb.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -68.3707,
+     44.5649
+    ],
+    [
+     -68.6666,
+     45.4093
+    ],
+    [
+     -69.1022,
+     45.9156
+    ],
+    [
+     -67.6094,
+     44.967
+    ]
+   ],
+   "lon": -68.437,
+   "lat": 45.214,
    "countries": [
     "US"
    ]
@@ -9436,33 +8989,6 @@
    ]
   },
   {
-   "id": "PAFC.UP.W.2512.2026",
-   "event": "Heavy Freezing Spray Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "Kuskokwim Delta from 15 to 80 NM"
-   ],
-   "counties": [
-    "58764"
-   ],
-   "sent": "2026-12-28T23:15:00Z",
-   "first_sent": "2026-12-28T23:15:00Z",
-   "onset": "2026-12-29T14:00:00Z",
-   "ends": "2026-12-30T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a304d3cf759e4060c3abd089589de506cea3c29f.035.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFC.UP.W.2508.2026",
    "event": "Heavy Freezing Spray Warning",
    "severity": "Severe",
@@ -9480,6 +9006,33 @@
    "onset": "2026-12-29T14:00:00Z",
    "ends": "2026-12-30T14:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a304d3cf759e4060c3abd089589de506cea3c29f.033.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.UP.W.2512.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Kuskokwim Delta from 15 to 80 NM"
+   ],
+   "counties": [
+    "58764"
+   ],
+   "sent": "2026-12-28T23:15:00Z",
+   "first_sent": "2026-12-28T23:15:00Z",
+   "onset": "2026-12-29T14:00:00Z",
+   "ends": "2026-12-30T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a304d3cf759e4060c3abd089589de506cea3c29f.035.2",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -9994,7 +9547,6 @@
    "certainty": "Possible",
    "sender": "NWS Los Angeles/Oxnard CA",
    "areas": [
-    "Eastern San Gabriel Mountains",
     "Cuyama Valley",
     "Santa Lucia Mountains",
     "San Luis Obispo County Interior Valleys",
@@ -10008,7 +9560,8 @@
     "Western San Gabriel Mountains and Highway 14 Corridor",
     "Western Antelope Valley Foothills",
     "Eastern Antelope Valley Foothills",
-    "Antelope Valley"
+    "Antelope Valley",
+    "Eastern San Gabriel Mountains"
    ],
    "counties": [
     "06037",
@@ -10020,7 +9573,7 @@
    "first_sent": "2026-12-29T02:28:00Z",
    "onset": "2026-12-30T09:00:00Z",
    "ends": "2027-01-02T17:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7f7f9bbac6d935912cc3b9c426f232c50063f819.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7f7f9bbac6d935912cc3b9c426f232c50063f819.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -10764,6 +10317,44 @@
    ],
    "lon": -135.457,
    "lat": 59.329,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KCAR.WS.W.0008.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Caribou ME",
+   "areas": [
+    "Northwest Aroostook",
+    "Northern Somerset"
+   ],
+   "counties": [
+    "23003",
+    "23025"
+   ],
+   "sent": "2026-12-29T06:15:00Z",
+   "first_sent": "2026-12-29T06:15:00Z",
+   "onset": "2026-12-29T06:15:00Z",
+   "ends": "2026-12-29T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5aa645b0799aeea90b7f2c72c2bb3e3f665dfdad.001.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -68.6124,
+     46.7092
+    ],
+    [
+     -69.9561,
+     45.5036
+    ]
+   ],
+   "lon": -69.284,
+   "lat": 46.106,
    "countries": [
     "US"
    ]
