@@ -8,9 +8,9 @@
    "certainty": "Likely",
    "sender": "NWS Reno NV",
    "areas": [
-    "Mono",
     "Greater Lake Tahoe Area",
-    "Greater Lake Tahoe Area"
+    "Greater Lake Tahoe Area",
+    "Mono"
    ],
    "counties": [
     "06003",
@@ -26,7 +26,7 @@
    "first_sent": "2026-12-28T18:13:00Z",
    "onset": "2026-12-29T18:00:00Z",
    "ends": "2027-01-02T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f80cafeec675eab07d6c3ecb97c8b3fcb2750af4.002.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f80cafeec675eab07d6c3ecb97c8b3fcb2750af4.001.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -872,150 +872,6 @@
    ],
    "lon": -81.864,
    "lat": 31.228,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KTAE.FL.W.0020.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Tallahassee FL",
-   "areas": [
-    "Walton, FL",
-    "Washington, FL"
-   ],
-   "counties": [
-    "12131",
-    "12133"
-   ],
-   "sent": "2026-12-28T14:11:00Z",
-   "first_sent": "2026-12-24T15:29:00Z",
-   "onset": "2026-12-25T20:18:00Z",
-   "ends": "2026-12-29T04:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a9940f5c6add8be2aa67f90e26a458cfdebc59aa.002.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -85.81,
-       30.7
-      ],
-      [
-       -85.85,
-       30.44
-      ],
-      [
-       -86.09,
-       30.37
-      ],
-      [
-       -86.13,
-       30.44
-      ],
-      [
-       -85.96,
-       30.47
-      ],
-      [
-       -85.92,
-       30.7
-      ],
-      [
-       -85.81,
-       30.7
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -86.1628,
-     30.5712
-    ],
-    [
-     -85.6558,
-     30.6021
-    ]
-   ],
-   "lon": -85.939,
-   "lat": 30.546,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KTAE.FL.W.0014.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Tallahassee FL",
-   "areas": [
-    "Holmes, FL",
-    "Washington, FL"
-   ],
-   "counties": [
-    "12059",
-    "12133"
-   ],
-   "sent": "2026-12-28T14:11:00Z",
-   "first_sent": "2026-12-24T15:29:00Z",
-   "onset": "2026-12-24T15:29:00Z",
-   "ends": "2026-12-30T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a9940f5c6add8be2aa67f90e26a458cfdebc59aa.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -85.8,
-       30.99
-      ],
-      [
-       -85.81,
-       30.7
-      ],
-      [
-       -85.92,
-       30.7
-      ],
-      [
-       -85.89,
-       30.77
-      ],
-      [
-       -85.91,
-       30.85
-      ],
-      [
-       -85.88,
-       30.99
-      ],
-      [
-       -85.8,
-       30.99
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -85.8159,
-     30.862
-    ],
-    [
-     -85.6558,
-     30.6021
-    ]
-   ],
-   "lon": -85.859,
-   "lat": 30.856,
    "countries": [
     "US"
    ]
@@ -2353,6 +2209,72 @@
    ]
   },
   {
+   "id": "KMHX.FL.W.0010.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Newport/Morehead City NC",
+   "areas": [
+    "Pitt, NC"
+   ],
+   "counties": [
+    "37147"
+   ],
+   "sent": "2026-12-28T15:03:00Z",
+   "first_sent": "2026-12-27T01:44:00Z",
+   "onset": "2026-12-27T13:55:00Z",
+   "ends": "2026-12-31T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c94b4a2d9cf565e45ff35b62be0a88d237ad8079.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.4,
+       35.66
+      ],
+      [
+       -77.26,
+       35.62
+      ],
+      [
+       -77.26,
+       35.59
+      ],
+      [
+       -77.3,
+       35.58
+      ],
+      [
+       -77.36,
+       35.6
+      ],
+      [
+       -77.43,
+       35.62
+      ],
+      [
+       -77.4,
+       35.66
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -77.3727,
+     35.5925
+    ]
+   ],
+   "lon": -77.344,
+   "lat": 35.619,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KMHX.FL.W.0013.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -2424,72 +2346,6 @@
    ],
    "lon": -77.619,
    "lat": 35.267,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KMHX.FL.W.0010.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Newport/Morehead City NC",
-   "areas": [
-    "Pitt, NC"
-   ],
-   "counties": [
-    "37147"
-   ],
-   "sent": "2026-12-28T15:03:00Z",
-   "first_sent": "2026-12-27T01:44:00Z",
-   "onset": "2026-12-27T13:55:00Z",
-   "ends": "2026-12-31T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c94b4a2d9cf565e45ff35b62be0a88d237ad8079.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -77.4,
-       35.66
-      ],
-      [
-       -77.26,
-       35.62
-      ],
-      [
-       -77.26,
-       35.59
-      ],
-      [
-       -77.3,
-       35.58
-      ],
-      [
-       -77.36,
-       35.6
-      ],
-      [
-       -77.43,
-       35.62
-      ],
-      [
-       -77.4,
-       35.66
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -77.3727,
-     35.5925
-    ]
-   ],
-   "lon": -77.344,
-   "lat": 35.619,
    "countries": [
     "US"
    ]
@@ -2938,84 +2794,6 @@
    ],
    "lon": -77.984,
    "lat": 39.376,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KLWX.FL.W.0011.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Baltimore MD/Washington DC",
-   "areas": [
-    "Spotsylvania, VA",
-    "Stafford, VA",
-    "City of Fredericksburg, VA"
-   ],
-   "counties": [
-    "51177",
-    "51179",
-    "51630"
-   ],
-   "sent": "2026-12-28T15:07:00Z",
-   "first_sent": "2026-12-28T15:07:00Z",
-   "onset": "2026-12-28T23:24:00Z",
-   "ends": "2026-12-29T16:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a2a6919e3d52f29ee899241845df207cb5370141.002.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -77.62,
-       38.39
-      ],
-      [
-       -77.54,
-       38.36
-      ],
-      [
-       -77.45,
-       38.35
-      ],
-      [
-       -77.5,
-       38.28
-      ],
-      [
-       -77.61,
-       38.31
-      ],
-      [
-       -77.62,
-       38.33
-      ],
-      [
-       -77.62,
-       38.39
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -77.6572,
-     38.1824
-    ],
-    [
-     -77.458,
-     38.4231
-    ],
-    [
-     -77.4867,
-     38.2993
-    ]
-   ],
-   "lon": -77.566,
-   "lat": 38.344,
    "countries": [
     "US"
    ]
@@ -3629,88 +3407,6 @@
    ]
   },
   {
-   "id": "KLWX.FL.W.0015.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Baltimore MD/Washington DC",
-   "areas": [
-    "Spotsylvania, VA",
-    "Stafford, VA",
-    "City of Fredericksburg, VA"
-   ],
-   "counties": [
-    "51177",
-    "51179",
-    "51630"
-   ],
-   "sent": "2026-12-28T17:34:00Z",
-   "first_sent": "2026-12-28T17:34:00Z",
-   "onset": "2026-12-28T17:34:00Z",
-   "ends": "2026-12-29T22:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.308b17061583f0325fccf8dbd60880aad4242e64.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -77.5,
-       38.28
-      ],
-      [
-       -77.45,
-       38.35
-      ],
-      [
-       -77.43,
-       38.34
-      ],
-      [
-       -77.41,
-       38.31
-      ],
-      [
-       -77.41,
-       38.29
-      ],
-      [
-       -77.42,
-       38.26
-      ],
-      [
-       -77.47,
-       38.27
-      ],
-      [
-       -77.5,
-       38.28
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -77.6572,
-     38.1824
-    ],
-    [
-     -77.458,
-     38.4231
-    ],
-    [
-     -77.4867,
-     38.2993
-    ]
-   ],
-   "lon": -77.449,
-   "lat": 38.297,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KLWX.FL.W.0016.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -3931,86 +3627,6 @@
    ]
   },
   {
-   "id": "KLWX.FA.W.0042.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Baltimore MD/Washington DC",
-   "areas": [
-    "Anne Arundel, MD",
-    "Howard, MD"
-   ],
-   "counties": [
-    "24003",
-    "24027"
-   ],
-   "sent": "2026-12-28T18:32:00Z",
-   "first_sent": "2026-12-28T18:32:00Z",
-   "onset": "2026-12-28T18:32:00Z",
-   "ends": "2026-12-29T00:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0aaa68b71872700daf42f63d6b468c8b50d69e12.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -76.78,
-       39.08
-      ],
-      [
-       -76.87,
-       39.17
-      ],
-      [
-       -76.87,
-       39.23
-      ],
-      [
-       -76.85,
-       39.23
-      ],
-      [
-       -76.85,
-       39.21
-      ],
-      [
-       -76.81,
-       39.13
-      ],
-      [
-       -76.76,
-       39.09
-      ],
-      [
-       -76.76,
-       39.08
-      ],
-      [
-       -76.78,
-       39.08
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -76.5609,
-     38.9916
-    ],
-    [
-     -76.9244,
-     39.2523
-    ]
-   ],
-   "lon": -76.814,
-   "lat": 39.144,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KCTP.FL.W.0014.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -4141,70 +3757,6 @@
    ]
   },
   {
-   "id": "KPHI.FL.W.0018.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Mount Holly NJ",
-   "areas": [
-    "Essex, NJ",
-    "Passaic, NJ"
-   ],
-   "counties": [
-    "34013",
-    "34031"
-   ],
-   "sent": "2026-12-28T19:33:00Z",
-   "first_sent": "2026-12-24T14:44:00Z",
-   "onset": "2026-12-25T00:00:00Z",
-   "ends": "2026-12-29T07:45:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.88a0c85921aeea8114972c21dc8495b93774f305.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -74.14,
-       40.95
-      ],
-      [
-       -74.14,
-       40.89
-      ],
-      [
-       -74.25,
-       40.86
-      ],
-      [
-       -74.23,
-       40.92
-      ],
-      [
-       -74.14,
-       40.95
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -74.2463,
-     40.7874
-    ],
-    [
-     -74.2994,
-     41.0367
-    ]
-   ],
-   "lon": -74.18,
-   "lat": 40.914,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KPHI.FL.W.0017.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -4272,76 +3824,6 @@
    ],
    "lon": -74.393,
    "lat": 40.744,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KPHI.FL.W.0012.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Mount Holly NJ",
-   "areas": [
-    "Essex, NJ",
-    "Morris, NJ",
-    "Passaic, NJ"
-   ],
-   "counties": [
-    "34013",
-    "34027",
-    "34031"
-   ],
-   "sent": "2026-12-28T19:33:00Z",
-   "first_sent": "2026-12-24T09:31:00Z",
-   "onset": "2026-12-25T09:00:00Z",
-   "ends": "2026-12-29T07:45:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.88a0c85921aeea8114972c21dc8495b93774f305.003.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -74.27,
-       40.88
-      ],
-      [
-       -74.3,
-       40.82
-      ],
-      [
-       -74.38,
-       40.81
-      ],
-      [
-       -74.35,
-       40.88
-      ],
-      [
-       -74.27,
-       40.88
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -74.2463,
-     40.7874
-    ],
-    [
-     -74.5473,
-     40.8589
-    ],
-    [
-     -74.2994,
-     41.0367
-    ]
-   ],
-   "lon": -74.314,
-   "lat": 40.854,
    "countries": [
     "US"
    ]
@@ -4420,6 +3902,140 @@
    ],
    "lon": -74.273,
    "lat": 40.904,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPHI.FL.W.0018.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Mount Holly NJ",
+   "areas": [
+    "Essex, NJ",
+    "Passaic, NJ"
+   ],
+   "counties": [
+    "34013",
+    "34031"
+   ],
+   "sent": "2026-12-28T19:33:00Z",
+   "first_sent": "2026-12-24T14:44:00Z",
+   "onset": "2026-12-25T00:00:00Z",
+   "ends": "2026-12-29T07:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.88a0c85921aeea8114972c21dc8495b93774f305.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -74.14,
+       40.95
+      ],
+      [
+       -74.14,
+       40.89
+      ],
+      [
+       -74.25,
+       40.86
+      ],
+      [
+       -74.23,
+       40.92
+      ],
+      [
+       -74.14,
+       40.95
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -74.2463,
+     40.7874
+    ],
+    [
+     -74.2994,
+     41.0367
+    ]
+   ],
+   "lon": -74.18,
+   "lat": 40.914,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPHI.FL.W.0012.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Mount Holly NJ",
+   "areas": [
+    "Essex, NJ",
+    "Morris, NJ",
+    "Passaic, NJ"
+   ],
+   "counties": [
+    "34013",
+    "34027",
+    "34031"
+   ],
+   "sent": "2026-12-28T19:33:00Z",
+   "first_sent": "2026-12-24T09:31:00Z",
+   "onset": "2026-12-25T09:00:00Z",
+   "ends": "2026-12-29T07:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.88a0c85921aeea8114972c21dc8495b93774f305.003.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -74.27,
+       40.88
+      ],
+      [
+       -74.3,
+       40.82
+      ],
+      [
+       -74.38,
+       40.81
+      ],
+      [
+       -74.35,
+       40.88
+      ],
+      [
+       -74.27,
+       40.88
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -74.2463,
+     40.7874
+    ],
+    [
+     -74.5473,
+     40.8589
+    ],
+    [
+     -74.2994,
+     41.0367
+    ]
+   ],
+   "lon": -74.314,
+   "lat": 40.854,
    "countries": [
     "US"
    ]
@@ -5551,70 +5167,6 @@
    ]
   },
   {
-   "id": "KAKQ.FL.W.0021.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Wakefield VA",
-   "areas": [
-    "Henrico, VA",
-    "City of Richmond, VA"
-   ],
-   "counties": [
-    "51087",
-    "51760"
-   ],
-   "sent": "2026-12-28T21:41:00Z",
-   "first_sent": "2026-12-28T14:36:00Z",
-   "onset": "2026-12-29T06:00:00Z",
-   "ends": "2026-12-30T15:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0ebdc81678fe21d1aea527f4784cb5e33135120f.008.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -77.41,
-       37.4
-      ],
-      [
-       -77.49,
-       37.47
-      ],
-      [
-       -77.44,
-       37.56
-      ],
-      [
-       -77.38,
-       37.52
-      ],
-      [
-       -77.41,
-       37.4
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -77.3003,
-     37.4375
-    ],
-    [
-     -77.476,
-     37.5314
-    ]
-   ],
-   "lon": -77.426,
-   "lat": 37.47,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KAKQ.FL.W.0009.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -5746,6 +5298,70 @@
    ],
    "lon": -78.341,
    "lat": 37.357,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KAKQ.FL.W.0021.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Wakefield VA",
+   "areas": [
+    "Henrico, VA",
+    "City of Richmond, VA"
+   ],
+   "counties": [
+    "51087",
+    "51760"
+   ],
+   "sent": "2026-12-28T21:41:00Z",
+   "first_sent": "2026-12-28T14:36:00Z",
+   "onset": "2026-12-29T06:00:00Z",
+   "ends": "2026-12-30T15:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0ebdc81678fe21d1aea527f4784cb5e33135120f.008.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.41,
+       37.4
+      ],
+      [
+       -77.49,
+       37.47
+      ],
+      [
+       -77.44,
+       37.56
+      ],
+      [
+       -77.38,
+       37.52
+      ],
+      [
+       -77.41,
+       37.4
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -77.3003,
+     37.4375
+    ],
+    [
+     -77.476,
+     37.5314
+    ]
+   ],
+   "lon": -77.426,
+   "lat": 37.47,
    "countries": [
     "US"
    ]
@@ -7319,78 +6935,6 @@
    ]
   },
   {
-   "id": "KLWX.FA.W.0041.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Baltimore MD/Washington DC",
-   "areas": [
-    "Baltimore, MD",
-    "Howard, MD"
-   ],
-   "counties": [
-    "24005",
-    "24027"
-   ],
-   "sent": "2026-12-28T23:35:00Z",
-   "first_sent": "2026-12-28T17:09:00Z",
-   "onset": "2026-12-28T17:09:00Z",
-   "ends": "2026-12-29T01:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e4596316ac706f4c0a13e209a7e6a1ce0e9fbca2.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -76.72,
-       39.23
-      ],
-      [
-       -76.71,
-       39.23
-      ],
-      [
-       -76.7,
-       39.22
-      ],
-      [
-       -76.69,
-       39.22
-      ],
-      [
-       -76.69,
-       39.21
-      ],
-      [
-       -76.72,
-       39.21
-      ],
-      [
-       -76.72,
-       39.23
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -76.6166,
-     39.4432
-    ],
-    [
-     -76.9244,
-     39.2523
-    ]
-   ],
-   "lon": -76.707,
-   "lat": 39.221,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KMHX.FL.W.0007.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -7452,68 +6996,6 @@
    ],
    "lon": -77.866,
    "lat": 34.861,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KOKX.FL.W.0008.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Upton NY",
-   "areas": [
-    "Bergen, NJ"
-   ],
-   "counties": [
-    "34003"
-   ],
-   "sent": "2026-12-28T23:46:00Z",
-   "first_sent": "2026-12-28T20:09:00Z",
-   "onset": "2026-12-28T20:09:00Z",
-   "ends": "2026-12-29T09:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.64ab962785a845df86fb00bd29c0d05ae54edf88.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -74.09,
-       40.84
-      ],
-      [
-       -74.12,
-       40.88
-      ],
-      [
-       -74.12,
-       41.09
-      ],
-      [
-       -74.03,
-       41.05
-      ],
-      [
-       -74.05,
-       40.86
-      ],
-      [
-       -74.09,
-       40.84
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -74.0747,
-     40.9597
-    ]
-   ],
-   "lon": -74.083,
-   "lat": 40.927,
    "countries": [
     "US"
    ]
@@ -7718,6 +7200,524 @@
    ],
    "lon": -77.46,
    "lat": 38.704,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLWX.FL.W.0015.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Baltimore MD/Washington DC",
+   "areas": [
+    "Spotsylvania, VA",
+    "Stafford, VA",
+    "City of Fredericksburg, VA"
+   ],
+   "counties": [
+    "51177",
+    "51179",
+    "51630"
+   ],
+   "sent": "2026-12-29T00:10:00Z",
+   "first_sent": "2026-12-28T17:34:00Z",
+   "onset": "2026-12-28T17:34:00Z",
+   "ends": "2026-12-29T20:18:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.56efa044ac960e4cfe603f748316a50838556ef7.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.5,
+       38.28
+      ],
+      [
+       -77.45,
+       38.35
+      ],
+      [
+       -77.43,
+       38.34
+      ],
+      [
+       -77.41,
+       38.31
+      ],
+      [
+       -77.41,
+       38.29
+      ],
+      [
+       -77.42,
+       38.26
+      ],
+      [
+       -77.47,
+       38.27
+      ],
+      [
+       -77.5,
+       38.28
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -77.6572,
+     38.1824
+    ],
+    [
+     -77.458,
+     38.4231
+    ],
+    [
+     -77.4867,
+     38.2993
+    ]
+   ],
+   "lon": -77.449,
+   "lat": 38.297,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLWX.FL.W.0011.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Baltimore MD/Washington DC",
+   "areas": [
+    "Spotsylvania, VA",
+    "Stafford, VA",
+    "City of Fredericksburg, VA"
+   ],
+   "counties": [
+    "51177",
+    "51179",
+    "51630"
+   ],
+   "sent": "2026-12-29T00:10:00Z",
+   "first_sent": "2026-12-28T15:07:00Z",
+   "onset": "2026-12-28T23:24:00Z",
+   "ends": "2026-12-29T12:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.56efa044ac960e4cfe603f748316a50838556ef7.002.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.62,
+       38.39
+      ],
+      [
+       -77.54,
+       38.36
+      ],
+      [
+       -77.45,
+       38.35
+      ],
+      [
+       -77.5,
+       38.28
+      ],
+      [
+       -77.61,
+       38.31
+      ],
+      [
+       -77.62,
+       38.33
+      ],
+      [
+       -77.62,
+       38.39
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -77.6572,
+     38.1824
+    ],
+    [
+     -77.458,
+     38.4231
+    ],
+    [
+     -77.4867,
+     38.2993
+    ]
+   ],
+   "lon": -77.566,
+   "lat": 38.344,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLWX.FA.W.0042.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Baltimore MD/Washington DC",
+   "areas": [
+    "Anne Arundel, MD",
+    "Howard, MD"
+   ],
+   "counties": [
+    "24003",
+    "24027"
+   ],
+   "sent": "2026-12-29T00:21:00Z",
+   "first_sent": "2026-12-28T18:32:00Z",
+   "onset": "2026-12-28T18:32:00Z",
+   "ends": "2026-12-29T03:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.63a1b635fe873b1b238b858c2176f3e87a017912.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -76.78,
+       39.08
+      ],
+      [
+       -76.87,
+       39.17
+      ],
+      [
+       -76.87,
+       39.23
+      ],
+      [
+       -76.85,
+       39.23
+      ],
+      [
+       -76.85,
+       39.21
+      ],
+      [
+       -76.81,
+       39.13
+      ],
+      [
+       -76.76,
+       39.09
+      ],
+      [
+       -76.76,
+       39.08
+      ],
+      [
+       -76.78,
+       39.08
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -76.5609,
+     38.9916
+    ],
+    [
+     -76.9244,
+     39.2523
+    ]
+   ],
+   "lon": -76.814,
+   "lat": 39.144,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KOKX.FL.W.0008.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Upton NY",
+   "areas": [
+    "Bergen, NJ"
+   ],
+   "counties": [
+    "34003"
+   ],
+   "sent": "2026-12-29T00:26:00Z",
+   "first_sent": "2026-12-28T20:09:00Z",
+   "onset": "2026-12-28T20:09:00Z",
+   "ends": "2026-12-29T09:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bd66b820febe5c4326ddacd522c8d90d4ffa3b4c.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -74.09,
+       40.84
+      ],
+      [
+       -74.12,
+       40.88
+      ],
+      [
+       -74.12,
+       41.09
+      ],
+      [
+       -74.03,
+       41.05
+      ],
+      [
+       -74.05,
+       40.86
+      ],
+      [
+       -74.09,
+       40.84
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -74.0747,
+     40.9597
+    ]
+   ],
+   "lon": -74.083,
+   "lat": 40.927,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLWX.FA.W.0041.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Baltimore MD/Washington DC",
+   "areas": [
+    "Baltimore, MD",
+    "Howard, MD"
+   ],
+   "counties": [
+    "24005",
+    "24027"
+   ],
+   "sent": "2026-12-29T00:27:00Z",
+   "first_sent": "2026-12-28T17:09:00Z",
+   "onset": "2026-12-28T17:09:00Z",
+   "ends": "2026-12-29T04:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.17a18551598c6d78777cc53170a27930bf22ee4e.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -76.72,
+       39.23
+      ],
+      [
+       -76.71,
+       39.23
+      ],
+      [
+       -76.7,
+       39.22
+      ],
+      [
+       -76.69,
+       39.22
+      ],
+      [
+       -76.69,
+       39.21
+      ],
+      [
+       -76.72,
+       39.21
+      ],
+      [
+       -76.72,
+       39.23
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -76.6166,
+     39.4432
+    ],
+    [
+     -76.9244,
+     39.2523
+    ]
+   ],
+   "lon": -76.707,
+   "lat": 39.221,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KTAE.FL.W.0014.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Tallahassee FL",
+   "areas": [
+    "Holmes, FL",
+    "Washington, FL"
+   ],
+   "counties": [
+    "12059",
+    "12133"
+   ],
+   "sent": "2026-12-29T00:32:00Z",
+   "first_sent": "2026-12-24T15:29:00Z",
+   "onset": "2026-12-24T15:29:00Z",
+   "ends": "2026-12-30T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bfaedd0736ea0cc136d207ed8fab76019a60f038.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -85.8,
+       30.99
+      ],
+      [
+       -85.81,
+       30.7
+      ],
+      [
+       -85.92,
+       30.7
+      ],
+      [
+       -85.89,
+       30.77
+      ],
+      [
+       -85.91,
+       30.85
+      ],
+      [
+       -85.88,
+       30.99
+      ],
+      [
+       -85.8,
+       30.99
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -85.8159,
+     30.862
+    ],
+    [
+     -85.6558,
+     30.6021
+    ]
+   ],
+   "lon": -85.859,
+   "lat": 30.856,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KTAE.FL.W.0020.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Tallahassee FL",
+   "areas": [
+    "Walton, FL",
+    "Washington, FL"
+   ],
+   "counties": [
+    "12131",
+    "12133"
+   ],
+   "sent": "2026-12-29T00:34:00Z",
+   "first_sent": "2026-12-24T15:29:00Z",
+   "onset": "2026-12-25T20:18:00Z",
+   "ends": "2027-01-03T03:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7974fc7ee7bc5edac6c47d8a03e2128d8ecedaa6.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -85.81,
+       30.7
+      ],
+      [
+       -85.85,
+       30.44
+      ],
+      [
+       -86.09,
+       30.37
+      ],
+      [
+       -86.13,
+       30.44
+      ],
+      [
+       -85.96,
+       30.47
+      ],
+      [
+       -85.92,
+       30.7
+      ],
+      [
+       -85.81,
+       30.7
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -86.1628,
+     30.5712
+    ],
+    [
+     -85.6558,
+     30.6021
+    ]
+   ],
+   "lon": -85.939,
+   "lat": 30.546,
    "countries": [
     "US"
    ]
@@ -8032,239 +8032,6 @@
    ],
    "lon": -121.279,
    "lat": 38.995,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KPHI.FA.A.0012.2026",
-   "event": "Flood Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Mount Holly NJ",
-   "areas": [
-    "New Castle",
-    "Kent",
-    "Inland Sussex",
-    "Delaware Beaches",
-    "Kent",
-    "Queen Anne's",
-    "Talbot",
-    "Caroline",
-    "Sussex",
-    "Warren",
-    "Morris",
-    "Hunterdon",
-    "Somerset",
-    "Middlesex",
-    "Western Monmouth",
-    "Eastern Monmouth",
-    "Mercer",
-    "Salem",
-    "Gloucester",
-    "Camden",
-    "Northwestern Burlington",
-    "Ocean",
-    "Cumberland",
-    "Atlantic",
-    "Cape May",
-    "Atlantic Coastal Cape May",
-    "Coastal Atlantic",
-    "Coastal Ocean",
-    "Southeastern Burlington",
-    "Carbon",
-    "Monroe",
-    "Berks",
-    "Lehigh",
-    "Northampton",
-    "Delaware",
-    "Philadelphia",
-    "Western Chester",
-    "Eastern Chester",
-    "Western Montgomery",
-    "Eastern Montgomery",
-    "Upper Bucks",
-    "Lower Bucks"
-   ],
-   "counties": [
-    "10001",
-    "10003",
-    "10005",
-    "24011",
-    "24029",
-    "24035",
-    "24041",
-    "34001",
-    "34005",
-    "34007",
-    "34009",
-    "34011",
-    "34015",
-    "34019",
-    "34021",
-    "34023",
-    "34025",
-    "34027",
-    "34029",
-    "34033",
-    "34035",
-    "34037",
-    "34041",
-    "42011",
-    "42017",
-    "42025",
-    "42029",
-    "42045",
-    "42077",
-    "42089",
-    "42091",
-    "42095",
-    "42101"
-   ],
-   "sent": "2026-12-28T18:29:00Z",
-   "first_sent": "2026-12-26T06:34:00Z",
-   "onset": "2026-12-28T00:00:00Z",
-   "ends": "2026-12-29T11:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.98ca350773128b01d621f76077bf5314ff104b87.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -75.503,
-     39.0971
-    ],
-    [
-     -75.6441,
-     39.5759
-    ],
-    [
-     -75.337,
-     38.6732
-    ],
-    [
-     -75.8317,
-     38.8715
-    ],
-    [
-     -76.126,
-     39.2413
-    ],
-    [
-     -76.0858,
-     39.047
-    ],
-    [
-     -76.1785,
-     38.7483
-    ],
-    [
-     -74.6338,
-     39.4694
-    ],
-    [
-     -74.663,
-     39.8758
-    ],
-    [
-     -74.9612,
-     39.8024
-    ],
-    [
-     -74.8464,
-     39.0858
-    ],
-    [
-     -75.1216,
-     39.3284
-    ],
-    [
-     -75.1457,
-     39.7229
-    ],
-    [
-     -74.912,
-     40.5653
-    ],
-    [
-     -74.7037,
-     40.2825
-    ],
-    [
-     -74.4074,
-     40.4396
-    ],
-    [
-     -74.1524,
-     40.287
-    ],
-    [
-     -74.5473,
-     40.8589
-    ],
-    [
-     -74.2589,
-     39.8657
-    ],
-    [
-     -75.3574,
-     39.5738
-    ],
-    [
-     -74.6199,
-     40.5655
-    ],
-    [
-     -74.6919,
-     41.1375
-    ],
-    [
-     -75.0095,
-     40.8535
-    ],
-    [
-     -75.9269,
-     40.414
-    ],
-    [
-     -75.1071,
-     40.3369
-    ],
-    [
-     -75.705,
-     40.9184
-    ],
-    [
-     -75.7498,
-     39.974
-    ],
-    [
-     -75.3988,
-     39.9167
-    ],
-    [
-     -75.5906,
-     40.6142
-    ],
-    [
-     -75.3291,
-     41.0562
-    ],
-    [
-     -75.3702,
-     40.21
-    ],
-    [
-     -75.3074,
-     40.7528
-    ],
-    [
-     -75.1333,
-     40.0094
-    ]
-   ],
-   "lon": -75.193,
-   "lat": 39.975,
    "countries": [
     "US"
    ]
@@ -9340,12 +9107,12 @@
    "certainty": "Possible",
    "sender": "NWS Eureka CA",
    "areas": [
-    "Southwestern Humboldt",
-    "Southeastern Interior Humboldt",
     "Coastal Mendocino",
     "Northwestern Interior Mendocino",
     "Southwestern Interior Mendocino",
     "Southeastern Interior Mendocino",
+    "Southwestern Humboldt",
+    "Southeastern Interior Humboldt",
     "Northeastern Interior Mendocino",
     "Northern Coastal Humboldt",
     "Northern Lake",
@@ -9363,7 +9130,7 @@
    "first_sent": "2026-12-27T17:45:00Z",
    "onset": "2026-12-29T15:00:00Z",
    "ends": "2027-01-01T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1a543eff925bbe43edce6f92a6cfe4200678b753.001.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1a543eff925bbe43edce6f92a6cfe4200678b753.003.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -9382,6 +9149,239 @@
    ],
    "lon": -123.371,
    "lat": 39.749,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPHI.FA.A.0012.2026",
+   "event": "Flood Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Mount Holly NJ",
+   "areas": [
+    "New Castle",
+    "Kent",
+    "Inland Sussex",
+    "Delaware Beaches",
+    "Kent",
+    "Queen Anne's",
+    "Talbot",
+    "Caroline",
+    "Sussex",
+    "Warren",
+    "Morris",
+    "Hunterdon",
+    "Somerset",
+    "Middlesex",
+    "Western Monmouth",
+    "Eastern Monmouth",
+    "Mercer",
+    "Salem",
+    "Gloucester",
+    "Camden",
+    "Northwestern Burlington",
+    "Ocean",
+    "Cumberland",
+    "Atlantic",
+    "Cape May",
+    "Atlantic Coastal Cape May",
+    "Coastal Atlantic",
+    "Coastal Ocean",
+    "Southeastern Burlington",
+    "Carbon",
+    "Monroe",
+    "Berks",
+    "Lehigh",
+    "Northampton",
+    "Delaware",
+    "Philadelphia",
+    "Western Chester",
+    "Eastern Chester",
+    "Western Montgomery",
+    "Eastern Montgomery",
+    "Upper Bucks",
+    "Lower Bucks"
+   ],
+   "counties": [
+    "10001",
+    "10003",
+    "10005",
+    "24011",
+    "24029",
+    "24035",
+    "24041",
+    "34001",
+    "34005",
+    "34007",
+    "34009",
+    "34011",
+    "34015",
+    "34019",
+    "34021",
+    "34023",
+    "34025",
+    "34027",
+    "34029",
+    "34033",
+    "34035",
+    "34037",
+    "34041",
+    "42011",
+    "42017",
+    "42025",
+    "42029",
+    "42045",
+    "42077",
+    "42089",
+    "42091",
+    "42095",
+    "42101"
+   ],
+   "sent": "2026-12-29T00:31:00Z",
+   "first_sent": "2026-12-26T06:34:00Z",
+   "onset": "2026-12-28T00:00:00Z",
+   "ends": "2026-12-29T11:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ac1c22cce2d95e25cb44c2904499fc8ed9b0ada1.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -75.503,
+     39.0971
+    ],
+    [
+     -75.6441,
+     39.5759
+    ],
+    [
+     -75.337,
+     38.6732
+    ],
+    [
+     -75.8317,
+     38.8715
+    ],
+    [
+     -76.126,
+     39.2413
+    ],
+    [
+     -76.0858,
+     39.047
+    ],
+    [
+     -76.1785,
+     38.7483
+    ],
+    [
+     -74.6338,
+     39.4694
+    ],
+    [
+     -74.663,
+     39.8758
+    ],
+    [
+     -74.9612,
+     39.8024
+    ],
+    [
+     -74.8464,
+     39.0858
+    ],
+    [
+     -75.1216,
+     39.3284
+    ],
+    [
+     -75.1457,
+     39.7229
+    ],
+    [
+     -74.912,
+     40.5653
+    ],
+    [
+     -74.7037,
+     40.2825
+    ],
+    [
+     -74.4074,
+     40.4396
+    ],
+    [
+     -74.1524,
+     40.287
+    ],
+    [
+     -74.5473,
+     40.8589
+    ],
+    [
+     -74.2589,
+     39.8657
+    ],
+    [
+     -75.3574,
+     39.5738
+    ],
+    [
+     -74.6199,
+     40.5655
+    ],
+    [
+     -74.6919,
+     41.1375
+    ],
+    [
+     -75.0095,
+     40.8535
+    ],
+    [
+     -75.9269,
+     40.414
+    ],
+    [
+     -75.1071,
+     40.3369
+    ],
+    [
+     -75.705,
+     40.9184
+    ],
+    [
+     -75.7498,
+     39.974
+    ],
+    [
+     -75.3988,
+     39.9167
+    ],
+    [
+     -75.5906,
+     40.6142
+    ],
+    [
+     -75.3291,
+     41.0562
+    ],
+    [
+     -75.3702,
+     40.21
+    ],
+    [
+     -75.3074,
+     40.7528
+    ],
+    [
+     -75.1333,
+     40.0094
+    ]
+   ],
+   "lon": -75.193,
+   "lat": 39.975,
    "countries": [
     "US"
    ]
@@ -10410,15 +10410,15 @@
    "certainty": "Likely",
    "sender": "NWS Eureka CA",
    "areas": [
-    "Coastal Mendocino",
-    "Southwestern Interior Mendocino",
     "Coastal Del Norte",
     "Interior Del Norte",
     "Northern Coastal Humboldt",
     "Southwestern Humboldt",
     "Northeastern Interior Humboldt",
     "Southeastern Interior Humboldt",
-    "Northwestern Interior Mendocino"
+    "Northwestern Interior Mendocino",
+    "Coastal Mendocino",
+    "Southwestern Interior Mendocino"
    ],
    "counties": [
     "06015",
@@ -10429,7 +10429,7 @@
    "first_sent": "2026-12-28T22:06:00Z",
    "onset": "2026-12-29T15:00:00Z",
    "ends": "2026-12-30T03:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1b0edf5402392ccc44e0a107d2c89075ff290880.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1b0edf5402392ccc44e0a107d2c89075ff290880.002.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -10656,41 +10656,6 @@
    "onset": "2026-12-28T18:00:00Z",
    "ends": "2026-12-29T09:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.48ed624e461c6baab0086247660958f50cb28d5e.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KBOX.SR.W.0009.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Boston/Norton MA",
-   "areas": [
-    "Coastal waters east of Ipswich Bay and the Stellwagen Bank National Marine Sanctuary",
-    "Massachusetts Bay and Ipswich Bay",
-    "Ocean Waters from the Merrimack River to Plymouth from 40 to 60 NM",
-    "Ocean Waters from Provincetown to Nantucket from 20 to 60 NM",
-    "Boston Harbor"
-   ],
-   "counties": [
-    "73230",
-    "73250",
-    "73251",
-    "73280",
-    "73281"
-   ],
-   "sent": "2026-12-28T19:55:00Z",
-   "first_sent": "2026-12-27T04:59:00Z",
-   "onset": "2026-12-28T13:00:00Z",
-   "ends": "2026-12-29T03:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0a9f32c4c4aacfc9e712118b8479ca7f69eb3e4d.005.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -11023,6 +10988,41 @@
    ]
   },
   {
+   "id": "KBOX.SR.W.0009.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Boston/Norton MA",
+   "areas": [
+    "Boston Harbor",
+    "Coastal waters east of Ipswich Bay and the Stellwagen Bank National Marine Sanctuary",
+    "Massachusetts Bay and Ipswich Bay",
+    "Ocean Waters from the Merrimack River to Plymouth from 40 to 60 NM",
+    "Ocean Waters from Provincetown to Nantucket from 20 to 60 NM"
+   ],
+   "counties": [
+    "73230",
+    "73250",
+    "73251",
+    "73280",
+    "73281"
+   ],
+   "sent": "2026-12-29T00:14:00Z",
+   "first_sent": "2026-12-27T04:59:00Z",
+   "onset": "2026-12-28T13:00:00Z",
+   "ends": "2026-12-29T03:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.41327ecd5b6fd6cccd8721392b50ddf612ceccbf.005.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KREV.WS.W.0008.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -11074,11 +11074,11 @@
    "areas": [
     "Western Shasta County Mountains Above 3000 ft",
     "Eastern Shasta County Mountains and Southern Cascades Above 3000 ft",
-    "Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft",
     "Burney Basin",
     "Tehama County Coast Range Above 3000 ft",
     "Glenn and Colusa County Coast Range Above 3000 ft",
-    "Lassen Volcanic National Park"
+    "Lassen Volcanic National Park",
+    "Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft"
    ],
    "counties": [
     "06007",
@@ -11552,9 +11552,9 @@
    "certainty": "Possible",
    "sender": "NWS Reno NV",
    "areas": [
+    "Greater Reno-Carson City-Minden Area",
     "Surprise Valley California",
-    "Northern Washoe County",
-    "Greater Reno-Carson City-Minden Area"
+    "Northern Washoe County"
    ],
    "counties": [
     "06049",
@@ -11568,7 +11568,7 @@
    "first_sent": "2026-12-27T19:55:00Z",
    "onset": "2026-12-30T00:00:00Z",
    "ends": "2027-01-01T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f80cafeec675eab07d6c3ecb97c8b3fcb2750af4.004.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f80cafeec675eab07d6c3ecb97c8b3fcb2750af4.005.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -11794,9 +11794,9 @@
    "certainty": "Possible",
    "sender": "NWS San Diego CA",
    "areas": [
+    "San Diego County Mountains",
     "San Bernardino County Mountains",
-    "Riverside County Mountains",
-    "San Diego County Mountains"
+    "Riverside County Mountains"
    ],
    "counties": [
     "06065",
@@ -11807,7 +11807,7 @@
    "first_sent": "2026-12-27T19:27:00Z",
    "onset": "2027-01-01T00:00:00Z",
    "ends": "2027-01-02T21:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.390f7151b50176f3ac7df2bdd613d71e594346f6.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.390f7151b50176f3ac7df2bdd613d71e594346f6.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
