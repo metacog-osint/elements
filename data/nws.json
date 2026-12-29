@@ -348,6 +348,10 @@
    "certainty": "Likely",
    "sender": "NWS Seattle WA",
    "areas": [
+    "San Juan County",
+    "Lowlands of Western Whatcom County",
+    "Lowlands of Western Skagit and Northwestern Snohomish Counties",
+    "Island County",
     "Downtown Everett / Marysville Area",
     "Shoreline / Lynnwood / South Everett Area",
     "City of Seattle",
@@ -355,11 +359,7 @@
     "Olympia and Southern Puget Sound",
     "Southern Hood Canal",
     "Northern Hood Canal",
-    "Eastern Kitsap County",
-    "San Juan County",
-    "Lowlands of Western Whatcom County",
-    "Lowlands of Western Skagit and Northwestern Snohomish Counties",
-    "Island County"
+    "Eastern Kitsap County"
    ],
    "counties": [
     "53029",
@@ -374,11 +374,11 @@
     "53067",
     "53073"
    ],
-   "sent": "2026-12-29T16:55:00Z",
+   "sent": "2026-12-29T19:05:00Z",
    "first_sent": "2026-12-28T22:15:00Z",
    "onset": "2026-12-29T14:00:00Z",
    "ends": "2026-12-29T21:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.87b0ff92cdb83c04d0707b23b3ccb305d6298b51.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8b52e3b6bfbc8c874bcb0d0f8807d505d7f80271.004.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -1854,72 +1854,6 @@
    ]
   },
   {
-   "id": "KAKQ.FL.W.0027.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Wakefield VA",
-   "areas": [
-    "Hanover, VA"
-   ],
-   "counties": [
-    "51085"
-   ],
-   "sent": "2026-12-29T13:45:00Z",
-   "first_sent": "2026-12-29T13:45:00Z",
-   "onset": "2026-12-29T13:45:00Z",
-   "ends": "2026-12-30T03:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4f49329b066a66c13980dbd80526f00f6de475b6.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -77.6,
-       37.74
-      ],
-      [
-       -77.65,
-       37.79
-      ],
-      [
-       -77.52,
-       37.85
-      ],
-      [
-       -77.43,
-       37.82
-      ],
-      [
-       -77.42,
-       37.79
-      ],
-      [
-       -77.51,
-       37.79
-      ],
-      [
-       -77.6,
-       37.74
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -77.4913,
-     37.7602
-    ]
-   ],
-   "lon": -77.533,
-   "lat": 37.789,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KAKQ.FL.W.0026.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -1983,6 +1917,72 @@
    ],
    "lon": -76.982,
    "lat": 37.425,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KAKQ.FL.W.0027.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Wakefield VA",
+   "areas": [
+    "Hanover, VA"
+   ],
+   "counties": [
+    "51085"
+   ],
+   "sent": "2026-12-29T13:45:00Z",
+   "first_sent": "2026-12-29T13:45:00Z",
+   "onset": "2026-12-29T13:45:00Z",
+   "ends": "2026-12-30T03:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4f49329b066a66c13980dbd80526f00f6de475b6.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.6,
+       37.74
+      ],
+      [
+       -77.65,
+       37.79
+      ],
+      [
+       -77.52,
+       37.85
+      ],
+      [
+       -77.43,
+       37.82
+      ],
+      [
+       -77.42,
+       37.79
+      ],
+      [
+       -77.51,
+       37.79
+      ],
+      [
+       -77.6,
+       37.74
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -77.4913,
+     37.7602
+    ]
+   ],
+   "lon": -77.533,
+   "lat": 37.789,
    "countries": [
     "US"
    ]
@@ -2700,6 +2700,72 @@
    ]
   },
   {
+   "id": "KILM.FL.W.0004.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Wilmington NC",
+   "areas": [
+    "Pender, NC"
+   ],
+   "counties": [
+    "37141"
+   ],
+   "sent": "2026-12-29T14:29:00Z",
+   "first_sent": "2026-12-29T14:29:00Z",
+   "onset": "2026-12-29T14:29:00Z",
+   "ends": "2027-01-03T21:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.09884e7a4d097d45a7ce605df4b3f65956f50317.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.98,
+       34.72
+      ],
+      [
+       -77.86,
+       34.72
+      ],
+      [
+       -77.76,
+       34.6
+      ],
+      [
+       -77.79,
+       34.45
+      ],
+      [
+       -77.88,
+       34.44
+      ],
+      [
+       -77.88,
+       34.57
+      ],
+      [
+       -77.98,
+       34.72
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -77.8881,
+     34.5126
+    ]
+   ],
+   "lon": -77.876,
+   "lat": 34.603,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KILM.FL.W.0005.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -2839,72 +2905,6 @@
    ],
    "lon": -78.777,
    "lat": 34.82,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KILM.FL.W.0004.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Wilmington NC",
-   "areas": [
-    "Pender, NC"
-   ],
-   "counties": [
-    "37141"
-   ],
-   "sent": "2026-12-29T14:29:00Z",
-   "first_sent": "2026-12-29T14:29:00Z",
-   "onset": "2026-12-29T14:29:00Z",
-   "ends": "2027-01-03T21:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.09884e7a4d097d45a7ce605df4b3f65956f50317.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -77.98,
-       34.72
-      ],
-      [
-       -77.86,
-       34.72
-      ],
-      [
-       -77.76,
-       34.6
-      ],
-      [
-       -77.79,
-       34.45
-      ],
-      [
-       -77.88,
-       34.44
-      ],
-      [
-       -77.88,
-       34.57
-      ],
-      [
-       -77.98,
-       34.72
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -77.8881,
-     34.5126
-    ]
-   ],
-   "lon": -77.876,
-   "lat": 34.603,
    "countries": [
     "US"
    ]
@@ -3697,82 +3697,6 @@
    ],
    "lon": -77.984,
    "lat": 39.376,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KLWX.FL.W.0009.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Baltimore MD/Washington DC",
-   "areas": [
-    "Culpeper, VA",
-    "Fauquier, VA"
-   ],
-   "counties": [
-    "51047",
-    "51061"
-   ],
-   "sent": "2026-12-29T15:33:00Z",
-   "first_sent": "2026-12-28T10:58:00Z",
-   "onset": "2026-12-28T18:28:00Z",
-   "ends": "2026-12-29T22:52:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.511561ff1aca430cec64ee49151840bd78125d56.004.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -77.89,
-       38.73
-      ],
-      [
-       -77.72,
-       38.46
-      ],
-      [
-       -77.62,
-       38.42
-      ],
-      [
-       -77.62,
-       38.37
-      ],
-      [
-       -77.77,
-       38.4
-      ],
-      [
-       -77.9,
-       38.57
-      ],
-      [
-       -77.95,
-       38.68
-      ],
-      [
-       -77.89,
-       38.73
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -77.9565,
-     38.4859
-    ],
-    [
-     -77.8215,
-     38.7441
-    ]
-   ],
-   "lon": -77.795,
-   "lat": 38.545,
    "countries": [
     "US"
    ]
@@ -6382,166 +6306,6 @@
    ]
   },
   {
-   "id": "KSTO.FA.A.0002.2026",
-   "event": "Flood Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Sacramento CA",
-   "areas": [
-    "Western Shasta County Foothills Between 1000-3000 ft",
-    "Shasta Lake Area and Interstate 5 Between 1000-3000 ft",
-    "South-Central Shasta County Including Redding Metro",
-    "Eastern Shasta County Foothills Between 1000-3000 ft",
-    "Sierra Nevada of Tehama-Butte-Plumas Counties Between 1000-3000 ft",
-    "Northern Motherlode Between 1000-3000 ft",
-    "Sierra Nevada of Yuba-Sierra-Nevada-Placer Counties Between 3000-5000 ft Including Interstate 80",
-    "Central Motherlode Between 1000-3000 ft",
-    "Sierra Nevada of El Dorado and Amador Counties Between 3000-5000 ft Including Highway 50",
-    "Southern Motherlode Between 1000-3000 ft",
-    "Sierra Nevada of Calaveras and Tuolumne Counties Between 3000-5000 ft",
-    "Western Tehama County Foothills Between 1000-3000 ft",
-    "Northern Sacramento Valley in Tehama County",
-    "Central Glenn County Including Interstate 5",
-    "Eastern Glenn County",
-    "Butte County Below 1000 ft",
-    "Western Glenn and Colusa County Foothills Between 1000-3000 ft",
-    "Central Colusa County Including Interstate 5",
-    "Eastern Colusa County",
-    "Sutter and Yuba Counties Below 1000 ft",
-    "Capay Hills of Yolo County and Vaca Hills of Solano County",
-    "Western Yolo County Including Capay Valley and Interstate 505",
-    "Central Yolo and Northeast Solano Counties Including Woodland and Davis",
-    "Sacramento Metro and Western El Dorado and Amador Counties",
-    "Central Solano County Including Fairfield and Vacaville",
-    "Southwestern Solano County Including Vallejo",
-    "Sacramento County Delta",
-    "San Joaquin County Delta",
-    "Central San Joaquin County Including Stockton Metro",
-    "Tracy Triangle Below 1000 ft",
-    "Northeastern San Joaquin Valley Below 1000 ft",
-    "Eastern Diablo Range Above 1000 ft",
-    "Western Stanislaus County Below 1000 ft Including Interstate 5",
-    "Central Stanislaus County Including Modesto Metro"
-   ],
-   "counties": [
-    "06005",
-    "06007",
-    "06009",
-    "06011",
-    "06017",
-    "06021",
-    "06057",
-    "06061",
-    "06063",
-    "06067",
-    "06077",
-    "06089",
-    "06091",
-    "06095",
-    "06099",
-    "06101",
-    "06103",
-    "06109",
-    "06113",
-    "06115"
-   ],
-   "sent": "2026-12-28T18:26:00Z",
-   "first_sent": "2026-12-27T17:02:00Z",
-   "onset": "2026-12-30T00:00:00Z",
-   "ends": "2027-01-02T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bde10f5f6378275bfe27ddc5193ed72217dc305d.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -120.6539,
-     38.4435
-    ],
-    [
-     -121.6032,
-     39.6653
-    ],
-    [
-     -120.5541,
-     38.1911
-    ],
-    [
-     -122.2376,
-     39.1777
-    ],
-    [
-     -120.5342,
-     38.7856
-    ],
-    [
-     -122.4017,
-     39.6025
-    ],
-    [
-     -120.7713,
-     39.2975
-    ],
-    [
-     -120.7227,
-     39.062
-    ],
-    [
-     -120.8244,
-     39.9923
-    ],
-    [
-     -121.3443,
-     38.4501
-    ],
-    [
-     -121.2722,
-     37.935
-    ],
-    [
-     -122.0436,
-     40.7605
-    ],
-    [
-     -120.522,
-     39.5769
-    ],
-    [
-     -121.9396,
-     38.2672
-    ],
-    [
-     -121.0028,
-     37.5623
-    ],
-    [
-     -121.7039,
-     39.0362
-    ],
-    [
-     -122.2323,
-     40.1262
-    ],
-    [
-     -119.9647,
-     38.0214
-    ],
-    [
-     -121.9027,
-     38.6796
-    ],
-    [
-     -121.3443,
-     39.2701
-    ]
-   ],
-   "lon": -121.279,
-   "lat": 38.995,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KREV.FA.A.0006.2026",
    "event": "Flood Watch",
    "severity": "Severe",
@@ -7186,6 +6950,166 @@
    ]
   },
   {
+   "id": "KSTO.FA.A.0002.2026",
+   "event": "Flood Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Sacramento CA",
+   "areas": [
+    "Western Shasta County Foothills Between 1000-3000 ft",
+    "Shasta Lake Area and Interstate 5 Between 1000-3000 ft",
+    "South-Central Shasta County Including Redding Metro",
+    "Eastern Shasta County Foothills Between 1000-3000 ft",
+    "Sierra Nevada of Tehama-Butte-Plumas Counties Between 1000-3000 ft",
+    "Northern Motherlode Between 1000-3000 ft",
+    "Sierra Nevada of Yuba-Sierra-Nevada-Placer Counties Between 3000-5000 ft Including Interstate 80",
+    "Central Motherlode Between 1000-3000 ft",
+    "Sierra Nevada of El Dorado and Amador Counties Between 3000-5000 ft Including Highway 50",
+    "Southern Motherlode Between 1000-3000 ft",
+    "Sierra Nevada of Calaveras and Tuolumne Counties Between 3000-5000 ft",
+    "Western Tehama County Foothills Between 1000-3000 ft",
+    "Northern Sacramento Valley in Tehama County",
+    "Central Glenn County Including Interstate 5",
+    "Eastern Glenn County",
+    "Butte County Below 1000 ft",
+    "Western Glenn and Colusa County Foothills Between 1000-3000 ft",
+    "Central Colusa County Including Interstate 5",
+    "Eastern Colusa County",
+    "Sutter and Yuba Counties Below 1000 ft",
+    "Capay Hills of Yolo County and Vaca Hills of Solano County",
+    "Western Yolo County Including Capay Valley and Interstate 505",
+    "Central Yolo and Northeast Solano Counties Including Woodland and Davis",
+    "Sacramento Metro and Western El Dorado and Amador Counties",
+    "Central Solano County Including Fairfield and Vacaville",
+    "Southwestern Solano County Including Vallejo",
+    "Sacramento County Delta",
+    "San Joaquin County Delta",
+    "Central San Joaquin County Including Stockton Metro",
+    "Tracy Triangle Below 1000 ft",
+    "Northeastern San Joaquin Valley Below 1000 ft",
+    "Eastern Diablo Range Above 1000 ft",
+    "Western Stanislaus County Below 1000 ft Including Interstate 5",
+    "Central Stanislaus County Including Modesto Metro"
+   ],
+   "counties": [
+    "06005",
+    "06007",
+    "06009",
+    "06011",
+    "06017",
+    "06021",
+    "06057",
+    "06061",
+    "06063",
+    "06067",
+    "06077",
+    "06089",
+    "06091",
+    "06095",
+    "06099",
+    "06101",
+    "06103",
+    "06109",
+    "06113",
+    "06115"
+   ],
+   "sent": "2026-12-29T18:54:00Z",
+   "first_sent": "2026-12-27T17:02:00Z",
+   "onset": "2026-12-30T00:00:00Z",
+   "ends": "2027-01-02T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b8f23f2c2e2425b32114dc83f85e5fb3bbeb4ed1.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -120.6539,
+     38.4435
+    ],
+    [
+     -121.6032,
+     39.6653
+    ],
+    [
+     -120.5541,
+     38.1911
+    ],
+    [
+     -122.2376,
+     39.1777
+    ],
+    [
+     -120.5342,
+     38.7856
+    ],
+    [
+     -122.4017,
+     39.6025
+    ],
+    [
+     -120.7713,
+     39.2975
+    ],
+    [
+     -120.7227,
+     39.062
+    ],
+    [
+     -120.8244,
+     39.9923
+    ],
+    [
+     -121.3443,
+     38.4501
+    ],
+    [
+     -121.2722,
+     37.935
+    ],
+    [
+     -122.0436,
+     40.7605
+    ],
+    [
+     -120.522,
+     39.5769
+    ],
+    [
+     -121.9396,
+     38.2672
+    ],
+    [
+     -121.0028,
+     37.5623
+    ],
+    [
+     -121.7039,
+     39.0362
+    ],
+    [
+     -122.2323,
+     40.1262
+    ],
+    [
+     -119.9647,
+     38.0214
+    ],
+    [
+     -121.9027,
+     38.6796
+    ],
+    [
+     -121.3443,
+     39.2701
+    ]
+   ],
+   "lon": -121.279,
+   "lat": 38.995,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KJAX.FZ.W.0028.2026",
    "event": "Freeze Warning",
    "severity": "Severe",
@@ -7665,33 +7589,6 @@
    ]
   },
   {
-   "id": "PAFC.UP.W.2512.2026",
-   "event": "Heavy Freezing Spray Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "Kuskokwim Delta from 15 to 80 NM"
-   ],
-   "counties": [
-    "58764"
-   ],
-   "sent": "2026-12-28T23:15:00Z",
-   "first_sent": "2026-12-28T23:15:00Z",
-   "onset": "2026-12-29T14:00:00Z",
-   "ends": "2026-12-30T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a304d3cf759e4060c3abd089589de506cea3c29f.035.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFC.UP.W.2508.2026",
    "event": "Heavy Freezing Spray Warning",
    "severity": "Severe",
@@ -7709,6 +7606,33 @@
    "onset": "2026-12-29T14:00:00Z",
    "ends": "2026-12-30T14:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a304d3cf759e4060c3abd089589de506cea3c29f.033.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.UP.W.2512.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Kuskokwim Delta from 15 to 80 NM"
+   ],
+   "counties": [
+    "58764"
+   ],
+   "sent": "2026-12-28T23:15:00Z",
+   "first_sent": "2026-12-28T23:15:00Z",
+   "onset": "2026-12-29T14:00:00Z",
+   "ends": "2026-12-30T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a304d3cf759e4060c3abd089589de506cea3c29f.035.2",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -8151,155 +8075,6 @@
    ]
   },
   {
-   "id": "KSTO.HW.W.0001.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Sacramento CA",
-   "areas": [
-    "South-Central Shasta County Including Redding Metro",
-    "Eastern Shasta County Foothills Between 1000-3000 ft",
-    "Sierra Nevada of Tehama-Butte-Plumas Counties Between 1000-3000 ft",
-    "Northern Motherlode Between 1000-3000 ft",
-    "Central Motherlode Between 1000-3000 ft",
-    "Southern Motherlode Between 1000-3000 ft",
-    "Northern Sacramento Valley in Tehama County",
-    "Central Glenn County Including Interstate 5",
-    "Eastern Glenn County",
-    "Butte County Below 1000 ft",
-    "Western Glenn and Colusa County Foothills Between 1000-3000 ft",
-    "Central Colusa County Including Interstate 5",
-    "Eastern Colusa County",
-    "Sutter and Yuba Counties Below 1000 ft",
-    "Capay Hills of Yolo County and Vaca Hills of Solano County",
-    "Western Yolo County Including Capay Valley and Interstate 505",
-    "Central Yolo and Northeast Solano Counties Including Woodland and Davis",
-    "Sacramento Metro and Western El Dorado and Amador Counties",
-    "Central Solano County Including Fairfield and Vacaville",
-    "Southwestern Solano County Including Vallejo",
-    "Sacramento County Delta",
-    "San Joaquin County Delta",
-    "Central San Joaquin County Including Stockton Metro",
-    "Tracy Triangle Below 1000 ft",
-    "Northeastern San Joaquin Valley Below 1000 ft",
-    "Eastern Diablo Range Above 1000 ft",
-    "Western Stanislaus County Below 1000 ft Including Interstate 5",
-    "Central Stanislaus County Including Modesto Metro"
-   ],
-   "counties": [
-    "06005",
-    "06007",
-    "06009",
-    "06011",
-    "06017",
-    "06021",
-    "06057",
-    "06061",
-    "06063",
-    "06067",
-    "06077",
-    "06089",
-    "06095",
-    "06099",
-    "06101",
-    "06103",
-    "06109",
-    "06113",
-    "06115"
-   ],
-   "sent": "2026-12-28T19:11:00Z",
-   "first_sent": "2026-12-28T19:11:00Z",
-   "onset": "2026-12-29T21:00:00Z",
-   "ends": "2026-12-31T03:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.92af0e03fa36d601761e9332087f8053ad9d6235.001.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -120.6539,
-     38.4435
-    ],
-    [
-     -121.6032,
-     39.6653
-    ],
-    [
-     -120.5541,
-     38.1911
-    ],
-    [
-     -122.2376,
-     39.1777
-    ],
-    [
-     -120.5342,
-     38.7856
-    ],
-    [
-     -122.4017,
-     39.6025
-    ],
-    [
-     -120.7713,
-     39.2975
-    ],
-    [
-     -120.7227,
-     39.062
-    ],
-    [
-     -120.8244,
-     39.9923
-    ],
-    [
-     -121.3443,
-     38.4501
-    ],
-    [
-     -121.2722,
-     37.935
-    ],
-    [
-     -122.0436,
-     40.7605
-    ],
-    [
-     -121.9396,
-     38.2672
-    ],
-    [
-     -121.0028,
-     37.5623
-    ],
-    [
-     -121.7039,
-     39.0362
-    ],
-    [
-     -122.2323,
-     40.1262
-    ],
-    [
-     -119.9647,
-     38.0214
-    ],
-    [
-     -121.9027,
-     38.6796
-    ],
-    [
-     -121.3443,
-     39.2701
-    ]
-   ],
-   "lon": -121.319,
-   "lat": 38.965,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KEKA.HW.W.0007.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -8492,6 +8267,155 @@
    ],
    "lon": -122.124,
    "lat": 37.534,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KSTO.HW.W.0001.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Sacramento CA",
+   "areas": [
+    "South-Central Shasta County Including Redding Metro",
+    "Eastern Shasta County Foothills Between 1000-3000 ft",
+    "Sierra Nevada of Tehama-Butte-Plumas Counties Between 1000-3000 ft",
+    "Northern Motherlode Between 1000-3000 ft",
+    "Central Motherlode Between 1000-3000 ft",
+    "Southern Motherlode Between 1000-3000 ft",
+    "Northern Sacramento Valley in Tehama County",
+    "Central Glenn County Including Interstate 5",
+    "Eastern Glenn County",
+    "Butte County Below 1000 ft",
+    "Western Glenn and Colusa County Foothills Between 1000-3000 ft",
+    "Central Colusa County Including Interstate 5",
+    "Eastern Colusa County",
+    "Sutter and Yuba Counties Below 1000 ft",
+    "Capay Hills of Yolo County and Vaca Hills of Solano County",
+    "Western Yolo County Including Capay Valley and Interstate 505",
+    "Central Yolo and Northeast Solano Counties Including Woodland and Davis",
+    "Sacramento Metro and Western El Dorado and Amador Counties",
+    "Central Solano County Including Fairfield and Vacaville",
+    "Southwestern Solano County Including Vallejo",
+    "Sacramento County Delta",
+    "San Joaquin County Delta",
+    "Central San Joaquin County Including Stockton Metro",
+    "Tracy Triangle Below 1000 ft",
+    "Northeastern San Joaquin Valley Below 1000 ft",
+    "Eastern Diablo Range Above 1000 ft",
+    "Western Stanislaus County Below 1000 ft Including Interstate 5",
+    "Central Stanislaus County Including Modesto Metro"
+   ],
+   "counties": [
+    "06005",
+    "06007",
+    "06009",
+    "06011",
+    "06017",
+    "06021",
+    "06057",
+    "06061",
+    "06063",
+    "06067",
+    "06077",
+    "06089",
+    "06095",
+    "06099",
+    "06101",
+    "06103",
+    "06109",
+    "06113",
+    "06115"
+   ],
+   "sent": "2026-12-29T18:59:00Z",
+   "first_sent": "2026-12-28T19:11:00Z",
+   "onset": "2026-12-29T21:00:00Z",
+   "ends": "2026-12-31T03:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fc319e13f0c5e884274d84f524ce0b1b49d69f82.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -120.6539,
+     38.4435
+    ],
+    [
+     -121.6032,
+     39.6653
+    ],
+    [
+     -120.5541,
+     38.1911
+    ],
+    [
+     -122.2376,
+     39.1777
+    ],
+    [
+     -120.5342,
+     38.7856
+    ],
+    [
+     -122.4017,
+     39.6025
+    ],
+    [
+     -120.7713,
+     39.2975
+    ],
+    [
+     -120.7227,
+     39.062
+    ],
+    [
+     -120.8244,
+     39.9923
+    ],
+    [
+     -121.3443,
+     38.4501
+    ],
+    [
+     -121.2722,
+     37.935
+    ],
+    [
+     -122.0436,
+     40.7605
+    ],
+    [
+     -121.9396,
+     38.2672
+    ],
+    [
+     -121.0028,
+     37.5623
+    ],
+    [
+     -121.7039,
+     39.0362
+    ],
+    [
+     -122.2323,
+     40.1262
+    ],
+    [
+     -119.9647,
+     38.0214
+    ],
+    [
+     -121.9027,
+     38.6796
+    ],
+    [
+     -121.3443,
+     39.2701
+    ]
+   ],
+   "lon": -121.319,
+   "lat": 38.965,
    "countries": [
     "US"
    ]
@@ -8879,33 +8803,6 @@
    ]
   },
   {
-   "id": "PAFC.SR.W.4445.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "Castle Cape to Cape Tolstoi from 15 to 100 NM"
-   ],
-   "counties": [
-    "58753"
-   ],
-   "sent": "2026-12-29T13:18:00Z",
-   "first_sent": "2026-12-29T13:18:00Z",
-   "onset": "2026-12-30T14:00:00Z",
-   "ends": "2026-12-31T02:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0d0dbab2fd92b4fa5e47d8e63f3129a703a7e607.005.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFC.SR.W.4441.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -8923,6 +8820,33 @@
    "onset": "2026-12-30T14:00:00Z",
    "ends": "2026-12-31T02:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0d0dbab2fd92b4fa5e47d8e63f3129a703a7e607.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.4445.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Castle Cape to Cape Tolstoi from 15 to 100 NM"
+   ],
+   "counties": [
+    "58753"
+   ],
+   "sent": "2026-12-29T13:18:00Z",
+   "first_sent": "2026-12-29T13:18:00Z",
+   "onset": "2026-12-30T14:00:00Z",
+   "ends": "2026-12-31T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0d0dbab2fd92b4fa5e47d8e63f3129a703a7e607.005.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -9298,43 +9222,6 @@
    ]
   },
   {
-   "id": "KLKN.WS.W.0005.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Elko NV",
-   "areas": [
-    "Ruby Mountains and East Humboldt Range"
-   ],
-   "counties": [
-    "32007",
-    "32033"
-   ],
-   "sent": "2026-12-29T12:39:00Z",
-   "first_sent": "2026-12-29T12:36:00Z",
-   "onset": "2026-12-31T03:00:00Z",
-   "ends": "2027-01-03T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.181f987c321e28622927a458cafa98cbb304523d.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -115.3514,
-     41.1411
-    ],
-    [
-     -114.9006,
-     39.4182
-    ]
-   ],
-   "lon": -115.126,
-   "lat": 40.28,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KEKA.WS.W.0008.2026",
    "event": "Winter Storm Warning",
    "severity": "Severe",
@@ -9342,8 +9229,8 @@
    "certainty": "Likely",
    "sender": "NWS Eureka CA",
    "areas": [
-    "Northeastern Interior Mendocino",
     "Southern Trinity",
+    "Northeastern Interior Mendocino",
     "Northwestern and Central Trinity",
     "Northeastern Trinity"
    ],
@@ -9355,7 +9242,7 @@
    "first_sent": "2026-12-28T20:05:00Z",
    "onset": "2026-12-29T12:00:00Z",
    "ends": "2027-01-01T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ad28afee7cb800962e5ffc427d3d9e1baa80aa04.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ad28afee7cb800962e5ffc427d3d9e1baa80aa04.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -9486,6 +9373,43 @@
    ],
    "lon": -121.626,
    "lat": 41.59,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLKN.WS.W.0005.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Elko NV",
+   "areas": [
+    "Ruby Mountains and East Humboldt Range"
+   ],
+   "counties": [
+    "32007",
+    "32033"
+   ],
+   "sent": "2026-12-29T18:49:00Z",
+   "first_sent": "2026-12-29T12:36:00Z",
+   "onset": "2026-12-31T03:00:00Z",
+   "ends": "2027-01-03T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.64d70e91ee2e002158340bf274324d7826a9b055.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -115.3514,
+     41.1411
+    ],
+    [
+     -114.9006,
+     39.4182
+    ]
+   ],
+   "lon": -115.126,
+   "lat": 40.28,
    "countries": [
     "US"
    ]
@@ -9890,14 +9814,14 @@
    "certainty": "Possible",
    "sender": "NWS Elko NV",
    "areas": [
-    "Northern Lander County and Northern Eureka County",
-    "Southern Lander County and Southern Eureka County",
-    "Southwest Elko County",
-    "South Central Elko County",
     "White Pine County",
     "Northwestern Nye County",
     "Northeastern Nye County",
-    "Northern Elko County"
+    "Northern Elko County",
+    "Northern Lander County and Northern Eureka County",
+    "Southern Lander County and Southern Eureka County",
+    "Southwest Elko County",
+    "South Central Elko County"
    ],
    "counties": [
     "32007",
@@ -9906,11 +9830,11 @@
     "32023",
     "32033"
    ],
-   "sent": "2026-12-29T12:39:00Z",
+   "sent": "2026-12-29T18:49:00Z",
    "first_sent": "2026-12-29T12:33:00Z",
    "onset": "2026-12-31T03:00:00Z",
    "ends": "2027-01-03T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.181f987c321e28622927a458cafa98cbb304523d.005.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.64d70e91ee2e002158340bf274324d7826a9b055.005.1",
    "geometry": null,
    "vtec": true,
    "points": [
