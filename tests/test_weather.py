@@ -217,6 +217,26 @@ class NewYear(unittest.TestCase):
                   event="Flood Warning")
         self.assertEqual(one([con], both)["id"], "KMLB.FL.W.0150.2027")
 
+    def test_last_years_and_this_years_number_1_stay_two_alerts(self):
+        def warn(action, aid, sent, refs, same):
+            f = alert("Blizzard Warning", "Severe", "x", same, f"/O.{action}.KREV.BZ.W.0001.270101T0600Z-270103T0000Z/", sent=sent, aid=aid)
+            f["properties"]["references"] = [{"identifier": "r", "sent": t} for t in refs]
+            return f
+
+        def read(features, prior):
+            return {r["id"]: r["counties"] for r in weather.parse_nws({"features": features}, prior)}
+        held = [{"id": "KREV.BZ.W.0001.2026", "onset": "2026-12-29T18:00:00Z", "first_sent": "2026-12-28T18:13:00Z",
+                 "counties": ["06057", "32031"]}]
+        old = warn("CON", "o", "2027-01-01T18:10:00Z", ["2027-01-01T12:00:00Z"], ["006057", "032031"])
+        new = warn("NEW", "n", "2027-01-01T18:00:00Z", [], ["032005"])
+        want = {"KREV.BZ.W.0001.2026": ["06057", "32031"], "KREV.BZ.W.0001.2027": ["32005"]}
+        first = weather.parse_nws({"features": [old, new]}, held)
+        self.assertEqual({r["id"]: r["counties"] for r in first}, want)
+        self.assertEqual(read([old, new], first), want)              # and on the read after, when both are held
+        con = warn("CON", "c", "2027-01-01T19:00:00Z", ["2027-01-01T18:00:00Z"], ["032005"])
+        self.assertEqual(list(read([con], held)), ["KREV.BZ.W.0001.2027"])   # its NEW message was never read
+        self.assertEqual(list(read([old], held)), ["KREV.BZ.W.0001.2026"])
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=1)
