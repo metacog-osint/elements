@@ -40,12 +40,13 @@ class Policy(unittest.TestCase):
             self.assertIn("script-src 'self'", m.group(1))
             pol = dict((d.split()[0], d.split()[1:]) for d in m.group(1).split("; "))
             self.assertEqual(pol["default-src"], ["'none'"], name)
-            self.assertEqual(pol["script-src"], ["'self'"], name)
+            self.assertEqual(pol["script-src"], ["'self'", "https://static.cloudflareinsights.com"], name)
             self.assertNotIn("unsafe-eval", m.group(1))
             self.assertNotIn("'unsafe-inline'", " ".join(pol["script-src"]))
             want = ["'self'", "https://cop.theintelligence.company"]
             if name == "index.html":      # the space weather line reads Noisefloor's file
                 want.append("https://noisefloor.theintelligence.company")
+            want.append("https://cloudflareinsights.com")      # where the page view counter reports
             self.assertEqual(pol["connect-src"], want, name)
             self.assertEqual(pol["base-uri"], ["'none'"], name)
             self.assertEqual(pol["form-action"], ["'none'"], name)
@@ -57,7 +58,8 @@ class Policy(unittest.TestCase):
             for tag in re.findall(r"<script\b[^>]*>", html):
                 src = re.search(r'\bsrc="([^"]+)"', tag)
                 self.assertIsNotNone(src, f"{name}: an inline script: {tag}")
-                self.assertNotRegex(src.group(1), r"^(https?:)?//", f"{name}: a script from another site")
+                if src.group(1) != "https://static.cloudflareinsights.com/beacon.min.js":      # the page view counter
+                    self.assertNotRegex(src.group(1), r"^(https?:)?//", f"{name}: a script from another site")
             self.assertNotRegex(html, r"<[^>]+\son[a-z]+\s*=", f"{name}: an inline event handler")
             self.assertNotIn("javascript:", html.lower())
 
