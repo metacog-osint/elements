@@ -264,6 +264,8 @@ def collect_status(old, now: datetime | None = None, fetch=fetch_start):
         got = parse_status(body.decode("utf-8", "replace"), cut)
         if not got:
             problems.append(f"{y} file: no report lines")
+            if y == now.year and now.month == 1 and body.lstrip().startswith(b"ReportDt"):
+                continue                     # the new year's file holds only its heading line so far
             break
         read += 1
         days.update(got)

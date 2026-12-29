@@ -222,6 +222,17 @@ class CollectStatus(unittest.TestCase):
         self.assertEqual(got[0]["date"], "2027-01-02")
         self.assertEqual(got[2], {"date": "2026-12-31", "units": {"Cooper": 0}})
 
+    def test_a_new_year_file_with_only_its_heading_falls_back_to_last_year(self):
+        old = [{"date": "2026-12-28", "units": {"Cooper": 100}}]
+        dec = b"ReportDt|Unit|Power\n12/31/2026 12:00:00 AM|Cooper|90\n"
+        now = datetime(2027, 1, 1, 6, tzinfo=timezone.utc)
+        got, err = nrc.collect_status(old, now, lambda u, n, t=40: (b"ReportDt|Unit|Power" if "2027" in u else dec, False, None))
+        self.assertEqual(got[0], {"date": "2026-12-31", "units": {"Cooper": 90}})
+        self.assertTrue(cli.read_this_run(got, err, old))
+        # a page that is not the report file is still a failed read
+        got, err = nrc.collect_status(old, now, lambda u, n, t=40: (b"<html>" if "2027" in u else dec, False, None))
+        self.assertFalse(cli.read_this_run(got, err, old))
+
 
 class Assess(unittest.TestCase):
     def test_a_shutdown_on_a_steady_unit_is_an_anomaly(self):
