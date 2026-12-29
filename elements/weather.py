@@ -83,15 +83,22 @@ def _ref_sents(p: dict) -> list[str]:
     return [t for t in (_utc(r.get("sent")) for r in p.get("references") or [] if isinstance(r, dict) and r.get("sent")) if t]
 
 
-def event_year(stem: str, action: str, sent: str | None, ref_sents: list, prior: dict) -> str:
+def event_year(stem: str, action: str, sent: str | None, ref_sents: list, prior: dict, counties=()) -> str:
     """The year in a VTEC event's key: the year the event was first issued. Event numbers start again each year, so
     the key needs a year, but a warning issued on 31 Dec and continued on 1 Jan is still the same event. The year
     is the earliest of this message and the messages it refers to; or last year's, when the message continues an
-    event (any action but NEW) that the run before held under last year's key and not under this year's."""
+    event (any action but NEW) that the run before held under last year's key. In January an office can hold last
+    year's number 1 and this year's at once: the message then goes to the one whose counties it shares."""
     year = min([t[:4] for t in ref_sents if t] + [(sent or "")[:4]])
-    if action != "NEW" and year.isdigit() and f"{stem}.{int(year) - 1}" in prior and f"{stem}.{year}" not in prior:
-        return str(int(year) - 1)
-    return year
+    last = prior.get(f"{stem}.{int(year) - 1}") if action != "NEW" and year.isdigit() else None
+    if not last:
+        return year
+    this = prior.get(f"{stem}.{year}")
+    shared = [len(set(counties) & set((r or {}).get("counties") or [])) for r in (last, this)]
+    if this:
+        return str(int(year) - 1) if shared[0] > shared[1] else year
+    apart = counties and last.get("counties") and not shared[0] and action not in ("EXA", "EXB")   # those add counties
+    return year if apart else str(int(year) - 1)
 
 
 def first_onset(msgs: list, carried: str | None) -> str | None:
@@ -124,12 +131,12 @@ def parse_nws(doc: dict, prior: list | None = None) -> list[dict]:
             continue
         vt = next((m for v in (p.get("parameters") or {}).get("VTEC") or [] for m in [VTEC_RE.search(v)] if m), None)
         sent = _utc(p.get("sent"))
+        geoids = sorted({c[1:] for c in (p.get("geocode") or {}).get("SAME") or [] if len(c) == 6 and c.isdigit()})
         if vt:
             stem = f"{vt.group(2)}.{vt.group(3)}.{vt.group(4)}.{vt.group(5)}"
-            key = f"{stem}.{event_year(stem, vt.group(1), sent, _ref_sents(p), was)}"
+            key = f"{stem}.{event_year(stem, vt.group(1), sent, _ref_sents(p), was, geoids)}"
         else:
             key = chain_key(p)
-        geoids = sorted({c[1:] for c in (p.get("geocode") or {}).get("SAME") or [] if len(c) == 6 and c.isdigit()})
         refs = [_oid_tail(r.get("identifier") or r.get("@id")) for r in p.get("references") or [] if isinstance(r, dict)]
         msgs.setdefault(key, []).append((sent, _utc(p.get("onset")), _oid_tail(p.get("id") or p.get("@id")), refs))
         e = events.get(key)
