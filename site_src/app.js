@@ -297,7 +297,7 @@
     ((euwx && euwx.warnings) || []).forEach(function (w) {
       var col = css("--a-" + w.colour), lvl = w.level || 2;
       var text = cap(w.colour) + " " + w.type + " warning (" + ((euwx.names || {})[w.country] || w.country) + ")\n"
-        + areaList(w.areas || []) + "\n" + (w.sender || "") + "\nFrom " + when(w.onset) + " until " + when(w.expires)
+        + areaList(w.areas || []) + "\n" + (w.sender || "") + "\nIssued " + when(w.sent) + "\nFrom " + when(w.onset) + " until " + when(w.expires)
         + (w.credit ? "\n" + w.credit : "");
       var shape = w.polygons && w.polygons.length ? { type: "MultiPolygon", coordinates: w.polygons }
         : { type: "MultiPoint", coordinates: w.points || [] };
@@ -582,16 +582,16 @@
     document.getElementById("eu-sum").replaceChildren(euCountry.length
       ? num(euN.warnings) + " warning" + (euN.warnings === 1 ? "" : "s") + " in force in " + euCountry.length + " of MeteoAlarm's 39 countries: " + parts.join(", ") + "."
       : "No yellow, orange or red warning is in force in MeteoAlarm's 39 countries, or MeteoAlarm could not be read (see Sources).");
-    document.getElementById("eu-warn").replaceChildren(euHot.length ? table(["Level", "Warning", "Where", "From", "Until"], euHot.map(function (p) {
+    document.getElementById("eu-warn").replaceChildren(euHot.length ? table(["Level", "Warning", "Where", "Issued", "From", "Until"], euHot.map(function (p) {
       var m = p.measures;
       return mark([badge(m.awareness_level, cap(m.awareness_level)), h("span", null, [link(p.link, cap(m.awareness_type)),
-        h("span", { "class": "sub" }, [(m.issuer || "") + (m.credit ? " · " + m.credit : "")])]), areaList(m.areas || []), when(m.onset), when(m.expires)], p); }), { 3: 1, 4: 1 })
+        h("span", { "class": "sub" }, [(m.issuer || "") + (m.credit ? " · " + m.credit : "")])]), areaList(m.areas || []), when(m.issued), when(m.onset), when(m.expires)], p); }), { 3: 1, 4: 1, 5: 1 })
       : empty("No orange or red warning is in force in Europe."));
     var euCc = document.getElementById("eu-cc");
     if (euCountry.length) {
-      euCc.replaceChildren(table(["Country", "Red", "Orange", "Yellow", "Most for"], euCountry.map(function (p) {
+      euCc.replaceChildren(table(["Country", "Red", "Orange", "Yellow", "Most for", "Latest issued"], euCountry.map(function (p) {
         var m = p.measures, top = Object.keys(m.by_type || {})[0];
-        return [m.country_name, m.red || "—", m.orange || "—", m.yellow || "—", top ? top + " (" + m.by_type[top] + ")" : "—"]; }), { 1: 1, 2: 1, 3: 1 }));
+        return [m.country_name, m.red || "—", m.orange || "—", m.yellow || "—", top ? top + " (" + m.by_type[top] + ")" : "—", when(m.issued)]; }), { 1: 1, 2: 1, 3: 1 }));
     } else {
       euCc.replaceChildren();
     }

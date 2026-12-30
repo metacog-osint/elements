@@ -290,10 +290,11 @@ def warnings_map(src: dict, now: datetime | None = None) -> dict:
     """Every MeteoAlarm warning in force, yellow to red, for the map layer (the feed carries orange and red one by
     one, and yellow as a count per country)."""
     stamp = (now or datetime.now(timezone.utc)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    keep = ("id", "country", "colour", "level", "type", "sender", "headline", "areas", "onset", "expires", "web",
+    keep = ("id", "country", "colour", "level", "type", "sender", "headline", "areas", "sent", "onset", "expires", "web",
             "credit", "precision", "points", "polygons")
     live = [r for r in src.get("records") or [] if (r.get("expires") or "") > stamp]
-    return {"fetched_at": src.get("fetched_at"), "names": {cc: country_name(cc) for cc in sorted({r["country"] for r in live})},
+    return {"fetched_at": src.get("fetched_at"), "source": "EUMETNET – MeteoAlarm", "link": "https://www.meteoalarm.org/",
+            "disclaimer": meteoalarm.DISCLAIMER, "names": {cc: country_name(cc) for cc in sorted({r["country"] for r in live})},
             "warnings": [{k: r.get(k) for k in keep} for r in sorted(live, key=lambda r: r["level"])]}
 
 
