@@ -234,6 +234,38 @@
    ]
   },
   {
+   "id": "PAFC.BZ.W.0019.2026",
+   "event": "Blizzard Warning",
+   "severity": "Extreme",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Pribilof Islands"
+   ],
+   "counties": [
+    "02016"
+   ],
+   "sent": "2026-12-30T12:47:00Z",
+   "first_sent": "2026-12-30T12:47:00Z",
+   "onset": "2026-12-31T10:00:00Z",
+   "ends": "2027-01-01T10:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.813e29dd2af8866ab02211c04b9b748e8b035ab1.001.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     179.6212,
+     51.949
+    ]
+   ],
+   "lon": 179.621,
+   "lat": 51.949,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KMTR.CF.W.0004.2026",
    "event": "Coastal Flood Warning",
    "severity": "Severe",
@@ -2076,222 +2108,6 @@
    ],
    "lon": -81.106,
    "lat": 28.692,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KAKQ.FL.W.0021.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Wakefield VA",
-   "areas": [
-    "Henrico, VA",
-    "City of Richmond, VA"
-   ],
-   "counties": [
-    "51087",
-    "51760"
-   ],
-   "sent": "2026-12-30T01:21:00Z",
-   "first_sent": "2026-12-28T14:36:00Z",
-   "onset": "2026-12-29T02:24:00Z",
-   "ends": "2026-12-31T00:15:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4f49a48ddbf602a08330ee727e9dc7032c98e689.002.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -77.41,
-       37.4
-      ],
-      [
-       -77.49,
-       37.47
-      ],
-      [
-       -77.44,
-       37.56
-      ],
-      [
-       -77.38,
-       37.52
-      ],
-      [
-       -77.41,
-       37.4
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -77.3003,
-     37.4375
-    ],
-    [
-     -77.476,
-     37.5314
-    ]
-   ],
-   "lon": -77.426,
-   "lat": 37.47,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KAKQ.FL.W.0022.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Wakefield VA",
-   "areas": [
-    "Amelia, VA",
-    "Chesterfield, VA",
-    "Powhatan, VA"
-   ],
-   "counties": [
-    "51007",
-    "51041",
-    "51145"
-   ],
-   "sent": "2026-12-30T01:21:00Z",
-   "first_sent": "2026-12-28T22:08:00Z",
-   "onset": "2026-12-29T04:51:00Z",
-   "ends": "2026-12-30T15:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4f49a48ddbf602a08330ee727e9dc7032c98e689.005.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -77.76,
-       37.21
-      ],
-      [
-       -78.02,
-       37.43
-      ],
-      [
-       -78.14,
-       37.42
-      ],
-      [
-       -78.12,
-       37.51
-      ],
-      [
-       -77.91,
-       37.52
-      ],
-      [
-       -77.67,
-       37.33
-      ],
-      [
-       -77.76,
-       37.21
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -77.9775,
-     37.3319
-    ],
-    [
-     -77.5858,
-     37.3784
-    ],
-    [
-     -77.9129,
-     37.5494
-    ]
-   ],
-   "lon": -77.911,
-   "lat": 37.376,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KAKQ.FL.W.0020.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Wakefield VA",
-   "areas": [
-    "Chesterfield, VA",
-    "Henrico, VA",
-    "City of Richmond, VA"
-   ],
-   "counties": [
-    "51041",
-    "51087",
-    "51760"
-   ],
-   "sent": "2026-12-30T01:21:00Z",
-   "first_sent": "2026-12-28T14:36:00Z",
-   "onset": "2026-12-29T00:00:00Z",
-   "ends": "2026-12-31T01:42:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4f49a48ddbf602a08330ee727e9dc7032c98e689.003.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -77.8,
-       37.7
-      ],
-      [
-       -77.44,
-       37.56
-      ],
-      [
-       -77.49,
-       37.47
-      ],
-      [
-       -77.7,
-       37.53
-      ],
-      [
-       -77.85,
-       37.6
-      ],
-      [
-       -77.8,
-       37.7
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -77.5858,
-     37.3784
-    ],
-    [
-     -77.3003,
-     37.4375
-    ],
-    [
-     -77.476,
-     37.5314
-    ]
-   ],
-   "lon": -77.68,
-   "lat": 37.593,
    "countries": [
     "US"
    ]
@@ -5861,72 +5677,6 @@
    ]
   },
   {
-   "id": "KMTR.FL.W.0001.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS San Francisco CA",
-   "areas": [
-    "Monterey, CA"
-   ],
-   "counties": [
-    "06053"
-   ],
-   "sent": "2026-12-30T10:26:00Z",
-   "first_sent": "2026-12-29T22:39:00Z",
-   "onset": "2026-12-30T14:28:00Z",
-   "ends": "2026-12-30T22:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7ce211b4378cca74ad6aa14562a4a715caf4c88e.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -121.93,
-       36.56
-      ],
-      [
-       -121.76,
-       36.52
-      ],
-      [
-       -121.54,
-       36.4
-      ],
-      [
-       -121.67,
-       36.37
-      ],
-      [
-       -121.79,
-       36.49
-      ],
-      [
-       -121.93,
-       36.52
-      ],
-      [
-       -121.93,
-       36.56
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -121.3156,
-     36.2401
-    ]
-   ],
-   "lon": -121.793,
-   "lat": 36.489,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KEKA.FL.W.0006.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -5988,84 +5738,6 @@
    ],
    "lon": -123.149,
    "lat": 39.041,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KAKQ.FL.W.0024.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Wakefield VA",
-   "areas": [
-    "Chesterfield, VA",
-    "Dinwiddie, VA",
-    "City of Petersburg, VA"
-   ],
-   "counties": [
-    "51041",
-    "51053",
-    "51730"
-   ],
-   "sent": "2026-12-30T11:33:00Z",
-   "first_sent": "2026-12-29T13:30:00Z",
-   "onset": "2026-12-29T18:00:00Z",
-   "ends": "2026-12-31T04:04:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aa67c77a338923e48bdafa7366cd547ccd466e96.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -77.51,
-       37.26
-      ],
-      [
-       -77.41,
-       37.29
-      ],
-      [
-       -77.29,
-       37.34
-      ],
-      [
-       -77.23,
-       37.28
-      ],
-      [
-       -77.37,
-       37.18
-      ],
-      [
-       -77.53,
-       37.18
-      ],
-      [
-       -77.51,
-       37.26
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -77.5858,
-     37.3784
-    ],
-    [
-     -77.6355,
-     37.0735
-    ],
-    [
-     -77.3924,
-     37.2047
-    ]
-   ],
-   "lon": -77.407,
-   "lat": 37.256,
    "countries": [
     "US"
    ]
@@ -6442,6 +6114,500 @@
    ],
    "lon": -77.344,
    "lat": 35.619,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KMTR.FA.W.0008.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS San Francisco CA",
+   "areas": [
+    "San Benito, CA",
+    "Santa Clara, CA",
+    "Santa Cruz, CA"
+   ],
+   "counties": [
+    "06069",
+    "06085",
+    "06087"
+   ],
+   "sent": "2026-12-30T12:43:00Z",
+   "first_sent": "2026-12-30T12:43:00Z",
+   "onset": "2026-12-30T12:43:00Z",
+   "ends": "2026-12-30T15:45:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d5764ec063a85ee8d3181a030e913e6398cb4693.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -121.79,
+       37.12
+      ],
+      [
+       -121.42,
+       37.22
+      ],
+      [
+       -121.41,
+       37.17
+      ],
+      [
+       -121.39,
+       37.15
+      ],
+      [
+       -121.36,
+       37.18
+      ],
+      [
+       -121.33,
+       37.17
+      ],
+      [
+       -121.3,
+       37.17
+      ],
+      [
+       -121.28,
+       37.18
+      ],
+      [
+       -121.26,
+       37.16
+      ],
+      [
+       -121.24,
+       37.16
+      ],
+      [
+       -121.22,
+       37.12
+      ],
+      [
+       -121.24,
+       37.09
+      ],
+      [
+       -121.21,
+       37.06
+      ],
+      [
+       -121.22,
+       37.04
+      ],
+      [
+       -121.25,
+       37.03
+      ],
+      [
+       -121.23,
+       37.01
+      ],
+      [
+       -121.25,
+       36.98
+      ],
+      [
+       -121.21,
+       36.96
+      ],
+      [
+       -121.23,
+       36.94
+      ],
+      [
+       -121.64,
+       36.88
+      ],
+      [
+       -121.79,
+       37.12
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -121.0858,
+     36.6117
+    ],
+    [
+     -121.6895,
+     37.2216
+    ],
+    [
+     -122.0078,
+     37.0123
+    ]
+   ],
+   "lon": -121.346,
+   "lat": 37.091,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KMTR.FL.W.0001.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS San Francisco CA",
+   "areas": [
+    "Monterey, CA"
+   ],
+   "counties": [
+    "06053"
+   ],
+   "sent": "2026-12-30T12:54:00Z",
+   "first_sent": "2026-12-29T22:39:00Z",
+   "onset": "2026-12-30T12:54:00Z",
+   "ends": "2026-12-31T10:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4eb0e335c3916e3fa10565d1b2c67ade18923fd5.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -121.93,
+       36.56
+      ],
+      [
+       -121.76,
+       36.52
+      ],
+      [
+       -121.54,
+       36.4
+      ],
+      [
+       -121.67,
+       36.37
+      ],
+      [
+       -121.79,
+       36.49
+      ],
+      [
+       -121.93,
+       36.52
+      ],
+      [
+       -121.93,
+       36.56
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -121.3156,
+     36.2401
+    ]
+   ],
+   "lon": -121.793,
+   "lat": 36.489,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KAKQ.FL.W.0021.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Wakefield VA",
+   "areas": [
+    "Henrico, VA",
+    "City of Richmond, VA"
+   ],
+   "counties": [
+    "51087",
+    "51760"
+   ],
+   "sent": "2026-12-30T12:56:00Z",
+   "first_sent": "2026-12-28T14:36:00Z",
+   "onset": "2026-12-29T02:24:00Z",
+   "ends": "2026-12-30T18:38:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a980b376e06dca7ec654a2a861a2e59706304c73.002.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.41,
+       37.4
+      ],
+      [
+       -77.49,
+       37.47
+      ],
+      [
+       -77.44,
+       37.56
+      ],
+      [
+       -77.38,
+       37.52
+      ],
+      [
+       -77.41,
+       37.4
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -77.3003,
+     37.4375
+    ],
+    [
+     -77.476,
+     37.5314
+    ]
+   ],
+   "lon": -77.426,
+   "lat": 37.47,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KAKQ.FL.W.0020.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Wakefield VA",
+   "areas": [
+    "Chesterfield, VA",
+    "Henrico, VA",
+    "City of Richmond, VA"
+   ],
+   "counties": [
+    "51041",
+    "51087",
+    "51760"
+   ],
+   "sent": "2026-12-30T12:56:00Z",
+   "first_sent": "2026-12-28T14:36:00Z",
+   "onset": "2026-12-29T00:00:00Z",
+   "ends": "2026-12-30T19:05:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a980b376e06dca7ec654a2a861a2e59706304c73.003.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.8,
+       37.7
+      ],
+      [
+       -77.44,
+       37.56
+      ],
+      [
+       -77.49,
+       37.47
+      ],
+      [
+       -77.7,
+       37.53
+      ],
+      [
+       -77.85,
+       37.6
+      ],
+      [
+       -77.8,
+       37.7
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -77.5858,
+     37.3784
+    ],
+    [
+     -77.3003,
+     37.4375
+    ],
+    [
+     -77.476,
+     37.5314
+    ]
+   ],
+   "lon": -77.68,
+   "lat": 37.593,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KAKQ.FL.W.0022.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Wakefield VA",
+   "areas": [
+    "Amelia, VA",
+    "Chesterfield, VA",
+    "Powhatan, VA"
+   ],
+   "counties": [
+    "51007",
+    "51041",
+    "51145"
+   ],
+   "sent": "2026-12-30T12:56:00Z",
+   "first_sent": "2026-12-28T22:08:00Z",
+   "onset": "2026-12-29T04:51:00Z",
+   "ends": "2026-12-31T01:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a980b376e06dca7ec654a2a861a2e59706304c73.004.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.76,
+       37.21
+      ],
+      [
+       -78.02,
+       37.43
+      ],
+      [
+       -78.14,
+       37.42
+      ],
+      [
+       -78.12,
+       37.51
+      ],
+      [
+       -77.91,
+       37.52
+      ],
+      [
+       -77.67,
+       37.33
+      ],
+      [
+       -77.76,
+       37.21
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -77.9775,
+     37.3319
+    ],
+    [
+     -77.5858,
+     37.3784
+    ],
+    [
+     -77.9129,
+     37.5494
+    ]
+   ],
+   "lon": -77.911,
+   "lat": 37.376,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KAKQ.FL.W.0024.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Wakefield VA",
+   "areas": [
+    "Chesterfield, VA",
+    "Dinwiddie, VA",
+    "City of Petersburg, VA"
+   ],
+   "counties": [
+    "51041",
+    "51053",
+    "51730"
+   ],
+   "sent": "2026-12-30T12:56:00Z",
+   "first_sent": "2026-12-29T13:30:00Z",
+   "onset": "2026-12-29T18:00:00Z",
+   "ends": "2027-01-01T04:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a980b376e06dca7ec654a2a861a2e59706304c73.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.51,
+       37.26
+      ],
+      [
+       -77.41,
+       37.29
+      ],
+      [
+       -77.29,
+       37.34
+      ],
+      [
+       -77.23,
+       37.28
+      ],
+      [
+       -77.37,
+       37.18
+      ],
+      [
+       -77.53,
+       37.18
+      ],
+      [
+       -77.51,
+       37.26
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -77.5858,
+     37.3784
+    ],
+    [
+     -77.6355,
+     37.0735
+    ],
+    [
+     -77.3924,
+     37.2047
+    ]
+   ],
+   "lon": -77.407,
+   "lat": 37.256,
    "countries": [
     "US"
    ]
@@ -8494,6 +8660,276 @@
    ]
   },
   {
+   "id": "PAFC.UP.W.7606.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Shelikof Strait"
+   ],
+   "counties": [
+    "58738"
+   ],
+   "sent": "2026-12-30T12:50:00Z",
+   "first_sent": "2026-12-30T12:50:00Z",
+   "onset": "2026-12-30T12:00:00Z",
+   "ends": "2026-12-31T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.86be5cc87eac8ca772e9a72f3d2fd7ead297bcd1.022.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.UP.W.7598.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "West of Barren Islands Including Kamishak Bay"
+   ],
+   "counties": [
+    "58730"
+   ],
+   "sent": "2026-12-30T12:50:00Z",
+   "first_sent": "2026-12-30T12:50:00Z",
+   "onset": "2026-12-30T12:00:00Z",
+   "ends": "2027-01-01T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.86be5cc87eac8ca772e9a72f3d2fd7ead297bcd1.015.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.UP.W.3648.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Bristol Bay from Cape Chichagof to Cape Pierce out to 15 NM"
+   ],
+   "counties": [
+    "58762"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-30T13:00:00Z",
+   "ends": "2026-12-31T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.033.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.UP.W.3613.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Sitkinak to Castle Cape out to 15 NM"
+   ],
+   "counties": [
+    "58750"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-30T13:00:00Z",
+   "ends": "2026-12-31T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.002.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.UP.W.3621.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Port Heiden to Nelson Lagoon out to 15 NM"
+   ],
+   "counties": [
+    "58756"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-30T14:00:00Z",
+   "ends": "2026-12-31T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.008.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.UP.W.3656.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Kuskokwim Delta from 15 to 80 NM"
+   ],
+   "counties": [
+    "58764"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-31T14:00:00Z",
+   "ends": "2027-01-01T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.035.4",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.UP.W.3654.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Kuskokwim Delta from 15 to 80 NM"
+   ],
+   "counties": [
+    "58764"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-30T14:00:00Z",
+   "ends": "2026-12-31T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.035.3",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.UP.W.3646.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Bristol Bay from Port Heiden to Cape Chichagof out to 15 NM"
+   ],
+   "counties": [
+    "58761"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-30T13:00:00Z",
+   "ends": "2027-01-01T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.032.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.UP.W.3658.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Saint Matthew Island Waters"
+   ],
+   "counties": [
+    "58767"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-31T14:00:00Z",
+   "ends": "2027-01-01T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.037.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.UP.W.3644.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Bristol Bay greater than 15 NM"
+   ],
+   "counties": [
+    "58760"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-30T13:00:00Z",
+   "ends": "2027-01-01T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.031.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KSTO.HW.W.0001.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -8772,38 +9208,6 @@
    ]
   },
   {
-   "id": "PAFC.HW.A.0014.2026",
-   "event": "High Wind Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "Atka and Adak"
-   ],
-   "counties": [
-    "02016"
-   ],
-   "sent": "2026-12-29T22:05:00Z",
-   "first_sent": "2026-12-29T22:05:00Z",
-   "onset": "2026-12-31T16:00:00Z",
-   "ends": "2027-01-01T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.11fb91535f0c02ecfa006d083dc8dc6dbc1b1395.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     179.6212,
-     51.949
-    ]
-   ],
-   "lon": 179.621,
-   "lat": 51.949,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KLOX.HW.A.0009.2026",
    "event": "High Wind Watch",
    "severity": "Severe",
@@ -8969,6 +9373,38 @@
    ],
    "lon": -105.567,
    "lat": 41.698,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.HW.A.0014.2026",
+   "event": "High Wind Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Atka and Adak"
+   ],
+   "counties": [
+    "02016"
+   ],
+   "sent": "2026-12-30T12:45:00Z",
+   "first_sent": "2026-12-29T22:05:00Z",
+   "onset": "2026-12-31T16:00:00Z",
+   "ends": "2027-01-01T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c347378ca34dde9aaa21e41ac4e9a20c5e4bc0c7.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     179.6212,
+     51.949
+    ]
+   ],
+   "lon": 179.621,
+   "lat": 51.949,
    "countries": [
     "US"
    ]
@@ -9948,35 +10384,6 @@
    ]
   },
   {
-   "id": "PAJK.SR.W.0027.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Juneau AK",
-   "areas": [
-    "Cape Decision to Cape Edgecumbe from 15 to 80 NM",
-    "Dixon Entrance to Cape Decision from 15 to 90 NM"
-   ],
-   "counties": [
-    "58661",
-    "58662"
-   ],
-   "sent": "2026-12-30T11:41:00Z",
-   "first_sent": "2026-12-28T23:45:00Z",
-   "onset": "2026-12-30T06:00:00Z",
-   "ends": "2026-12-30T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5014386537ae723e39db417d29e10b227f5f83b0.006.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFC.SR.W.1256.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -9994,6 +10401,766 @@
    "onset": "2026-12-31T02:00:00Z",
    "ends": "2026-12-31T14:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.15db32f14bb0227ee8b1754bd9f640c43f4479c5.015.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAJK.SR.W.1932.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Juneau AK",
+   "areas": [
+    "Gulf of Alaska South of 57 Degrees North and East of 144 W"
+   ],
+   "counties": [
+    "58312"
+   ],
+   "sent": "2026-12-30T12:57:00Z",
+   "first_sent": "2026-12-30T12:57:00Z",
+   "onset": "2026-12-30T14:00:00Z",
+   "ends": "2026-12-31T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cb771d67b3c9678cfcce4e22373f58ab3d4e4f5e.003.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.3639.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Adak to Kiska Bering Side"
+   ],
+   "counties": [
+    "58784"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-31T14:00:00Z",
+   "ends": "2027-01-01T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.026.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.3632.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Nikolski to Seguam Bering Side from 15 to 85 NM"
+   ],
+   "counties": [
+    "58776"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-31T02:00:00Z",
+   "ends": "2027-01-01T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.019.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.3631.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Nikolski to Seguam Bering Side out to 15 NM"
+   ],
+   "counties": [
+    "58775"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-31T02:00:00Z",
+   "ends": "2027-01-01T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.018.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.3627.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Unalga Pass to Nikolski Bering Side from 15 to 85 NM"
+   ],
+   "counties": [
+    "58772"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-31T14:00:00Z",
+   "ends": "2027-01-01T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.014.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.3624.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Nelson Lagoon to Unalga Pass from 15 to 70 NM"
+   ],
+   "counties": [
+    "58759"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-31T14:00:00Z",
+   "ends": "2027-01-01T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.011.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.3614.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Sitkinak to Castle Cape from 15 to 100 NM"
+   ],
+   "counties": [
+    "58751"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-30T13:00:00Z",
+   "ends": "2026-12-31T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.003.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.3637.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Seguam to Adak Pacific Side out to 15 NM"
+   ],
+   "counties": [
+    "58782"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-31T14:00:00Z",
+   "ends": "2027-01-01T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.024.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.3629.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Unalga Pass to Nikolski Pacific Side out to 15 NM"
+   ],
+   "counties": [
+    "58773"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-31T14:00:00Z",
+   "ends": "2027-01-01T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.016.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.3630.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Unalga Pass to Nikolski Pacific Side from 15 to 85 NM"
+   ],
+   "counties": [
+    "58774"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-31T14:00:00Z",
+   "ends": "2027-01-01T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.017.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.3616.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Castle Cape to Cape Tolstoi from 15 to 100 NM"
+   ],
+   "counties": [
+    "58753"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-30T14:00:00Z",
+   "ends": "2026-12-31T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.005.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.3626.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Unalga Pass to Nikolski Bering Side out to 15 NM"
+   ],
+   "counties": [
+    "58770"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-31T14:00:00Z",
+   "ends": "2027-01-01T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.013.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.3625.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Unimak Pass"
+   ],
+   "counties": [
+    "58768"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-31T14:00:00Z",
+   "ends": "2027-01-01T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.012.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.3657.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Saint Matthew Island Waters"
+   ],
+   "counties": [
+    "58767"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-31T14:00:00Z",
+   "ends": "2027-01-01T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.037.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.3640.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Adak to Kiska Pacific Side"
+   ],
+   "counties": [
+    "58785"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-31T02:00:00Z",
+   "ends": "2027-01-01T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.027.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.3635.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Seguam to Adak Bering Side out to 15 NM"
+   ],
+   "counties": [
+    "58780"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-31T14:00:00Z",
+   "ends": "2027-01-01T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.022.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.3642.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Kiska to Attu Pacific Side"
+   ],
+   "counties": [
+    "58787"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-31T02:00:00Z",
+   "ends": "2026-12-31T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.029.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.3636.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Seguam to Adak Bering Side from 15 to 85 NM"
+   ],
+   "counties": [
+    "58781"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-31T14:00:00Z",
+   "ends": "2027-01-01T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.023.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.3641.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Kiska to Attu Bering Side"
+   ],
+   "counties": [
+    "58786"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-31T02:00:00Z",
+   "ends": "2027-01-01T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.028.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.3633.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Nikolski to Seguam Pacfic Side out to 15 NM"
+   ],
+   "counties": [
+    "58777"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-31T14:00:00Z",
+   "ends": "2027-01-01T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.020.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.3612.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Sitkinak to Castle Cape out to 15 NM"
+   ],
+   "counties": [
+    "58750"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-30T13:00:00Z",
+   "ends": "2026-12-31T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.3638.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Seguam to Adak Pacific Side from 15 to 75 NM"
+   ],
+   "counties": [
+    "58783"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-31T02:00:00Z",
+   "ends": "2027-01-01T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.025.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.3643.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Pribilof Islands Nearshore Waters"
+   ],
+   "counties": [
+    "58766"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-31T14:00:00Z",
+   "ends": "2027-01-01T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.030.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.7597.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Bering Sea Offshore East of 171W",
+    "West of Barren Islands Including Kamishak Bay"
+   ],
+   "counties": [
+    "58414",
+    "58730"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T12:50:00Z",
+   "onset": "2026-12-31T02:00:00Z",
+   "ends": "2027-01-01T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.799c7fbe426f4412db63a6587cf77a8a5010f9ac.005.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.7596.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Bering Sea Offshore 171W to 180 and South of 56N"
+   ],
+   "counties": [
+    "58413"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-31T02:00:00Z",
+   "ends": "2027-01-01T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.799c7fbe426f4412db63a6587cf77a8a5010f9ac.004.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.7595.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Bering Sea Offshore 171W to 180 and North of 56N"
+   ],
+   "counties": [
+    "58412"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-31T14:00:00Z",
+   "ends": "2027-01-01T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.799c7fbe426f4412db63a6587cf77a8a5010f9ac.003.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.7594.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Bering Sea Offshore  West of 180 and East of the International Date Line"
+   ],
+   "counties": [
+    "58411"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-31T14:00:00Z",
+   "ends": "2027-01-01T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.799c7fbe426f4412db63a6587cf77a8a5010f9ac.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAJK.SR.W.0027.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Juneau AK",
+   "areas": [
+    "Dixon Entrance to Cape Decision from 15 to 90 NM",
+    "Cape Decision to Cape Edgecumbe from 15 to 80 NM"
+   ],
+   "counties": [
+    "58661",
+    "58662"
+   ],
+   "sent": "2026-12-30T13:04:00Z",
+   "first_sent": "2026-12-28T23:45:00Z",
+   "onset": "2026-12-30T06:00:00Z",
+   "ends": "2026-12-30T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.847368d151bf35b1ef71e1f72d3632fe2afb763c.005.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -10694,38 +11861,6 @@
    ],
    "lon": -112.464,
    "lat": 43.851,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "PAFC.WS.A.0023.2026",
-   "event": "Winter Storm Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "Pribilof Islands"
-   ],
-   "counties": [
-    "02016"
-   ],
-   "sent": "2026-12-29T22:05:00Z",
-   "first_sent": "2026-12-29T22:05:00Z",
-   "onset": "2026-12-31T12:00:00Z",
-   "ends": "2027-01-01T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e38bb999d7196b8b2cb350a8ad78edd8e374bb79.003.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     179.6212,
-     51.949
-    ]
-   ],
-   "lon": 179.621,
-   "lat": 51.949,
    "countries": [
     "US"
    ]
