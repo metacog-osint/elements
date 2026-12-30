@@ -330,7 +330,9 @@ def level_text(scale_text, scale: str, level) -> dict | None:
 
 def site_file(rec: dict, status: dict | None, now: datetime, catalog="read") -> dict:
     """site/data/swx.json: the record with each event of the last SHOW_DAYS (and every open one) given NOAA's words
-    for its peak level and the shape it is drawn with (swx_draw). `status` is this run's read (read_at, error).
+    for its peak level and the shape it is drawn with (swx_draw). A storm the file listed and then dropped with no end
+    (`end_unknown`: merge) is not among them, because NOAA's settled value did not bear it out. `withdrawn` names those,
+    so that the page can say how many there were. `status` is this run's read (read_at, error).
     NOAA's words are the file's own `scale_text` when the record holds one, otherwise `catalog` (by default
     catalog/noaa_scales.json)."""
     from . import swx_draw
@@ -338,9 +340,12 @@ def site_file(rec: dict, status: dict | None, now: datetime, catalog="read") -> 
     cut = _stamp(now - timedelta(days=SHOW_DAYS))
     held = rec.get("scale_text") if isinstance(rec.get("scale_text"), dict) else None
     text = held or (catalog_text() if catalog == "read" else catalog)
-    events = []
+    events, withdrawn = [], []
     for e in rec.get("events") or []:
         if not (e.get("open") or _last_time(e) >= cut):
+            continue
+        if e.get("end_unknown"):                          # the file dropped it: kept in the record, not listed as a storm
+            withdrawn.append({k: e.get(k) for k in ("id", "scale", "level_max", "start")})
             continue
         words = level_text(text, e["scale"], e.get("level_max"))
         events.append({**e, "hazard": HAZARD[e["scale"]], "noaa": words, "drawn": swx_draw.shape(e, words)})
@@ -353,5 +358,5 @@ def site_file(rec: dict, status: dict | None, now: datetime, catalog="read") -> 
                 "scale_text_source": dict({k: text.get(k) for k in ("source", "url", "read") if text.get(k)},
                                           carried_by="file" if held else "catalog")
                 if isinstance(text, dict) else None,
-                "poles": swx_draw.POLES, "events": events, "built_at": now_utc()})
+                "poles": swx_draw.POLES, "events": events, "withdrawn": withdrawn, "built_at": now_utc()})
     return out

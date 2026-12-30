@@ -153,7 +153,8 @@ are dated by when the message was sent; when a message gives an origin time more
 the centre's date may be wrong (PTWC's message for the 25 Oct 2026 Bonin Islands earthquake gave 24 Oct).
 
 ## US drought
-The US Drought Monitor's weekly statistics give one national item: the cumulative share of the US in each category.
+The US Drought Monitor's weekly statistics give one national item: the cumulative share of the US in each category,
+to the two decimals it publishes.
 The map is fetched only when a new week appears and is snapped to a 0.05-degree grid for display. The Drought Monitor
 states no licence; Elements credits its three producers. No baseline yet: week-on-week change is reported, not judged.
 The item's `valid_until` is the next scheduled release (nine days after the map's date) plus two days, since the
@@ -324,7 +325,8 @@ end as `valid_until`. The reason is "NOAA's scale fell below level 1" and the en
 the last 3-hour Kp window for a geomagnetic storm), or the item's last sighting when that is later. A geomagnetic
 storm's newest window rests on NOAA's provisional Kp, and the item says so; when the settled value comes in below
 the threshold, Noisefloor's file stops listing the storm. Such an item ends with the reason "Noisefloor's file no
-longer lists it", at the run that found it gone, with no end time claimed. A storm that began and ended between
+longer lists it", at the run that found it gone, with no end time claimed. The page does not list it as a storm: it
+says how many such storms there were in the past 7 days. A storm that began and ended between
 two runs was never in the feed: the log takes it as new and ended in one run ("began and ended between runs"),
 when the file gives its end and that end is less than 3 days old. One dropped with no end is not logged.
 
