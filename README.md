@@ -14,10 +14,10 @@ Elements collects natural-hazard alerts every hour, straight from the authoritie
 | NOAA tsunami warning centres (NTWC, PTWC): Atom feeds and CAP messages | Tsunami messages from the last 7 days, with the earthquake's preliminary magnitude | US public domain |
 | MeteoAlarm (EUMETNET): warnings of 39 European national weather services, one CAP JSON file per country | Yellow, orange and red warnings in force, by the service's polygon or a point in each region named | CC BY 4.0; data provided by EUMETNET members |
 | MeteoAlarm geocodes file (region outlines; one point per region kept) | Places warnings that name regions without a polygon | No licence stated (not verified); credited |
-| US Drought Monitor (NDMC University of Nebraska-Lincoln, USDA, NOAA) | Weekly share of the US in each drought category, and the map | No licence stated (not verified); credited |
+| US Drought Monitor (NDMC University of Nebraska-Lincoln, USDA, NOAA, NASA) | Weekly share of the US in each drought category, and the map | Authorized for third-party use with attribution |
 | EMSC event service (seismicportal.eu), M4.5+, past 7 days | A second, independent earthquake catalogue: corroborates USGS events and adds those USGS lists below 4.5 | CC BY 4.0 |
 | NIFC WFIGS current incident locations | US wildfires still being fought or found in the last 14 days: size, containment, county | No licence stated (not verified); credited |
-| GDACS event list (EC Joint Research Centre and UN OCHA), current events from the past 14 days | Alerts for cyclones, floods, droughts, volcanoes, earthquakes and wildfires | Reuse with attribution |
+| GDACS event list (EC Joint Research Centre and UN OCHA), current events from the past 14 days | Alerts for cyclones, floods, droughts, volcanoes, earthquakes and wildfires | No reuse grant stated; credited |
 | NOAA National Hurricane Center (CurrentStorms.json) | Active Atlantic and eastern Pacific storms | US public domain |
 | Copernicus EMS rapid-mapping activations | Disasters an authority asked the EU to map from satellite imagery | Free and open, © European Union |
 | NASA FIRMS (VIIRS on NOAA-20 and NOAA-21; Suomi-NPP still asked, its data delivery ended 2 Nov 2026), past 24 hours | Fire and heat detections, in half-degree cells and per country | NASA open data, with acknowledgement of LANCE FIRMS |

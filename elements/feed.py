@@ -19,7 +19,7 @@ SRC = {
              "independence_group": "usgs", "source_type": "official measurement",
              "descriptor": "Earthquake origin, magnitude and PAGER impact alert (ComCat summary feed)"},
     "gdacs": {"id": "gdacs", "publisher": "GDACS (EC Joint Research Centre and UN OCHA)",
-              "licence": "GDACS terms: reuse with attribution (not re-checked)", "grade": "A2",
+              "licence": "No reuse grant stated (GDACS disclaimer and terms of use, read 30 Dec 2026); credited", "grade": "A2",
               "independence_group": "gdacs", "source_type": "automated alert",
               "descriptor": "Global Disaster Alert and Coordination System alert, computed from hazard models"},
     "nhc": {"id": "nhc", "publisher": "NOAA National Hurricane Center", "url": "https://www.nhc.noaa.gov/",
@@ -46,8 +46,8 @@ SRC["spc"] = {"id": "spc-outlook", "publisher": "NOAA Storm Prediction Center", 
 SRC["tsunami"] = {"id": "noaa-tsunami", "publisher": "NOAA tsunami warning centres (NTWC, PTWC)", "url": "https://www.tsunami.gov/",
                   "licence": "US public domain", "grade": "A1", "independence_group": "noaa", "source_type": "official warning",
                   "descriptor": "Tsunami message (CAP): information statement, threat message, watch, advisory or warning"}
-SRC["usdm"] = {"id": "us-drought-monitor", "publisher": "US Drought Monitor (NDMC University of Nebraska-Lincoln, USDA, NOAA)",
-               "url": "https://droughtmonitor.unl.edu/", "licence": "Credit NDMC, USDA and NOAA (no licence stated; not verified)",
+SRC["usdm"] = {"id": "us-drought-monitor", "publisher": "US Drought Monitor (NDMC University of Nebraska-Lincoln, USDA, NOAA, NASA)",
+               "url": "https://droughtmonitor.unl.edu/", "licence": "Authorized for third-party use with attribution: data courtesy of NDMC, via https://droughtmonitor.unl.edu",
                "grade": "A2", "independence_group": "usdm", "source_type": "expert assessment",
                "descriptor": "Weekly drought categories D0 to D4, percent of US area (cumulative)"}
 SRC["meteoalarm"] = {"id": "meteoalarm", "publisher": "MeteoAlarm (EUMETNET), from its members' national weather services",
@@ -1081,16 +1081,17 @@ def build(d: dict, now: datetime | None = None, state: dict | None = None, since
             newest[k] = p["data_as_of"]
     return {"type": "FeatureCollection", "contract": CONTRACT, "contract_rev": "2.2", "kit": KIT,
             "program": "elements", "generated_at": stamp,
-            "licence": "Elements code GNU AGPL-3.0; USGS, NOAA and NASA content US public domain or open; GDACS and Copernicus content "
+            "licence": "Elements code GNU AGPL-3.0; USGS, NOAA and NASA content US public domain or open; Copernicus content "
                        "with attribution; MeteoAlarm and EMSC content CC BY 4.0; NRC content a US Government work, not "
-                       "subject to copyright; US Drought Monitor, NIFC WFIGS and FEMA's reactor locations state no "
-                       "licence and are credited",
+                       "subject to copyright; US Drought Monitor map and data authorized for third-party use with "
+                       "attribution; GDACS, NIFC WFIGS and FEMA's reactor locations state no licence and are credited",
             "attribution": "Elements, The Intelligence Company. Sources: USGS, EMSC (European-Mediterranean Seismological Centre), "
                            "GDACS, NOAA NHC, NOAA Space Weather Prediction Center (as collected in Noisefloor's space weather "
                            "file), Copernicus EMS (© European Union), "
                            "NASA FIRMS (LANCE, operated by NASA's Earth Science Data and Information System), "
                            "MeteoAlarm (EUMETNET) and the national weather services that issue its warnings, the US Drought "
-                           "Monitor (NDMC University of Nebraska-Lincoln, USDA, NOAA), the National Interagency Fire "
+                           "Monitor (NDMC University of Nebraska-Lincoln, USDA, NOAA, NASA; data courtesy of NDMC, via "
+                           "https://droughtmonitor.unl.edu), the National Interagency Fire "
                            "Center (WFIGS), and the US Nuclear Regulatory Commission, with reactor locations from FEMA.",
             "language_key": "https://github.com/metacog-osint/tic-doctrine/blob/main/docs/language-key.md",
             # The kit's per-source health block, keyed by the source id each item carries (15 Nov 2026): COP's ledger
