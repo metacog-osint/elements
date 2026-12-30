@@ -588,7 +588,7 @@ def _meteoalarm_items(d: dict, now: datetime) -> list[dict]:
     points; red (very dangerous) is an anomaly against MeteoAlarm's awareness levels, as Extreme is for NWS. Yellow
     warnings, hundreds on an ordinary day, are counted in one item per country; every level is on the map
     (meteoalarm.json). Not a kit ladder yet, so no response_stage."""
-    from .meteoalarm import PAGE
+    from .meteoalarm import DISCLAIMER, PAGE
     out = []
     f = (d.get("meteoalarm") or {}).get("fetched_at") or now.strftime("%Y-%m-%dT%H:%M:%SZ")
     stamp = now.strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -607,7 +607,8 @@ def _meteoalarm_items(d: dict, now: datetime) -> list[dict]:
              "measures": {"awareness_level": r["colour"], "level": r["level"], "awareness_type": r["type"],
                           "event": r.get("event"), "headline": r.get("headline"), "issuer": r["sender"],
                           "severity": r.get("severity"), "urgency": r.get("urgency"), "certainty": r.get("certainty"),
-                          "onset": r.get("onset"), "expires": r["expires"], "areas": r["areas"], "placed": r.get("placed"),
+                          "issued": r.get("sent"), "onset": r.get("onset"), "expires": r["expires"], "areas": r["areas"],
+                          "placed": r.get("placed"), "notice": DISCLAIMER,
                           "credit": r.get("credit"), "cap_identifier": r.get("identifier")}}
         if red:
             p["baseline_ref"] = {"id": "meteoalarm-awareness", "type": "fixed", "version": "1",
@@ -640,6 +641,7 @@ def _meteoalarm_items(d: dict, now: datetime) -> list[dict]:
              "sources": [{**SRC["meteoalarm"], "url": PAGE, "accessed_at": f}], "link": PAGE,
              "measures": {"country_name": name, "warnings": len(rs), **n, "by_type": dict(top),
                           "issuers": sorted({r["sender"] for r in rs if r["sender"]}),
+                          "issued": max((r.get("sent") or "" for r in rs), default="") or None, "notice": DISCLAIMER,
                           "note": "Every warning not yet expired, including those that start later; green messages are not counted"}}
         if lp:
             out.append({"type": "Feature", "geometry": _pt(lp[1], lp[0]), "properties": p})

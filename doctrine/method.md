@@ -141,6 +141,10 @@ credit line (Deutscher Wetterdienst's geometry: © GeoBasis-DE / BKG) is carried
 A country whose file fails keeps its earlier warnings until they expire. The warnings themselves are not committed to
 `data/` (about 300 KB a run, and they expire within hours); the health line counts them.
 
+MeteoAlarm's terms (section 5 of its Terms and Conditions) also ask anyone redistributing warnings to show the time of
+issue, link to www.meteoalarm.org and publish its statement on time delays; the page, `meteoalarm.json` and the feed
+items carry all three.
+
 Elsewhere in the world no single feed allows reuse: WMO's Severe Weather Information Centre aggregates national CAP
 warnings worldwide, but WMO's website terms allow only personal, non-commercial use, and each warning's copyright
 stays with its issuing service. Other countries are added one by one once their own licence is checked.

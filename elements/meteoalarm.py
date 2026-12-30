@@ -25,6 +25,10 @@ from .common import ROOT, country_point, fetch_or_none, to_utc
 
 URL = "https://feeds.meteoalarm.org/api/v1/warnings/feeds-{feed}"
 PAGE = "https://meteoalarm.org/en/live/"
+# The statement MeteoAlarm's terms (section 5) require of anyone redistributing its warnings
+DISCLAIMER = ("Time delays between this website and the www.meteoalarm.org website are possible. For the most "
+              "up-to-date awareness information as published by the participating National Meteorological and "
+              "Hydrological Services, please refer to www.meteoalarm.org.")
 # MeteoAlarm's feed name -> ISO 3166-1 alpha-2 (feeds.meteoalarm.org lists these 39, 5 Nov 2026)
 FEEDS = {"andorra": "AD", "austria": "AT", "belgium": "BE", "bosnia-herzegovina": "BA", "bulgaria": "BG",
          "croatia": "HR", "cyprus": "CY", "czechia": "CZ", "denmark": "DK", "estonia": "EE", "finland": "FI",
