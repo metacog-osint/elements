@@ -250,6 +250,18 @@ def collect_gdacs(old, now: datetime | None = None, fetch=fetch_or_none):
 
 
 # ---- NHC --------------------------------------------------------------------------------------------------------
+KT_PER_MPH = 0.868976
+
+
+def _nhc_movement(s: dict) -> str | None:
+    """"280 at 10 kt", or None when NHC gives no direction or speed. NHC's JSON states movementSpeed in miles per hour
+    and intensity in knots (its JSON File Reference, nhc.noaa.gov/productexamples)."""
+    try:
+        return f"{float(s.get('movementDir')):.0f} at {float(s.get('movementSpeed')) * KT_PER_MPH:.0f} kt"
+    except (TypeError, ValueError):
+        return None
+
+
 def parse_nhc(doc: dict) -> list[dict]:
     out = []
     for s in doc.get("activeStorms", []):
@@ -260,7 +272,7 @@ def parse_nhc(doc: dict) -> list[dict]:
         adv = s.get("publicAdvisory") or {}
         out.append({"id": s.get("id"), "name": s.get("name"), "classification": s.get("classification"),
                     "intensity_kt": s.get("intensity"), "pressure_mb": s.get("pressure"),
-                    "movement": f"{s.get('movementDir', '')} at {s.get('movementSpeed', '')} kt".strip(),
+                    "movement": _nhc_movement(s),
                     "updated": _naive_utc(s.get("lastUpdate")) if s.get("lastUpdate") else None,
                     "advisory": adv.get("url") if isinstance(adv, dict) else None,
                     "lon": round(lon, 2), "lat": round(lat, 2)})

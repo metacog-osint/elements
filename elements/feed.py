@@ -442,8 +442,8 @@ def _drought_item(d: dict, now: datetime) -> list[dict]:
     f = (d.get("usdm") or {}).get("fetched_at") or now.strftime("%Y-%m-%dT%H:%M:%SZ")
     lp = country_point("US")
     p = {**_base(f), "id": "elements:usdm:us",
-         "title": (f"US Drought Monitor, week of {_day(w['map_date'])}: {w['d1']:.1f}% of the US in drought, "
-                   f"{w['d2']:.1f}% severe or worse"),
+         "title": (f"US Drought Monitor, week of {_day(w['map_date'])}: {w['d1']:.2f}% of the US in drought, "
+                   f"{w['d2']:.2f}% severe or worse"),
          "tier": "routine", "data_as_of": f"{w['map_date']}T12:00:00Z", "valid_until": usdm_valid_until(w["map_date"]),
          "countries": ["US"], "precision_class": "country", "requirement_ids": ["EL-PIR-9"],
          "sources": [{**SRC["usdm"], "accessed_at": f}], "link": SRC["usdm"]["url"],
@@ -650,8 +650,9 @@ def _meteoalarm_items(d: dict, now: datetime) -> list[dict]:
 
 
 PAGER_RANK = {"green": 0, "yellow": 1, "orange": 2, "red": 3}
+# NHC's classification codes, as its JSON File Reference defines them (nhc.noaa.gov/productexamples)
 TC_NAMES = {"TD": "Tropical depression", "TS": "Tropical storm", "HU": "Hurricane", "STD": "Subtropical depression",
-            "STS": "Subtropical storm", "PTC": "Potential tropical cyclone", "PT": "Post-tropical cyclone"}
+            "STS": "Subtropical storm", "PTC": "Post-tropical cyclone or remnants of", "PC": "Potential tropical cyclone"}
 
 
 def _not_after(when: str, limit: str) -> str:

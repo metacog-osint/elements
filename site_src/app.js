@@ -9,7 +9,7 @@
   var HAZ = { "tropical cyclone": ["TC", "Tropical cyclone"], flood: ["FL", "Flood"], drought: ["DR", "Drought"],
     volcano: ["VO", "Volcano"], earthquake: ["EQ", "Earthquake"], wildfire: ["WF", "Wildfire"] };
   var NHC = { TD: "Tropical depression", TS: "Tropical storm", HU: "Hurricane", STD: "Subtropical depression",
-    STS: "Subtropical storm", PTC: "Potential tropical cyclone", PT: "Post-tropical cyclone" };
+    STS: "Subtropical storm", PTC: "Post-tropical cyclone or remnants of", PC: "Potential tropical cyclone" };
 
   function css(v) { return getComputedStyle(document.documentElement).getPropertyValue(v).trim(); }
   function h(tag, attrs, kids) {
@@ -612,7 +612,7 @@
       document.getElementById("drought").replaceChildren(table(["Category", "Share of the US", "Change in a week"], [0, 1, 2, 3, 4].map(function (i) {
         var k = "d" + i, ch = pw ? w[k] - pw[k] : null;
         return [h("span", null, [h("span", { "class": "dmsw", style: "background:" + DM_COLORS[i] }), "D" + i + " " + DM_NAMES[i] + " or worse"]),
-          w[k].toFixed(1) + "%", ch == null ? "—" : Math.abs(ch) < 0.05 ? "no change" : (ch > 0 ? "+" : "") + ch.toFixed(1) + " points"]; }), { 1: 1, 2: 1 }));
+          w[k].toFixed(2) + "%", ch == null ? "—" : Math.abs(ch) < 0.005 ? "no change" : (ch > 0 ? "+" : "") + ch.toFixed(2) + " points"]; }), { 1: 1, 2: 1 }));
     } else {
       document.getElementById("drought").replaceChildren(empty("No Drought Monitor data in this build."));
     }
@@ -905,9 +905,11 @@
     var readTimes = s.episodes_from !== "file" || evs.some(function (e) { return e.times === "read"; });
     // The list can only speak for the time Elements has been reading the file.
     var since = s.since && Date.parse(s.since) > Date.now() - (s.show_days || 7) * 864e5 ? s.since : null;
+    var gone = (s.withdrawn || []).length;
     document.getElementById("swx-ev-note").replaceChildren(readTimes
       ? "Start, peak and end are the times of the readings that first showed them, not the storm’s own, where marked; a storm that began and ended between two readings is not listed."
-      : "Start, peak and end are those of NOAA’s own measurements crossing its level-1 threshold, as Noisefloor records them.");
+      : "Start, peak and end are those of NOAA’s own measurements crossing its level-1 threshold, as Noisefloor records them.",
+      gone ? " Not listed: " + gone + (gone === 1 ? " storm that was" : " storms that were") + " shown from a provisional value and then dropped, because NOAA’s settled value was below level 1." : "");
     document.getElementById("swx-events").replaceChildren(evs.length ? table(["Storm", "Start", "Peak", "End", "Map"], evs.map(function (e) {
       var val = swxValue(e.scale, e.value_max);
       var notes = [val ? "highest " + val : null, e.estimated ? "from estimated Kp, not yet final" : null,

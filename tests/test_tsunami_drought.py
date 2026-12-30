@@ -240,7 +240,7 @@ class Drought(unittest.TestCase):
         for f in fc["features"]:
             self.assertEqual([m for _, sev, m in contract.check(f, regs) if sev == "error"], [])
         p = [f["properties"] for f in fc["features"] if f["properties"]["id"] == "elements:usdm:us"][0]
-        self.assertEqual(p["title"], "US Drought Monitor, week of 27 Oct 2026: 41.4% of the US in drought, 22.4% severe or worse")
+        self.assertEqual(p["title"], "US Drought Monitor, week of 27 Oct 2026: 41.39% of the US in drought, 22.36% severe or worse")
         # the map of 27 Oct (valid to 2 Nov) stands until the next release (5 Nov) plus two days
         self.assertEqual((p["measures"]["change_d2"], p["valid_until"], p["measures"]["valid_end"]),
                          (-1.62, "2026-11-07T12:00:00Z", "2026-11-02"))
