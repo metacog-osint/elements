@@ -11,7 +11,7 @@
   {
    "id": "gdacs",
    "name": "GDACS event list API",
-   "licence": "GDACS terms: reuse with attribution (not re-checked)",
+   "licence": "No reuse grant stated: the GDACS disclaimer and terms of use links the European Commission legal notice (CC BY 4.0 for EU-owned content) without saying it covers GDACS data (gdacs.org/About/termofuse.aspx, read 30 Dec 2026); credited",
    "use": "ingest"
   },
   {
@@ -41,7 +41,7 @@
   {
    "id": "gvp-daily",
    "name": "Smithsonian GVP Daily Volcanic Activity Report",
-   "licence": "Smithsonian terms: personal, educational and non-commercial use with credit and a link",
+   "licence": "CC0 except where otherwise indicated; acknowledgement and a link requested (volcano.si.edu/gvp_termsofuse.cfm, read 30 Dec 2026)",
    "use": "not used: the site's bot protection refuses scripted clients (31 Oct 2026); ask GVP for access"
   },
   {
@@ -65,7 +65,7 @@
   {
    "id": "us-drought-monitor",
    "name": "US Drought Monitor statistics service and current map (droughtmonitor.unl.edu)",
-   "licence": "No licence stated (not verified); credit NDMC-UNL, USDA and NOAA",
+   "licence": "\"The U.S. Drought Monitor map and associated data are available and authorized for use by third parties, including by commercial and non-commercial entities\", with attribution to NDMC-UNL, USDA, NOAA and NASA (droughtmonitor.unl.edu/About/Permission.aspx, read 30 Dec 2026)",
    "use": "ingest"
   },
   {
@@ -112,7 +112,7 @@
   {
    "id": "nrc-events",
    "name": "NRC Event Notification Reports (one page per business day; power reactor and fuel cycle facility events, with the emergency class declared)",
-   "licence": "US Government work, not subject to copyright; no restrictions on use; credit appreciated (nrc.gov/site-help/disclaimer, page reviewed 15 Sep 2026, read 25 Nov 2026)",
+   "licence": "US Government work, not subject to copyright; no restrictions on use; credit appreciated (nrc.gov/about-nrc/site-disclaimer, page reviewed 15 Sep 2026, read 25 Nov 2026)",
    "use": "ingest",
    "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/{year}/{YYYYMMDD}en (year index at .../event-notification-reports/{year})",
    "format": "HTML, one block per event (facility, state, units, notification and event times, emergency class, 10 CFR sections, unit power table, event text)",
@@ -123,7 +123,7 @@
   {
    "id": "nrc-reactor-status",
    "name": "NRC Power Reactor Status Report (daily power per unit, percent of full, 95 units)",
-   "licence": "US Government work, not subject to copyright; no restrictions on use; credit appreciated (nrc.gov/site-help/disclaimer, read 25 Nov 2026)",
+   "licence": "US Government work, not subject to copyright; no restrictions on use; credit appreciated (nrc.gov/about-nrc/site-disclaimer, read 25 Nov 2026)",
    "use": "ingest",
    "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/power-reactor-status-reports/{year}/{year}PowerStatus.txt (daily page .../{year}/{YYYYMMDD}ps)",
    "format": "pipe-delimited text, ReportDt|Unit|Power, newest date first; the NRC's own data dictionary is Data_gov_PowerStatus_DataDictionary.xls",
