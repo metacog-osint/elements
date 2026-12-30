@@ -273,10 +273,10 @@
    "certainty": "Likely",
    "sender": "NWS San Francisco CA",
    "areas": [
-    "San Francisco",
-    "Southern Monterey Bay and Big Sur Coast",
     "North Bay Interior Valleys",
-    "San Francisco Bay Shoreline"
+    "San Francisco Bay Shoreline",
+    "San Francisco",
+    "Southern Monterey Bay and Big Sur Coast"
    ],
    "counties": [
     "06001",
@@ -289,11 +289,11 @@
     "06085",
     "06097"
    ],
-   "sent": "2026-12-30T01:51:00Z",
+   "sent": "2026-12-30T09:32:00Z",
    "first_sent": "2026-12-29T12:12:00Z",
    "onset": "2026-12-30T09:00:00Z",
    "ends": "2026-12-30T17:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5ef3412e3297be2db8491f34bdf59b8d7429706a.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d4f95d0072e47c1502596d1c6cedf232b14fd243.003.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -9051,6 +9051,38 @@
    ]
   },
   {
+   "id": "PAJK.HW.W.0022.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Juneau AK",
+   "areas": [
+    "Prince of Wales Island"
+   ],
+   "counties": [
+    "02198"
+   ],
+   "sent": "2026-12-30T09:19:00Z",
+   "first_sent": "2026-12-30T09:19:00Z",
+   "onset": "2026-12-30T09:19:00Z",
+   "ends": "2026-12-30T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d79e4951768cccf4666417b88005a70bdc42814c.001.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -133.1624,
+     55.6828
+    ]
+   ],
+   "lon": -133.162,
+   "lat": 55.683,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "PAFC.HW.A.0014.2026",
    "event": "High Wind Watch",
    "severity": "Severe",
@@ -10117,35 +10149,6 @@
    ]
   },
   {
-   "id": "KLOX.SR.W.0001.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Los Angeles/Oxnard CA",
-   "areas": [
-    "Point Piedras Blancas to Point Sal westward out to 10 NM",
-    "Point Piedras Blancas to Point Sal from 10 to 60 NM"
-   ],
-   "counties": [
-    "57645",
-    "57670"
-   ],
-   "sent": "2026-12-30T04:07:00Z",
-   "first_sent": "2026-12-29T20:28:00Z",
-   "onset": "2026-12-30T10:00:00Z",
-   "ends": "2026-12-30T22:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5d10dabbf543ca4536b98978f3393a254c5dfd9c.001.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KMTR.SR.W.0002.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -10279,6 +10282,68 @@
    "onset": "2026-12-30T05:00:00Z",
    "ends": "2026-12-30T14:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.25c0e14989026ceeb6369612622f51d47dc19aee.003.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLOX.SR.W.0001.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Los Angeles/Oxnard CA",
+   "areas": [
+    "Point Piedras Blancas to Point Sal westward out to 10 NM",
+    "Point Piedras Blancas to Point Sal from 10 to 60 NM"
+   ],
+   "counties": [
+    "57645",
+    "57670"
+   ],
+   "sent": "2026-12-30T09:26:00Z",
+   "first_sent": "2026-12-29T20:28:00Z",
+   "onset": "2026-12-30T10:00:00Z",
+   "ends": "2026-12-30T22:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.270d783ef5e62ad6658334bcc144f3e5bb1feef0.001.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLOX.SR.A.0001.2026",
+   "event": "Storm Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Los Angeles/Oxnard CA",
+   "areas": [
+    "Point Piedras Blancas to Point Sal westward out to 10 NM",
+    "Point Piedras Blancas to Point Sal from 10 to 60 NM",
+    "Outer waters from Santa Cruz Island to San Clemente Island to 60 NM offshore including San Nicolas and Santa Barbara Islands",
+    "Waters from Pt. Sal to Santa Cruz Island CA and westward 60 nm including San Miguel and Santa Rosa Islands"
+   ],
+   "counties": [
+    "57645",
+    "57670",
+    "57673",
+    "57676"
+   ],
+   "sent": "2026-12-30T09:26:00Z",
+   "first_sent": "2026-12-30T09:26:00Z",
+   "onset": "2027-01-01T11:00:00Z",
+   "ends": "2027-01-01T23:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.270d783ef5e62ad6658334bcc144f3e5bb1feef0.001.3",
    "geometry": null,
    "vtec": true,
    "points": [],
