@@ -1479,6 +1479,78 @@
    ]
   },
   {
+   "id": "KILM.FL.W.0006.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Wilmington NC",
+   "areas": [
+    "Bladen, NC",
+    "Cumberland, NC"
+   ],
+   "counties": [
+    "37017",
+    "37051"
+   ],
+   "sent": "2026-12-29T14:29:00Z",
+   "first_sent": "2026-12-29T14:29:00Z",
+   "onset": "2026-12-30T16:30:00Z",
+   "ends": "2027-01-01T09:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.652ec76b3c26d9da601e66f5b19d72446e32445e.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -78.87,
+       34.95
+      ],
+      [
+       -78.75,
+       34.95
+      ],
+      [
+       -78.74,
+       34.78
+      ],
+      [
+       -78.65,
+       34.72
+      ],
+      [
+       -78.72,
+       34.65
+      ],
+      [
+       -78.84,
+       34.74
+      ],
+      [
+       -78.87,
+       34.95
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -78.5395,
+     34.5919
+    ],
+    [
+     -78.8287,
+     35.0502
+    ]
+   ],
+   "lon": -78.777,
+   "lat": 34.82,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KILM.FL.W.0004.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -1612,78 +1684,6 @@
    ],
    "lon": -79.503,
    "lat": 34.057,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KILM.FL.W.0006.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Wilmington NC",
-   "areas": [
-    "Bladen, NC",
-    "Cumberland, NC"
-   ],
-   "counties": [
-    "37017",
-    "37051"
-   ],
-   "sent": "2026-12-29T14:29:00Z",
-   "first_sent": "2026-12-29T14:29:00Z",
-   "onset": "2026-12-30T16:30:00Z",
-   "ends": "2027-01-01T09:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.652ec76b3c26d9da601e66f5b19d72446e32445e.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -78.87,
-       34.95
-      ],
-      [
-       -78.75,
-       34.95
-      ],
-      [
-       -78.74,
-       34.78
-      ],
-      [
-       -78.65,
-       34.72
-      ],
-      [
-       -78.72,
-       34.65
-      ],
-      [
-       -78.84,
-       34.74
-      ],
-      [
-       -78.87,
-       34.95
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -78.5395,
-     34.5919
-    ],
-    [
-     -78.8287,
-     35.0502
-    ]
-   ],
-   "lon": -78.777,
-   "lat": 34.82,
    "countries": [
     "US"
    ]
@@ -6375,96 +6375,6 @@
    ]
   },
   {
-   "id": "KLOX.FA.A.0006.2026",
-   "event": "Flood Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Los Angeles/Oxnard CA",
-   "areas": [
-    "Cuyama Valley",
-    "San Luis Obispo County Beaches",
-    "San Luis Obispo County Inland Central Coast",
-    "Santa Lucia Mountains",
-    "Southern Salinas Valley",
-    "San Luis Obispo County Interior Valleys",
-    "San Luis Obispo County Mountains",
-    "Santa Barbara County Central Coast Beaches",
-    "Santa Barbara County Inland Central Coast",
-    "Santa Ynez Valley",
-    "Santa Barbara County Southwestern Coast",
-    "Santa Barbara County Southeastern Coast",
-    "Santa Ynez Mountains Western Range",
-    "Santa Ynez Mountains Eastern Range",
-    "Santa Barbara County Interior Mountains",
-    "Ventura County Beaches",
-    "Ventura County Inland Coast",
-    "Lake Casitas",
-    "Ojai Valley",
-    "Central Ventura County Valleys",
-    "Western Santa Monica Mountains Recreational Area",
-    "Calabasas and Agoura Hills",
-    "Southeastern Ventura County Valleys",
-    "Santa Susana Mountains",
-    "Southern Ventura County Mountains",
-    "Northern Ventura County Mountains",
-    "San Miguel and Santa Rosa Islands",
-    "Santa Cruz and Anacapa Islands",
-    "Catalina and Santa Barbara Islands",
-    "Santa Clarita Valley",
-    "Malibu Coast",
-    "Los Angeles County Beaches",
-    "Palos Verdes Hills",
-    "Los Angeles County Inland Coast including Downtown Los Angeles",
-    "Eastern Santa Monica Mountains Recreational Area",
-    "Western San Fernando Valley",
-    "Eastern San Fernando Valley",
-    "Interstate 5 Corridor",
-    "Western San Gabriel Mountains and Highway 14 Corridor",
-    "Eastern San Gabriel Mountains",
-    "Western Antelope Valley Foothills",
-    "Eastern Antelope Valley Foothills",
-    "Antelope Valley",
-    "Los Angeles County San Gabriel Valley"
-   ],
-   "counties": [
-    "06037",
-    "06079",
-    "06083",
-    "06111"
-   ],
-   "sent": "2026-12-29T03:06:00Z",
-   "first_sent": "2026-12-28T19:15:00Z",
-   "onset": "2026-12-30T15:00:00Z",
-   "ends": "2027-01-02T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f3ce7567d1b0ee0d334e2d97155b43cd992d7760.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -118.2619,
-     34.1964
-    ],
-    [
-     -120.4489,
-     35.3882
-    ],
-    [
-     -120.0384,
-     34.5367
-    ],
-    [
-     -119.1331,
-     34.3587
-    ]
-   ],
-   "lon": -119.471,
-   "lat": 34.62,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KSGX.FA.A.0003.2026",
    "event": "Flood Watch",
    "severity": "Severe",
@@ -6691,7 +6601,6 @@
    "certainty": "Possible",
    "sender": "NWS Hanford CA",
    "areas": [
-    "San Joaquin River Canyon",
     "West Side Mountains north of 198",
     "Los Banos - Dos Palos",
     "Merced - Madera - Mendota",
@@ -6723,7 +6632,8 @@
     "Frazier Mountain Communities",
     "Indian Wells Valley",
     "Mojave Desert Slopes",
-    "Mojave Desert"
+    "Mojave Desert",
+    "San Joaquin River Canyon"
    ],
    "counties": [
     "06019",
@@ -6738,7 +6648,7 @@
    "first_sent": "2026-12-27T17:27:00Z",
    "onset": "2026-12-30T00:00:00Z",
    "ends": "2027-01-02T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5bbe44c60b8972c162db88833a6613db6408a4b0.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5bbe44c60b8972c162db88833a6613db6408a4b0.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -6908,9 +6818,9 @@
    "certainty": "Possible",
    "sender": "NWS Las Vegas NV",
    "areas": [
-    "Death Valley National Park",
     "Owens Valley South",
-    "Owens Valley North"
+    "Owens Valley North",
+    "Death Valley National Park"
    ],
    "counties": [
     "06027"
@@ -6919,7 +6829,7 @@
    "first_sent": "2026-12-28T18:44:00Z",
    "onset": "2026-12-30T12:00:00Z",
    "ends": "2027-01-02T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7f4e040f1fe6e63bb088e968dcb62cc5314bc606.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7f4e040f1fe6e63bb088e968dcb62cc5314bc606.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -7062,6 +6972,96 @@
    ],
    "lon": -122.124,
    "lat": 37.534,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLOX.FA.A.0006.2026",
+   "event": "Flood Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Los Angeles/Oxnard CA",
+   "areas": [
+    "Catalina and Santa Barbara Islands",
+    "Santa Clarita Valley",
+    "Malibu Coast",
+    "Los Angeles County Beaches",
+    "Palos Verdes Hills",
+    "Los Angeles County Inland Coast including Downtown Los Angeles",
+    "Eastern Santa Monica Mountains Recreational Area",
+    "Western San Fernando Valley",
+    "Eastern San Fernando Valley",
+    "Interstate 5 Corridor",
+    "Western San Gabriel Mountains and Highway 14 Corridor",
+    "Eastern San Gabriel Mountains",
+    "Western Antelope Valley Foothills",
+    "Eastern Antelope Valley Foothills",
+    "Antelope Valley",
+    "Los Angeles County San Gabriel Valley",
+    "Cuyama Valley",
+    "San Luis Obispo County Beaches",
+    "San Luis Obispo County Inland Central Coast",
+    "Santa Lucia Mountains",
+    "Southern Salinas Valley",
+    "San Luis Obispo County Interior Valleys",
+    "San Luis Obispo County Mountains",
+    "Santa Barbara County Central Coast Beaches",
+    "Santa Barbara County Inland Central Coast",
+    "Santa Ynez Valley",
+    "Santa Barbara County Southwestern Coast",
+    "Santa Barbara County Southeastern Coast",
+    "Santa Ynez Mountains Western Range",
+    "Santa Ynez Mountains Eastern Range",
+    "Santa Barbara County Interior Mountains",
+    "Ventura County Beaches",
+    "Ventura County Inland Coast",
+    "Lake Casitas",
+    "Ojai Valley",
+    "Central Ventura County Valleys",
+    "Western Santa Monica Mountains Recreational Area",
+    "Calabasas and Agoura Hills",
+    "Southeastern Ventura County Valleys",
+    "Santa Susana Mountains",
+    "Southern Ventura County Mountains",
+    "Northern Ventura County Mountains",
+    "San Miguel and Santa Rosa Islands",
+    "Santa Cruz and Anacapa Islands"
+   ],
+   "counties": [
+    "06037",
+    "06079",
+    "06083",
+    "06111"
+   ],
+   "sent": "2026-12-30T00:23:00Z",
+   "first_sent": "2026-12-28T19:15:00Z",
+   "onset": "2026-12-30T15:00:00Z",
+   "ends": "2027-01-02T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2a4c76cbac26ebab2a6f29a278407173a93f3ded.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -118.2619,
+     34.1964
+    ],
+    [
+     -120.4489,
+     35.3882
+    ],
+    [
+     -120.0384,
+     34.5367
+    ],
+    [
+     -119.1331,
+     34.3587
+    ]
+   ],
+   "lon": -119.471,
+   "lat": 34.62,
    "countries": [
     "US"
    ]
@@ -8610,15 +8610,15 @@
    "certainty": "Likely",
    "sender": "NWS Eureka CA",
    "areas": [
+    "Coastal Mendocino",
+    "Southwestern Interior Mendocino",
     "Coastal Del Norte",
     "Interior Del Norte",
     "Northern Coastal Humboldt",
     "Southwestern Humboldt",
     "Northeastern Interior Humboldt",
     "Southeastern Interior Humboldt",
-    "Northwestern Interior Mendocino",
-    "Coastal Mendocino",
-    "Southwestern Interior Mendocino"
+    "Northwestern Interior Mendocino"
    ],
    "counties": [
     "06015",
@@ -8629,7 +8629,7 @@
    "first_sent": "2026-12-28T22:06:00Z",
    "onset": "2026-12-29T15:00:00Z",
    "ends": "2026-12-30T03:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.152f948ecb3034e0fee050c75b3da95cb01fba9c.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.152f948ecb3034e0fee050c75b3da95cb01fba9c.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -9153,33 +9153,6 @@
    ]
   },
   {
-   "id": "PAFC.SR.W.4445.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "Castle Cape to Cape Tolstoi from 15 to 100 NM"
-   ],
-   "counties": [
-    "58753"
-   ],
-   "sent": "2026-12-29T13:18:00Z",
-   "first_sent": "2026-12-29T13:18:00Z",
-   "onset": "2026-12-30T14:00:00Z",
-   "ends": "2026-12-31T02:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0d0dbab2fd92b4fa5e47d8e63f3129a703a7e607.005.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFC.SR.W.4441.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -9197,6 +9170,33 @@
    "onset": "2026-12-30T14:00:00Z",
    "ends": "2026-12-31T02:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0d0dbab2fd92b4fa5e47d8e63f3129a703a7e607.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.4445.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Castle Cape to Cape Tolstoi from 15 to 100 NM"
+   ],
+   "counties": [
+    "58753"
+   ],
+   "sent": "2026-12-29T13:18:00Z",
+   "first_sent": "2026-12-29T13:18:00Z",
+   "onset": "2026-12-30T14:00:00Z",
+   "ends": "2026-12-31T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0d0dbab2fd92b4fa5e47d8e63f3129a703a7e607.005.1",
    "geometry": null,
    "vtec": true,
    "points": [],
