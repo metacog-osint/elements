@@ -7,6 +7,7 @@
 // - Store the number; show the ICD 203 term with its band ("Likely (55-80%)").
 // - Likelihood and confidence are two separate chips, never one sentence.
 // - Grey means no data, never quiet.
+// - An empty list says whether its sources were read: "nothing found" and "no current data" are different answers.
 // - Actors carry roles as their sources describe them; frames are unknown or neutral, never friend or hostile.
 
 // BEGIN GENERATED VOCAB
@@ -1438,6 +1439,46 @@ export const VOCAB = {
       }
     ]
   },
+  "empty_results": {
+    "attribute": "data-empty-state",
+    "read_states": [
+      "fresh",
+      "late",
+      "up"
+    ],
+    "max_age_hours": 48,
+    "states": [
+      {
+        "id": "nothing_found",
+        "label": "Nothing found",
+        "meaning": "Every source the list depends on was read, and nothing matched.",
+        "sentence": "A check of {read} found no {what}."
+      },
+      {
+        "id": "partly_read",
+        "label": "Some sources not read",
+        "meaning": "Nothing matched in the sources that were read, and at least one other source has no current data.",
+        "sentence": "A check of {read} found no {what}, but there are no current data from {not_read}. An empty list here does not mean that nothing happened."
+      },
+      {
+        "id": "not_read",
+        "label": "No current data",
+        "meaning": "No source the list depends on has current data: the read failed, the data are old, or the program has stopped checking.",
+        "sentence": "There are no current data from {not_read}, so {what} could not be checked. An empty list here does not mean that nothing happened."
+      },
+      {
+        "id": "not_covered",
+        "label": "Not covered",
+        "meaning": "The program reads no source for this place or topic.",
+        "sentence": "No source that this program reads covers {what}. An empty list here does not mean that nothing happened."
+      }
+    ],
+    "source_notes": {
+      "read": "last read {time}",
+      "old_data": "last read {time}, with old data",
+      "never": "no good read on record"
+    }
+  },
   "zones": {
     "01_Ukraine_Conflict": {
       "name": "Ukraine Conflict",
@@ -2070,6 +2111,73 @@ export function indicatorStyle(state) {
   }[state] || { label: "No data", fill: "hatched", grey: true };
 }
 
+// ---------- Empty results: "nothing found" kept apart from "could not see" (python/tic_doctrine/empty.py) ----------
+// The same rule and the same words as the Python module (docs/empty-results.md, kit 0.6.49).
+
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const HTML_CHARS = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#x27;" };
+const escapeHtml = (s) => String(s).replace(/[&<>"']/g, (c) => HTML_CHARS[c]);
+const fill = (template, values) => template.replace(/\{(\w+)\}/g, (_, key) => values[key]);
+const joined = (parts) => [parts.slice(0, -1).join(", "), parts[parts.length - 1]].filter(Boolean).join(" and ");
+
+function goodTime(v) {
+  const d = utcDate(v);
+  return d && !Number.isNaN(d.getTime()) ? d : null;
+}
+
+function utcWords(iso, markup) {
+  const d = goodTime(iso);
+  const text = `${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}, ${d.toISOString().slice(11, 16)} UTC`;
+  return markup ? `<time datetime="${iso}" data-tic="datetime" data-tic-year>${text}</time>` : text;
+}
+
+function emptySources(lanes, names, health, markup) {
+  const notes = VOCAB.empty_results.source_notes;
+  const groups = new Map();
+  for (const lane of lanes) {
+    const e = (health && health[lane]) || {};
+    let note = notes.never, said = notes.never;
+    if (goodTime(e.last_ok)) {
+      const kind = notes[e.state === "stale" && e.last_ok === e.checked_at ? "old_data" : "read"];
+      note = fill(kind, { time: utcWords(e.last_ok, false) });
+      said = fill(kind, { time: utcWords(e.last_ok, markup) });
+    }
+    if (!groups.has(note)) groups.set(note, { said, names: [] });
+    groups.get(note).names.push(markup ? escapeHtml(names[lane]) : names[lane]);
+  }
+  return joined([...groups.values()].map((g) => `${joined(g.names)} (${g.said})`));
+}
+
+/**
+ * What an empty list means, from the feed header's `health`: {state, label, sentence, html, looked_for, read, not_read}.
+ * `lanes` is {lane: the name a reader knows} or a list of lane ids, empty when the program reads no source for the
+ * place or topic. `what` follows "found no", such as "ground stops". `now` is a Date, milliseconds or ISO 8601 UTC text.
+ * `html` holds <time> elements that the page's tic-time.js shows in the viewer's own zone (TicTime.renderAll).
+ */
+export function emptyResult(health, lanes, what, now = Date.now(), maxAgeHours = VOCAB.empty_results.max_age_hours) {
+  const v = VOCAB.empty_results;
+  const lookedFor = typeof what === "string" ? what.trim() : "";
+  if (!lookedFor) throw new RangeError("say what was looked for, such as 'ground stops'");
+  const at = typeof now === "string" ? goodTime(now) : new Date(now);
+  if (!at || Number.isNaN(at.getTime())) throw new RangeError(`now=${now} is not a time`);
+  const list = typeof lanes === "string" ? [lanes] : Array.isArray(lanes) ? lanes : Object.keys(lanes || {});
+  const names = {}, read = {}, notRead = {};
+  for (const lane of list) {
+    names[lane] = String((!Array.isArray(lanes) && typeof lanes === "object" && lanes[lane]) || lane);
+    const e = (health && health[lane]) || {};
+    const ok = goodTime(e.last_ok), checked = goodTime(e.checked_at);
+    const good = v.read_states.includes(e.state) && ok && checked && at - checked <= maxAgeHours * 3600000;
+    (good ? read : notRead)[lane] = ok ? e.last_ok : null;
+  }
+  const inRead = Object.keys(read), out = Object.keys(notRead);
+  const state = !list.length ? "not_covered" : !out.length ? "nothing_found" : inRead.length ? "partly_read" : "not_read";
+  const s = v.states.find((x) => x.id === state);
+  const say = (markup) => fill(s.sentence, { what: markup ? escapeHtml(lookedFor) : lookedFor,
+    read: emptySources(inRead, names, health, markup), not_read: emptySources(out, names, health, markup) });
+  return { state, label: s.label, sentence: say(false), html: `<p class="empty" ${v.attribute}="${state}">${say(true)}</p>`,
+    looked_for: lookedFor, read, not_read: notRead };
+}
+
 // ---------- Tips: one program reading another's findings (python/tic_doctrine/tips.py) ----------
 // The same matching rules as the Python module, for pages that draw tips from the bus themselves. Change detection,
 // staleness by the registry and citation stay in Python, where the feeds are built.
@@ -2184,4 +2292,77 @@ export function tips(items, interestsDoc) {
     }
   }
   return out;
+}
+
+// ---- Chart downloads and embeds (kit 0.6.36) ----
+// A chart's data and its drawing can be saved as the page shows them: CSV for the numbers, SVG for the picture.
+
+// One CSV field. A cell that would open as a formula in a spreadsheet ("=", "+", "-", "@", tab, CR) gets a leading
+// single quote, the usual defence against formula injection.
+function csvField(v) {
+  let s = v === null || v === undefined ? "" : String(v);
+  if (/^[=+\-@\t\r]/.test(s) && !(typeof v === "number" && Number.isFinite(v))) s = "'" + s;
+  return /[",\r\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+}
+
+// rows: an array of arrays (header row first) or of objects with `columns` naming the keys in order.
+export function chartCsv(rows, columns) {
+  const lines = [];
+  if (columns) {
+    lines.push(columns.map(csvField).join(","));
+    for (const r of rows) lines.push(columns.map((c) => csvField(r[c])).join(","));
+  } else {
+    for (const r of rows) lines.push(r.map(csvField).join(","));
+  }
+  return lines.join("\r\n") + "\r\n";
+}
+
+// A standalone SVG file from the markup of a chart's <svg>: adds the namespace and a title, and strips scripts and
+// event-handler attributes so a saved file never carries code.
+export function chartSvg(svgMarkup, title) {
+  let s = String(svgMarkup).trim();
+  if (!/^<svg[\s>]/i.test(s)) throw new Error("chartSvg wants the markup of an <svg> element");
+  s = s.replace(/<script[\s\S]*?<\/script>/gi, "").replace(/\son[a-z]+\s*=\s*("[^"]*"|'[^']*')/gi, "");
+  if (!/^<svg[^>]*\sxmlns\s*=/i.test(s)) s = s.replace(/^<svg/i, '<svg xmlns="http://www.w3.org/2000/svg"');
+  if (title) {
+    const esc = String(title).replace(/&/g, "&amp;").replace(/</g, "&lt;");
+    s = s.replace(/^(<svg[^>]*>)/i, `$1<title>${esc}</title>`);
+  }
+  return '<?xml version="1.0" encoding="UTF-8"?>\n' + s + "\n";
+}
+
+// Browser only: adds "Download SVG" and "Download CSV" buttons after a chart. `svg` is the chart's <svg> element,
+// `rows`/`columns` as for chartCsv, `name` the file stem. Returns the container, or null outside a browser.
+export function addChartDownloads(svg, rows, { columns, name = "chart", title } = {}) {
+  if (typeof document === "undefined" || !svg || !svg.parentNode) return null;
+  const save = (text, type, ext) => {
+    const url = URL.createObjectURL(new Blob([text], { type }));
+    const a = document.createElement("a");
+    a.href = url; a.download = `${name}.${ext}`;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  };
+  const box = document.createElement("div");
+  box.className = "tic-chart-downloads";
+  for (const [label, fn] of [
+    ["Download SVG", () => save(chartSvg(svg.outerHTML, title), "image/svg+xml", "svg")],
+    ["Download CSV", () => save(chartCsv(rows, columns), "text/csv;charset=utf-8", "csv")],
+  ]) {
+    const b = document.createElement("button");
+    b.type = "button"; b.textContent = label; b.addEventListener("click", fn);
+    box.appendChild(b);
+  }
+  svg.parentNode.insertBefore(box, svg.nextSibling);
+  return box;
+}
+
+// The HTML a reader pastes to embed a page: an iframe with a title, lazy loading and no referrer sent. Only https
+// URLs are accepted.
+export function embedSnippet(url, { title, height = 420 } = {}) {
+  const u = new URL(url);
+  if (u.protocol !== "https:") throw new Error("embedSnippet wants an https URL");
+  const attr = (s) => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+  const h = Number.isInteger(height) && height > 0 ? height : 420;
+  return `<iframe src="${attr(u.href)}" title="${attr(title || "The Intelligence Company")}" width="100%" height="${h}" ` +
+    `loading="lazy" referrerpolicy="no-referrer" style="border:1px solid #ccc" allowfullscreen></iframe>`;
 }

@@ -39,6 +39,33 @@
         return h("td", { "class": numCols[i] ? "num" : null }, [c]); })); }))]);
   }
   function empty(text) { return h("p", { "class": "empty" }, [text]); }
+  // EMPTY-BEGIN (tests/test_empty_states.py runs this block under node)
+  // An empty list or a zero says whether its sources were read, in the kit's words (doctrine/kit/docs/empty-results.md).
+  // It reads the feed header's `health`; the names are the ones a reader knows.
+  var LANE = { "usgs-earthquakes": "USGS earthquakes", gdacs: "GDACS", nhc: "NHC", "copernicus-ems": "Copernicus EMS",
+    "nasa-firms": "NASA FIRMS", "usgs-volcanoes": "USGS volcano alerts", "nws-alerts": "NWS alerts",
+    "spc-outlook": "SPC", "noaa-tsunami": "NOAA's tsunami warning centres", "us-drought-monitor": "the US Drought Monitor",
+    meteoalarm: "MeteoAlarm", "nifc-wfigs": "NIFC", "nrc-events": "NRC event notifications",
+    "nrc-reactor-status": "NRC reactor status" };
+  var ALERT_LANES = ["usgs-earthquakes", "gdacs", "usgs-volcanoes", "nws-alerts", "spc-outlook", "noaa-tsunami",
+    "meteoalarm", "nrc-events", "nrc-reactor-status"];
+  var kit = null, feedHealth = {};  // set when the data has loaded
+  function checked(ids, what) {
+    var lanes = {};
+    ids.forEach(function (k) { lanes[k] = LANE[k]; });
+    return kit.emptyResult(feedHealth, lanes, what);
+  }
+  // A count shows 0 only when every source was read; otherwise a dash and the state's label.
+  function count(n, ids, what, show) {
+    if (n) return show(n);
+    var r = checked(ids, what);
+    return r.state === "nothing_found" ? show(0) : "\u2014 " + r.label;
+  }
+  // EMPTY-END
+  // The kit's sentence as an element (the kit escapes it; TicTime then shows its times in the reader's zone).
+  function emptyFor(ids, what) {
+    return document.adoptNode(new DOMParser().parseFromString(checked(ids, what).html, "text/html").body.firstElementChild);
+  }
   function alertColor(a) { return a && RANK[a] != null ? css("--a-" + a) : css("--unrated"); }
   function badge(a, label) { return h("span", { "class": "badge a-" + (a || "none") }, [label || a || "none"]); }
   function lane(f) { return f.properties.id.split(":")[1]; }
@@ -490,12 +517,14 @@
         " above the bottom rung of their issuer\u2019s own scale" + (mix.length ? " (" + mix.join(", ") + ")" : "") +
         ". The highest: " + topLine(top, alertOf(top)[1]) + ".");
     } else {
-      kids.push("No alert is above the bottom rung of its issuer\u2019s scale in this build.");
+      kids.push.apply(kids, Array.from(emptyFor(ALERT_LANES, "alerts above the bottom rung of their issuer\u2019s own scale").childNodes));
     }
     box.replaceChildren.apply(box, kids);
     var srcs = Object.keys(health || {}), up = srcs.filter(function (k) { var s = health[k] || {}; return s.last_ok && !(s.failures > 0); });
-    var tiles = [["Alerts above the bottom rung", num(hot.length)], ["Earthquakes M4.5+, past 7 days (USGS)", num(by.usgs.length)],
-      ["Fire detections, past 24 hours (FIRMS)", fires && fires.detections !== undefined ? num(fires.detections) : "\u2014"],
+    var tiles = [["Alerts above the bottom rung", count(hot.length, ALERT_LANES, "alerts above the bottom rung", num)],
+      ["Earthquakes M4.5+, past 7 days (USGS)", count(by.usgs.length, ["usgs-earthquakes"], "earthquakes", num)],
+      ["Fire detections, past 24 hours (FIRMS)", fires && fires.detections !== undefined
+        ? count(fires.detections, ["nasa-firms"], "fire detections", num) : "\u2014"],
       ["Sources reporting", num(up.length) + " of " + num(srcs.length)]];
     document.getElementById("tiles").replaceChildren.apply(document.getElementById("tiles"), tiles.map(function (t) {
       return h("div", { "class": "tile" }, [h("span", { "class": "k" }, [t[0]]), h("span", { "class": "v" }, [t[1]])]); }));
@@ -539,7 +568,7 @@
       var what = p.title.replace(/^GDACS \w+ alert: /, "");
       var src = alertOf(p)[1];
       return mark([badge(st[1]), h("span", null, [link(p.link, what), h("span", { "class": "sub" }, [src + " · " + asOf(p)])])], p); }))
-      : empty("No PAGER alert of yellow or worse, no GDACS orange or red alert, no US volcano above Normal, no Extreme US or red European weather warning, and no NRC emergency class or reactor shutdown flagged."));
+      : emptyFor(ALERT_LANES, "alerts above the bottom rung of their issuer\u2019s own scale"));
     shell(hot, by, fires, health, alertOf);
     var hotCc = [];
     hot.forEach(function (p) { (p.countries || []).forEach(function (c) { if (c && hotCc.indexOf(c) < 0) hotCc.push(c); }); });
@@ -555,20 +584,20 @@
           : m.change ? m.change + " from " + cap(prevA.toLowerCase()) + " / " + cap((m.previous_aviation_color || "").toLowerCase()) : "—";
         return mark([link(p.link, m.name), badge((m.aviation_color || "").toLowerCase(), cap(m.alert_level.toLowerCase()) + " / " + cap((m.aviation_color || "").toLowerCase())),
           was, when(p.data_as_of)], p); }), { 3: 1 })
-      : empty("No US volcano is above Normal / Green."));
+      : emptyFor(["usgs-volcanoes"], "US volcanoes above Normal / Green"));
 
     var spc = by.spc.slice().sort(function (x, y) { return y.measures.level - x.measures.level; });
     document.getElementById("spc").replaceChildren(spc.length
       ? "SPC Day 1 convective outlook: " + spc.map(function (p) { return p.measures.name + " (" + p.measures.level + " of 5)"; }).join(", ")
         + ", valid until " + when(spc[0].measures.expires) + "."
-      : "SPC Day 1 convective outlook: no risk area today (general thunderstorms at most).");
+      : emptyFor(["spc-outlook"], "risk areas above general thunderstorms in today\u2019s Day 1 convective outlook"));
     var wx = by.nws.slice().sort(function (x, y) {
       return (x.measures.severity === "Extreme" ? 0 : 1) - (y.measures.severity === "Extreme" ? 0 : 1)
         || x.measures.event.localeCompare(y.measures.event) || (x.measures.ends || "").localeCompare(y.measures.ends || ""); });
     document.getElementById("nws").replaceChildren(wx.length ? table(["Warning or watch", "Where", "Until", "Office"], wx.map(function (p) {
       var m = p.measures, where = m.areas.length > 3 ? m.areas.slice(0, 3).join("; ") + " and " + (m.areas.length - 3) + " more" : m.areas.join("; ");
       return mark([m.severity === "Extreme" ? badge("red", m.event) : m.event, where, when(m.ends), (m.office || "").replace(/^NWS /, "")], p); }), { 2: 1 })
-      : empty("No Severe or Extreme NWS warning or watch is in force."));
+      : emptyFor(["nws-alerts"], "Severe or Extreme NWS warnings or watches in force"));
 
     // Europe: orange and red warnings one by one, then every country with a warning in force.
     var euCountry = by.meteoalarm.filter(function (p) { return /:in-force$/.test(p.id); })
@@ -581,12 +610,12 @@
     var parts = ["red", "orange", "yellow"].filter(function (k) { return euN[k]; }).map(function (k) { return num(euN[k]) + " " + k; });
     document.getElementById("eu-sum").replaceChildren(euCountry.length
       ? num(euN.warnings) + " warning" + (euN.warnings === 1 ? "" : "s") + " in force in " + euCountry.length + " of MeteoAlarm's 39 countries: " + parts.join(", ") + "."
-      : "No yellow, orange or red warning is in force in MeteoAlarm's 39 countries, or MeteoAlarm could not be read (see Sources).");
+      : emptyFor(["meteoalarm"], "yellow, orange or red warnings in force in MeteoAlarm's 39 countries"));
     document.getElementById("eu-warn").replaceChildren(euHot.length ? table(["Level", "Warning", "Where", "From", "Until"], euHot.map(function (p) {
       var m = p.measures;
       return mark([badge(m.awareness_level, cap(m.awareness_level)), h("span", null, [link(p.link, cap(m.awareness_type)),
         h("span", { "class": "sub" }, [(m.issuer || "") + (m.credit ? " · " + m.credit : "")])]), areaList(m.areas || []), when(m.onset), when(m.expires)], p); }), { 3: 1, 4: 1 })
-      : empty("No orange or red warning is in force in Europe."));
+      : emptyFor(["meteoalarm"], "orange or red warnings in force in Europe"));
     var euCc = document.getElementById("eu-cc");
     if (euCountry.length) {
       euCc.replaceChildren(table(["Country", "Red", "Orange", "Yellow", "Most for"], euCountry.map(function (p) {
@@ -601,7 +630,7 @@
       var m = p.measures;
       return mark([link(p.link, cap(TSU[m.level] || m.level) + " (" + m.centre.replace(" Tsunami Warning Center", "") + ")"),
         (m.magnitude != null ? "M" + m.magnitude.toFixed(1) + " " : "") + (m.location || "—"), when(p.data_as_of)], p); }), { 2: 1 })
-      : empty("No tsunami message from NOAA's two warning centres in the past 7 days."));
+      : emptyFor(["noaa-tsunami"], "tsunami messages from the past 7 days"));
 
     var dm = by.usdm[0];
     if (dm) {
@@ -614,7 +643,7 @@
         return [h("span", null, [h("span", { "class": "dmsw", style: "background:" + DM_COLORS[i] }), "D" + i + " " + DM_NAMES[i] + " or worse"]),
           w[k].toFixed(2) + "%", ch == null ? "—" : Math.abs(ch) < 0.005 ? "no change" : (ch > 0 ? "+" : "") + ch.toFixed(2) + " points"]; }), { 1: 1, 2: 1 }));
     } else {
-      document.getElementById("drought").replaceChildren(empty("No Drought Monitor data in this build."));
+      document.getElementById("drought").replaceChildren(emptyFor(["us-drought-monitor"], "drought categories for the US"));
     }
 
     var bands = [["4.5–4.9", 4.5, 5], ["5.0–5.9", 5, 6], ["6.0–6.9", 6, 7], ["7.0 and above", 7, 99]];
@@ -623,12 +652,12 @@
     document.getElementById("mags").replaceChildren(h("div", { "class": "bars", "aria-label": "Earthquakes by magnitude" }, bands.reduce(function (acc, b, i) {
       return acc.concat([h("span", null, ["M" + b[0]]),
         h("span", null, [h("div", { "class": "bar", style: "width:" + Math.max(counts[i] ? 2 : 0, 100 * counts[i] / max) + "%" })]),
-        h("span", { "class": "num" }, [counts[i]])]); }, [])));
+        h("span", { "class": "num" }, [count(counts[i], ["usgs-earthquakes"], "earthquakes", String)])]); }, [])));
     var big = by.usgs.slice().sort(function (x, y) { return y.measures.magnitude - x.measures.magnitude || (y.data_as_of || "").localeCompare(x.data_as_of || ""); }).slice(0, 10);
     document.getElementById("quakes").replaceChildren(big.length ? table(["Mag.", "Where", "When", "PAGER"], big.map(function (p) {
       var m = p.measures;
       return mark([m.magnitude.toFixed(1), link(p.link, m.place || "—"), when(p.data_as_of), m.pager ? badge(m.pager) : "—"], p); }), { 0: 1, 2: 1 })
-      : empty("No earthquakes of magnitude 4.5 or more in the past 7 days."));
+      : emptyFor(["usgs-earthquakes"], "earthquakes of magnitude 4.5 or more in the past 7 days"));
     var both = by.usgs.filter(function (p) { return p.measures.emsc && p.measures.emsc.independent; }).length;
     var copy = by.usgs.filter(function (p) { return p.measures.emsc && !p.measures.emsc.independent; }).length;
     document.getElementById("emsc-note").replaceChildren(by.usgs.length
@@ -642,7 +671,7 @@
       var m = p.measures;
       return mark([m.name, [m.county ? m.county + " County" : null, m.state].filter(Boolean).join(", "),
         Number(m.acres).toLocaleString("en-US"), m.percent_contained != null ? m.percent_contained + "%" : "—", when(p.data_as_of)], p); }), { 2: 1, 3: 1, 4: 1 })
-      : empty("No US wildfire of 100 acres or more is being fought."));
+      : emptyFor(["nifc-wfigs"], "US wildfires of 100 acres or more being fought"));
 
     var tcs = by.gdacs.filter(function (p) { return p.measures.hazard_code === "TC"; })
       .sort(function (x, y) { return (y.measures.to || "").localeCompare(x.measures.to || ""); });
@@ -656,13 +685,13 @@
         (m.severity || "").replace(/^maximum wind /, ""), when(m.to)], p);
     }));
     document.getElementById("cyclones").replaceChildren(rows.length ? table(["Storm", "Alert", "Maximum wind", "Last report"], rows, { 2: 1 })
-      : empty("No current tropical cyclone from NHC or GDACS."));
+      : emptyFor(["nhc", "gdacs"], "current tropical cyclones"));
 
     var cems = by.cems.slice().sort(function (x, y) { return (y.measures.activated || "").localeCompare(x.measures.activated || ""); });
     document.getElementById("cems").replaceChildren(cems.length ? table(["Code", "Event", "Activated", "Maps", "Status"], cems.map(function (p) {
       var m = p.measures;
       return mark([link(p.link, m.code), m.name || "—", when(m.activated), m.products != null ? m.products : "—", m.closed ? "closed" : "open"], p); }), { 2: 1, 3: 1 })
-      : empty("No Copernicus EMS activation is open or less than 60 days old."));
+      : emptyFor(["copernicus-ems"], "Copernicus EMS activations open or less than 60 days old"));
 
     var grid = {};
     by.gdacs.forEach(function (p) {
@@ -674,7 +703,7 @@
       return (grid[b].red * 100 + grid[b].orange * 10 + grid[b].green) - (grid[a].red * 100 + grid[a].orange * 10 + grid[a].green); });
     document.getElementById("gdacs").replaceChildren(hz.length ? table(["Hazard", "Green", "Orange", "Red"], hz.map(function (k) {
       return [(HAZ[k] || [0, cap(k)])[1], grid[k].green || "—", grid[k].orange || "—", grid[k].red || "—"]; }), { 1: 1, 2: 1, 3: 1 })
-      : empty("GDACS lists no current alerts."));
+      : emptyFor(["gdacs"], "current GDACS alerts"));
 
     // Every GDACS alert beside the map, green included, strongest first and then newest.
     function showOnMap(id) {
@@ -706,7 +735,7 @@
         + (x.tropical_storm_people != null ? "; " + num(x.tropical_storm_people) + " in tropical-storm wind" : "");
       return h("span", { "class": "sub" }, [t]);
     }
-    var gdList = gdRows.length ? table(["Alert", "Event", "Map"], gdRows) : empty("GDACS lists no current alerts.");
+    var gdList = gdRows.length ? table(["Alert", "Event", "Map"], gdRows) : emptyFor(["gdacs"], "current GDACS alerts");
     if (gdRows.length) gdList.id = "gd-list-table";
     document.getElementById("gd-count").textContent = gdRows.length ? " (" + gdRows.length + ")" : "";
     document.getElementById("gd-list").replaceChildren(gdList);
@@ -731,7 +760,7 @@
         var name = p.tier !== "anomaly" ? m.country_name : h("span", null, [m.country_name, h("span", { "class": "sub" },
           ["Above this country’s usual level" + (m.baseline_median != null ? " (median of the last " + num(m.baseline_days) + " days: " + num(m.baseline_median) + ")" : "")])]);
         return [name, num(m.detections), num(m.high_confidence), num(Math.round(m.frp_sum_mw))]; }), { 1: 1, 2: 1, 3: 1 })
-      : empty("No country had 10 or more detections in the past 24 hours."));
+      : emptyFor(["nasa-firms"], "countries with 10 or more detections in the past 24 hours"));
 
     var nev = by["nrc-event"].slice().sort(function (x, y) {
       return (y.measures.emergency_level || 0) - (x.measures.emergency_level || 0) || (y.measures.notified || "").localeCompare(x.measures.notified || ""); });
@@ -743,7 +772,7 @@
       var title = p.title.replace(/ \(NRC event \d+[^)]*\)/, "").replace(/, retracted$/, "");
       return mark([badge(cls, m.emergency_class || "not given"), h("span", null, [link(p.link, title), h("span", { "class": "sub" }, [notes.join(" · ")])]),
         when(m.notified)], p); }), { 2: 1 })
-      : empty("No power reactor or fuel cycle facility event reported to the NRC in the past 7 days in this build."));
+      : emptyFor(["nrc-events"], "power reactor or fuel cycle facility events in the past 7 days"));
     var nus = by["nrc-reactor"].filter(function (p) { return p.id === "elements:nrc-reactor:us"; })[0];
     document.getElementById("nrc-st-sum").replaceChildren(nus ? "Report of " + day(nus.measures.report_date) + ": " + nus.measures.at_100 + " of "
       + nus.measures.units + " units at 100%, " + nus.measures.below_100 + " below, " + nus.measures.at_0 + " at 0%." : "No NRC status report in this build.");
@@ -754,7 +783,7 @@
       var unit = h("span", null, [link(p.link, m.unit), m.shutdown ? h("span", { "class": "sub" }, [p.tier === "anomaly" ? "shutdown, flagged" : "shutdown"]) : null]);
       return mark([unit, m.power_percent + "%", m.previous_power_percent != null ? m.previous_power_percent + "%" : "—",
         m.changed_on ? day(m.changed_on) : "at least " + day(m.at_this_power_since)], p); }), { 1: 1, 2: 1 })
-      : empty("Every unit on the NRC's newest report is at 100%, or there is no report in this build."));
+      : emptyFor(["nrc-reactor-status"], "reactor units below 100% power"));
 
     var names = { "usgs-earthquakes": "USGS earthquakes (M4.5+, past 7 days)", gdacs: "GDACS alerts (current events)",
       nhc: "NOAA National Hurricane Center", "copernicus-ems": "Copernicus EMS rapid mapping",
@@ -951,8 +980,11 @@
     get("data/wildfires.json").catch(function () { return null; }),
     get("geo/states.json").catch(function () { return null; }),
     get("data/reactors.json").catch(function () { return null; }),
-    get("data/swx.json").catch(function () { return null; })]).then(function (x) {
+    get("data/swx.json").catch(function () { return null; }),
+    import("./tic-doctrine.js")]).then(function (x) {
     swxData = x[9];
+    kit = x[10];
+    feedHealth = x[1].health;
     if (A && x[7]) {
       A.mountSettings(document.getElementById("area-settings"), x[7].states, { note: "Hazards tied to a place outside " +
         "your area are dimmed on the map and in the tables, not hidden. Summaries by country are never dimmed. Saved in " +

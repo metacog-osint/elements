@@ -18,3 +18,5 @@ jobs:
         run: bash tools/run_tests.sh ci   # the file list is in tools/run_tests.sh, shared with update.yml
       - name: Feed from the committed data passes the kit's linter
         run: python tools/elements.py check
+      - name: The built feed and page say whether empty lists' sources were read
+        run: python tools/elements.py build && python doctrine/kit/tic.py empty site/data/feed.geojson site/index.html

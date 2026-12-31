@@ -132,6 +132,9 @@ jobs:
       - name: Lint the feed
         if: steps.tests.outcome == 'success'
         run: python doctrine/kit/tic.py lint site/data/feed.geojson --doctrine doctrine
+      - name: Empty lists say whether their sources were read
+        if: steps.tests.outcome == 'success'
+        run: python doctrine/kit/tic.py empty site/data/feed.geojson site/index.html
       - uses: actions/configure-pages@v6
         if: steps.tests.outcome == 'success'
       - uses: actions/upload-pages-artifact@v5
