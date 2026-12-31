@@ -239,6 +239,8 @@ def build() -> dict:
     if OUT.exists():
         shutil.rmtree(OUT)
     shutil.copytree(SRC, OUT)
+    # The page imports the kit's emptyResult to say whether an empty list's sources were read.
+    shutil.copy(ROOT / "doctrine" / "kit" / "js" / "tic-doctrine.js", OUT / "tic-doctrine.js")
     (OUT / "data").mkdir(exist_ok=True)
     (OUT / "geo").mkdir(exist_ok=True)
     (OUT / "geo" / "states.json").write_text(json.dumps(states_json(), separators=(",", ":")) + "\n",

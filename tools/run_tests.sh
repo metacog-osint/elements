@@ -21,6 +21,7 @@ if [ "$group" != extra ]; then
   python tests/test_firms_store.py
   python tests/test_wider.py
   python tests/test_lead.py
+  python tests/test_empty_states.py
   python tests/test_radiation.py
   python tests/test_swx.py
   python tests/test_recomputed.py
