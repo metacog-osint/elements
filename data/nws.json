@@ -614,6 +614,84 @@
    ]
   },
   {
+   "id": "KLOX.FF.W.0039.2026",
+   "event": "Flash Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS Los Angeles/Oxnard CA",
+   "areas": [
+    "San Luis Obispo, CA"
+   ],
+   "counties": [
+    "06079"
+   ],
+   "sent": "2026-12-31T08:54:00Z",
+   "first_sent": "2026-12-31T08:54:00Z",
+   "onset": "2026-12-31T08:54:00Z",
+   "ends": "2026-12-31T11:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0fa315bc256671dffbf09f14364191b5a23d6f0f.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -120.67,
+       35.16
+      ],
+      [
+       -120.61,
+       35.25
+      ],
+      [
+       -120.6,
+       35.24
+      ],
+      [
+       -120.58,
+       35.37
+      ],
+      [
+       -120.52,
+       35.41
+      ],
+      [
+       -120.4,
+       35.34
+      ],
+      [
+       -120.5,
+       35.22
+      ],
+      [
+       -120.51,
+       35.14
+      ],
+      [
+       -120.65,
+       35.05
+      ],
+      [
+       -120.67,
+       35.16
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -120.4489,
+     35.3882
+    ]
+   ],
+   "lon": -120.571,
+   "lat": 35.234,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KMHX.FL.W.0014.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -840,78 +918,6 @@
    ]
   },
   {
-   "id": "KJAX.FL.W.0028.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Jacksonville FL",
-   "areas": [
-    "Columbia, FL",
-    "Gilchrist, FL"
-   ],
-   "counties": [
-    "12023",
-    "12041"
-   ],
-   "sent": "2026-12-31T00:53:00Z",
-   "first_sent": "2026-12-28T02:09:00Z",
-   "onset": "2027-01-01T06:00:00Z",
-   "ends": "2027-01-01T01:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9e670d17d70ad486dff7905f46ce49866af48c44.002.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -82.76,
-       29.93
-      ],
-      [
-       -82.68,
-       29.85
-      ],
-      [
-       -82.66,
-       29.84
-      ],
-      [
-       -82.66,
-       29.82
-      ],
-      [
-       -82.71,
-       29.82
-      ],
-      [
-       -82.79,
-       29.9
-      ],
-      [
-       -82.76,
-       29.93
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -82.6234,
-     30.2217
-    ],
-    [
-     -82.7958,
-     29.7235
-    ]
-   ],
-   "lon": -82.717,
-   "lat": 29.87,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KJAX.FL.W.0027.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -990,56 +996,56 @@
    ]
   },
   {
-   "id": "KJAX.FL.W.0029.2026",
+   "id": "KJAX.FL.W.0028.2026",
    "event": "Flood Warning",
    "severity": "Severe",
    "urgency": "Immediate",
    "certainty": "Observed",
    "sender": "NWS Jacksonville FL",
    "areas": [
-    "Gilchrist, FL",
-    "Suwannee, FL"
+    "Columbia, FL",
+    "Gilchrist, FL"
    ],
    "counties": [
-    "12041",
-    "12121"
+    "12023",
+    "12041"
    ],
    "sent": "2026-12-31T00:53:00Z",
-   "first_sent": "2026-12-30T01:21:00Z",
-   "onset": "2027-01-01T15:00:00Z",
+   "first_sent": "2026-12-28T02:09:00Z",
+   "onset": "2027-01-01T06:00:00Z",
    "ends": "2027-01-01T01:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9e670d17d70ad486dff7905f46ce49866af48c44.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9e670d17d70ad486dff7905f46ce49866af48c44.002.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -82.83,
-       29.9
-      ],
-      [
-       -82.85,
-       29.9
-      ],
-      [
-       -82.87,
-       29.89
-      ],
-      [
-       -82.88,
-       29.89
-      ],
-      [
-       -82.88,
-       29.92
-      ],
-      [
-       -82.83,
+       -82.76,
        29.93
       ],
       [
-       -82.83,
+       -82.68,
+       29.85
+      ],
+      [
+       -82.66,
+       29.84
+      ],
+      [
+       -82.66,
+       29.82
+      ],
+      [
+       -82.71,
+       29.82
+      ],
+      [
+       -82.79,
        29.9
+      ],
+      [
+       -82.76,
+       29.93
       ]
      ]
     ]
@@ -1047,16 +1053,16 @@
    "vtec": true,
    "points": [
     [
-     -82.7958,
-     29.7235
+     -82.6234,
+     30.2217
     ],
     [
-     -82.9928,
-     30.1892
+     -82.7958,
+     29.7235
     ]
    ],
-   "lon": -82.853,
-   "lat": 29.904,
+   "lon": -82.717,
+   "lat": 29.87,
    "countries": [
     "US"
    ]
@@ -1129,6 +1135,78 @@
    ],
    "lon": -82.571,
    "lat": 29.909,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KJAX.FL.W.0029.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Jacksonville FL",
+   "areas": [
+    "Gilchrist, FL",
+    "Suwannee, FL"
+   ],
+   "counties": [
+    "12041",
+    "12121"
+   ],
+   "sent": "2026-12-31T00:53:00Z",
+   "first_sent": "2026-12-30T01:21:00Z",
+   "onset": "2027-01-01T15:00:00Z",
+   "ends": "2027-01-01T01:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9e670d17d70ad486dff7905f46ce49866af48c44.003.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -82.83,
+       29.9
+      ],
+      [
+       -82.85,
+       29.9
+      ],
+      [
+       -82.87,
+       29.89
+      ],
+      [
+       -82.88,
+       29.89
+      ],
+      [
+       -82.88,
+       29.92
+      ],
+      [
+       -82.83,
+       29.93
+      ],
+      [
+       -82.83,
+       29.9
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -82.7958,
+     29.7235
+    ],
+    [
+     -82.9928,
+     30.1892
+    ]
+   ],
+   "lon": -82.853,
+   "lat": 29.904,
    "countries": [
     "US"
    ]
@@ -2914,84 +2992,6 @@
    ]
   },
   {
-   "id": "KTAE.FL.W.0034.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Tallahassee FL",
-   "areas": [
-    "Lafayette, FL",
-    "Madison, FL",
-    "Suwannee, FL"
-   ],
-   "counties": [
-    "12067",
-    "12079",
-    "12121"
-   ],
-   "sent": "2026-12-31T01:54:00Z",
-   "first_sent": "2026-12-29T15:43:00Z",
-   "onset": "2027-01-02T00:00:00Z",
-   "ends": "2026-12-31T17:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4fe81d19e7add4c9bea767bef2245a84776ba543.005.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -83.21,
-       30.26
-      ],
-      [
-       -83.21,
-       30.18
-      ],
-      [
-       -83.19,
-       30.13
-      ],
-      [
-       -83.23,
-       30.08
-      ],
-      [
-       -83.28,
-       30.16
-      ],
-      [
-       -83.28,
-       30.26
-      ],
-      [
-       -83.21,
-       30.26
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -83.1785,
-     29.9901
-    ],
-    [
-     -83.4704,
-     30.4472
-    ],
-    [
-     -82.9928,
-     30.1892
-    ]
-   ],
-   "lon": -83.23,
-   "lat": 30.19,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KTAE.FL.W.0035.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -3209,6 +3209,84 @@
    ],
    "lon": -83.181,
    "lat": 30.36,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KTAE.FL.W.0034.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Tallahassee FL",
+   "areas": [
+    "Lafayette, FL",
+    "Madison, FL",
+    "Suwannee, FL"
+   ],
+   "counties": [
+    "12067",
+    "12079",
+    "12121"
+   ],
+   "sent": "2026-12-31T01:54:00Z",
+   "first_sent": "2026-12-29T15:43:00Z",
+   "onset": "2027-01-02T00:00:00Z",
+   "ends": "2026-12-31T17:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4fe81d19e7add4c9bea767bef2245a84776ba543.005.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -83.21,
+       30.26
+      ],
+      [
+       -83.21,
+       30.18
+      ],
+      [
+       -83.19,
+       30.13
+      ],
+      [
+       -83.23,
+       30.08
+      ],
+      [
+       -83.28,
+       30.16
+      ],
+      [
+       -83.28,
+       30.26
+      ],
+      [
+       -83.21,
+       30.26
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -83.1785,
+     29.9901
+    ],
+    [
+     -83.4704,
+     30.4472
+    ],
+    [
+     -82.9928,
+     30.1892
+    ]
+   ],
+   "lon": -83.23,
+   "lat": 30.19,
    "countries": [
     "US"
    ]
@@ -3714,76 +3792,6 @@
    ]
   },
   {
-   "id": "KPHI.FL.W.0012.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Mount Holly NJ",
-   "areas": [
-    "Essex, NJ",
-    "Morris, NJ",
-    "Passaic, NJ"
-   ],
-   "counties": [
-    "34013",
-    "34027",
-    "34031"
-   ],
-   "sent": "2026-12-31T02:10:00Z",
-   "first_sent": "2026-12-24T09:31:00Z",
-   "onset": "2026-12-25T09:00:00Z",
-   "ends": "2026-12-31T14:15:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.99a8ded5265eb34cc529937cdd8ca5d54938b0ed.002.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -74.27,
-       40.88
-      ],
-      [
-       -74.3,
-       40.82
-      ],
-      [
-       -74.38,
-       40.81
-      ],
-      [
-       -74.35,
-       40.88
-      ],
-      [
-       -74.27,
-       40.88
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -74.2463,
-     40.7874
-    ],
-    [
-     -74.5473,
-     40.8589
-    ],
-    [
-     -74.2994,
-     41.0367
-    ]
-   ],
-   "lon": -74.314,
-   "lat": 40.854,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KPHI.FL.W.0018.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -3921,6 +3929,76 @@
    ],
    "lon": -74.273,
    "lat": 40.904,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPHI.FL.W.0012.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Mount Holly NJ",
+   "areas": [
+    "Essex, NJ",
+    "Morris, NJ",
+    "Passaic, NJ"
+   ],
+   "counties": [
+    "34013",
+    "34027",
+    "34031"
+   ],
+   "sent": "2026-12-31T02:10:00Z",
+   "first_sent": "2026-12-24T09:31:00Z",
+   "onset": "2026-12-25T09:00:00Z",
+   "ends": "2026-12-31T14:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.99a8ded5265eb34cc529937cdd8ca5d54938b0ed.002.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -74.27,
+       40.88
+      ],
+      [
+       -74.3,
+       40.82
+      ],
+      [
+       -74.38,
+       40.81
+      ],
+      [
+       -74.35,
+       40.88
+      ],
+      [
+       -74.27,
+       40.88
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -74.2463,
+     40.7874
+    ],
+    [
+     -74.5473,
+     40.8589
+    ],
+    [
+     -74.2994,
+     41.0367
+    ]
+   ],
+   "lon": -74.314,
+   "lat": 40.854,
    "countries": [
     "US"
    ]
@@ -4438,6 +4516,59 @@
    ]
   },
   {
+   "id": "KBOX.FL.W.0031.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Boston/Norton MA",
+   "areas": [
+    "Middlesex, CT"
+   ],
+   "counties": [
+    "09007"
+   ],
+   "sent": "2026-12-31T03:26:00Z",
+   "first_sent": "2026-12-27T17:36:00Z",
+   "onset": "2026-12-27T17:36:00Z",
+   "ends": "2027-01-01T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.34437e048eef95f40765da8191ed4fce3f7c4a96.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -72.69,
+       41.64
+      ],
+      [
+       -72.58,
+       41.64
+      ],
+      [
+       -72.25,
+       41.29
+      ],
+      [
+       -72.39,
+       41.26
+      ],
+      [
+       -72.69,
+       41.64
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [],
+   "lon": -72.52,
+   "lat": 41.494,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KBOX.FL.W.0021.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -4488,59 +4619,6 @@
    "points": [],
    "lon": -72.66,
    "lat": 41.7,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KBOX.FL.W.0031.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Boston/Norton MA",
-   "areas": [
-    "Middlesex, CT"
-   ],
-   "counties": [
-    "09007"
-   ],
-   "sent": "2026-12-31T03:26:00Z",
-   "first_sent": "2026-12-27T17:36:00Z",
-   "onset": "2026-12-27T17:36:00Z",
-   "ends": "2027-01-01T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.34437e048eef95f40765da8191ed4fce3f7c4a96.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -72.69,
-       41.64
-      ],
-      [
-       -72.58,
-       41.64
-      ],
-      [
-       -72.25,
-       41.29
-      ],
-      [
-       -72.39,
-       41.26
-      ],
-      [
-       -72.69,
-       41.64
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [],
-   "lon": -72.52,
-   "lat": 41.494,
    "countries": [
     "US"
    ]
@@ -4900,6 +4978,68 @@
    ]
   },
   {
+   "id": "KHNX.FA.W.0001.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Hanford CA",
+   "areas": [
+    "Kern, CA"
+   ],
+   "counties": [
+    "06029"
+   ],
+   "sent": "2026-12-31T08:36:00Z",
+   "first_sent": "2026-12-31T08:36:00Z",
+   "onset": "2026-12-31T08:36:00Z",
+   "ends": "2026-12-31T11:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.25223341e1a4ce3c6b1d4135a6e54bf06bb8ebba.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -118.13,
+       34.93
+      ],
+      [
+       -118.05,
+       35.05
+      ],
+      [
+       -118.41,
+       35.23
+      ],
+      [
+       -118.5,
+       35.11
+      ],
+      [
+       -118.35,
+       34.95
+      ],
+      [
+       -118.13,
+       34.93
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -118.7295,
+     35.3466
+    ]
+   ],
+   "lon": -118.262,
+   "lat": 35.033,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KFGZ.FA.A.0015.2026",
    "event": "Flood Watch",
    "severity": "Severe",
@@ -4955,8 +5095,8 @@
     "Western Mojave Desert",
     "Owens Valley South",
     "Owens Valley North",
-    "Death Valley National Park",
     "Western Clark and Southern Nye County",
+    "Death Valley National Park",
     "Northwest Plateau",
     "Lake Havasu and Fort Mohave",
     "Lake Mead - AZ side",
@@ -5024,119 +5164,6 @@
    ],
    "lon": -115.901,
    "lat": 36.676,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KLKN.FA.A.0006.2026",
-   "event": "Flood Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Elko NV",
-   "areas": [
-    "White Pine County",
-    "Northeastern Nye County",
-    "Southern Lander County and Southern Eureka County",
-    "Northwestern Nye County"
-   ],
-   "counties": [
-    "32011",
-    "32015",
-    "32023",
-    "32033"
-   ],
-   "sent": "2026-12-30T18:46:00Z",
-   "first_sent": "2026-12-30T18:46:00Z",
-   "onset": "2026-12-30T18:46:00Z",
-   "ends": "2027-01-02T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6995e36d7b85fcb1b1e9f4a8957fad28b19b0a8d.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -116.2722,
-     39.9778
-    ],
-    [
-     -117.0472,
-     39.9002
-    ],
-    [
-     -116.459,
-     37.9659
-    ],
-    [
-     -114.9006,
-     39.4182
-    ]
-   ],
-   "lon": -116.17,
-   "lat": 39.316,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KPSR.FA.A.0014.2026",
-   "event": "Flood Watch",
-   "severity": "Severe",
-   "urgency": "Future",
-   "certainty": "Possible",
-   "sender": "NWS Phoenix AZ",
-   "areas": [
-    "Cave Creek/New River",
-    "New River Mesa",
-    "Rio Verde/Salt River",
-    "Tonto Basin",
-    "Mazatzal Mountains",
-    "Pinal/Superstition Mountains",
-    "San Carlos",
-    "Dripping Springs",
-    "Globe/Miami",
-    "Southeast Gila County",
-    "Joshua Tree NP West",
-    "Chiriaco Summit"
-   ],
-   "counties": [
-    "04007",
-    "04013",
-    "04021",
-    "06065",
-    "06071"
-   ],
-   "sent": "2026-12-30T20:06:00Z",
-   "first_sent": "2026-12-30T17:33:00Z",
-   "onset": "2027-01-01T12:00:00Z",
-   "ends": "2027-01-03T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fcc52fd868fcd86c57e1f8d5c250f50498a96415.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -110.8119,
-     33.7896
-    ],
-    [
-     -112.4989,
-     33.3452
-    ],
-    [
-     -111.3663,
-     32.9185
-    ],
-    [
-     -116.0022,
-     33.7298
-    ],
-    [
-     -116.1816,
-     34.8567
-    ]
-   ],
-   "lon": -113.372,
-   "lat": 33.728,
    "countries": [
     "US"
    ]
@@ -5948,6 +5975,119 @@
    ]
   },
   {
+   "id": "KPSR.FA.A.0014.2026",
+   "event": "Flood Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Phoenix AZ",
+   "areas": [
+    "Cave Creek/New River",
+    "New River Mesa",
+    "Rio Verde/Salt River",
+    "Tonto Basin",
+    "Mazatzal Mountains",
+    "Pinal/Superstition Mountains",
+    "San Carlos",
+    "Dripping Springs",
+    "Globe/Miami",
+    "Southeast Gila County",
+    "Joshua Tree NP West",
+    "Chiriaco Summit"
+   ],
+   "counties": [
+    "04007",
+    "04013",
+    "04021",
+    "06065",
+    "06071"
+   ],
+   "sent": "2026-12-31T08:41:00Z",
+   "first_sent": "2026-12-30T17:33:00Z",
+   "onset": "2027-01-01T12:00:00Z",
+   "ends": "2027-01-03T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9da5d7436ad9d53299db694c12b366cd8fb2aa9f.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -110.8119,
+     33.7896
+    ],
+    [
+     -112.4989,
+     33.3452
+    ],
+    [
+     -111.3663,
+     32.9185
+    ],
+    [
+     -116.0022,
+     33.7298
+    ],
+    [
+     -116.1816,
+     34.8567
+    ]
+   ],
+   "lon": -113.372,
+   "lat": 33.728,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLKN.FA.A.0006.2026",
+   "event": "Flood Watch",
+   "severity": "Severe",
+   "urgency": "Future",
+   "certainty": "Possible",
+   "sender": "NWS Elko NV",
+   "areas": [
+    "White Pine County",
+    "Northeastern Nye County",
+    "Southern Lander County and Southern Eureka County",
+    "Northwestern Nye County"
+   ],
+   "counties": [
+    "32011",
+    "32015",
+    "32023",
+    "32033"
+   ],
+   "sent": "2026-12-31T08:46:00Z",
+   "first_sent": "2026-12-30T18:46:00Z",
+   "onset": "2026-12-30T18:46:00Z",
+   "ends": "2027-01-02T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9c9f148cedf4edd28c35f00d8eaf532546fd3efd.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -116.2722,
+     39.9778
+    ],
+    [
+     -117.0472,
+     39.9002
+    ],
+    [
+     -116.459,
+     37.9659
+    ],
+    [
+     -114.9006,
+     39.4182
+    ]
+   ],
+   "lon": -116.17,
+   "lat": 39.316,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KJAX.FZ.W.0029.2026",
    "event": "Freeze Warning",
    "severity": "Severe",
@@ -6100,9 +6240,9 @@
    "certainty": "Possible",
    "sender": "NWS Jacksonville FL",
    "areas": [
-    "Inland Nassau",
     "Union",
     "Gilchrist",
+    "Inland Nassau",
     "Suwannee",
     "Baker",
     "Eastern Hamilton",
@@ -6154,7 +6294,7 @@
    "first_sent": "2026-12-30T16:40:00Z",
    "onset": "2027-01-01T06:00:00Z",
    "ends": "2027-01-01T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.41e515b144cb3ee3319503218642352c0e5a56f0.001.3",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.41e515b144cb3ee3319503218642352c0e5a56f0.004.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -7087,56 +7227,6 @@
    ]
   },
   {
-   "id": "KCYS.HW.W.0055.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Cheyenne WY",
-   "areas": [
-    "Central Laramie Range and Southwest Platte County",
-    "South Laramie Range",
-    "South Laramie Range Foothills",
-    "North Snowy Range Foothills"
-   ],
-   "counties": [
-    "56001",
-    "56007",
-    "56021",
-    "56031"
-   ],
-   "sent": "2026-12-30T18:53:00Z",
-   "first_sent": "2026-12-29T20:12:00Z",
-   "onset": "2026-12-30T08:52:00Z",
-   "ends": "2026-12-31T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.89e5c7ecb4b4ac5fb5847d6ee03b6817362f05af.001.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -105.7219,
-     41.6655
-    ],
-    [
-     -106.9332,
-     41.7036
-    ],
-    [
-     -104.6604,
-     41.2928
-    ],
-    [
-     -104.954,
-     42.1316
-    ]
-   ],
-   "lon": -105.567,
-   "lat": 41.698,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KSGX.HW.W.0005.2026",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -7208,9 +7298,9 @@
    "certainty": "Likely",
    "sender": "NWS Los Angeles/Oxnard CA",
    "areas": [
-    "Antelope Valley",
     "Northern Ventura County Mountains",
     "Eastern San Gabriel Mountains",
+    "Antelope Valley",
     "Santa Susana Mountains",
     "Interstate 5 Corridor",
     "Western San Gabriel Mountains and Highway 14 Corridor",
@@ -7225,7 +7315,7 @@
    "first_sent": "2026-12-30T03:44:00Z",
    "onset": "2026-12-30T03:44:00Z",
    "ends": "2027-01-01T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a03cf9f16c177d6cab77014a68472bc7c6287603.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a03cf9f16c177d6cab77014a68472bc7c6287603.006.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -7240,6 +7330,56 @@
    ],
    "lon": -118.697,
    "lat": 34.278,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KCYS.HW.W.0055.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Cheyenne WY",
+   "areas": [
+    "North Snowy Range Foothills",
+    "Central Laramie Range and Southwest Platte County",
+    "South Laramie Range",
+    "South Laramie Range Foothills"
+   ],
+   "counties": [
+    "56001",
+    "56007",
+    "56021",
+    "56031"
+   ],
+   "sent": "2026-12-31T08:56:00Z",
+   "first_sent": "2026-12-29T20:12:00Z",
+   "onset": "2026-12-30T08:52:00Z",
+   "ends": "2026-12-31T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.29ab1ce913fa4a1a0a9913d13dc0590fb31a5443.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -105.7219,
+     41.6655
+    ],
+    [
+     -106.9332,
+     41.7036
+    ],
+    [
+     -104.6604,
+     41.2928
+    ],
+    [
+     -104.954,
+     42.1316
+    ]
+   ],
+   "lon": -105.567,
+   "lat": 41.698,
    "countries": [
     "US"
    ]
@@ -7526,6 +7666,111 @@
    ],
    "lon": -156.052,
    "lat": 20.227,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KMTR.MA.W.0047.2026",
+   "event": "Special Marine Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS San Francisco CA",
+   "areas": [
+    "San Pablo Bay, Suisun Bay, the West Delta and  the San Francisco Bay north of the Bay Bridge"
+   ],
+   "counties": [
+    "57530"
+   ],
+   "sent": "2026-12-31T08:54:00Z",
+   "first_sent": "2026-12-31T08:54:00Z",
+   "onset": "2026-12-31T08:54:00Z",
+   "ends": "2026-12-31T09:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.55b4fd6e582079bd255489b858943e7ab80b0d9d.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -122.49,
+       38.06
+      ],
+      [
+       -122.48,
+       38.07
+      ],
+      [
+       -122.49,
+       38.08
+      ],
+      [
+       -122.45,
+       38.12
+      ],
+      [
+       -122.43,
+       38.12
+      ],
+      [
+       -122.4,
+       38.17
+      ],
+      [
+       -122.39,
+       38.17
+      ],
+      [
+       -122.37,
+       38.16
+      ],
+      [
+       -122.4,
+       38.16
+      ],
+      [
+       -122.4,
+       38.15
+      ],
+      [
+       -122.35,
+       38.13
+      ],
+      [
+       -122.3,
+       38.1
+      ],
+      [
+       -122.47,
+       37.96
+      ],
+      [
+       -122.49,
+       37.98
+      ],
+      [
+       -122.45,
+       37.99
+      ],
+      [
+       -122.46,
+       38
+      ],
+      [
+       -122.5,
+       38.02
+      ],
+      [
+       -122.49,
+       38.06
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [],
+   "lon": -122.434,
+   "lat": 38.083,
    "countries": [
     "US"
    ]
@@ -8098,33 +8343,6 @@
    ]
   },
   {
-   "id": "PAFC.SR.W.3629.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "Unalga Pass to Nikolski Pacific Side out to 15 NM"
-   ],
-   "counties": [
-    "58773"
-   ],
-   "sent": "2026-12-30T13:00:00Z",
-   "first_sent": "2026-12-30T13:00:00Z",
-   "onset": "2026-12-31T14:00:00Z",
-   "ends": "2027-01-01T02:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.016.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFC.SR.W.3630.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -8142,6 +8360,33 @@
    "onset": "2026-12-31T14:00:00Z",
    "ends": "2027-01-01T02:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.017.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.3629.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Unalga Pass to Nikolski Pacific Side out to 15 NM"
+   ],
+   "counties": [
+    "58773"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-31T14:00:00Z",
+   "ends": "2027-01-01T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.016.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -8368,33 +8613,6 @@
    ]
   },
   {
-   "id": "PAFC.SR.W.3633.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "Nikolski to Seguam Pacfic Side out to 15 NM"
-   ],
-   "counties": [
-    "58777"
-   ],
-   "sent": "2026-12-30T13:00:00Z",
-   "first_sent": "2026-12-30T13:00:00Z",
-   "onset": "2026-12-31T14:00:00Z",
-   "ends": "2027-01-01T02:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.020.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFC.SR.W.3612.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -8412,6 +8630,33 @@
    "onset": "2026-12-30T13:00:00Z",
    "ends": "2026-12-31T14:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.3633.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Nikolski to Seguam Pacfic Side out to 15 NM"
+   ],
+   "counties": [
+    "58777"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-31T14:00:00Z",
+   "ends": "2027-01-01T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a310fc85f4ea24dfd7e62ad16bb8c3c04a192a5.020.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -8476,6 +8721,33 @@
    ]
   },
   {
+   "id": "PAFC.SR.W.7596.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Bering Sea Offshore 171W to 180 and South of 56N"
+   ],
+   "counties": [
+    "58413"
+   ],
+   "sent": "2026-12-30T13:00:00Z",
+   "first_sent": "2026-12-30T13:00:00Z",
+   "onset": "2026-12-31T02:00:00Z",
+   "ends": "2027-01-01T02:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.799c7fbe426f4412db63a6587cf77a8a5010f9ac.004.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "PAFC.SR.W.7597.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -8495,33 +8767,6 @@
    "onset": "2026-12-31T02:00:00Z",
    "ends": "2027-01-01T02:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.799c7fbe426f4412db63a6587cf77a8a5010f9ac.005.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "PAFC.SR.W.7596.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "Bering Sea Offshore 171W to 180 and South of 56N"
-   ],
-   "counties": [
-    "58413"
-   ],
-   "sent": "2026-12-30T13:00:00Z",
-   "first_sent": "2026-12-30T13:00:00Z",
-   "onset": "2026-12-31T02:00:00Z",
-   "ends": "2027-01-01T02:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.799c7fbe426f4412db63a6587cf77a8a5010f9ac.004.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -8883,33 +9128,6 @@
    ]
   },
   {
-   "id": "PAFC.SR.W.3321.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "Nikolski to Seguam Bering Side from 15 to 85 NM"
-   ],
-   "counties": [
-    "58776"
-   ],
-   "sent": "2026-12-31T00:15:00Z",
-   "first_sent": "2026-12-31T00:15:00Z",
-   "onset": "2026-12-31T14:00:00Z",
-   "ends": "2027-01-01T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ed96b8c92075fd534fbfdbb78fd8ffe466263001.019.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFC.SR.W.3328.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -8927,6 +9145,33 @@
    "onset": "2026-12-31T00:00:00Z",
    "ends": "2027-01-01T02:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ed96b8c92075fd534fbfdbb78fd8ffe466263001.026.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.3321.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Nikolski to Seguam Bering Side from 15 to 85 NM"
+   ],
+   "counties": [
+    "58776"
+   ],
+   "sent": "2026-12-31T00:15:00Z",
+   "first_sent": "2026-12-31T00:15:00Z",
+   "onset": "2026-12-31T14:00:00Z",
+   "ends": "2027-01-01T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ed96b8c92075fd534fbfdbb78fd8ffe466263001.019.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -9207,33 +9452,6 @@
    ]
   },
   {
-   "id": "PAFC.SR.W.1066.2026",
-   "event": "Storm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "Bering Sea Offshore  West of 180 and East of the International Date Line"
-   ],
-   "counties": [
-    "58411"
-   ],
-   "sent": "2026-12-31T00:15:00Z",
-   "first_sent": "2026-12-31T00:15:00Z",
-   "onset": "2026-12-31T14:00:00Z",
-   "ends": "2027-01-01T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f1a6595580d6fd2965d9fd9744ee93acfa18abb7.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFC.SR.W.1069.2026",
    "event": "Storm Warning",
    "severity": "Severe",
@@ -9251,6 +9469,33 @@
    "onset": "2026-12-31T14:00:00Z",
    "ends": "2027-01-01T02:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f1a6595580d6fd2965d9fd9744ee93acfa18abb7.005.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.SR.W.1066.2026",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Bering Sea Offshore  West of 180 and East of the International Date Line"
+   ],
+   "counties": [
+    "58411"
+   ],
+   "sent": "2026-12-31T00:15:00Z",
+   "first_sent": "2026-12-31T00:15:00Z",
+   "onset": "2026-12-31T14:00:00Z",
+   "ends": "2027-01-01T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f1a6595580d6fd2965d9fd9744ee93acfa18abb7.002.1",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -9283,53 +9528,6 @@
    "points": [],
    "lon": null,
    "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KBYZ.WS.W.0013.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Billings MT",
-   "areas": [
-    "Absaroka/Beartooth Mountains"
-   ],
-   "counties": [
-    "30009",
-    "30067",
-    "30095",
-    "30097"
-   ],
-   "sent": "2026-12-30T18:36:00Z",
-   "first_sent": "2026-12-30T06:56:00Z",
-   "onset": "2026-12-30T18:00:00Z",
-   "ends": "2027-01-01T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.354b23376d94800247d8576fb328e29288b5df48.001.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -109.0286,
-     45.2245
-    ],
-    [
-     -110.5349,
-     45.4631
-    ],
-    [
-     -109.3817,
-     45.6589
-    ],
-    [
-     -109.9448,
-     45.8113
-    ]
-   ],
-   "lon": -109.722,
-   "lat": 45.539,
    "countries": [
     "US"
    ]
@@ -9547,62 +9745,6 @@
    ],
    "lon": -110.268,
    "lat": 43.761,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KLKN.WS.W.0005.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Elko NV",
-   "areas": [
-    "Southern Lander County and Southern Eureka County",
-    "White Pine County",
-    "Northwestern Nye County",
-    "Northeastern Nye County",
-    "Ruby Mountains and East Humboldt Range"
-   ],
-   "counties": [
-    "32007",
-    "32011",
-    "32015",
-    "32023",
-    "32033"
-   ],
-   "sent": "2026-12-30T19:52:00Z",
-   "first_sent": "2026-12-29T12:36:00Z",
-   "onset": "2026-12-31T03:00:00Z",
-   "ends": "2027-01-03T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.41e462a39609c0d2434fe71e4f1e64b1d8244913.002.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -115.3514,
-     41.1411
-    ],
-    [
-     -116.2722,
-     39.9778
-    ],
-    [
-     -117.0472,
-     39.9002
-    ],
-    [
-     -116.459,
-     37.9659
-    ],
-    [
-     -114.9006,
-     39.4182
-    ]
-   ],
-   "lon": -116.006,
-   "lat": 39.681,
    "countries": [
     "US"
    ]
@@ -9966,6 +10108,112 @@
    ],
    "lon": -123.279,
    "lat": 40.04,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KLKN.WS.W.0005.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Elko NV",
+   "areas": [
+    "White Pine County",
+    "Northwestern Nye County",
+    "Northeastern Nye County",
+    "Southwest Elko County",
+    "South Central Elko County",
+    "Northern Elko County",
+    "Ruby Mountains and East Humboldt Range",
+    "Southern Lander County and Southern Eureka County"
+   ],
+   "counties": [
+    "32007",
+    "32011",
+    "32015",
+    "32023",
+    "32033"
+   ],
+   "sent": "2026-12-31T08:38:00Z",
+   "first_sent": "2026-12-29T12:36:00Z",
+   "onset": "2026-12-31T03:00:00Z",
+   "ends": "2027-01-03T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.01b7f4aa08886b91285505aa67198ced51751f42.005.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -115.3514,
+     41.1411
+    ],
+    [
+     -116.2722,
+     39.9778
+    ],
+    [
+     -117.0472,
+     39.9002
+    ],
+    [
+     -116.459,
+     37.9659
+    ],
+    [
+     -114.9006,
+     39.4182
+    ]
+   ],
+   "lon": -116.006,
+   "lat": 39.681,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KBYZ.WS.W.0013.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Billings MT",
+   "areas": [
+    "Absaroka/Beartooth Mountains"
+   ],
+   "counties": [
+    "30009",
+    "30067",
+    "30095",
+    "30097"
+   ],
+   "sent": "2026-12-31T08:41:00Z",
+   "first_sent": "2026-12-30T06:56:00Z",
+   "onset": "2026-12-30T18:00:00Z",
+   "ends": "2027-01-01T00:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f1ba2f6869da2654aa5d98e999cab0a5899d8f2b.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -109.0286,
+     45.2245
+    ],
+    [
+     -110.5349,
+     45.4631
+    ],
+    [
+     -109.3817,
+     45.6589
+    ],
+    [
+     -109.9448,
+     45.8113
+    ]
+   ],
+   "lon": -109.722,
+   "lat": 45.539,
    "countries": [
     "US"
    ]
