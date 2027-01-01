@@ -33,6 +33,68 @@
    ]
   },
   {
+   "id": "KLOX.TO.W.0005.2027",
+   "event": "Tornado Warning",
+   "severity": "Extreme",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Los Angeles/Oxnard CA",
+   "areas": [
+    "Los Angeles, CA"
+   ],
+   "counties": [
+    "06037"
+   ],
+   "sent": "2027-01-01T15:32:00Z",
+   "first_sent": "2027-01-01T15:20:00Z",
+   "onset": "2027-01-01T15:32:00Z",
+   "ends": "2027-01-01T16:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e453d93ed1e21bee44ee6d694c4016beb0a34dd5.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -118.18,
+       34.01
+      ],
+      [
+       -118.26,
+       34.23
+      ],
+      [
+       -118.22,
+       34.28
+      ],
+      [
+       -117.99,
+       34.14
+      ],
+      [
+       -118.14,
+       34.02
+      ],
+      [
+       -118.18,
+       34.01
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -118.2619,
+     34.1964
+    ]
+   ],
+   "lon": -118.162,
+   "lat": 34.115,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KLOX.TO.A.0001.2027",
    "event": "Tornado Watch",
    "severity": "Extreme",
@@ -40,13 +102,13 @@
    "certainty": "Possible",
    "sender": "NWS Los Angeles/Oxnard CA",
    "areas": [
-    "Los Angeles, CA",
-    "Santa Barbara, CA",
-    "Ventura, CA",
     "East Santa Barbara Channel from Pt. Conception to Pt. Mugu CA including Santa Cruz Island",
     "Inner waters from Point Mugu to San Mateo Pt. CA including Santa Catalina and Anacapa Islands",
     "Waters from Pt. Sal to Santa Cruz Island CA and westward 60 nm including San Miguel and Santa Rosa Islands",
-    "Outer waters from Santa Cruz Island to San Clemente Island to 60 NM offshore including San Nicolas and Santa Barbara Islands"
+    "Outer waters from Santa Cruz Island to San Clemente Island to 60 NM offshore including San Nicolas and Santa Barbara Islands",
+    "Los Angeles, CA",
+    "Santa Barbara, CA",
+    "Ventura, CA"
    ],
    "counties": [
     "06037",
@@ -61,7 +123,7 @@
    "first_sent": "2027-01-01T10:47:00Z",
    "onset": "2027-01-01T10:47:00Z",
    "ends": "2027-01-01T20:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1a267fdf85136b9c92f678b8916f9ab368c5d3be.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1a267fdf85136b9c92f678b8916f9ab368c5d3be.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -80,120 +142,6 @@
    ],
    "lon": -119.144,
    "lat": 34.364,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KLOX.FF.W.0004.2027",
-   "event": "Flash Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Likely",
-   "sender": "NWS Los Angeles/Oxnard CA",
-   "areas": [
-    "Santa Barbara, CA"
-   ],
-   "counties": [
-    "06083"
-   ],
-   "sent": "2027-01-01T13:47:00Z",
-   "first_sent": "2027-01-01T13:47:00Z",
-   "onset": "2027-01-01T13:47:00Z",
-   "ends": "2027-01-01T17:45:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c2bfea7bda72d999b96ec09acc060e0948679c9d.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -119.85,
-       34.34
-      ],
-      [
-       -119.71,
-       34.98
-      ],
-      [
-       -119.67,
-       34.97
-      ],
-      [
-       -119.64,
-       34.95
-      ],
-      [
-       -119.61,
-       34.95
-      ],
-      [
-       -119.54,
-       34.9
-      ],
-      [
-       -119.44,
-       34.9
-      ],
-      [
-       -119.44,
-       34.44
-      ],
-      [
-       -119.45,
-       34.42
-      ],
-      [
-       -119.45,
-       34.4
-      ],
-      [
-       -119.48,
-       34.38
-      ],
-      [
-       -119.46,
-       34.37
-      ],
-      [
-       -119.41,
-       34.34
-      ],
-      [
-       -119.45,
-       34.31
-      ],
-      [
-       -119.5,
-       34.3
-      ],
-      [
-       -119.62,
-       34.34
-      ],
-      [
-       -119.71,
-       34.32
-      ],
-      [
-       -119.81,
-       34.34
-      ],
-      [
-       -119.85,
-       34.34
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -120.0384,
-     34.5367
-    ]
-   ],
-   "lon": -119.584,
-   "lat": 34.542,
    "countries": [
     "US"
    ]
@@ -571,6 +519,84 @@
    ]
   },
   {
+   "id": "KLOX.FF.W.0009.2027",
+   "event": "Flash Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS Los Angeles/Oxnard CA",
+   "areas": [
+    "Los Angeles, CA"
+   ],
+   "counties": [
+    "06037"
+   ],
+   "sent": "2027-01-01T15:09:00Z",
+   "first_sent": "2027-01-01T15:09:00Z",
+   "onset": "2027-01-01T15:09:00Z",
+   "ends": "2027-01-01T18:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.16733bfe2f6880f00f4e463e3fd29dbea4a8b676.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -118.46,
+       34.34
+      ],
+      [
+       -118.42,
+       34.42
+      ],
+      [
+       -118.24,
+       34.41
+      ],
+      [
+       -118.29,
+       34.3
+      ],
+      [
+       -118.25,
+       34.07
+      ],
+      [
+       -118.15,
+       34.07
+      ],
+      [
+       -118.2,
+       33.94
+      ],
+      [
+       -118.34,
+       33.86
+      ],
+      [
+       -118.44,
+       33.91
+      ],
+      [
+       -118.46,
+       34.34
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -118.2619,
+     34.1964
+    ]
+   ],
+   "lon": -118.325,
+   "lat": 34.166,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KVEF.FL.W.0001.2027",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -877,70 +903,6 @@
    ]
   },
   {
-   "id": "KBOX.FL.W.0024.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Boston/Norton MA",
-   "areas": [
-    "Bristol, MA",
-    "Plymouth, MA"
-   ],
-   "counties": [
-    "25005",
-    "25023"
-   ],
-   "sent": "2027-01-01T08:22:00Z",
-   "first_sent": "2026-12-27T17:36:00Z",
-   "onset": "2026-12-27T17:36:00Z",
-   "ends": "2027-01-01T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.919518a7c5b6284c994b1d0346a964aed1d0c0c9.006.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -71.19,
-       41.82
-      ],
-      [
-       -70.97,
-       42.02
-      ],
-      [
-       -70.87,
-       41.94
-      ],
-      [
-       -71.1,
-       41.77
-      ],
-      [
-       -71.19,
-       41.82
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -71.0889,
-     41.7486
-    ],
-    [
-     -70.7419,
-     41.9872
-    ]
-   ],
-   "lon": -71.064,
-   "lat": 41.874,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KBOX.FL.W.0044.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -1000,6 +962,70 @@
    ],
    "lon": -71.502,
    "lat": 42.406,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KBOX.FL.W.0024.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Boston/Norton MA",
+   "areas": [
+    "Bristol, MA",
+    "Plymouth, MA"
+   ],
+   "counties": [
+    "25005",
+    "25023"
+   ],
+   "sent": "2027-01-01T08:22:00Z",
+   "first_sent": "2026-12-27T17:36:00Z",
+   "onset": "2026-12-27T17:36:00Z",
+   "ends": "2027-01-01T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.919518a7c5b6284c994b1d0346a964aed1d0c0c9.006.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -71.19,
+       41.82
+      ],
+      [
+       -70.97,
+       42.02
+      ],
+      [
+       -70.87,
+       41.94
+      ],
+      [
+       -71.1,
+       41.77
+      ],
+      [
+       -71.19,
+       41.82
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -71.0889,
+     41.7486
+    ],
+    [
+     -70.7419,
+     41.9872
+    ]
+   ],
+   "lon": -71.064,
+   "lat": 41.874,
    "countries": [
     "US"
    ]
@@ -4133,6 +4159,72 @@
    ]
   },
   {
+   "id": "KHNX.FA.W.0002.2027",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Hanford CA",
+   "areas": [
+    "Kern, CA"
+   ],
+   "counties": [
+    "06029"
+   ],
+   "sent": "2027-01-01T15:10:00Z",
+   "first_sent": "2027-01-01T15:10:00Z",
+   "onset": "2027-01-01T15:10:00Z",
+   "ends": "2027-01-01T18:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.00dedbf63a9edf20c4ddd14e8c8e3f9297c7700a.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -117.65,
+       35.8
+      ],
+      [
+       -117.66,
+       35.06
+      ],
+      [
+       -118.23,
+       35.14
+      ],
+      [
+       -117.96,
+       35.73
+      ],
+      [
+       -117.95,
+       35.76
+      ],
+      [
+       -117.67,
+       35.8
+      ],
+      [
+       -117.65,
+       35.8
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -118.7295,
+     35.3466
+    ]
+   ],
+   "lon": -117.824,
+   "lat": 35.584,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KLOX.FA.A.0006.2026",
    "event": "Flood Watch",
    "severity": "Severe",
@@ -4439,6 +4531,9 @@
     "Aguila Valley",
     "Northwest Valley",
     "Deer Valley",
+    "Joshua Tree NP West",
+    "Joshua Tree NP East",
+    "Chiriaco Summit",
     "Cave Creek/New River",
     "New River Mesa",
     "Rio Verde/Salt River",
@@ -4449,9 +4544,6 @@
     "Dripping Springs",
     "Globe/Miami",
     "Southeast Gila County",
-    "Joshua Tree NP West",
-    "Joshua Tree NP East",
-    "Chiriaco Summit",
     "Imperial County Southwest",
     "Salton Sea",
     "Chuckwalla Mountains",
@@ -4562,6 +4654,11 @@
    "certainty": "Possible",
    "sender": "NWS San Diego CA",
    "areas": [
+    "San Bernardino and Riverside County Valleys-The Inland Empire",
+    "San Bernardino County Mountains",
+    "Santa Ana Mountains and Foothills",
+    "Orange County Coastal",
+    "Orange County Inland",
     "San Diego County Coastal Areas",
     "San Diego County Inland Valleys",
     "Riverside County Mountains",
@@ -4569,11 +4666,6 @@
     "Coachella Valley",
     "San Diego County Deserts",
     "San Gorgonio Pass Near Banning",
-    "San Bernardino and Riverside County Valleys-The Inland Empire",
-    "San Bernardino County Mountains",
-    "Santa Ana Mountains and Foothills",
-    "Orange County Coastal",
-    "Orange County Inland",
     "Apple and Lucerne Valleys"
    ],
    "counties": [
@@ -4586,7 +4678,7 @@
    "first_sent": "2026-12-28T20:37:00Z",
    "onset": "2026-12-31T06:00:00Z",
    "ends": "2027-01-02T16:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b2885267b0466bdca1add03636c6b325cfed804b.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b2885267b0466bdca1add03636c6b325cfed804b.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -4746,9 +4838,9 @@
    "certainty": "Possible",
    "sender": "NWS Las Vegas NV",
    "areas": [
+    "Western Clark and Southern Nye County",
     "Owens Valley South",
     "Owens Valley North",
-    "Western Clark and Southern Nye County",
     "Western Mojave Desert",
     "Esmeralda and Central Nye County",
     "Northwest Plateau",
@@ -4784,7 +4876,7 @@
    "first_sent": "2026-12-28T18:44:00Z",
    "onset": "2026-12-30T12:00:00Z",
    "ends": "2027-01-02T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8ac3f776ddb6a07d946e8b163258e575ab695c7d.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8ac3f776ddb6a07d946e8b163258e575ab695c7d.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -5026,33 +5118,6 @@
    ]
   },
   {
-   "id": "PAFC.UP.W.6413.2026",
-   "event": "Heavy Freezing Spray Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "Bering Sea Offshore East of 171W"
-   ],
-   "counties": [
-    "58414"
-   ],
-   "sent": "2026-12-31T23:59:00Z",
-   "first_sent": "2026-12-31T23:59:00Z",
-   "onset": "2027-01-01T14:00:00Z",
-   "ends": "2027-01-02T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8433a3c620b6da2c33b6982d6f7b648d519b94fe.005.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFC.UP.W.9544.2026",
    "event": "Heavy Freezing Spray Warning",
    "severity": "Severe",
@@ -5070,6 +5135,33 @@
    "onset": "2027-01-01T14:00:00Z",
    "ends": "2027-01-02T14:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.95946d4c1094d24ccb78058df42075dfa2b4c830.035.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.UP.W.6413.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Bering Sea Offshore East of 171W"
+   ],
+   "counties": [
+    "58414"
+   ],
+   "sent": "2026-12-31T23:59:00Z",
+   "first_sent": "2026-12-31T23:59:00Z",
+   "onset": "2027-01-01T14:00:00Z",
+   "ends": "2027-01-02T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8433a3c620b6da2c33b6982d6f7b648d519b94fe.005.2",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -5608,7 +5700,7 @@
    ]
   },
   {
-   "id": "KLOX.SV.W.0014.2027",
+   "id": "KLOX.SV.W.0015.2027",
    "event": "Severe Thunderstorm Warning",
    "severity": "Severe",
    "urgency": "Immediate",
@@ -5620,70 +5712,58 @@
    "counties": [
     "06037"
    ],
-   "sent": "2027-01-01T14:48:00Z",
-   "first_sent": "2027-01-01T14:48:00Z",
-   "onset": "2027-01-01T14:48:00Z",
-   "ends": "2027-01-01T15:15:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ee0fb2b6a5fc033d4631f917f455bc7a711b5872.001.1",
+   "sent": "2027-01-01T15:13:00Z",
+   "first_sent": "2027-01-01T15:13:00Z",
+   "onset": "2027-01-01T15:13:00Z",
+   "ends": "2027-01-01T16:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.89b35e5df133488dcc8fec839babe5d8871c10dc.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       -118.72,
-       33.99
+       -118.45,
+       33.68
       ],
       [
-       -118.79,
+       -118.47,
+       33.69
+      ],
+      [
+       -118.35,
+       34.3
+      ],
+      [
+       -118.3,
+       34.33
+      ],
+      [
+       -118.22,
        34.17
       ],
       [
-       -118.67,
-       34.17
-      ],
-      [
-       -118.67,
-       34.24
-      ],
-      [
-       -118.63,
-       34.24
-      ],
-      [
-       -118.63,
-       34.26
-      ],
-      [
-       -118.64,
-       34.28
-      ],
-      [
-       -118.64,
-       34.29
-      ],
-      [
-       -118.31,
-       34.31
-      ],
-      [
-       -118.25,
-       34.2
-      ],
-      [
-       -118.42,
-       34.18
-      ],
-      [
-       -118.53,
-       33.95
-      ],
-      [
-       -118.56,
+       -118.05,
        33.96
       ],
       [
-       -118.72,
-       33.99
+       -118.19,
+       33.67
+      ],
+      [
+       -118.32,
+       33.64
+      ],
+      [
+       -118.35,
+       33.65
+      ],
+      [
+       -118.44,
+       33.67
+      ],
+      [
+       -118.45,
+       33.68
       ]
      ]
     ]
@@ -5695,183 +5775,8 @@
      34.1964
     ]
    ],
-   "lon": -118.584,
-   "lat": 34.159,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KLOX.SV.W.0010.2027",
-   "event": "Severe Thunderstorm Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Los Angeles/Oxnard CA",
-   "areas": [
-    "Los Angeles, CA"
-   ],
-   "counties": [
-    "06037"
-   ],
-   "sent": "2027-01-01T15:01:00Z",
-   "first_sent": "2027-01-01T13:59:00Z",
-   "onset": "2027-01-01T13:59:00Z",
-   "ends": "2027-01-01T15:15:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d8fb0a3d1c19ca98fdf83fa14e954cb94d40740a.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -118.54,
-       33.98
-      ],
-      [
-       -118.43,
-       34.19
-      ],
-      [
-       -118.2,
-       34.2
-      ],
-      [
-       -118.03,
-       33.96
-      ],
-      [
-       -118.17,
-       33.68
-      ],
-      [
-       -118.37,
-       33.68
-      ],
-      [
-       -118.49,
-       33.72
-      ],
-      [
-       -118.5,
-       33.75
-      ],
-      [
-       -118.51,
-       33.76
-      ],
-      [
-       -118.51,
-       33.79
-      ],
-      [
-       -118.5,
-       33.81
-      ],
-      [
-       -118.48,
-       33.84
-      ],
-      [
-       -118.53,
-       33.92
-      ],
-      [
-       -118.53,
-       33.93
-      ],
-      [
-       -118.54,
-       33.98
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -118.2619,
-     34.1964
-    ]
-   ],
-   "lon": -118.422,
-   "lat": 33.879,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KLOX.MA.W.0007.2027",
-   "event": "Special Marine Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Likely",
-   "sender": "NWS Los Angeles/Oxnard CA",
-   "areas": [
-    "East Santa Barbara Channel from Pt. Conception to Pt. Mugu CA including Santa Cruz Island",
-    "Inner waters from Point Mugu to San Mateo Pt. CA including Santa Catalina and Anacapa Islands",
-    "Outer waters from Santa Cruz Island to San Clemente Island to 60 NM offshore including San Nicolas and Santa Barbara Islands"
-   ],
-   "counties": [
-    "57650",
-    "57655",
-    "57676"
-   ],
-   "sent": "2027-01-01T13:11:00Z",
-   "first_sent": "2027-01-01T13:11:00Z",
-   "onset": "2027-01-01T13:11:00Z",
-   "ends": "2027-01-01T15:15:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a2037d444db0a3ff4e309239d49d48ec62c8f076.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -119.33,
-       33.78
-      ],
-      [
-       -119.27,
-       34.19
-      ],
-      [
-       -118.88,
-       34.05
-      ],
-      [
-       -118.63,
-       34.04
-      ],
-      [
-       -118.7,
-       33.01
-      ],
-      [
-       -119.4,
-       33.12
-      ],
-      [
-       -119.73,
-       33.23
-      ],
-      [
-       -119.97,
-       33.39
-      ],
-      [
-       -120.22,
-       33.46
-      ],
-      [
-       -119.33,
-       33.78
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [],
-   "lon": -119.346,
-   "lat": 33.605,
+   "lon": -118.326,
+   "lat": 33.858,
    "countries": [
     "US"
    ]
@@ -6369,9 +6274,9 @@
    "areas": [
     "Sheep Range",
     "Spring Mountains-Red Rock Canyon",
-    "Eastern Sierra Slopes of Inyo County",
     "Esmeralda and Central Nye County",
-    "White Mountains of Inyo County"
+    "White Mountains of Inyo County",
+    "Eastern Sierra Slopes of Inyo County"
    ],
    "counties": [
     "06027",
