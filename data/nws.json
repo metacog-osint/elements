@@ -40,13 +40,13 @@
    "certainty": "Possible",
    "sender": "NWS Los Angeles/Oxnard CA",
    "areas": [
+    "Los Angeles, CA",
+    "Santa Barbara, CA",
+    "Ventura, CA",
     "East Santa Barbara Channel from Pt. Conception to Pt. Mugu CA including Santa Cruz Island",
     "Inner waters from Point Mugu to San Mateo Pt. CA including Santa Catalina and Anacapa Islands",
     "Waters from Pt. Sal to Santa Cruz Island CA and westward 60 nm including San Miguel and Santa Rosa Islands",
-    "Outer waters from Santa Cruz Island to San Clemente Island to 60 NM offshore including San Nicolas and Santa Barbara Islands",
-    "Los Angeles, CA",
-    "Santa Barbara, CA",
-    "Ventura, CA"
+    "Outer waters from Santa Cruz Island to San Clemente Island to 60 NM offshore including San Nicolas and Santa Barbara Islands"
    ],
    "counties": [
     "06037",
@@ -61,7 +61,7 @@
    "first_sent": "2027-01-01T10:47:00Z",
    "onset": "2027-01-01T10:47:00Z",
    "ends": "2027-01-01T20:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1a267fdf85136b9c92f678b8916f9ab368c5d3be.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1a267fdf85136b9c92f678b8916f9ab368c5d3be.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -777,6 +777,268 @@
    ]
   },
   {
+   "id": "KHNX.FF.W.0001.2027",
+   "event": "Flash Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS Hanford CA",
+   "areas": [
+    "Fresno, CA",
+    "Madera, CA",
+    "Mariposa, CA"
+   ],
+   "counties": [
+    "06019",
+    "06039",
+    "06043"
+   ],
+   "sent": "2027-01-01T16:08:00Z",
+   "first_sent": "2027-01-01T16:08:00Z",
+   "onset": "2027-01-01T16:08:00Z",
+   "ends": "2027-01-01T19:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.da2b3ce88154bdde7b78ff418ebfe2b94b951cf0.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -120.2,
+       37.58
+      ],
+      [
+       -120,
+       37.7
+      ],
+      [
+       -119.4,
+       37.07
+      ],
+      [
+       -119.21,
+       36.73
+      ],
+      [
+       -119.54,
+       36.72
+      ],
+      [
+       -120.2,
+       37.58
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -119.655,
+     36.761
+    ],
+    [
+     -119.7498,
+     37.2098
+    ],
+    [
+     -119.9117,
+     37.5743
+    ]
+   ],
+   "lon": -119.758,
+   "lat": 37.23,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KSGX.FF.W.0002.2027",
+   "event": "Flash Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS San Diego CA",
+   "areas": [
+    "San Bernardino, CA"
+   ],
+   "counties": [
+    "06071"
+   ],
+   "sent": "2027-01-01T16:11:00Z",
+   "first_sent": "2027-01-01T16:11:00Z",
+   "onset": "2027-01-01T16:11:00Z",
+   "ends": "2027-01-01T19:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7e50119dc10c7b8cd9fb0c999c5ce4dc01ad82d6.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -117.65,
+       34.34
+      ],
+      [
+       -117.58,
+       34.31
+      ],
+      [
+       -117.49,
+       34.3
+      ],
+      [
+       -117.48,
+       34.23
+      ],
+      [
+       -117.5,
+       34.18
+      ],
+      [
+       -117.68,
+       34.16
+      ],
+      [
+       -117.65,
+       34.29
+      ],
+      [
+       -117.65,
+       34.34
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -116.1816,
+     34.8567
+    ]
+   ],
+   "lon": -117.585,
+   "lat": 34.269,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KSGX.FF.W.0003.2027",
+   "event": "Flash Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS San Diego CA",
+   "areas": [
+    "Orange, CA",
+    "Riverside, CA",
+    "San Bernardino, CA"
+   ],
+   "counties": [
+    "06059",
+    "06065",
+    "06071"
+   ],
+   "sent": "2027-01-01T16:17:00Z",
+   "first_sent": "2027-01-01T16:17:00Z",
+   "onset": "2027-01-01T16:17:00Z",
+   "ends": "2027-01-01T19:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3379522d722a95f48ba602f391af0167a8d3d6a3.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -117.8,
+       33.55
+      ],
+      [
+       -117.78,
+       33.64
+      ],
+      [
+       -117.7,
+       33.79
+      ],
+      [
+       -117.66,
+       33.93
+      ],
+      [
+       -117.55,
+       34.18
+      ],
+      [
+       -117.43,
+       34.22
+      ],
+      [
+       -117.36,
+       34.16
+      ],
+      [
+       -117.54,
+       33.81
+      ],
+      [
+       -117.59,
+       33.74
+      ],
+      [
+       -117.56,
+       33.66
+      ],
+      [
+       -117.71,
+       33.48
+      ],
+      [
+       -117.75,
+       33.51
+      ],
+      [
+       -117.76,
+       33.51
+      ],
+      [
+       -117.77,
+       33.52
+      ],
+      [
+       -117.77,
+       33.53
+      ],
+      [
+       -117.78,
+       33.54
+      ],
+      [
+       -117.8,
+       33.55
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -117.7772,
+     33.6757
+    ],
+    [
+     -116.0022,
+     33.7298
+    ],
+    [
+     -116.1816,
+     34.8567
+    ]
+   ],
+   "lon": -117.665,
+   "lat": 33.725,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KLOX.FF.W.0011.2027",
    "event": "Flash Flood Warning",
    "severity": "Severe",
@@ -789,11 +1051,11 @@
    "counties": [
     "06037"
    ],
-   "sent": "2027-01-01T15:59:00Z",
+   "sent": "2027-01-01T16:31:00Z",
    "first_sent": "2027-01-01T15:59:00Z",
    "onset": "2027-01-01T15:59:00Z",
    "ends": "2027-01-01T19:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1f7aa4f80c04ac570fa4d3867c87c9c85b496465.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c48c2a29ec0e8135249915fd9840a23783c35e99.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
@@ -834,6 +1096,128 @@
    ],
    "lon": -117.717,
    "lat": 34.277,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KHNX.FF.W.0002.2027",
+   "event": "Flash Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS Hanford CA",
+   "areas": [
+    "Fresno, CA"
+   ],
+   "counties": [
+    "06019"
+   ],
+   "sent": "2027-01-01T16:32:00Z",
+   "first_sent": "2027-01-01T16:32:00Z",
+   "onset": "2027-01-01T16:32:00Z",
+   "ends": "2027-01-01T18:30:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.df7be59506615db8871292f3c7b701626757ec96.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -119.2,
+       36.89
+      ],
+      [
+       -119.2,
+       36.9
+      ],
+      [
+       -119.19,
+       36.9
+      ],
+      [
+       -119.19,
+       36.91
+      ],
+      [
+       -119.17,
+       36.93
+      ],
+      [
+       -119.16,
+       36.93
+      ],
+      [
+       -119.16,
+       36.94
+      ],
+      [
+       -119.14,
+       36.94
+      ],
+      [
+       -119.12,
+       36.9
+      ],
+      [
+       -119.09,
+       36.9
+      ],
+      [
+       -119.09,
+       36.89
+      ],
+      [
+       -119.05,
+       36.89
+      ],
+      [
+       -119.04,
+       36.87
+      ],
+      [
+       -119.05,
+       36.86
+      ],
+      [
+       -119.12,
+       36.86
+      ],
+      [
+       -119.15,
+       36.88
+      ],
+      [
+       -119.15,
+       36.89
+      ],
+      [
+       -119.18,
+       36.89
+      ],
+      [
+       -119.18,
+       36.88
+      ],
+      [
+       -119.22,
+       36.88
+      ],
+      [
+       -119.2,
+       36.89
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -119.655,
+     36.761
+    ]
+   ],
+   "lon": -119.145,
+   "lat": 36.896,
    "countries": [
     "US"
    ]
@@ -3035,74 +3419,6 @@
    ]
   },
   {
-   "id": "KCHS.FL.W.0004.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Charleston SC",
-   "areas": [
-    "Tattnall, GA",
-    "Toombs, GA"
-   ],
-   "counties": [
-    "13267",
-    "13279"
-   ],
-   "sent": "2027-01-01T14:18:00Z",
-   "first_sent": "2026-12-23T14:59:00Z",
-   "onset": "2026-12-24T11:33:00Z",
-   "ends": "2027-01-04T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2ea183e477993d045fa82f725d6ba695b22e8df8.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -82.17,
-       32.17
-      ],
-      [
-       -82.12,
-       32.05
-      ],
-      [
-       -82.07,
-       31.9
-      ],
-      [
-       -82.17,
-       31.92
-      ],
-      [
-       -82.25,
-       32.16
-      ],
-      [
-       -82.17,
-       32.17
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -82.0592,
-     32.0438
-    ],
-    [
-     -82.3306,
-     32.1178
-    ]
-   ],
-   "lon": -82.158,
-   "lat": 32.062,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KCHS.FL.W.0003.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -3176,6 +3492,74 @@
    ],
    "lon": -79.714,
    "lat": 33.357,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KCHS.FL.W.0004.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Charleston SC",
+   "areas": [
+    "Tattnall, GA",
+    "Toombs, GA"
+   ],
+   "counties": [
+    "13267",
+    "13279"
+   ],
+   "sent": "2027-01-01T14:18:00Z",
+   "first_sent": "2026-12-23T14:59:00Z",
+   "onset": "2026-12-24T11:33:00Z",
+   "ends": "2027-01-04T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2ea183e477993d045fa82f725d6ba695b22e8df8.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -82.17,
+       32.17
+      ],
+      [
+       -82.12,
+       32.05
+      ],
+      [
+       -82.07,
+       31.9
+      ],
+      [
+       -82.17,
+       31.92
+      ],
+      [
+       -82.25,
+       32.16
+      ],
+      [
+       -82.17,
+       32.17
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -82.0592,
+     32.0438
+    ],
+    [
+     -82.3306,
+     32.1178
+    ]
+   ],
+   "lon": -82.158,
+   "lat": 32.062,
    "countries": [
     "US"
    ]
@@ -4773,9 +5157,6 @@
     "Aguila Valley",
     "Northwest Valley",
     "Deer Valley",
-    "Joshua Tree NP West",
-    "Joshua Tree NP East",
-    "Chiriaco Summit",
     "Cave Creek/New River",
     "New River Mesa",
     "Rio Verde/Salt River",
@@ -4786,6 +5167,9 @@
     "Dripping Springs",
     "Globe/Miami",
     "Southeast Gila County",
+    "Joshua Tree NP West",
+    "Joshua Tree NP East",
+    "Chiriaco Summit",
     "Imperial County Southwest",
     "Salton Sea",
     "Chuckwalla Mountains",
@@ -5080,11 +5464,10 @@
    "certainty": "Possible",
    "sender": "NWS Las Vegas NV",
    "areas": [
-    "Western Clark and Southern Nye County",
     "Owens Valley South",
     "Owens Valley North",
+    "Western Clark and Southern Nye County",
     "Western Mojave Desert",
-    "Esmeralda and Central Nye County",
     "Northwest Plateau",
     "Lake Havasu and Fort Mohave",
     "Lake Mead - AZ side",
@@ -5103,6 +5486,7 @@
     "Southern Clark County",
     "Lake Mead - NV side",
     "Lake Mohave - NV side",
+    "Esmeralda and Central Nye County",
     "Death Valley National Park"
    ],
    "counties": [
@@ -5118,7 +5502,7 @@
    "first_sent": "2026-12-28T18:44:00Z",
    "onset": "2026-12-30T12:00:00Z",
    "ends": "2027-01-02T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8ac3f776ddb6a07d946e8b163258e575ab695c7d.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8ac3f776ddb6a07d946e8b163258e575ab695c7d.003.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -5677,6 +6061,62 @@
    ]
   },
   {
+   "id": "KMAF.HW.W.0001.2027",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Midland/Odessa TX",
+   "areas": [
+    "Eastern Culberson County",
+    "Davis Mountains",
+    "Guadalupe Mountains of Eddy County",
+    "Guadalupe Mountains Above 7000 Feet",
+    "Guadalupe and Delaware Mountains"
+   ],
+   "counties": [
+    "35015",
+    "48043",
+    "48109",
+    "48243",
+    "48377"
+   ],
+   "sent": "2027-01-01T16:26:00Z",
+   "first_sent": "2027-01-01T16:26:00Z",
+   "onset": "2027-01-02T16:00:00Z",
+   "ends": "2027-01-04T04:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.24f7db0f8bf51828869b5e63bac1bc1cfa23c98b.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -104.3064,
+     32.4578
+    ],
+    [
+     -103.2525,
+     29.809
+    ],
+    [
+     -104.5269,
+     31.4459
+    ],
+    [
+     -104.1919,
+     30.6254
+    ],
+    [
+     -104.2616,
+     30.0059
+    ]
+   ],
+   "lon": -104.108,
+   "lat": 30.869,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KLOX.HW.A.0009.2026",
    "event": "High Wind Watch",
    "severity": "Severe",
@@ -5814,63 +6254,177 @@
    ]
   },
   {
-   "id": "KMAF.HW.A.0021.2026",
+   "id": "KABQ.HW.A.0001.2027",
    "event": "High Wind Watch",
    "severity": "Severe",
    "urgency": "Future",
    "certainty": "Possible",
-   "sender": "NWS Midland/Odessa TX",
+   "sender": "NWS Albuquerque NM",
    "areas": [
-    "Eastern Culberson County",
-    "Davis Mountains",
-    "Davis Mountains Foothills",
-    "Guadalupe Mountains of Eddy County",
-    "Guadalupe Mountains Above 7000 Feet",
-    "Guadalupe and Delaware Mountains"
+    "East Slopes Sangre de Cristo Mountains",
+    "Central Highlands",
+    "South Central Mountains",
+    "Northeast Highlands",
+    "Guadalupe County",
+    "Eastern Lincoln County",
+    "Southwest Chaves County"
    ],
    "counties": [
-    "35015",
-    "48043",
-    "48109",
-    "48243",
-    "48377",
-    "48389"
+    "35005",
+    "35007",
+    "35019",
+    "35027",
+    "35033",
+    "35047",
+    "35049",
+    "35057"
    ],
-   "sent": "2027-01-01T12:22:00Z",
-   "first_sent": "2026-12-31T18:10:00Z",
-   "onset": "2027-01-02T15:00:00Z",
-   "ends": "2027-01-04T16:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f532d8840037d71a1a01a40c06b1075b07b6c919.002.1",
+   "sent": "2027-01-01T16:20:00Z",
+   "first_sent": "2027-01-01T16:20:00Z",
+   "onset": "2027-01-03T09:00:00Z",
+   "ends": "2027-01-04T01:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d9f2e3d2f1b8a53ab8fa5b9d80df150748ef14e0.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
     [
-     -104.3064,
-     32.4578
+     -104.4698,
+     33.3616
     ],
     [
-     -103.2525,
-     29.809
+     -104.6401,
+     36.613
     ],
     [
-     -104.5269,
-     31.4459
+     -104.7849,
+     34.8697
     ],
     [
-     -104.1919,
-     30.6254
+     -105.4498,
+     33.7408
     ],
     [
-     -104.2616,
-     30.0059
+     -104.9219,
+     35.9828
     ],
     [
-     -103.7127,
-     31.3084
+     -104.8035,
+     35.4769
+    ],
+    [
+     -105.964,
+     35.5145
+    ],
+    [
+     -105.8906,
+     34.555
     ]
    ],
-   "lon": -104.042,
-   "lat": 30.942,
+   "lon": -105.116,
+   "lat": 35.014,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KSGX.MA.W.0001.2027",
+   "event": "Special Marine Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Likely",
+   "sender": "NWS San Diego CA",
+   "areas": [
+    "Coastal Waters from San Mateo Point to the Mexican Border and out to 10 nm",
+    "Waters from San Mateo point to the Mexican Border Extending 10 to 60 nm out including San Clemente Island"
+   ],
+   "counties": [
+    "57740",
+    "57745"
+   ],
+   "sent": "2027-01-01T16:14:00Z",
+   "first_sent": "2027-01-01T16:14:00Z",
+   "onset": "2027-01-01T16:14:00Z",
+   "ends": "2027-01-01T18:15:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d785de68f504c314b79b6ceb17cd37431ec4309e.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -118.53,
+       32.89
+      ],
+      [
+       -118.51,
+       32.88
+      ],
+      [
+       -118.5,
+       32.85
+      ],
+      [
+       -118.43,
+       32.81
+      ],
+      [
+       -118.39,
+       32.82
+      ],
+      [
+       -118.35,
+       32.82
+      ],
+      [
+       -118.49,
+       32.93
+      ],
+      [
+       -118.32,
+       33.14
+      ],
+      [
+       -117.6,
+       33.39
+      ],
+      [
+       -117.74,
+       33.49
+      ],
+      [
+       -117.65,
+       33.52
+      ],
+      [
+       -117.52,
+       33.52
+      ],
+      [
+       -117.39,
+       33.44
+      ],
+      [
+       -117.51,
+       33.16
+      ],
+      [
+       -117.87,
+       32.55
+      ],
+      [
+       -118.55,
+       32.86
+      ],
+      [
+       -118.53,
+       32.89
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [],
+   "lon": -118.111,
+   "lat": 33.056,
    "countries": [
     "US"
    ]
@@ -7026,9 +7580,9 @@
     "Lower Kobuk Valley",
     "Baldwin Peninsula",
     "Northern Seward Peninsula",
+    "St Lawrence Island",
     "Shishmaref",
-    "Bering Strait Coast",
-    "St Lawrence Island"
+    "Bering Strait Coast"
    ],
    "counties": [
     "02180",
