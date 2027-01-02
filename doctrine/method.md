@@ -18,6 +18,12 @@ of people affected and changes no tier. Floods are left out: for floods GDACS pu
 in that field, not a model figure. GDACS advises against using its information for decisions without other sources.
 When the RSS feed cannot be read the events still stand without an estimate, and the lane's health line names it.
 
+## Times
+`data_as_of` is the source's own time for its latest statement, held to the time Elements read it (`published_at`),
+because a source can stamp a message later than the moment it was read. When that happens, the source's own stamp is in
+`measures.source_data_as_of`. It happens with US weather alerts and tsunami messages sent during a run, and with
+Bulgaria's weather warnings, which are dated 12:00 local time and published some hours earlier.
+
 ## Places
 Each event is drawn at the point its source gives; its country is the one that point falls in (offshore events have
 none). Cyclones, droughts and floods reach well beyond their point.

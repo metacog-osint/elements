@@ -669,6 +669,26 @@ def _not_after(when: str, limit: str) -> str:
         return when
 
 
+def hold_to_fetch(feats: list[dict]) -> None:
+    """Hold each item's data_as_of to the fetch that read it (published_at), and keep the source's own stamp in
+    measures.source_data_as_of. An item whose stamp is not ahead of the fetch is left as it is.
+
+    Some sources stamp a message after the moment it was read, and one such item fails the feed's lint, which stops
+    the deploy. Measured 14 to 27 Dec 2026: US weather alerts up to 10 minutes ahead (an alert sent while a run was
+    still reading its other sources), two tsunami messages 9 and 12 seconds ahead, and Bulgaria's warnings 2 hours
+    ahead, because its weather service dates each day's warnings 12:00 local time (+02:00, read correctly as 10:00
+    UTC) and publishes them some hours earlier. Times with day precision keep their midnight form."""
+    for x in feats:
+        p = x["properties"]
+        asof, read = p.get("data_as_of"), p.get("published_at")
+        if not asof or not read or p.get("data_as_of_precision"):
+            continue
+        held = _not_after(asof, read)
+        if held != asof:
+            p["data_as_of"] = held
+            p["measures"] = {**(p.get("measures") or {}), "source_data_as_of": asof}
+
+
 GDACS_GRACE_DAYS = 7
 
 
@@ -1058,11 +1078,13 @@ def build(d: dict, now: datetime | None = None, state: dict | None = None, since
                 p["measures"]["held_routine"] = held
         feats.append({"type": "Feature", "geometry": g, "properties": p})
 
+    hold_to_fetch(feats)
     subdivide(feats)
     rev21.finish(feats, state, since)
     if ended is not None:
         gone += _swx_ended(d, now)
     if ended is not None and gone:
+        hold_to_fetch(gone)
         subdivide(gone)
         rev21.finish(gone, state, since)
         ended.extend(gone)

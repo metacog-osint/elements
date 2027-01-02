@@ -69,7 +69,8 @@ def nws_first_sightings(records) -> dict:
         for x in history.read_days(HIST, day, day):
             if x.get("change") == "new" and want.get(x.get("id")) == x.get("at"):
                 p = (x.get("item") or {}).get("properties") or {}
-                out[x["id"].split(":", 2)[2]] = {"onset": (p.get("measures") or {}).get("onset"), "sent": p.get("data_as_of")}
+                m = p.get("measures") or {}   # source_data_as_of: NWS's own time, where the feed held it to the fetch
+                out[x["id"].split(":", 2)[2]] = {"onset": m.get("onset"), "sent": m.get("source_data_as_of") or p.get("data_as_of")}
     return out
 
 
