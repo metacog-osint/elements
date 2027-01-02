@@ -13,11 +13,11 @@
    "counties": [
     "02016"
    ],
-   "sent": "2027-01-01T17:58:00Z",
+   "sent": "2027-01-02T00:05:00Z",
    "first_sent": "2026-12-30T12:47:00Z",
    "onset": "2026-12-31T12:00:00Z",
-   "ends": "2027-01-02T01:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.680d685f5a4c91d06896213f24e2f9cc17d02241.001.1",
+   "ends": "2027-01-02T09:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d8019cf9d31da4bccfaeb41e17964a35a4ffe1f6.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -2429,6 +2429,74 @@
    ]
   },
   {
+   "id": "KCHS.FL.W.0004.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Charleston SC",
+   "areas": [
+    "Tattnall, GA",
+    "Toombs, GA"
+   ],
+   "counties": [
+    "13267",
+    "13279"
+   ],
+   "sent": "2027-01-01T14:18:00Z",
+   "first_sent": "2026-12-23T14:59:00Z",
+   "onset": "2026-12-24T11:33:00Z",
+   "ends": "2027-01-04T12:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2ea183e477993d045fa82f725d6ba695b22e8df8.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -82.17,
+       32.17
+      ],
+      [
+       -82.12,
+       32.05
+      ],
+      [
+       -82.07,
+       31.9
+      ],
+      [
+       -82.17,
+       31.92
+      ],
+      [
+       -82.25,
+       32.16
+      ],
+      [
+       -82.17,
+       32.17
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -82.0592,
+     32.0438
+    ],
+    [
+     -82.3306,
+     32.1178
+    ]
+   ],
+   "lon": -82.158,
+   "lat": 32.062,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KCHS.FL.W.0003.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -2502,74 +2570,6 @@
    ],
    "lon": -79.714,
    "lat": 33.357,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KCHS.FL.W.0004.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Charleston SC",
-   "areas": [
-    "Tattnall, GA",
-    "Toombs, GA"
-   ],
-   "counties": [
-    "13267",
-    "13279"
-   ],
-   "sent": "2027-01-01T14:18:00Z",
-   "first_sent": "2026-12-23T14:59:00Z",
-   "onset": "2026-12-24T11:33:00Z",
-   "ends": "2027-01-04T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2ea183e477993d045fa82f725d6ba695b22e8df8.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -82.17,
-       32.17
-      ],
-      [
-       -82.12,
-       32.05
-      ],
-      [
-       -82.07,
-       31.9
-      ],
-      [
-       -82.17,
-       31.92
-      ],
-      [
-       -82.25,
-       32.16
-      ],
-      [
-       -82.17,
-       32.17
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -82.0592,
-     32.0438
-    ],
-    [
-     -82.3306,
-     32.1178
-    ]
-   ],
-   "lon": -82.158,
-   "lat": 32.062,
    "countries": [
     "US"
    ]
@@ -5134,7 +5134,6 @@
    "certainty": "Possible",
    "sender": "NWS Hanford CA",
    "areas": [
-    "San Joaquin River Canyon",
     "West Side Mountains north of 198",
     "Los Banos - Dos Palos",
     "Merced - Madera - Mendota",
@@ -5166,7 +5165,8 @@
     "Frazier Mountain Communities",
     "Indian Wells Valley",
     "Mojave Desert Slopes",
-    "Mojave Desert"
+    "Mojave Desert",
+    "San Joaquin River Canyon"
    ],
    "counties": [
     "06019",
@@ -5181,7 +5181,7 @@
    "first_sent": "2026-12-27T17:27:00Z",
    "onset": "2026-12-30T00:00:00Z",
    "ends": "2027-01-02T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.59ed064b9a463daf766c7805d1f1516d887e0cd0.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.59ed064b9a463daf766c7805d1f1516d887e0cd0.001.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -5228,9 +5228,9 @@
    "certainty": "Possible",
    "sender": "NWS Las Vegas NV",
    "areas": [
+    "Esmeralda and Central Nye County",
     "Owens Valley South",
     "Owens Valley North",
-    "Esmeralda and Central Nye County",
     "Western Mojave Desert",
     "Death Valley National Park",
     "Western Clark and Southern Nye County",
@@ -5266,7 +5266,7 @@
    "first_sent": "2026-12-28T18:44:00Z",
    "onset": "2026-12-30T12:00:00Z",
    "ends": "2027-01-02T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.381ccfdc8f0d5a4676fc6ff33d6493417ac0f369.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.381ccfdc8f0d5a4676fc6ff33d6493417ac0f369.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -5666,11 +5666,11 @@
    "certainty": "Likely",
    "sender": "NWS Midland/Odessa TX",
    "areas": [
+    "Eastern Culberson County",
+    "Davis Mountains",
     "Guadalupe Mountains of Eddy County",
     "Guadalupe Mountains Above 7000 Feet",
-    "Guadalupe and Delaware Mountains",
-    "Eastern Culberson County",
-    "Davis Mountains"
+    "Guadalupe and Delaware Mountains"
    ],
    "counties": [
     "35015",
@@ -5683,7 +5683,7 @@
    "first_sent": "2027-01-01T16:26:00Z",
    "onset": "2027-01-02T16:00:00Z",
    "ends": "2027-01-04T04:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.24f7db0f8bf51828869b5e63bac1bc1cfa23c98b.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.24f7db0f8bf51828869b5e63bac1bc1cfa23c98b.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -7123,17 +7123,17 @@
    "certainty": "Possible",
    "sender": "NWS Sacramento CA",
    "areas": [
-    "Eastern Shasta County Mountains and Southern Cascades Above 3000 ft",
-    "Burney Basin",
     "Tehama County Coast Range Above 3000 ft",
     "Glenn and Colusa County Coast Range Above 3000 ft",
-    "Sierra Nevada of Sierra-Nevada-Placer Counties Above 5000 ft Including Interstate 80",
-    "Sierra Nevada of El Dorado-Amador-Northern Alpine Counties Above 5000 ft Including Highway 50",
-    "Sierra Nevada of Calaveras-Tuolumne-Southern Alpine Counties Above 5000 ft",
-    "Western Shasta County Mountains Above 3000 ft",
+    "Eastern Shasta County Mountains and Southern Cascades Above 3000 ft",
+    "Burney Basin",
     "Sierra Nevada of Yuba-Sierra-Nevada-Placer Counties Between 3000-5000 ft Including Interstate 80",
     "Sierra Nevada of El Dorado and Amador Counties Between 3000-5000 ft Including Highway 50",
     "Sierra Nevada of Calaveras and Tuolumne Counties Between 3000-5000 ft",
+    "Western Shasta County Mountains Above 3000 ft",
+    "Sierra Nevada of Sierra-Nevada-Placer Counties Above 5000 ft Including Interstate 80",
+    "Sierra Nevada of El Dorado-Amador-Northern Alpine Counties Above 5000 ft Including Highway 50",
+    "Sierra Nevada of Calaveras-Tuolumne-Southern Alpine Counties Above 5000 ft",
     "Lassen Volcanic National Park",
     "Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft"
    ],
@@ -7158,7 +7158,7 @@
    "first_sent": "2026-12-31T21:37:00Z",
    "onset": "2027-01-03T06:00:00Z",
    "ends": "2027-01-04T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6f51c5d4eded37c5f1bd09d7474015176a7130ad.005.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6f51c5d4eded37c5f1bd09d7474015176a7130ad.002.2",
    "geometry": null,
    "vtec": true,
    "points": [
