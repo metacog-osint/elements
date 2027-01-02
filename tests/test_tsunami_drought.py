@@ -106,6 +106,14 @@ class Tsunami(unittest.TestCase):
         fc2 = feed.build(d, datetime(2026, 11, 2, tzinfo=timezone.utc))
         self.assertFalse([f for f in fc2["features"] if ":tsunami:" in f["properties"]["id"]])
 
+    def test_a_message_stamped_seconds_after_the_fetch_is_held_to_the_fetch(self):
+        recs, _ = tsunami.collect([], NOW, tsunami_fetch(LIVE))
+        read = "2026-10-25T02:26:41Z"                                          # 12 s before NTWC's stamp
+        d = {k: {"records": [], "fetched_at": read} for k in ("usgs", "gdacs", "nhc", "cems")}
+        d["tsunami"] = {"records": recs, "fetched_at": read}
+        p = {f["properties"]["id"]: f["properties"] for f in feed.build(d, NOW)["features"]}["elements:tsunami:NTWC-20261025T020924Z"]
+        self.assertEqual((p["data_as_of"], p["measures"]["source_data_as_of"]), (read, "2026-10-25T02:26:53Z"))
+
     def test_warning_is_an_anomaly(self):
         live = dict(LIVE)
         live[NTWC_CAP] = cap("Tsunami Warning", "Extreme", "2026-10-25T02:26:53-00:00", "2026-10-25T02:09:24-00:00",

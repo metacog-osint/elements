@@ -191,6 +191,24 @@ class Feed(unittest.TestCase):
         self.assertEqual(by["elements:meteoalarm:fi:in-force"]["properties"]["title"],
                          "1 weather warning in force in Finland (1 yellow), most for marine hazard (MeteoAlarm)")
 
+    def test_warnings_dated_ahead_of_their_publication_are_held_to_the_fetch(self):
+        """Bulgaria's service dates a day's warnings 12:00 local time and publishes them hours earlier. Its offset is
+        read, so the stamp is right as written and only ahead of the fetch."""
+        body = {"warnings": [alert("2.49.0.0.100.0.BG.A", [info(
+            "en-GB", 3, "4; Fog", [{"areaDesc": "Sofia"}], onset="2026-11-06T00:00:01+02:00",
+            expires="2026-11-07T00:00:00+02:00", sender="NIMH")], sent="2026-11-05T22:58:00+02:00")]}
+        recs = meteoalarm.parse(body, "bulgaria", NOW)
+        self.assertEqual([r["sent"] for r in recs], ["2026-11-05T20:58:00Z"])
+        d = {k: {"records": [], "fetched_at": FETCHED} for k in ("usgs", "gdacs", "nhc", "cems")}
+        d["meteoalarm"] = {"records": recs, "fetched_at": FETCHED}
+        fc = feed.build(d, NOW)
+        self.assertEqual((fc["dropped"], len(fc["features"])), ([], 2))        # the warning and the country's count
+        regs = registers.ids(ROOT / "doctrine")
+        for f in fc["features"]:
+            p = f["properties"]
+            self.assertEqual((p["data_as_of"], p["measures"]["source_data_as_of"]), (FETCHED, "2026-11-05T20:58:00Z"))
+            self.assertEqual([m for _, _, m in contract.check(f, regs, rev="2.2") if "later than published_at" in m], [])
+
     def test_expired_by_build_time_are_left_out(self):
         fc = self.build(datetime(2026, 11, 6, 6, 0, tzinfo=timezone.utc))   # Germany's orange ended at 05:00Z
         ids = [f["properties"]["id"] for f in fc["features"]]
