@@ -123,134 +123,6 @@
    ]
   },
   {
-   "id": "KPSR.FF.W.0003.2027",
-   "event": "Flash Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Likely",
-   "sender": "NWS Phoenix AZ",
-   "areas": [
-    "La Paz, AZ",
-    "Yuma, AZ",
-    "Imperial, CA",
-    "Riverside, CA"
-   ],
-   "counties": [
-    "04012",
-    "04027",
-    "06025",
-    "06065"
-   ],
-   "sent": "2027-01-02T03:27:00Z",
-   "first_sent": "2027-01-02T03:27:00Z",
-   "onset": "2027-01-02T03:27:00Z",
-   "ends": "2027-01-02T07:30:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.18f1f358bc5651d818ab31fe55d8d61beaaf2fe6.001.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -114.75,
-       33.62
-      ],
-      [
-       -114.53,
-       33.93
-      ],
-      [
-       -114.25,
-       33.92
-      ],
-      [
-       -114.04,
-       33.86
-      ],
-      [
-       -114.01,
-       33.61
-      ],
-      [
-       -114.21,
-       33.23
-      ],
-      [
-       -114.37,
-       33.13
-      ],
-      [
-       -114.51,
-       33.05
-      ],
-      [
-       -114.67,
-       32.87
-      ],
-      [
-       -114.65,
-       32.91
-      ],
-      [
-       -114.64,
-       33.06
-      ],
-      [
-       -114.67,
-       33.03
-      ],
-      [
-       -114.7,
-       33.09
-      ],
-      [
-       -114.67,
-       33.25
-      ],
-      [
-       -114.67,
-       33.31
-      ],
-      [
-       -114.73,
-       33.4
-      ],
-      [
-       -114.7,
-       33.41
-      ],
-      [
-       -114.75,
-       33.62
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -114.0388,
-     33.7276
-    ],
-    [
-     -113.9109,
-     32.7739
-    ],
-    [
-     -115.3554,
-     33.0408
-    ],
-    [
-     -116.0022,
-     33.7298
-    ]
-   ],
-   "lon": -114.529,
-   "lat": 33.35,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KPSR.FF.W.0002.2027",
    "event": "Flash Flood Warning",
    "severity": "Severe",
@@ -1419,6 +1291,76 @@
    ]
   },
   {
+   "id": "KPHI.FL.W.0012.2026",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Mount Holly NJ",
+   "areas": [
+    "Essex, NJ",
+    "Morris, NJ",
+    "Passaic, NJ"
+   ],
+   "counties": [
+    "34013",
+    "34027",
+    "34031"
+   ],
+   "sent": "2027-01-02T02:04:00Z",
+   "first_sent": "2026-12-24T09:31:00Z",
+   "onset": "2026-12-25T09:00:00Z",
+   "ends": "2027-01-03T18:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.32d901dfd356555095ad9338292dec6dcae86ee0.002.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -74.3,
+       40.82
+      ],
+      [
+       -74.38,
+       40.81
+      ],
+      [
+       -74.35,
+       40.88
+      ],
+      [
+       -74.27,
+       40.88
+      ],
+      [
+       -74.3,
+       40.82
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -74.2463,
+     40.7874
+    ],
+    [
+     -74.5473,
+     40.8589
+    ],
+    [
+     -74.2994,
+     41.0367
+    ]
+   ],
+   "lon": -74.32,
+   "lat": 40.842,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KPHI.FL.W.0011.2026",
    "event": "Flood Warning",
    "severity": "Severe",
@@ -1492,76 +1434,6 @@
    ],
    "lon": -74.271,
    "lat": 40.903,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KPHI.FL.W.0012.2026",
-   "event": "Flood Warning",
-   "severity": "Severe",
-   "urgency": "Immediate",
-   "certainty": "Observed",
-   "sender": "NWS Mount Holly NJ",
-   "areas": [
-    "Essex, NJ",
-    "Morris, NJ",
-    "Passaic, NJ"
-   ],
-   "counties": [
-    "34013",
-    "34027",
-    "34031"
-   ],
-   "sent": "2027-01-02T02:04:00Z",
-   "first_sent": "2026-12-24T09:31:00Z",
-   "onset": "2026-12-25T09:00:00Z",
-   "ends": "2027-01-03T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.32d901dfd356555095ad9338292dec6dcae86ee0.002.1",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       -74.3,
-       40.82
-      ],
-      [
-       -74.38,
-       40.81
-      ],
-      [
-       -74.35,
-       40.88
-      ],
-      [
-       -74.27,
-       40.88
-      ],
-      [
-       -74.3,
-       40.82
-      ]
-     ]
-    ]
-   },
-   "vtec": true,
-   "points": [
-    [
-     -74.2463,
-     40.7874
-    ],
-    [
-     -74.5473,
-     40.8589
-    ],
-    [
-     -74.2994,
-     41.0367
-    ]
-   ],
-   "lon": -74.32,
-   "lat": 40.842,
    "countries": [
     "US"
    ]
@@ -4304,11 +4176,12 @@
    "certainty": "Possible",
    "sender": "NWS Las Vegas NV",
    "areas": [
+    "Esmeralda and Central Nye County",
     "Owens Valley South",
     "Owens Valley North",
-    "Esmeralda and Central Nye County",
     "Western Mojave Desert",
     "Death Valley National Park",
+    "Western Clark and Southern Nye County",
     "Northwest Plateau",
     "Lake Havasu and Fort Mohave",
     "Lake Mead - AZ side",
@@ -4326,8 +4199,7 @@
     "Las Vegas Valley",
     "Southern Clark County",
     "Lake Mead - NV side",
-    "Lake Mohave - NV side",
-    "Western Clark and Southern Nye County"
+    "Lake Mohave - NV side"
    ],
    "counties": [
     "04015",
@@ -4342,7 +4214,7 @@
    "first_sent": "2026-12-28T18:44:00Z",
    "onset": "2026-12-30T12:00:00Z",
    "ends": "2027-01-02T18:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.381ccfdc8f0d5a4676fc6ff33d6493417ac0f369.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.381ccfdc8f0d5a4676fc6ff33d6493417ac0f369.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -4562,33 +4434,6 @@
    ]
   },
   {
-   "id": "PAFC.UP.W.6413.2026",
-   "event": "Heavy Freezing Spray Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Anchorage AK",
-   "areas": [
-    "Bering Sea Offshore East of 171W"
-   ],
-   "counties": [
-    "58414"
-   ],
-   "sent": "2026-12-31T23:59:00Z",
-   "first_sent": "2026-12-31T23:59:00Z",
-   "onset": "2027-01-01T14:00:00Z",
-   "ends": "2027-01-02T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8433a3c620b6da2c33b6982d6f7b648d519b94fe.005.2",
-   "geometry": null,
-   "vtec": true,
-   "points": [],
-   "lon": null,
-   "lat": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "PAFC.UP.W.9544.2026",
    "event": "Heavy Freezing Spray Warning",
    "severity": "Severe",
@@ -4606,6 +4451,33 @@
    "onset": "2027-01-01T14:00:00Z",
    "ends": "2027-01-02T14:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.95946d4c1094d24ccb78058df42075dfa2b4c830.035.2",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "PAFC.UP.W.6413.2026",
+   "event": "Heavy Freezing Spray Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Anchorage AK",
+   "areas": [
+    "Bering Sea Offshore East of 171W"
+   ],
+   "counties": [
+    "58414"
+   ],
+   "sent": "2026-12-31T23:59:00Z",
+   "first_sent": "2026-12-31T23:59:00Z",
+   "onset": "2027-01-01T14:00:00Z",
+   "ends": "2027-01-02T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8433a3c620b6da2c33b6982d6f7b648d519b94fe.005.2",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -4751,66 +4623,6 @@
    ]
   },
   {
-   "id": "KTWC.HW.W.0002.2026",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Tucson AZ",
-   "areas": [
-    "Tohono O'odham Nation including Sells",
-    "Baboquivari Mountains including Kitt Peak",
-    "Upper Santa Cruz River and Altar Valleys including Nogales",
-    "Tucson Metro Area including Tucson/Green Valley/Marana/Vail",
-    "Dragoon/Mule/Huachuca and Santa Rita Mountains including Bisbee/Canelo Hills/Madera Canyon",
-    "Santa Catalina and Rincon Mountains including Mount Lemmon/Summerhaven",
-    "Upper San Pedro River Valley including Sierra Vista/Benson",
-    "Eastern Cochise County Below 5000 Feet including Douglas/Willcox",
-    "Chiricahua Mountains including Chiricahua National Monument"
-   ],
-   "counties": [
-    "04003",
-    "04009",
-    "04019",
-    "04021",
-    "04023"
-   ],
-   "sent": "2027-01-01T16:54:00Z",
-   "first_sent": "2026-12-31T18:47:00Z",
-   "onset": "2027-01-02T02:00:00Z",
-   "ends": "2027-01-02T14:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.971870382d48188ed19d79d6427989cfaf3879b9.004.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -109.7752,
-     31.8401
-    ],
-    [
-     -109.8783,
-     32.9318
-    ],
-    [
-     -111.7837,
-     32.128
-    ],
-    [
-     -111.3663,
-     32.9185
-    ],
-    [
-     -110.8452,
-     31.5257
-    ]
-   ],
-   "lon": -110.73,
-   "lat": 32.269,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "id": "KMFR.HW.W.0001.2027",
    "event": "High Wind Warning",
    "severity": "Severe",
@@ -4888,62 +4700,6 @@
    ],
    "lon": -118.697,
    "lat": 34.278,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KMAF.HW.W.0001.2027",
-   "event": "High Wind Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Midland/Odessa TX",
-   "areas": [
-    "Eastern Culberson County",
-    "Davis Mountains",
-    "Guadalupe Mountains of Eddy County",
-    "Guadalupe Mountains Above 7000 Feet",
-    "Guadalupe and Delaware Mountains"
-   ],
-   "counties": [
-    "35015",
-    "48043",
-    "48109",
-    "48243",
-    "48377"
-   ],
-   "sent": "2027-01-02T03:33:00Z",
-   "first_sent": "2027-01-01T16:26:00Z",
-   "onset": "2027-01-02T16:00:00Z",
-   "ends": "2027-01-04T04:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2980d115949f4c2c30bd4b72f68b23b298ddc9cd.002.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -104.3064,
-     32.4578
-    ],
-    [
-     -103.2525,
-     29.809
-    ],
-    [
-     -104.5269,
-     31.4459
-    ],
-    [
-     -104.1919,
-     30.6254
-    ],
-    [
-     -104.2616,
-     30.0059
-    ]
-   ],
-   "lon": -104.108,
-   "lat": 30.869,
    "countries": [
     "US"
    ]
@@ -5082,6 +4838,122 @@
    ],
    "lon": -113.344,
    "lat": 37.843,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KMAF.HW.W.0001.2027",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Midland/Odessa TX",
+   "areas": [
+    "Eastern Culberson County",
+    "Davis Mountains",
+    "Guadalupe Mountains of Eddy County",
+    "Guadalupe Mountains Above 7000 Feet",
+    "Guadalupe and Delaware Mountains"
+   ],
+   "counties": [
+    "35015",
+    "48043",
+    "48109",
+    "48243",
+    "48377"
+   ],
+   "sent": "2027-01-02T07:13:00Z",
+   "first_sent": "2027-01-01T16:26:00Z",
+   "onset": "2027-01-02T16:00:00Z",
+   "ends": "2027-01-04T04:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0a9557828eb20201dff880c467ed2fc0feab1ca4.002.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -104.3064,
+     32.4578
+    ],
+    [
+     -103.2525,
+     29.809
+    ],
+    [
+     -104.5269,
+     31.4459
+    ],
+    [
+     -104.1919,
+     30.6254
+    ],
+    [
+     -104.2616,
+     30.0059
+    ]
+   ],
+   "lon": -104.108,
+   "lat": 30.869,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KTWC.HW.W.0002.2026",
+   "event": "High Wind Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Tucson AZ",
+   "areas": [
+    "Upper San Pedro River Valley including Sierra Vista/Benson",
+    "Eastern Cochise County Below 5000 Feet including Douglas/Willcox",
+    "Chiricahua Mountains including Chiricahua National Monument",
+    "Tohono O'odham Nation including Sells",
+    "Baboquivari Mountains including Kitt Peak",
+    "Upper Santa Cruz River and Altar Valleys including Nogales",
+    "Tucson Metro Area including Tucson/Green Valley/Marana/Vail",
+    "Dragoon/Mule/Huachuca and Santa Rita Mountains including Bisbee/Canelo Hills/Madera Canyon",
+    "Santa Catalina and Rincon Mountains including Mount Lemmon/Summerhaven"
+   ],
+   "counties": [
+    "04003",
+    "04009",
+    "04019",
+    "04021",
+    "04023"
+   ],
+   "sent": "2027-01-02T07:17:00Z",
+   "first_sent": "2026-12-31T18:47:00Z",
+   "onset": "2027-01-02T02:00:00Z",
+   "ends": "2027-01-02T14:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c8a5ea3203c4e3aa1720d18b913d4e579ed7b10e.004.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -109.7752,
+     31.8401
+    ],
+    [
+     -109.8783,
+     32.9318
+    ],
+    [
+     -111.7837,
+     32.128
+    ],
+    [
+     -111.3663,
+     32.9185
+    ],
+    [
+     -110.8452,
+     31.5257
+    ]
+   ],
+   "lon": -110.73,
+   "lat": 32.269,
    "countries": [
     "US"
    ]
@@ -5375,9 +5247,9 @@
    "certainty": "Likely",
    "sender": "NWS Flagstaff AZ",
    "areas": [
-    "White Mountains",
     "Western Mogollon Rim",
     "Eastern Mogollon Rim",
+    "White Mountains",
     "Kaibab Plateau"
    ],
    "counties": [
@@ -5389,7 +5261,7 @@
    "first_sent": "2026-12-31T18:56:00Z",
    "onset": "2027-01-02T07:00:00Z",
    "ends": "2027-01-03T07:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0e8debb22917d0ebacc63e6c4761cf32bfdb5357.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0e8debb22917d0ebacc63e6c4761cf32bfdb5357.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -5766,13 +5638,13 @@
    "certainty": "Likely",
    "sender": "NWS Fairbanks AK",
    "areas": [
-    "Middle Yukon Valley",
     "Noatak Valley",
     "Kivalina and Red Dog Dock",
     "Lower Kobuk Valley",
     "Baldwin Peninsula",
     "Northern Seward Peninsula",
-    "Lower Yukon and Innoko Valleys"
+    "Lower Yukon and Innoko Valleys",
+    "Middle Yukon Valley"
    ],
    "counties": [
     "02188",
@@ -5782,7 +5654,7 @@
    "first_sent": "2027-01-01T13:09:00Z",
    "onset": "2027-01-01T18:00:00Z",
    "ends": "2027-01-04T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8c9e7265567c5d17cc67c275e4740904fbbc61ff.003.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8c9e7265567c5d17cc67c275e4740904fbbc61ff.004.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -6058,9 +5930,9 @@
    "certainty": "Likely",
    "sender": "NWS Las Vegas NV",
    "areas": [
+    "Eastern Sierra Slopes of Inyo County",
     "Sheep Range",
     "Spring Mountains-Red Rock Canyon",
-    "Eastern Sierra Slopes of Inyo County",
     "White Mountains of Inyo County",
     "Esmeralda and Central Nye County"
    ],
@@ -6075,7 +5947,7 @@
    "first_sent": "2026-12-28T18:20:00Z",
    "onset": "2026-12-30T12:00:00Z",
    "ends": "2027-01-03T00:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.039b3b5e5cb9569f7c5e203cd261aaef738b9bf6.005.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.039b3b5e5cb9569f7c5e203cd261aaef738b9bf6.002.1",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -6229,19 +6101,19 @@
    "certainty": "Possible",
    "sender": "NWS Sacramento CA",
    "areas": [
-    "Tehama County Coast Range Above 3000 ft",
-    "Glenn and Colusa County Coast Range Above 3000 ft",
     "Eastern Shasta County Mountains and Southern Cascades Above 3000 ft",
     "Burney Basin",
+    "Tehama County Coast Range Above 3000 ft",
+    "Glenn and Colusa County Coast Range Above 3000 ft",
     "Sierra Nevada of Sierra-Nevada-Placer Counties Above 5000 ft Including Interstate 80",
     "Sierra Nevada of El Dorado-Amador-Northern Alpine Counties Above 5000 ft Including Highway 50",
     "Sierra Nevada of Calaveras-Tuolumne-Southern Alpine Counties Above 5000 ft",
     "Sierra Nevada of Yuba-Sierra-Nevada-Placer Counties Between 3000-5000 ft Including Interstate 80",
     "Sierra Nevada of El Dorado and Amador Counties Between 3000-5000 ft Including Highway 50",
     "Sierra Nevada of Calaveras and Tuolumne Counties Between 3000-5000 ft",
-    "Western Shasta County Mountains Above 3000 ft",
     "Lassen Volcanic National Park",
-    "Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft"
+    "Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft",
+    "Western Shasta County Mountains Above 3000 ft"
    ],
    "counties": [
     "06003",
@@ -6264,7 +6136,7 @@
    "first_sent": "2026-12-31T21:37:00Z",
    "onset": "2027-01-03T06:00:00Z",
    "ends": "2027-01-04T06:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6f51c5d4eded37c5f1bd09d7474015176a7130ad.002.2",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6f51c5d4eded37c5f1bd09d7474015176a7130ad.005.2",
    "geometry": null,
    "vtec": true,
    "points": [
@@ -6467,17 +6339,17 @@
    "certainty": "Possible",
    "sender": "NWS Hanford CA",
    "areas": [
-    "Mariposa-Madera Lower Sierra",
-    "Fresno-Tulare Lower Sierra",
-    "Yosemite Valley",
-    "San Joaquin River Canyon",
     "Yosemite NP outside of the valley",
     "Upper San Joaquin River",
     "Kaiser to Rodgers Ridge",
     "Kings Canyon NP",
     "Grant Grove Area",
     "Sequoia NP",
-    "South End of the Upper Sierra"
+    "South End of the Upper Sierra",
+    "Mariposa-Madera Lower Sierra",
+    "Fresno-Tulare Lower Sierra",
+    "Yosemite Valley",
+    "San Joaquin River Canyon"
    ],
    "counties": [
     "06019",
@@ -6491,7 +6363,7 @@
    "first_sent": "2027-01-01T22:25:00Z",
    "onset": "2027-01-03T12:00:00Z",
    "ends": "2027-01-04T12:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2a984225797103cdde3adad11cb1f56eccc2a2be.002.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2a984225797103cdde3adad11cb1f56eccc2a2be.001.2",
    "geometry": null,
    "vtec": true,
    "points": [
