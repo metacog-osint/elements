@@ -82,8 +82,8 @@ Oct to 14 Nov 2026 the log was rebuilt from this repository's git history of `da
 limits in `history/README.md`).
 
 Elements publishes measurements of what an authority said, and two flags that are its own statistics from those
-figures: a US reactor unit newly at 0% power where that is rare for it, and a country with far more fire detections
-than is usual for it. Every item is in The Intelligence Company's feed contract
+figures. One marks a US reactor unit newly at 0% power where that is rare for it. The other marks a country with far
+more fire detections than is usual for it. Every item is in The Intelligence Company's feed contract
 v2 (`tic-feed/2`), and passes the doctrine kit's tradecraft linter before it is published. Method:
 `doctrine/method.md`.
 

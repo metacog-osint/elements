@@ -9,9 +9,9 @@ and daily reactor status. It states them in the terms of The Intelligence Compan
 Every item is a measurement of what an authority said (kind observation), and an alert carries that authority's own
 ladder (`pager:*`, `gdacs:*`, `cems:*`). An alert above the bottom rung is an anomaly.
 
-Two kinds of item are an anomaly by Elements' own statistics, worked out from the authority's figures. They are a US
-reactor unit newly reported at 0% power where that is rare for it (see "Tiers for status"), and a country with far more
-fire detections than is usual for it (see "Fire and heat detections"). No authority gave either of them an alert level,
+Two kinds of item are an anomaly by Elements' own statistics, worked out from the authority's figures. One is a US
+reactor unit newly reported at 0% power where that is rare for it (see "Tiers for status"). The other is a country with
+far more fire detections than is usual for it (see "Fire and heat detections"). No authority gave either of them an alert level,
 and neither rates a hazard. The page shows them after the issuers' alerts and
 counts them separately.
 
