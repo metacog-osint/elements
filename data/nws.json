@@ -3685,6 +3685,116 @@
    ]
   },
   {
+   "id": "KPSR.FA.W.0001.2027",
+   "event": "Flood Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Phoenix AZ",
+   "areas": [
+    "Maricopa, AZ"
+   ],
+   "counties": [
+    "04013"
+   ],
+   "sent": "2027-01-02T09:21:00Z",
+   "first_sent": "2027-01-02T09:21:00Z",
+   "onset": "2027-01-02T09:21:00Z",
+   "ends": "2027-01-03T19:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c711b8c920054d67041bec42731966703582aa16.001.1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -111.69,
+       33.51
+      ],
+      [
+       -111.73,
+       33.49
+      ],
+      [
+       -111.8,
+       33.48
+      ],
+      [
+       -111.86,
+       33.45
+      ],
+      [
+       -111.87,
+       33.44
+      ],
+      [
+       -111.89,
+       33.43
+      ],
+      [
+       -111.91,
+       33.43
+      ],
+      [
+       -111.91,
+       33.44
+      ],
+      [
+       -111.89,
+       33.44
+      ],
+      [
+       -111.86,
+       33.46
+      ],
+      [
+       -111.84,
+       33.47
+      ],
+      [
+       -111.81,
+       33.49
+      ],
+      [
+       -111.8,
+       33.5
+      ],
+      [
+       -111.78,
+       33.5
+      ],
+      [
+       -111.75,
+       33.49
+      ],
+      [
+       -111.7,
+       33.52
+      ],
+      [
+       -111.69,
+       33.52
+      ],
+      [
+       -111.69,
+       33.51
+      ]
+     ]
+    ]
+   },
+   "vtec": true,
+   "points": [
+    [
+     -112.4989,
+     33.3452
+    ]
+   ],
+   "lon": -111.804,
+   "lat": 33.476,
+   "countries": [
+    "US"
+   ]
+  },
+  {
    "id": "KLOX.FA.A.0006.2026",
    "event": "Flood Watch",
    "severity": "Severe",
@@ -4884,11 +4994,11 @@
    "counties": [
     "57655"
    ],
-   "sent": "2027-01-02T08:58:00Z",
+   "sent": "2027-01-02T09:35:00Z",
    "first_sent": "2027-01-02T08:58:00Z",
    "onset": "2027-01-02T08:58:00Z",
    "ends": "2027-01-02T09:45:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.25b898eeb435be76ade78660d933736ad301ace2.001.1",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bc4711adc4780136abb49c4d30d5deb8fd1507f4.001.1",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
@@ -4906,12 +5016,12 @@
        33.29
       ],
       [
-       -118.12,
-       33.41
+       -118.04,
+       33.37
       ],
       [
-       -118.04,
-       33.51
+       -117.95,
+       33.47
       ],
       [
        -117.64,
@@ -4926,8 +5036,8 @@
    },
    "vtec": true,
    "points": [],
-   "lon": -117.837,
-   "lat": 33.374,
+   "lon": -117.813,
+   "lat": 33.363,
    "countries": [
     "US"
    ]
@@ -4956,6 +5066,35 @@
    "onset": "2027-01-02T21:00:00Z",
    "ends": "2027-01-03T09:00:00Z",
    "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8d55324fb8c7fe8cad28856d2267031fbfbcfa71.001.3",
+   "geometry": null,
+   "vtec": true,
+   "points": [],
+   "lon": null,
+   "lat": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KPQR.SR.W.0001.2027",
+   "event": "Storm Warning",
+   "severity": "Severe",
+   "urgency": "Immediate",
+   "certainty": "Observed",
+   "sender": "NWS Portland OR",
+   "areas": [
+    "Waters from Cape Falcon to Cape Foulweather OR from 10 to 60 nm",
+    "Waters from Cape Foulweather to Florence OR from 10 to 60 nm"
+   ],
+   "counties": [
+    "57272",
+    "57273"
+   ],
+   "sent": "2027-01-02T09:34:00Z",
+   "first_sent": "2027-01-02T09:34:00Z",
+   "onset": "2027-01-03T00:00:00Z",
+   "ends": "2027-01-03T06:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.761930bdb5566f0d4e39a8e3acf20577619f12c0.001.4",
    "geometry": null,
    "vtec": true,
    "points": [],
@@ -4999,51 +5138,6 @@
    ],
    "lon": -118.697,
    "lat": 34.278,
-   "countries": [
-    "US"
-   ]
-  },
-  {
-   "id": "KFGZ.WS.W.0003.2026",
-   "event": "Winter Storm Warning",
-   "severity": "Severe",
-   "urgency": "Expected",
-   "certainty": "Likely",
-   "sender": "NWS Flagstaff AZ",
-   "areas": [
-    "White Mountains",
-    "Western Mogollon Rim",
-    "Eastern Mogollon Rim",
-    "Kaibab Plateau"
-   ],
-   "counties": [
-    "04001",
-    "04005",
-    "04017"
-   ],
-   "sent": "2027-01-01T18:19:00Z",
-   "first_sent": "2026-12-31T18:56:00Z",
-   "onset": "2027-01-02T07:00:00Z",
-   "ends": "2027-01-03T07:00:00Z",
-   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0e8debb22917d0ebacc63e6c4761cf32bfdb5357.003.1",
-   "geometry": null,
-   "vtec": true,
-   "points": [
-    [
-     -109.4902,
-     35.3851
-    ],
-    [
-     -111.7737,
-     35.8297
-    ],
-    [
-     -110.321,
-     35.3908
-    ]
-   ],
-   "lon": -110.528,
-   "lat": 35.535,
    "countries": [
     "US"
    ]
@@ -5602,6 +5696,51 @@
    ],
    "lon": -116.006,
    "lat": 39.681,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "KFGZ.WS.W.0003.2026",
+   "event": "Winter Storm Warning",
+   "severity": "Severe",
+   "urgency": "Expected",
+   "certainty": "Likely",
+   "sender": "NWS Flagstaff AZ",
+   "areas": [
+    "Kaibab Plateau",
+    "Western Mogollon Rim",
+    "Eastern Mogollon Rim",
+    "White Mountains"
+   ],
+   "counties": [
+    "04001",
+    "04005",
+    "04017"
+   ],
+   "sent": "2027-01-02T09:28:00Z",
+   "first_sent": "2026-12-31T18:56:00Z",
+   "onset": "2027-01-02T07:00:00Z",
+   "ends": "2027-01-03T07:00:00Z",
+   "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4f9315129602200ed923a97bdb7c2040d4883a2c.001.1",
+   "geometry": null,
+   "vtec": true,
+   "points": [
+    [
+     -109.4902,
+     35.3851
+    ],
+    [
+     -111.7737,
+     35.8297
+    ],
+    [
+     -110.321,
+     35.3908
+    ]
+   ],
+   "lon": -110.528,
+   "lat": 35.535,
    "countries": [
     "US"
    ]
