@@ -124,7 +124,7 @@ def first_onset(msgs: list, carried: str | None) -> str | None:
 def parse_nws(doc: dict, prior: list | None = None) -> list[dict]:
     """prior: the records of the run before, which carry each event's earliest onset and first sent time forward."""
     was = {r.get("id"): r for r in prior or [] if isinstance(r, dict)}
-    events, msgs = {}, {}
+    events, msgs, named = {}, {}, {}
     for f in doc.get("features", []):
         p = f.get("properties") or {}
         if p.get("severity") not in KEEP:
@@ -149,6 +149,12 @@ def parse_nws(doc: dict, prior: list | None = None) -> list[dict]:
                                "url": p.get("@id"), "geometry": None, "vtec": bool(vt)}
         e["first_sent"] = min([t for t in [e["first_sent"], sent, *_ref_sents(p)] if t], default=None)
         e["areas"] += [a.strip() for a in (p.get("areaDesc") or "").split(";") if a.strip() and a.strip() not in e["areas"]]
+        # NWS lists its zone codes in the order of its area names, so the codes say which states a name is in.
+        listed = [a.strip() for a in (p.get("areaDesc") or "").split(";")]
+        codes = (p.get("geocode") or {}).get("UGC") or []
+        if len(listed) == len(codes):
+            for name, code in zip(listed, codes):
+                named.setdefault(key, {}).setdefault(name, set()).add(str(code)[:2])
         e["counties"] = sorted(set(e["counties"]) | set(geoids))
         e["sent"] = max(e["sent"] or "", sent or "") or None
         e["ends"] = max(e["ends"] or "", _utc(p.get("ends") or p.get("expires")) or "") or None
@@ -159,6 +165,9 @@ def parse_nws(doc: dict, prior: list | None = None) -> list[dict]:
     table = counties()
     for e in events.values():
         e["onset"] = first_onset(msgs[e["id"]], (was.get(e["id"]) or {}).get("onset"))
+        twice = {n: sorted(s) for n, s in sorted(named.get(e["id"], {}).items()) if len(s) > 1}
+        if twice:   # one name in two states (Kent in Delaware and in Maryland): kept only for such names
+            e["area_states"] = twice
         pts = [[table[g][1], table[g][0]] for g in e["counties"] if g in table]
         e["points"] = pts
         e["lon"], e["lat"] = _centre(e["geometry"], pts)

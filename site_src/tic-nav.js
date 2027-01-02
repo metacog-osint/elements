@@ -1,4 +1,4 @@
-/*! tic-nav.js v2.8 · The Intelligence Company house bar: a link home and a Programs menu · canonical copy:
+/*! tic-nav.js v2.9 · The Intelligence Company house bar: a link home and a Programs menu · canonical copy:
  *  the hub's site/shared/tic-nav.js (copy into each site with tic-nav.css; keep the version line).
  *  SPDX-License-Identifier: MIT. Copyright (c) 2026 The Intelligence Company. MIT in every repository it is
  *  copied into, whatever that repository's own licence.
@@ -27,6 +27,9 @@
  *    TicNav.minimized()      true when the bar is minimized
  *    TicNav.minimize(bool)   minimizes (true) or restores (false) it, and remembers the choice
  *  v1.13 (15 Nov 2026): Wake (shipping through maritime chokepoints, beta) in the Programs menu.
+ *
+ *  v2.9 (30 Dec 2026): Wake's line names the 90 days before only, because its other comparison is not always with
+ *  the same weeks a year earlier.
  *
  *  v2.8 (30 Dec 2026): the lines for Verdict, Watchfloor, Undertow, Orbit, Launch and Wake say what each one publishes
  *  today. Watchfloor's topic reads "conflict news".
@@ -149,7 +152,7 @@
     { id: "wake", name: "Wake", href: "https://wake.theintelligence.company", status: "beta", group: "layers", layer: "land",
       label: "Land and maritime · shipping chokepoints",
       short: "Ships crossing the world's maritime chokepoints, week by week, against their own normal.",
-      long: "Vessel transits through 28 maritime chokepoints, from Hormuz and Bab el-Mandeb to Malacca and Panama: IMF PortWatch's daily counts by ship type, as weekly means compared with the 90 days before and the same weeks a year earlier. The PortWatch counts are read by hand, and each gives the week it covers. Every six hours Wake also reads ships' AIS signals for gaps near Baltic cables and pipelines. Measurements only." }
+      long: "Vessel transits through 28 maritime chokepoints, from Hormuz and Bab el-Mandeb to Malacca and Panama: IMF PortWatch's daily counts by ship type, as weekly means compared with the 90 days before. The PortWatch counts are read by hand, and each gives the week it covers. Every six hours Wake also reads ships' AIS signals for gaps near Baltic cables and pipelines. Measurements only." }
   ];
   var STATUS = { live: "Live", beta: "Beta", invite: "Invite only" };
   // v2.0: one heading per layer, in the hub drawing's order (oe/oe.js LAYERS).
@@ -431,7 +434,7 @@
   }
 
   window.TicNav = {
-    version: "2.8", programs: PROGRAMS.slice(), mount: mount,
+    version: "2.9", programs: PROGRAMS.slice(), mount: mount,
     minimized: function () { return document.documentElement.classList.contains("tic-house-minimized"); },
     minimize: function (min) { if (setMini) setMini(min !== false, true); }
   };

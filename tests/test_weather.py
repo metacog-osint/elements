@@ -133,9 +133,38 @@ class Feed(unittest.TestCase):
         self.assertEqual((p["data_as_of"], p["measures"]), ("2026-11-02T00:00:00Z", {}))
 
     def test_long_area_lists_are_cut(self):
-        self.assertEqual(feed._area_text(["A"] * 3), "A; A; A")
+        self.assertEqual(feed._area_text(["A", "B", "C"]), "A; B; C")
         long = feed._area_text([f"Zone number {i}" for i in range(20)])
         self.assertTrue(long.endswith("more areas") and len(long) <= 90, long)
+
+    def test_a_long_first_name_is_cut_at_a_word(self):
+        # A title of 28 Dec 2026 read "... Counties Above 5000 ft Includi and 2 more areas".
+        first = "Western Plumas and Southern Lassen and Eastern Sierra Counties Above 5000 ft Including Lassen Park"
+        t = feed._area_text([first, "Mono", "Northern Trinity"])
+        self.assertEqual(t, "Western Plumas and Southern Lassen and Eastern Sierra Counties Above… and 2 more areas")
+        self.assertEqual(feed._area_text([first]), "Western Plumas and Southern Lassen and Eastern Sierra Counties Above…")
+        two = feed._area_text([first, "Mono"])
+        self.assertTrue(two.endswith("… and 1 more area"), two)
+
+    def test_a_repeated_area_appears_once(self):
+        tahoe = "Greater Lake Tahoe Area"
+        self.assertEqual(feed._area_text([tahoe, tahoe, "Mono"]), "Greater Lake Tahoe Area; Mono")
+        # Two NWS zones carry the name, one in California and one in Nevada; Kent is a county in Delaware and another
+        # in Maryland. Each name is given once, with its states.
+        w = alert("Winter Storm Warning", "Severe", f"Mono; {tahoe}; {tahoe}", ["006051", "032005"],
+                  "/O.NEW.KREV.WS.W.0001.261101T0000Z-261102T0000Z/", aid="ws")
+        w["properties"]["geocode"]["UGC"] = ["CAZ073", "CAZ072", "NVZ002"]
+        rec = weather.parse_nws({"type": "FeatureCollection", "features": [w]})
+        self.assertEqual(rec[0]["areas"], ["Mono", tahoe, tahoe])                  # the source's own list is kept
+        self.assertEqual(rec[0]["area_states"], {tahoe: ["CA", "NV"]})
+        d = {k: {"records": [], "fetched_at": FETCHED} for k in ("usgs", "gdacs", "nhc", "cems")}
+        d["nws"] = {"records": rec, "fetched_at": FETCHED}
+        p = feed.build(d, NOW)["features"][0]["properties"]
+        self.assertEqual(p["title"], "Winter Storm Warning for Mono; Greater Lake Tahoe Area (CA, NV) (NWS Honolulu HI)")
+        kent = ["New Castle", "Kent", "Inland Sussex", "Delaware Beaches", "Kent", "Queen Anne's", "Talbot", "Caroline"]
+        self.assertEqual(feed._area_text(kent, states={"Kent": ["DE", "MD"]}),
+                         "New Castle; Kent (DE, MD); Inland Sussex; Delaware Beaches and 3 more areas")
+        self.assertNotIn("area_states", weather.parse_nws(NWS)[0])                 # only for a name in two states
 
 
 def msg(aid, vtec, sent, onset, refs=(), event="High Wind Warning"):

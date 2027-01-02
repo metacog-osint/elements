@@ -57,7 +57,8 @@ Elements collects natural-hazard alerts every hour, straight from the authoritie
 - NRC reports are the licensees' own, published by the NRC unevaluated (graded B2). An event at Unusual Event or above
   is an anomaly for 72 hours from its notification, unless retracted; Non Emergency reports are routine. A reactor
   reported at 0% after 20% or more the day before is a shutdown, an anomaly while it holds within 72 hours on a unit
-  that rarely does it (its own last 30 days). Elements gives the NRC's numbers and never a cause.
+  that rarely does it (its own last 30 days). That flag is Elements' own statistic: the NRC gives no alert level for a
+  reactor's power. Elements gives the NRC's numbers and never a cause.
 - Space weather storms come from one file that Noisefloor publishes for every program; a level is NOAA's own, and
   Elements computes none. A file more than 3 hours old is no reading, never a quiet one. Each storm is drawn only
   as far as NOAA's words place it (`doctrine/method.md`, Space weather storms).
@@ -80,7 +81,9 @@ the items open now. The format (`tic-history/1`) is written for the doctrine kit
 Oct to 14 Nov 2026 the log was rebuilt from this repository's git history of `data/` (`tools/history_backfill.py`;
 limits in `history/README.md`).
 
-Everything Elements publishes is a measurement of what an authority said, in The Intelligence Company's feed contract
+Elements publishes measurements of what an authority said, and two flags that are its own statistics from those
+figures. One marks a US reactor unit newly at 0% power where that is rare for it. The other marks a country with far
+more fire detections than is usual for it. Every item is in The Intelligence Company's feed contract
 v2 (`tic-feed/2`), and passes the doctrine kit's tradecraft linter before it is published. Method:
 `doctrine/method.md`.
 
