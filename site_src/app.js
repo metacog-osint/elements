@@ -48,7 +48,7 @@
     meteoalarm: "MeteoAlarm", "nifc-wfigs": "NIFC", "nrc-events": "NRC event notifications",
     "nrc-reactor-status": "NRC reactor status" };
   var ALERT_LANES = ["usgs-earthquakes", "gdacs", "usgs-volcanoes", "nws-alerts", "spc-outlook", "noaa-tsunami",
-    "meteoalarm", "nrc-events", "nrc-reactor-status"];
+    "meteoalarm", "nrc-events"];
   var kit = null, feedHealth = {};  // set when the data has loaded
   function checked(ids, what) {
     var lanes = {};
@@ -145,12 +145,12 @@
       note.textContent = "Area: everywhere. Choose one with the Area button at the top to dim hazards elsewhere.";
       return;
     }
-    var n = { alert: 0, quake: 0, weather: 0, volcano: 0, fire: 0, cells: 0, other: 0 };
+    var n = { alert: 0, reactor: 0, quake: 0, weather: 0, volcano: 0, fire: 0, cells: 0, other: 0 };
     feats.forEach(function (f) {
       var p = f.properties, ln = lane(f);
       if (ln === "firms" || ln === "usdm" || /:in-force$/.test(p.id) || p.id === "elements:nrc-reactor:us"
         || !inArea({ subdivisions: subsOf(p), countries: p.countries, geometry: f.geometry })) return;
-      if (p.tier === "anomaly") n.alert += 1;
+      if (p.tier === "anomaly") n[ln === "nrc-reactor" ? "reactor" : "alert"] += 1;
       if (ln === "usgs" || ln === "emsc") n.quake += 1;
       else if (ln === "nws" || ln === "spc" || ln === "meteoalarm") n.weather += 1;
       else if (ln === "usgs-volcano") n.volcano += 1;
@@ -160,13 +160,23 @@
     if (layers.firms) leaves(layers.firms, function (l) { if (inArea(itemOf(l))) n.cells += 1; });
     function part(c, one, many) { return c + " " + (c === 1 ? one : many); }
     note.textContent = "Your area: " + A.label() + ". In it: " + part(n.alert, "alert above the bottom rung", "alerts above the bottom rung") +
+      (n.reactor ? ", " + part(n.reactor, "rare reactor shutdown", "rare reactor shutdowns") + " (Elements’ own flag)" : "") +
       ", " + part(n.quake, "earthquake", "earthquakes") + ", " + part(n.weather, "weather warning or outlook", "weather warnings or outlooks") +
       ", " + part(n.volcano, "volcano above Normal", "volcanoes above Normal") + ", " + part(n.fire, "wildfire", "wildfires") +
       ", " + part(n.other, "other hazard", "other hazards") + " and " + part(n.cells, "fire-detection cell", "fire-detection cells") +
       ". The rest are dimmed.";
   }
 
-  function areaList(a) { return a.length > 3 ? a.slice(0, 3).join("; ") + " and " + (a.length - 3) + " more" : a.join("; "); }
+  // AREAS-BEGIN (tests/test_lead.py runs this block under node)
+  // Up to three area names, each once. A name that stands for an area in each of two states (Kent in Delaware and in
+  // Maryland) is given with them, and the count of the rest is of the source's own list, as in the titles.
+  function areaList(a, states) {
+    var names = a.filter(function (x, i) { return a.indexOf(x) === i; }), shown = names.slice(0, 3);
+    var more = a.filter(function (x) { return shown.indexOf(x) < 0; }).length;
+    return shown.map(function (x) { var s = (states || {})[x]; return s ? x + " (" + s.join(", ") + ")" : x; }).join("; ")
+      + (more ? " and " + more + " more" : "");
+  }
+  // AREAS-END
 
   function draw(world, feats, fires, drought, euwx, nifcAll, reactors) {
     // Land goes in its own pane below the overlays: Leaflet stacks any SVG above any canvas in a pane, and the fire
@@ -499,13 +509,19 @@
     return ry - rx || (slowOnset(x) ? 1 : 0) - (slowOnset(y) ? 1 : 0)
       || (y.data_as_of || "").localeCompare(x.data_as_of || "") || String(x.id).localeCompare(String(y.id));
   }
+  // A rare reactor shutdown is Elements' own flag: it has no rung on an issuer's scale, so it is never counted with the
+  // alerts and always follows them.
+  function ownFlag(p) { return /^elements:nrc-reactor:/.test(p.id || ""); }
+  function splitFlags(ps) {
+    return { alerts: ps.filter(function (p) { return !ownFlag(p); }), flags: ps.filter(ownFlag) };
+  }
   // LEAD-END
   function topLine(p, src) {
     var t = p.title.replace(/^GDACS \w+ alert: /, ""), via = src.split(" via ");
     if (via.length > 1 && t.indexOf(via[0]) >= 0) return t + ", via " + via[1];
     return t + ", " + src;
   }
-  function shell(hot, by, fires, health, alertOf) {
+  function shell(hot, flags, by, fires, health, alertOf) {
     var box = document.getElementById("reading");
     var n = { red: 0, orange: 0, yellow: 0 };
     hot.forEach(function (p) { var c = alertOf(p)[0]; if (c in n) n[c] += 1; });
@@ -519,13 +535,18 @@
     } else {
       kids.push.apply(kids, Array.from(emptyFor(ALERT_LANES, "alerts above the bottom rung of their issuer\u2019s own scale").childNodes));
     }
+    if (flags.length) {
+      kids.push(" Elements\u2019 own statistics also flag ", h("b", null, [num(flags.length)]), " US reactor " + (flags.length === 1
+        ? "unit, newly at 0% power where that is rare for it." : "units, newly at 0% power where that is rare for them."));
+    }
     box.replaceChildren.apply(box, kids);
     var srcs = Object.keys(health || {}), up = srcs.filter(function (k) { var s = health[k] || {}; return s.last_ok && !(s.failures > 0); });
-    var tiles = [["Alerts above the bottom rung", count(hot.length, ALERT_LANES, "alerts above the bottom rung", num)],
+    var tiles = [["Alerts above the bottom rung", count(hot.length, ALERT_LANES, "alerts above the bottom rung", num)]].concat(flags.length
+        ? [["Rare US reactor shutdowns (Elements\u2019 own flag)", num(flags.length)]] : [], [
       ["Earthquakes M4.5+, past 7 days (USGS)", count(by.usgs.length, ["usgs-earthquakes"], "earthquakes", num)],
       ["Fire detections, past 24 hours (FIRMS)", fires && fires.detections !== undefined
         ? count(fires.detections, ["nasa-firms"], "fire detections", num) : "\u2014"],
-      ["Sources reporting", num(up.length) + " of " + num(srcs.length)]];
+      ["Sources reporting", num(up.length) + " of " + num(srcs.length)]]);
     document.getElementById("tiles").replaceChildren.apply(document.getElementById("tiles"), tiles.map(function (t) {
       return h("div", { "class": "tile" }, [h("span", { "class": "k" }, [t[0]]), h("span", { "class": "v" }, [t[1]])]); }));
   }
@@ -551,25 +572,28 @@
       if (ln === "tsunami") return [p.measures.level === "warning" ? "red" : "orange", "NOAA tsunami centre"];
       if (ln === "meteoalarm") return [p.measures.awareness_level, (p.measures.issuer || "National weather service") + " via MeteoAlarm"];
       if (ln === "nrc-event") return [nrcColour(p.measures.emergency_level), "NRC event notification"];
-      if (ln === "nrc-reactor") return ["yellow", "NRC daily reactor status"];
+      if (ln === "nrc-reactor") return ["none", "Elements\u2019 own flag, a statistic from the NRC\u2019s daily reactor status"];
       var st = (p.response_stage || ":").split(":");
       return [st[1], st[0] === "pager" ? "USGS PAGER" : "GDACS"];
     }
     // A country's fire count above its own usual level is a statistic, not an issuer's alert: it is marked in the
-    // Fires table and stays out of this list, whose every row is a rung on an issuer's scale.
+    // Fires table and stays out of this list. A rare reactor shutdown is the other flag of Elements' own: it comes
+    // after every alert, is labelled as a flag and is counted apart.
     // A warning whose own end time has passed since the build is no longer current, so it leaves this list, the
     // reading and the count when the page is opened (a tornado warning lasts under an hour; builds are hourly).
     var nowIso = new Date().toISOString();
     var hot = feats.map(function (f) { return f.properties; })
       .filter(function (p) { return p.tier === "anomaly" && lane({ properties: p }) !== "firms" && !(p.valid_until && p.valid_until < nowIso); })
       .sort(function (x, y) { return leadOrder(x, y, alertOf); });
+    var parts = splitFlags(hot);
+    hot = parts.alerts.concat(parts.flags);
     document.getElementById("alerts").replaceChildren(hot.length ? table(["Alert", "Event"], hot.map(function (p) {
       var st = [null, alertOf(p)[0]];
       var what = p.title.replace(/^GDACS \w+ alert: /, "");
       var src = alertOf(p)[1];
-      return mark([badge(st[1]), h("span", null, [link(p.link, what), h("span", { "class": "sub" }, [src + " · " + asOf(p)])])], p); }))
+      return mark([badge(st[1], ownFlag(p) ? "flag" : null), h("span", null, [link(p.link, what), h("span", { "class": "sub" }, [src + " · " + asOf(p)])])], p); }))
       : emptyFor(ALERT_LANES, "alerts above the bottom rung of their issuer\u2019s own scale"));
-    shell(hot, by, fires, health, alertOf);
+    shell(parts.alerts, parts.flags, by, fires, health, alertOf);
     var hotCc = [];
     hot.forEach(function (p) { (p.countries || []).forEach(function (c) { if (c && hotCc.indexOf(c) < 0) hotCc.push(c); }); });
     if (window.TicRelated && hotCc.length) TicRelated.render(document.getElementById("tic-related"), { countries: hotCc, here: "elements", level: 2 });
@@ -595,7 +619,7 @@
       return (x.measures.severity === "Extreme" ? 0 : 1) - (y.measures.severity === "Extreme" ? 0 : 1)
         || x.measures.event.localeCompare(y.measures.event) || (x.measures.ends || "").localeCompare(y.measures.ends || ""); });
     document.getElementById("nws").replaceChildren(wx.length ? table(["Warning or watch", "Where", "Until", "Office"], wx.map(function (p) {
-      var m = p.measures, where = m.areas.length > 3 ? m.areas.slice(0, 3).join("; ") + " and " + (m.areas.length - 3) + " more" : m.areas.join("; ");
+      var m = p.measures, where = areaList(m.areas, m.area_states);
       return mark([m.severity === "Extreme" ? badge("red", m.event) : m.event, where, when(m.ends), (m.office || "").replace(/^NWS /, "")], p); }), { 2: 1 })
       : emptyFor(["nws-alerts"], "Severe or Extreme NWS warnings or watches in force"));
 
@@ -758,7 +782,7 @@
       fz.filter(function (p, i) { return i < 15 || p.tier === "anomaly"; }).map(function (p) {
         var m = p.measures;
         var name = p.tier !== "anomaly" ? m.country_name : h("span", null, [m.country_name, h("span", { "class": "sub" },
-          ["Above this country’s usual level" + (m.baseline_median != null ? " (median of the last " + num(m.baseline_days) + " days: " + num(m.baseline_median) + ")" : "")])]);
+          ["Above this country’s usual level" + (m.baseline_median != null ? " (median of the last " + num(m.baseline_days) + " days: " + num(m.baseline_median) + ")" : "") + ", flagged by Elements’ own statistics"])]);
         return [name, num(m.detections), num(m.high_confidence), num(Math.round(m.frp_sum_mw))]; }), { 1: 1, 2: 1, 3: 1 })
       : emptyFor(["nasa-firms"], "countries with 10 or more detections in the past 24 hours"));
 
@@ -780,7 +804,7 @@
       return x.measures.power_percent - y.measures.power_percent || x.measures.unit.localeCompare(y.measures.unit); });
     document.getElementById("nrc-status").replaceChildren(nst.length ? table(["Unit", "Power", "Report before", "At this power since"], nst.map(function (p) {
       var m = p.measures;
-      var unit = h("span", null, [link(p.link, m.unit), m.shutdown ? h("span", { "class": "sub" }, [p.tier === "anomaly" ? "shutdown, flagged" : "shutdown"]) : null]);
+      var unit = h("span", null, [link(p.link, m.unit), m.shutdown ? h("span", { "class": "sub" }, [p.tier === "anomaly" ? "shutdown, flagged as rare by Elements" : "shutdown"]) : null]);
       return mark([unit, m.power_percent + "%", m.previous_power_percent != null ? m.previous_power_percent + "%" : "—",
         m.changed_on ? day(m.changed_on) : "at least " + day(m.at_this_power_since)], p); }), { 1: 1, 2: 1 })
       : emptyFor(["nrc-reactor-status"], "reactor units below 100% power"));
