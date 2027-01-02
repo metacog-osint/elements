@@ -127,6 +127,14 @@ class Sources(unittest.TestCase):
         self.assertTrue(tc["current"])
         self.assertNotIn("  ", e["DR-1002"]["name"])
 
+    def test_gdacs_earthquake_title_reads_as_words(self):
+        doc = {"features": [gd("EQ", 1500001, "Earthquake in China", "Orange", "Orange", "Magnitude 5.1M, Depth:10km",
+                               5.1, "M", 100.0, 30.0, country="China")]}
+        d = {**dataset(), "gdacs": {"records": sources.parse_gdacs(doc), "fetched_at": FETCHED}}
+        p = next(f["properties"] for f in feed.build(d, NOW)["features"] if f["properties"]["id"] == "elements:gdacs:EQ-1500001")
+        self.assertEqual(p["title"], "GDACS orange alert: Earthquake in China (magnitude 5.1, depth 10 km)")
+        self.assertEqual(p["measures"]["severity"], "Magnitude 5.1M, Depth:10km")       # GDACS's own text
+
     def test_gdacs_text_sent_as_utf8_read_as_latin1_is_repaired(self):
         # GDACS's own JSON says "TÃ¼rkiye" for "Türkiye" (FL-1104292, 21 Nov 2026).
         doc = {"features": [gd("FL", 1104292, "Flood in TÃ¼rkiye", "Green", "Green", "Magnitude 0 ", 0.0, "",

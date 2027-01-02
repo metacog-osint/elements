@@ -530,12 +530,39 @@ def _volcano_items(d: dict, now: datetime) -> list[dict]:
     return out
 
 
-def _area_text(areas: list[str], limit: int = 80) -> str:
-    text = "; ".join(areas)
+def _cut_at_word(text: str, limit: int) -> str:
+    """text, or its first whole words within limit followed by an ellipsis."""
     if len(text) <= limit:
         return text
-    cut = text[:limit - 12].rsplit(";", 1)[0]
-    return f"{cut} and {len(areas) - cut.count(';') - 1} more areas"
+    return text[:limit + 1].rsplit(" ", 1)[0].rstrip(" ,;:-/(") + "…"
+
+
+def _area_text(areas: list[str], limit: int = 80, states: dict | None = None) -> str:
+    """The areas for a title: each name once, as many whole names as fit, then how many more there are. A name that
+    stands for an area in each of two states is given once with its states, from `states` ({name: [state codes]}):
+    Kent (DE, MD) is two counties, and Greater Lake Tahoe Area (CA, NV) two zones of one lake. The count of further
+    areas is of the source's own list, so both are counted there."""
+    states = states or {}
+    names = list(dict.fromkeys(areas))
+    shown = [f"{n} ({', '.join(states[n])})" if states.get(n) else n for n in names]
+    if len("; ".join(shown)) <= limit:
+        return "; ".join(shown)
+    room, kept = limit - 12, 1
+    while len("; ".join(shown[:kept + 1])) <= room:
+        kept += 1
+    text = _cut_at_word("; ".join(shown[:kept]), room)
+    more = sum(1 for a in areas if a not in names[:kept])
+    return text + (f" and {more} more area{'s' if more != 1 else ''}" if more else "")
+
+
+GDACS_QUAKE = re.compile(r"Magnitude ([\d.]+)M, Depth: ?([\d.]+) ?km")
+
+
+def _gdacs_severity_title(sev: str | None) -> str | None:
+    """GDACS's severity text as a title gives it: "Magnitude 5.1M, Depth:10km" reads "magnitude 5.1, depth 10 km".
+    Any other text is left as it is, and measures.severity keeps GDACS's own."""
+    m = GDACS_QUAKE.fullmatch(sev or "")
+    return f"magnitude {m.group(1)}, depth {m.group(2)} km" if m else sev
 
 
 def _weather_items(d: dict, now: datetime) -> list[dict]:
@@ -547,12 +574,13 @@ def _weather_items(d: dict, now: datetime) -> list[dict]:
     f = (d.get("nws") or {}).get("fetched_at") or now.strftime("%Y-%m-%dT%H:%M:%SZ")
     for e in (d.get("nws") or {}).get("records") or []:
         p = {**_base(f), "id": f"elements:nws:{e['id']}",
-             "title": f"{e['event']} for {_area_text(e['areas'])} ({e['sender']})",
+             "title": f"{e['event']} for {_area_text(e['areas'], states=e.get('area_states'))} ({e['sender']})",
              "tier": "anomaly" if e["severity"] == "Extreme" else "routine", "data_as_of": e.get("sent") or f,
              "valid_until": e.get("ends"), "countries": e["countries"], "requirement_ids": ["EL-PIR-7"],
              "sources": [{**SRC["nws"], "url": e.get("url") or SRC["nws"]["url"], "accessed_at": f}], "link": e.get("url"),
              "measures": {"event": e["event"], "severity": e["severity"], "urgency": e.get("urgency"),
                           "certainty": e.get("certainty"), "office": e.get("sender"), "areas": e["areas"],
+                          **({"area_states": e["area_states"]} if e.get("area_states") else {}),
                           "counties": e["counties"], "onset": e.get("onset"), "ends": e.get("ends"), "vtec": e["id"]}}
         if e["severity"] == "Extreme":
             p["baseline_ref"] = {"id": "cap-severity", "type": "fixed", "version": "1",
@@ -956,7 +984,7 @@ def build(d: dict, now: datetime | None = None, state: dict | None = None, since
         elif sev:
             sev = re.sub(r"(\d{4,}) km2\b", lambda m: f"{int(m.group(1)):,} km²", sev)
         p = {**_base(f), "id": f"elements:gdacs:{e['id']}",
-             "title": f"GDACS {e['alert'] or 'unrated'} alert: {name}" + (f" ({sev})" if sev else ""),
+             "title": f"GDACS {e['alert'] or 'unrated'} alert: {name}" + (f" ({_gdacs_severity_title(sev)})" if sev else ""),
              "tier": "anomaly" if hot else "routine", "data_as_of": _not_after(e["to"] or e["from"] or f, f), "countries": e["countries"],
              "requirement_ids": ["EL-PIR-2"], "sources": [{**SRC["gdacs"], "url": e.get("report") or "https://www.gdacs.org/",
                                                            "accessed_at": f}],
